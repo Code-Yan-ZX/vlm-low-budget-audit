@@ -97,7 +97,7 @@ DivPrune、CDPruner、VisionZip等参考为本机Qwen3原生接口的机制适�
 
 E03胜重复mean的+17.60pp不能单独支持rank-one贡献，因为普通细空间均值更强；本轮真正暴露的是弱对照不足。Text样本4709的字符串`677319mg`保留是具体信号；Doc30081从`4/18/73`变成`April 18, 1973`虽改变ANLS，真值却是`April 27, 1973`，不能称事实日期被修复。E11少数Chart变化也包含评分容差和截断：`207.3→206.4`相对真值`197.3`的变化不足以证明集合误差目标正确。E20修复Doc/Text多于Info，Info中`1%→17%`反而变坏，不能以平均提升掩盖任务差异。逐样本记录是定位线索，尚不是因果标签。
 
-E09直接先例为[SpecFlow](https://proceedings.mlr.press/v306/li26ce.html)§4.2/Fig3的VLM adaptive/uniform比较；E13最直接先例为[A Probabilistic Interpretation of KV Cache Eviction](https://arxiv.org/html/2608.28293v1)§4–5及D.1的全支持概率、固定draw/multiplicity/GQA框架。E04插值、E10保Q压KV本来是已知算子，冻结native路径只剩窄病理可检验。E12拟补V-K交叉矩被[MomentKV](https://arxiv.org/html/2606.01563v1)§4.1–4.2 Eq9/16直接覆盖，原keyvariance-only不与其完全等价，但同方向修订不能充R22。视觉3DS→layer-KV预测与[KV Prediction](https://arxiv.org/html/2410.08391v1)及[HyperKV](https://arxiv.org/html/2602.15902v1)框架接近，换输入/载体尚无独立资格。逐项范围与未决边界见[新颖性矩阵](../Qwen_vl/outputs/research20/run_20261116/audits/scientific_scope_matrix_20261116T064500Z.md)及其中原文审查链接。
+E09直接先例为[SpecFlow](https://proceedings.mlr.press/v306/li26ce.html)§4.2/Fig3的VLM adaptive/uniform比较；E13最直接先例为[A Probabilistic Interpretation of KV Cache Eviction](https://arxiv.org/html/2608.28293v1)§4–5及D.1的全支持概率、固定draw/multiplicity/GQA框架。E04插值、E10保Q压KV本来是已知算子，冻结native路径只剩窄病理可检验。E12拟补V-K交叉矩被[MomentKV](https://arxiv.org/html/2606.01563v1)§4.1–4.2 Eq9/16直接覆盖，原keyvariance-only不与其完全等价，但同方向修订不能充R22。视觉3DS→layer-KV预测与[KV Prediction](https://arxiv.org/html/2410.08391v1)及[Doc-to-LoRA附录D的HyperKV变体](https://arxiv.org/html/2602.15902v1)框架接近，换输入/载体尚无独立资格。逐项范围与未决边界见[新颖性矩阵](../Qwen_vl/outputs/research20/run_20261116/audits/scientific_scope_matrix_20261116T064500Z.md)及其中原文审查链接。
 
 ## 端到端成本与长任务解释
 
@@ -126,3 +126,5 @@ E17后续3父图诊断已完成：20448 eligible head-step实际TopK集合相同
 R21只改变固定边际下跨KV组联合采样、针对post-Wo cross covariance，属于独立初筛而非原13改名。已完成7个原生pilot和3父图、2层、60个固定query的两算子诊断：规划器近似目标改善没有转化为输入query的稳定完整输出收益，未来query也无稳定净收益。按预设停止规则，不扩216+36自然QA和252 timing；未执行的扩队列不算完成或验证。独立[分析与停止决定](../Qwen_vl/outputs/research20/run_20261116/audits/r21_fixed_query_interpretation_v1/report.md)保留全部条件MC区间、偏差与协方差分解。没有通过方法锁定、确认集或顶会级创新证据。
 
 后续只有必要简单对照、原生生成、同实际成本与新颖性边界同时改善，才扩大训练、多预算、多底座投入。当前最有价值的是把竞争解释排除清楚，而非继续给旧模块堆组件。
+
+第一批补位查新还否决了普通任务/风险路由、跨阶段流水线，以及尚未排除padding/分桶解释的批内联合预算。三项完整八字段卡片、原文范围与不计R22的理由见[有界替代审查](../Qwen_vl/outputs/research20/run_20261116/audits/independent_replacement_bounded_20261116T0756Z.md)。这些卡片没有新增GPU实验，不计完成的候选数；其中书面48调用机会门禁也未执行。找到有实质方法贡献和可靠精度—成本优势的总目标仍未达成。
