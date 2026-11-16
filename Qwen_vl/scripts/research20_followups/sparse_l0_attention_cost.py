@@ -253,12 +253,15 @@ def freeze_run(out,roster,cpu_report):
     from scripts.research20.audit_sources import dependency_paths
     paths=set(dependency_paths())|set(source_files())|{Path(cpu_report).resolve()}
     paths|={Path(x['path']) for x in roster}
+    paths|={out/'manifest.json',Path(json.loads(Path(cpu_report).read_text())['source_status']['path']),
+            Path(F.__file__),Path(torch.__file__),Path(torch.profiler.__file__),Path(torch.cuda.__file__)}
     target=out/'freeze_attention_cost.json'
     if target.exists():
         value=json.loads(target.read_text());verify_phase(value);return value
     value=freeze_phase(out,'attention_cost',paths,dict(torch_version=torch.__version__,
         dtype='BF16 SDPA, FP32 cluster cumsum and log-count cast to BF16',
-        gpu_stream_budget_ms=GPU_STREAM_BUDGET_MS,diagnostic_only=True))
+        gpu_stream_budget_ms=GPU_STREAM_BUDGET_MS,diagnostic_only=True,
+        binary_boundary='Relevant Python/config/raw captures hashed; torch/CUDA versions recorded. Native binaries are not byte-hashed and model weights are not loaded.'))
     for p in paths:
         destination=out/'source_snapshot'/str(p.resolve()).lstrip('/')
         destination.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(p,destination)
