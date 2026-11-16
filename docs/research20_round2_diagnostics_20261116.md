@@ -16,7 +16,7 @@ dense896相对完整模型在主三域48图为+6.019pp，域内配对父图boots
 
 ## 已完成：因果可见支持的几何与合成门禁
 
-复用原uniform receivers及最近空间分组，在32×32完整网格上检查各原生视觉query的支持。K256有255/256个receiver的聚合可见支持与原生源行可见支持不完全一致；每query平均缺少.9102个已可见源行、混入17.2852个较后源行。按原可见行数归一化的失配为3.5503%，随K64/128/512/1024分别约9.93%/5.86%/1.41%/0变化。这是几何计数，不是注意力加权错误或质量收益。
+复用原uniform receivers及最近空间分组，在32×32完整网格上检查receiver对应源query的支持。K256有255/256个receiver的聚合可见支持与原生源行可见支持不完全一致；每query平均缺少.9102个已可见源行、混入17.2852个较后源行。按原可见行数归一化的失配为3.5503%，随K64/128/512/1024分别约9.93%/5.86%/1.41%/0变化。这是几何计数，不是注意力加权错误或质量收益。
 
 QK=0、V随源位置变化的合成例中，unit/whole-count/prefix-count-whole的MSE分别为.004605/.004756/.004622；仅修正count没有胜过unit，不能把几何发现直接当改进。连续源段且以段末为receiver的对照满足count精确身份，K=N也通过全身份。CPU42.797秒，0模型调用。
 
@@ -69,6 +69,10 @@ joint空间视觉的归一化平方误差仍约.0148–.0170（层0）/.281–.3
 
 证据：[原生捕获目录](../Qwen_vl/outputs/research20/run_20261116/followups/causal_native_v1/)、[独立产物/资源审计](../Qwen_vl/outputs/research20/run_20261116/audits/causal_native_independent_20261116T085303Z/interpretation.md)、[全部固定QKV结果](../Qwen_vl/outputs/research20/run_20261116/followups/causal_operator_v1/)、[独立逐面板复算与完整表](../Qwen_vl/outputs/research20/run_20261116/audits/causal_operator_independent_v1/results_v1/interpretation.md)。
 
+![三个曝光父图的固定状态误差变化，并非QA分数](../Qwen_vl/outputs/research20/run_20261116/audits/round2_figures_v1/causal_payload.png)
+
+[PDF与生成脚本](../Qwen_vl/outputs/research20/run_20261116/audits/round2_figures_v1/)同时保留源汇总与脚本SHA；只用已完成结果生成，0新模型调用。
+
 ## 本轮实际资源及下一步边界
 
 |实际工作|完成|仪器化进程wall秒|边界|
@@ -79,12 +83,37 @@ joint空间视觉的归一化平方误差仍约.0148–.0170（层0）/.281–.3
 |merger_v2|36自然生成，198操作事件|143.213|含load23.599、post-load119.613；无正式延迟|
 |原生采集|3轨迹、6捕获|33.084|含load25.057、parent4.186|
 |固定QKV算子|6capture，864 query×layout行|28.807|其中评估28.085；2CPU线程、0GPU调用|
+|首层attention成本探针|27测量+18warmup+9profile+3transfer|24.265活动；27.87外层launcher|0QA/0模型加载；桌面图形竞争，只有粗成本诊断|
 
 新native生成共39次，训练0，确认集访问0，正式fresh latency 0。CPU门禁、独审、查新单列在原记录，不用GPU占用率代替吞吐或把嵌套时钟相加。代码版本由30b59a73、a73b4d22、fa4bd257、64090bce及逐执行冻结SHA标定，旧源及失败没有覆盖。
 
-下一步仅有一个来自本轮信号的**待审实现问题**：首层使用完整原输入K/V和压缩query来完成可见内容聚合，之后切到普通压缩流，是否可避免为获得深层dense中间态而支付完整prefill？尚在查新与数据流/成本审查，没有实现、GPU排队、候选资格或成功声明。必要对照必须包括稀疏query读取完整K/V、whole-mean/count、普通硬选择以及R-res/dense768等强参考；不能只证明胜一个不相容的whole-payload。
+本轮信号导出了一个具体实现问题：首层使用完整原输入K/V和压缩query来完成可见内容聚合，之后切到普通压缩流，是否可避免为获得深层dense中间态而支付完整prefill？自然生成carrier仍没有实现或GPU排队，也没有候选资格或成功声明。必要对照必须包括稀疏query读取完整K/V、whole-mean/count、普通硬选择以及R-res/dense768等强参考；不能只证明胜一个不相容的whole-payload。
 
-独立查新已找到Funnel的pool-query-only/full-KV短流及ABC的按前缀累积KV框架，所以这两个泛构造本身不能作为本轮贡献。首层数据流在本地接口上原则可行，但query×group×cluster×channel的prefix展开会带来很大工作区，直接稀疏query读取完整K/V的强对照可能更便宜。当前安排的是**待完成成本探针**：仅复用三份L0捕获、256个固定空间query加末尾文本query，对比原生BF16 exact SDPA、whole/prefix内容近似，含真实聚合/索引/构mask开销；不加载8B模型、不生成新答案、不计新方法。CPU/独审通过前不运行GPU。自然生成载体仍未实现，书面24-call鉴别不等于排队或完成。
+独立查新已找到Funnel的pool-query-only/full-KV短流及ABC的按前缀累积KV框架，所以这两个泛构造本身不能作为本轮贡献。首层数据流在本地接口上原则可行；T64示例中额外full-source K/V与exact sparse-Q attention约增加16.911GFLOP，仅是K256文本prefill矩阵计算的.375%，不是完整请求成本或严格时间下界。八字段批评与原文阅读范围见[载体审查](../Qwen_vl/outputs/research20/run_20261116/audits/round2_literature_20261116_v1/sparse_l0_prefix_proposal_review_v1.md)和[保真与QA边界](../Qwen_vl/outputs/research20/run_20261116/audits/round2_literature_20261116_v1/sparse_l0_prefix_review_addendum_v2.md)。
+
+## 已完成：首层attention成本探针与停止决定
+
+仅复用三份L0捕获、256个固定空间query加末8个文本query。三臂均有相同264个Q、完整原text KV、源位置、旋转后K、GQA和因果分母；whole/prefix臂共用prefix-count以隔离payload。CPU8项单测及9项真实面板数学核对通过，FP64误差最大3.053e−16；最终源6b0467及门禁已独审。CPU检查早期版本和同步/预算/续跑修复记录保留，最终冻结commit5bdef854。
+
+GPU前12次只读采样显示29%–41%图形活动，CUDA compute app列表为空。因此主动将本次全部计时定为**有桌面图形竞争的粗成本诊断**，不称独占或干净正式延迟；执行中另逐秒记录硬件，未干扰任何桌面或其他进程。内部`formal`字段只表示预设计时窗口，其含义受外部分类覆盖。原20或E03缺少同类旧图形采样，当前观察不能追溯证明它们受污染，compute-only排他也不能证明当时图形安静；未来竞争力结论需要匹配边界的干净fresh计时。
+
+三父图×三臂×三block共27条计时完成，另有18warmup、9backend profile、3transfer，合计57事件，无失败或其他CUDA compute app污染。三臂的9份profile均为`efficient_attention`，不是把一个低效math后端同另一个融合后端比较。正式窗口只首尾同步，含每次真实pool/cumsum、count、gather、cast、GQA repeat、mask及SDPA；source验证、数值比对及落盘在窗口外另记。warmup组件同步会扰动执行，组件时钟不能替代主窗口。
+
+|父图|exact dense KV ms|whole payload +prefix count ms|prefix payload +prefix count ms|三臂相同Q|
+|---|---:|---:|---:|---:|
+|Doc|约1.5|约3.8|约34|264|
+|Text|约1.5|约3.8|约35|264|
+|Info|约1.7|约3.1|约35|264|
+
+表为父图内3block壁钟中位数的粗读，不用于精确倍率、细小差异或方法速度排行榜。分chunk8的prefix臂仍有33次SDPA及大量物化；实测新增peak allocated约74–79MiB，exact约20MiB、whole27MiB，均只是在已加载源张量之上的本算子增量，不是8B模型峰值。GPU BF16对各自FP64算子的7个固定query数值误差约.1698%–.1972%，不同于近似相对dense目标的失真；没有由通过身份门禁推质量成功。
+
+活动wall24.265秒、外层含初始化/冻结/采样launcher27.87秒，累计CUDA stream elapsed4.306秒包含launch gaps及profile，不是纯kernel GPU秒。全程0新QA、0模型加载；三份原捕获QKV与几何已经准备，系统和其余prompt Q也未捕获，因此不是完整首层或完整请求E2E比较。输入处理、QKV投影、W_o、FFN、decode均不在这个局部成本探针中。
+
+决定：**停止当前chunked-prefix原型的24-call闭环QA投入。** 它相对更精确的直接full-KV读取出现数量级成本劣势，又缺独立新颖性；当前没有依据为其构建复杂载体或投入训练。该停止只针对当前实现，不证明所有融合/边界专用kernel都无机会；若以后有廉价的新数据流，需重新立规格及查新。固定attention保真也不保证QA，exact-dense本身并非答案oracle。
+
+原始27行、9backend及资源：[成本探针目录](../Qwen_vl/outputs/research20/run_20261116/followups/sparse_l0_cost_v1/)。图形竞争与只读采样：[外部启动账本](../Qwen_vl/outputs/research20/run_20261116/coordination/sparse_l0_monitored_launch_1794821261297189749/)。[最终静态审查](../Qwen_vl/outputs/research20/run_20261116/audits/round2_literature_20261116_v1/sparse_l0_cost_static_review_v1.md)绑定源码与门禁。原24-call方案始终未执行，不计完成候选。
+
+两份独立结果复核均同意上述边界和停止决定：[逐行系统审计与原型资源](../Qwen_vl/outputs/research20/run_20261116/audits/round2_sparse_l0_feasibility_20261116_v1/cost_analysis_v1/report.txt)、[独立结果阅读](../Qwen_vl/outputs/research20/run_20261116/audits/round2_literature_20261116_v1/sparse_l0_cost_observed_review_v1.md)、[图形活动的时间证据边界](../Qwen_vl/outputs/research20/run_20261116/audits/round2_literature_20261116_v1/sparse_l0_graphics_evidence_boundary_v1.md)。系统审计核对665个当前依赖及snapshot、27条完整结果、57事件；外部25轮双SMI采样与launcher重叠，没有单独测其耗时，不从计时中估扣。
 
 ## 查新与资源决定
 
