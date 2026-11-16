@@ -6,7 +6,6 @@ same stored BF16 input and weights converted to FP32, not original FP32 weights.
 from __future__ import annotations
 
 import argparse
-import copy
 from datetime import datetime, timezone
 import hashlib
 import json
@@ -27,6 +26,85 @@ from scripts.idea_sweep.storage import verify_phase
 from scripts.research20 import common, decoder, gpu_gates
 from scripts.research20.audit_sources import model_identity
 from scripts.context_substitution.run import other_compute_pids
+
+
+@torch.inference_mode()
+def clone_stored_layer_fp32(layer, device=None):
+    """Reconstruct one native layer without traversing hooks or parent objects.
+
+    Meta construction allocates no weight storage. Only the registered layer
+    state is copied into independent CPU tensors, loaded strictly with its
+    original dtype, checked byte-for-byte, then converted once to target FP32.
+    The new native class forward is intentional: Accelerate hooks and patched
+    instance-bound methods are not inherited by this arithmetic diagnostic.
+    """
+    source=layer.state_dict()
+    if not source:raise ValueError('A nonempty native layer state is required')
+    source_device=next(iter(source.values())).device
+    device=torch.device(source_device if device is None else device)
+    decoder._sync(source_device);started=time.perf_counter()
+    before=torch.cuda.memory_allocated(device) if device.type=='cuda' else None
+    config=layer.self_attn.config;index=int(layer.self_attn.layer_idx)
+    with torch.device('meta'):
+        cloned=type(layer)(config,layer_idx=index)
+    template=cloned.state_dict()
+    if set(template)!=set(source):
+        raise ValueError('Fresh native layer keys differ from source; no partial load allowed')
+    if any(template[name].shape!=value.shape for name,value in source.items()):
+        raise ValueError('Fresh native layer shape differs from stored source')
+    instantiated=time.perf_counter()
+    # No deepcopy(module), bound forward, hook, parent, or whole-model config
+    # traversal. CPU copies have independent storage even for a CPU source.
+    snapshot={name:value.detach().to(device='cpu',copy=True) for name,value in source.items()}
+    copied=time.perf_counter()
+    loaded=cloned.load_state_dict(snapshot,strict=True,assign=True)
+    if loaded.missing_keys or loaded.unexpected_keys:raise AssertionError('Strict layer load was incomplete')
+    checked=cloned.state_dict()
+    for name,expected in snapshot.items():
+        actual=checked[name]
+        if actual.dtype!=expected.dtype or actual.shape!=expected.shape or not torch.equal(
+                actual.contiguous().reshape(-1).view(torch.uint8),expected.contiguous().reshape(-1).view(torch.uint8)):
+            raise AssertionError(f'Stored layer tensor changed during strict load: {name}')
+        if actual.device==source[name].device and actual.data_ptr()==source[name].data_ptr():
+            raise AssertionError(f'Clone aliases source tensor: {name}')
+    if any(t.is_meta for t in [*cloned.parameters(),*cloned.buffers()]):
+        raise ValueError('Unloaded meta tensor remains; unsupported nonpersistent state')
+    validated=time.perf_counter()
+    cloned.requires_grad_(False).eval()
+    cloned=cloned.to(device=device,dtype=torch.float32)
+    # Validate actual target weights, not only a successful load return code.
+    target=cloned.state_dict()
+    for name,value in source.items():
+        expected=value.detach().to(device=device,dtype=torch.float32 if value.is_floating_point() else value.dtype)
+        if target[name].dtype!=expected.dtype or not torch.equal(target[name],expected):
+            raise AssertionError(f'Target FP32 tensor differs from stored weight conversion: {name}')
+        del expected
+    decoder._sync(device);finished=time.perf_counter()
+    for module in cloned.modules():
+        if hasattr(module,'_hf_hook') or hasattr(module,'_old_forward'):
+            raise AssertionError('A runtime dispatch hook leaked into the reconstructed layer')
+        if module._forward_hooks or module._forward_pre_hooks or 'forward' in module.__dict__:
+            raise AssertionError('An instance forward patch/hook leaked into the reconstructed layer')
+        if getattr(module.forward,'__self__',None) is not module:
+            raise AssertionError('Reconstructed forward is bound to another object')
+    audit=dict(strategy='native class meta constructor -> CPU stored-state copies -> strict assign load -> target FP32',
+        layer_class=type(layer).__qualname__,layer_index=index,source_device=str(source_device),target_device=str(device),
+        constructor_device='meta',constructor_allocated_weight_storage_bytes=0,
+        stored_dtypes=sorted({str(t.dtype) for t in source.values()}),strict_state_keys=sorted(source),
+        state_tensor_count=len(source),stored_state_bytes=sum(t.numel()*t.element_size() for t in source.values()),
+        cpu_staging_bytes=sum(t.numel()*t.element_size() for t in snapshot.values()),
+        fp32_resident_state_bytes=sum(t.numel()*t.element_size() for t in target.values()),
+        stored_state_exact=True,target_equals_stored_cast=True,source_storage_aliased=False,
+        copied_instance_hooks_or_parent_objects=False,source_training=bool(layer.training),training=False,
+        stages_ms=dict(meta_construction=(instantiated-started)*1000,cpu_stored_state_copy=(copied-instantiated)*1000,
+            strict_load_and_stored_dtype_validation=(validated-copied)*1000,
+            target_conversion_and_exact_validation=(finished-validated)*1000),
+        elapsed_ms=(finished-started)*1000,
+        cuda_allocated_before=before,cuda_allocated_after=torch.cuda.memory_allocated(device) if device.type=='cuda' else None,
+        semantics='Same stored weights converted to FP32; native unhooked single-layer arithmetic, not full-model FP32')
+    # Release every CPU staging reference before returning the live FP32 layer.
+    del snapshot,checked,template,target,source,actual
+    return cloned,audit
 
 
 def difference(reference, actual):
@@ -115,12 +193,13 @@ def diagnose(engine,item,out):
     tests={'bf16_default_sdpa':layer_components(layer,*values,*bounds)}
     with sdpa_kernel(SDPBackend.MATH):
         tests['bf16_math_sdpa']=layer_components(layer,*values,*bounds)
-        float_layer=copy.deepcopy(layer).float()
+        float_layer,clone_audit=clone_stored_layer_fp32(layer)
+        atomic_json(out/'single_layer_clone.json',clone_audit)
         try:tests['fp32_same_stored_weights_math_sdpa']=layer_components(float_layer,*[x.float() for x in values],*bounds)
         finally:del float_layer
     torch.cuda.synchronize()
     result=dict(item_id=item['item_id'],parent_id=item['parent_id'],image_sha256=item['image_sha256'],
-        layer=3,component_tests=tests,elapsed_seconds=time.perf_counter()-started,
+        layer=3,component_tests=tests,single_layer_clone=clone_audit,elapsed_seconds=time.perf_counter()-started,
         other_compute_before=before,other_compute_after=other_compute_pids(),
         full_model_fp32_tested=False,answer_used_in_inference=False,diagnostic_only=True,
         limitation='Single-layer convergence cannot establish full-model or natural-output identity.')
@@ -145,9 +224,10 @@ def main():
     dev=manifest['datasets']['TextVQA_TRAIN']['dev'][0]
     atomic_json(out/'protocol.json',dict(created_utc=datetime.now(timezone.utc).isoformat(),
         items=[i['item_id'] for i in (failure,dev)],selection='Known failure plus pre-existing first TextVQA dev input',
-        script_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),model_identity=identity,
+        diagnostic_revision=2,script_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),model_identity=identity,
         original_run=str(original.resolve()),confirmation_used=False,diagnostic_only=True,
         allow_tf32=False,fp32_semantics='Convert stored BF16 inputs and one layer weights; math SDPA',
+        single_layer_copy='Native class meta constructor and strict tensor-only state load; never deepcopy(module)',
         source_sha256={str(Path(m.__file__).resolve()):hashlib.sha256(Path(m.__file__).read_bytes()).hexdigest()
                        for m in (common,decoder,gpu_gates)}))
     shutil.copy2(__file__,out/'executed_script.py')
