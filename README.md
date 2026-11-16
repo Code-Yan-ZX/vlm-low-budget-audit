@@ -1,5 +1,7 @@
 # EADP: Entropy-Aware Dense Visual Token Pruning
 
+> For ongoing research status and continuation, read [the current research entry](docs/RESEARCH_CURRENT.md). It separates current decisions from historical experiments; the original EADP implementation is documented below.
+
 ![](assets/pipeline.png)
 
 Official implementation for **Combating Textual Noise and Redundancy: Entropy-Aware Dense Visual Token Pruning**.
