@@ -134,4 +134,6 @@ R21保持各KV组的完整抽样边际、proposal、draw数、HH校正不变，�
 
 完整八字段卡片、实际原文阅读范围、未执行的最小鉴别与正常学习对照分别保存在[训练/表示两卡](../Qwen_vl/outputs/research20/run_20261116/audits/evidence_problem_cards_20261116T080811Z.md)、[算子/循环两卡](../Qwen_vl/outputs/research20/run_20261116/audits/next_round_systems_bounded_review_20261116/review.txt)、[输入域/参数域两卡](../Qwen_vl/outputs/research20/run_20261116/audits/open_space_axis_review_20261116_v1.md)和[跨图cache审查](../Qwen_vl/outputs/research20/run_20261116/audits/cross_image_cache_bounded_review_1794816279775823666.json)。例如Pass@K只可诊断固定稀疏上下文的可答性，不能把答案择中当部署分数；这些书面诊断也尚未运行。
 
+[最终交叉审查v2](../Qwen_vl/outputs/research20/run_20261116/audits/open_space_cross_review_20261116_v2.md)逐项核定了七卡的直接覆盖、强近邻、只读摘要和仍未识别的本地因果问题，并保存八个来源文件SHA。其结论同为合格0、额外训练/QA/GPU为0；旧v1消息范围快照保留。已有正常训练载体可作为未来对照，不因其适合复现而赋予新方法资格。
+
 合格为0只针对这七个当前构想，不表示整个方法空间穷尽。原20的全覆盖实测已经完成，但“补齐具有充分独立依据的替代方向”和“找到可投稿方法”的总目标仍未完成。下一轮应提出新的、能被实验区分的具体问题；不能因已有工作覆盖就只替换名词、监督信号或预算配置。
