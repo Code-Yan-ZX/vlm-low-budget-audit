@@ -60,7 +60,8 @@ def main():
                   args.spec.resolve(),args.cpu_gate.resolve()]
     sources={str(p):sha256(p) for p in source_paths}
     gate=json.loads(args.cpu_gate.read_text())
-    if not gate.get('passed') or gate['source_sha256'][str(Path(operator.__file__).resolve())]!=sha256(operator.__file__):
+    if not gate.get('passed') or any(gate['source_sha256'].get(str(Path(p).resolve()))!=sha256(p)
+                                   for p in (operator.__file__,reps.__file__)):
         raise ValueError('Operator CPU gate does not match current source')
     frozen=dict(sources=sources,collector_status_sha256=sha256(collector/'status.json'),
         captures={p:sha256(p) for p in paths},budget=256,visual_queries=64,chunk=16,threads=2,
