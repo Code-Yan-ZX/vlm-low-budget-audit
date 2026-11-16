@@ -11,6 +11,7 @@ import argparse
 import gc
 import hashlib
 import json
+import math
 import os
 from pathlib import Path
 import shutil
@@ -248,6 +249,23 @@ def other_gpu_processes():
     return rows
 
 
+def validate_row(path,expected):
+    row=json.loads(Path(path).read_text())
+    for key,value in expected.items():
+        if row.get(key)!=value:raise RuntimeError(f'Committed row identity mismatch: {path}: {key}')
+    if row.get('state')!='complete' or row.get('contaminated') is not False or row.get('other_compute_after')!=[]:
+        raise RuntimeError(f'Committed row is incomplete/contaminated: {path}')
+    for key in ('wall_ms','cuda_stream_elapsed_ms'):
+        value=row.get(key)
+        if not isinstance(value,(int,float)) or not math.isfinite(value) or value<=0:
+            raise RuntimeError(f'Invalid recorded cost {path}: {key}')
+    for key in ('output_norm','small_BF16_vs_FP64_operator_relative_l2','small_BF16_vs_FP64_max_abs'):
+        value=row.get(key)
+        if not isinstance(value,(int,float)) or not math.isfinite(value) or value<0:
+            raise RuntimeError(f'Invalid recorded numerical audit {path}: {key}')
+    return row
+
+
 def freeze_run(out,roster,cpu_report):
     from scripts.idea_sweep.storage import freeze_phase,verify_phase
     from scripts.research20.audit_sources import dependency_paths
@@ -258,7 +276,7 @@ def freeze_run(out,roster,cpu_report):
     target=out/'freeze_attention_cost.json'
     if target.exists():
         value=json.loads(target.read_text());verify_phase(value);return value
-    value=freeze_phase(out,'attention_cost',paths,dict(torch_version=torch.__version__,
+    value=freeze_phase(out,'attention_cost',paths,dict(torch_version=torch.__version__,torch_cuda_version=torch.version.cuda,
         dtype='BF16 SDPA, FP32 cluster cumsum and log-count cast to BF16',
         gpu_stream_budget_ms=GPU_STREAM_BUDGET_MS,diagnostic_only=True,
         binary_boundary='Relevant Python/config/raw captures hashed; torch/CUDA versions recorded. Native binaries are not byte-hashed and model weights are not loaded.'))
@@ -299,7 +317,12 @@ def gpu_run(captures,out,cpu_report):
             raise RuntimeError('Prior interrupted/unknown GPU cost; resume forbidden pending review')
         previous_ms+=previous_value['cumulative_cuda_stream_elapsed_ms']
     device=torch.device('cuda:0');attempt=out/'attempts'/str(time.time_ns());attempt.mkdir(parents=True)
-    ledger=[];began=time.perf_counter();gpu_ms=0.;failed=False
+    ledger=[];began=time.perf_counter();gpu_ms=0.;failed=False;expected_rows={}
+    properties=torch.cuda.get_device_properties(device)
+    save(attempt/'hardware.json',dict(torch_version=torch.__version__,torch_cuda_version=torch.version.cuda,
+        device=str(device),device_name=properties.name,total_memory=properties.total_memory,
+        capability=[properties.major,properties.minor],
+        driver_version=subprocess.check_output(['nvidia-smi','--query-gpu=driver_version','--format=csv,noheader'],text=True).strip()))
     def record_event(name,function,formal=None):
         nonlocal gpu_ms
         verify_phase(freeze)  # deliberately outside measured interval
@@ -365,7 +388,12 @@ def gpu_run(captures,out,cpu_report):
             for block in range(BLOCKS):
                 for arm in ARMS[block:]+ARMS[:block]:
                     path=out/'rows'/f"{item['item_id']}__{arm}__{block}.json"
-                    if path.exists():continue
+                    expected=dict(parent_id=item['parent_id'],item_id=item['item_id'],arm=arm,block=block,
+                        query_count=264,query_rows_sha256=panel['query_rows_sha256'],query_source_ids=cpu['rows'].tolist(),
+                        source_freeze_sha256=freeze['sha256'])
+                    expected_rows[str(path)]=expected
+                    if path.exists():
+                        validate_row(path,expected);continue
                     (value,meta),event=record_event(f"timing_{item['item_id']}_{arm}_{block}",
                         lambda arm=arm:run_operator(panel,arm,timed=False),
                         dict(parent_id=item['parent_id'],item_id=item['item_id'],arm=arm,block=block,
@@ -383,11 +411,13 @@ def gpu_run(captures,out,cpu_report):
                         numerical_copy_and_comparison_outside_timing=True,
                         timings_are_prototype_only=True,component_execution_times_recorded=False,
                         only_outer_request_synchronization=True)
-                    save(path,event);del value
+                    save(path,event);validate_row(path,expected);del value
             del panel,cpu;gc.collect();torch.cuda.empty_cache()
         verify_phase(freeze)
         rows=list((out/'rows').glob('*.json'))
-        if len(rows)!=27:raise RuntimeError('Incomplete formal call coverage')
+        if len(expected_rows)!=27 or {str(p) for p in rows}!=set(expected_rows):
+            raise RuntimeError('Formal call identity/coverage mismatch')
+        for path,expected in expected_rows.items():validate_row(path,expected)
         save(out/'status.json',dict(state='complete_attention_only_cost_gate_requires_analysis',formal_calls=27,
             new_QA_calls=0,gpu_model_loads=0,attempt=str(attempt)))
     except Exception:

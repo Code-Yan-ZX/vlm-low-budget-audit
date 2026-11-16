@@ -1,5 +1,8 @@
 """CPU-only mathematical gates; no model or GPU work."""
 import unittest
+import tempfile
+import json
+from pathlib import Path
 import torch
 from scripts.research20_followups import sparse_l0_attention_cost as cost
 
@@ -51,6 +54,19 @@ class OperatorGates(unittest.TestCase):
     def test_no_unused_prefix_in_whole(self):
         whole=cost.source_payload(fixture(),torch.float64,False)
         self.assertNotIn('pk',whole);self.assertIn('keys',whole)
+    def test_resume_row_rejects_identity_cost_and_contamination(self):
+        expected=dict(parent_id='parent',item_id='item',arm='exact_dense',block=0,query_count=264,
+            query_rows_sha256='q',query_source_ids=[1,2],source_freeze_sha256='source')
+        row=dict(expected,state='complete',contaminated=False,other_compute_after=[],wall_ms=1.,
+            cuda_stream_elapsed_ms=.8,output_norm=1.,small_BF16_vs_FP64_operator_relative_l2=.01,
+            small_BF16_vs_FP64_max_abs=.005)
+        with tempfile.TemporaryDirectory() as directory:
+            path=Path(directory)/'row.json';path.write_text(json.dumps(row))
+            cost.validate_row(path,expected)
+            for key,value in [('source_freeze_sha256','wrong'),('wall_ms',float('nan')),
+                              ('contaminated',True),('query_source_ids',[2,1])]:
+                path.write_text(json.dumps(dict(row,**{key:value})))
+                with self.assertRaises(RuntimeError):cost.validate_row(path,expected)
 
 
 if __name__=='__main__':unittest.main()
