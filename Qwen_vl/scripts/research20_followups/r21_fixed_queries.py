@@ -75,11 +75,29 @@ def _mean_ci(values, seed=7201, bootstrap=2000):
                 kind='percentile_bootstrap_independent_MC_units', bootstrap=bootstrap)
 
 
+def ratio_weights(counts, probability, count, operator_mode='exact_ratio'):
+    """FP32 ratio weights, optionally matching native log-bias quantization.
+
+    Native compact_draws computes log multiplicity and log(m*pi) in FP64,
+    stores FP32 offsets, then moment_bias casts them to hidden-state BF16.
+    This mode reproduces that offset rounding only. It does not reproduce
+    BF16 QK/AV matmuls, softmax or SDPA kernel arithmetic. CPU/GPU log kernels
+    need not agree bitwise. Rounded weights also lose exact HH unbiasedness.
+    """
+    if operator_mode == 'exact_ratio':
+        return counts.float()/(count*probability.float()[:, None])
+    if operator_mode != 'bf16_log_bias':
+        raise ValueError('Unknown fixed-query operator mode')
+    offset = counts.double().log()-(count*probability.double()[:, None]).log()
+    return offset.float().to(torch.bfloat16).float().exp()
+
+
 def evaluate_query(proposal: FiniteProposal, counts_by_variant: dict,
                    visual_values: torch.Tensor, visual_probabilities: torch.Tensor,
                    text_numerator: torch.Tensor, text_mass: torch.Tensor,
                    output_weight: torch.Tensor, *, dense_y: torch.Tensor | None = None,
-                   count=256, chunk=64, query_id='unspecified', threads=2):
+                   count=256, chunk=64, query_id='unspecified', threads=2,
+                   operator_mode='exact_ratio'):
     """Evaluate exact ratio outputs and original full-dimensional W_o errors.
 
     visual_values[G,N,d], visual_probabilities[Hq,N], text_numerator[Hq,d],
@@ -91,6 +109,8 @@ def evaluate_query(proposal: FiniteProposal, counts_by_variant: dict,
     """
     if chunk < 2 or chunk % 2:
         raise ValueError('Even chunks preserve independent replicate pairs')
+    if operator_mode not in ('exact_ratio', 'bf16_log_bias'):
+        raise ValueError('Unknown fixed-query operator mode')
     original_threads = torch.get_num_threads()
     torch.set_num_threads(int(threads))
     try:
@@ -125,7 +145,7 @@ def evaluate_query(proposal: FiniteProposal, counts_by_variant: dict,
             if not torch.allclose(y, supplied, atol=2e-5, rtol=2e-5):
                 raise ValueError(f'Explicit dense identity failed: max_abs={dense_error}')
         blocks = wo.T.contiguous().reshape(groups, hpg*dim, dout)
-        probability = proposal.probability.float()
+        probability = proposal.probability
         output = {}
         for variant in VARIANTS:
             counts = counts_by_variant[variant]
@@ -142,7 +162,7 @@ def evaluate_query(proposal: FiniteProposal, counts_by_variant: dict,
             group_sq_rows, total_sq_rows, centered_cross_pairs = [], [], []
             for first in range(0, repeats, chunk):
                 last = min(repeats, first+chunk)
-                weights = counts[:, first:last].float()/(count*probability[:, None])
+                weights = ratio_weights(counts[:, first:last], probability, count, operator_mode)
                 numerator = torch.bmm(weights, weighted_values).reshape(groups, last-first, hpg, dim)
                 numerator += tn.reshape(groups, 1, hpg, dim)
                 denominator = torch.bmm(weights, ag.transpose(1, 2)) + tm.reshape(groups, 1, hpg)
@@ -202,7 +222,12 @@ def evaluate_query(proposal: FiniteProposal, counts_by_variant: dict,
         contrasts['geometry_minus_random_shift_MSE'] = _mean_ci(
             np.asarray(output['geometry']['raw_total_error_sq'])-
             np.asarray(output['random_shift']['raw_total_error_sq']))
-        return dict(schema=1, query_id=str(query_id), scope='identical_dense_QKV_fixed_query',
+        return dict(schema=2, query_id=str(query_id), scope='identical_dense_QKV_fixed_query',
+                    operator_mode=operator_mode,
+                    native_SDPA_arithmetic_reproduced=False,
+                    cross_device_log_bias_bitwise_identity_verified=False,
+                    exact_HH_numerator_denominator_unbiasedness_claimed=False,
+                    operator_limit='FP32 explicit attention ratio; optional native BF16 log-bias rounding only. Not a BF16 SDPA replica.',
                     bootstrap_scope='sampling noise conditional on this input/query, not dataset CI',
                     dense_probability_mass_max_error=mass_error,
                     reference_normalization='explicit numerator / (text_mass + visual_mass)',
@@ -224,7 +249,8 @@ def _sha(path):
 
 
 def run_capture(capture_path, weights_path, output_dir, *, count=256, repeats=512,
-                chunk=64, threads=2, seed_start=110003, design_seed=2909):
+                chunk=64, threads=2, seed_start=110003, design_seed=2909,
+                operator_mode='exact_ratio'):
     """Evaluate one image/layer capture, writing every query atomically.
 
     capture.pt plain dict: proposal, plan, visual_values, queries(list).
@@ -248,7 +274,7 @@ def run_capture(capture_path, weights_path, output_dir, *, count=256, repeats=51
                     evaluator_sha256=_sha(__file__),
                     sampler_sha256=_sha(Path(__file__).with_name('coupled_sampling.py')),
                     count=count, repeats=repeats, chunk=chunk, threads=threads,
-                    seed_start=seed_start, design_seed=design_seed)
+                    seed_start=seed_start, design_seed=design_seed, operator_mode=operator_mode)
     pending, reused = [], []
     seen = set()
     for i, query in enumerate(queries):
@@ -272,9 +298,11 @@ def run_capture(capture_path, weights_path, output_dir, *, count=256, repeats=51
             result = evaluate_query(proposal, counts, captured['visual_values'],
                 query['visual_probabilities'], query['text_numerator'], query['text_mass'],
                 weight, dense_y=query['dense_y'], count=count, chunk=chunk,
-                query_id=query_id, threads=threads)
+                query_id=query_id, threads=threads, operator_mode=operator_mode)
             record = dict(identity=identity, complete=True, count_metadata=count_metadata,
                           capture=str(capture_path.resolve()), weights=str(weights_path.resolve()),
+                          query_phase=query.get('query_phase','unspecified_legacy_capture'),
+                          source_prompt_position=query.get('source_prompt_position'),step=query.get('step'),
                           native_GPU_execution_performed_by_evaluator=False, result=result)
             temporary = target.with_suffix('.json.partial')
             temporary.write_text(json.dumps(record, ensure_ascii=False))
@@ -299,7 +327,8 @@ if __name__ == '__main__':
     parser.add_argument('--threads', type=int, default=2)
     parser.add_argument('--seed-start', type=int, default=110003)
     parser.add_argument('--design-seed', type=int, default=2909)
+    parser.add_argument('--operator-mode', choices=('exact_ratio','bf16_log_bias'), default='exact_ratio')
     args = parser.parse_args()
     print(json.dumps(run_capture(args.capture, args.weights, args.out, count=args.count,
         repeats=args.repeats, chunk=args.chunk, threads=args.threads,
-        seed_start=args.seed_start, design_seed=args.design_seed)))
+        seed_start=args.seed_start, design_seed=args.design_seed, operator_mode=args.operator_mode)))

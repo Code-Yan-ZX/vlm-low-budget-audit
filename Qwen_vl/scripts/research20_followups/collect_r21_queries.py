@@ -37,6 +37,20 @@ def cpu(value):
     return value
 
 
+def query_statistics(probabilities, values, start, end):
+    """One fixed query; preserve the same finite total-mass normalization."""
+    av=probabilities[:,start:end]
+    text_a=torch.cat((probabilities[:,:start],probabilities[:,end:]),1)
+    text_v=torch.cat((values[:,:start],values[:,end:]),1)
+    text_num=torch.einsum('ht,htd->hd',text_a,text_v)
+    vis_num=torch.einsum('hn,hnd->hd',av,values[:,start:end])
+    text_mass=text_a.sum(-1);total_mass=text_mass+av.sum(-1)
+    return dict(visual_probabilities=av,text_numerator=text_num,text_mass=text_mass,
+        dense_y=(text_num+vis_num)/total_mass[:,None],target_total_mass=total_mass,
+        probability_sum=probabilities.sum(-1),cache_length=values.shape[1],
+        target='Explicit FP32 attention, normalized by same stored total mass; diagnostic only')
+
+
 @torch.inference_mode()
 def collect(engine,item,target,expected,reference_payload_sha256):
     ctx=common.prepare(engine,common.public_item(item));prep=ctx['prep']
@@ -55,6 +69,11 @@ def collect(engine,item,target,expected,reference_payload_sha256):
         result[li]=dict(layer=li,proposal=cpu(vars(proposal)),plan=cpu(vars(plan)),
             visual_values=cache.values[0,:,start:end].detach().cpu(),queries=[],
             prefill_probe_count=len(rows),visual_start=start,visual_end=end)
+        values=cache.values[0].repeat_interleave(probs.shape[0]//g,0).float()
+        for p,row in enumerate(rows):
+            result[li]['queries'].append(cpu(dict(step=0,query_id=f'prefill_{int(row)}',
+                query_phase='prefill_design',source_prompt_position=int(row),
+                **query_statistics(probs[:,p],values,start,end))))
     del probes
 
     def pre(li):
@@ -74,19 +93,9 @@ def collect(engine,item,target,expected,reference_payload_sha256):
             keys=cache.keys[0].repeat_interleave(groups,0).float()
             values=cache.values[0].repeat_interleave(groups,0).float()
             probabilities=(torch.einsum('hd,htd->ht',q,keys)*module.scaling).softmax(-1)
-            av=probabilities[:,start:end]
-            text_a=torch.cat((probabilities[:,:start],probabilities[:,end:]),1)
-            text_v=torch.cat((values[:,:start],values[:,end:]),1)
-            text_num=torch.einsum('ht,htd->hd',text_a,text_v)
-            vis_num=torch.einsum('hn,hnd->hd',av,values[:,start:end])
-            text_mass=text_a.sum(-1)
-            total_mass=text_mass+av.sum(-1)
-            dense_y=(text_num+vis_num)/total_mass[:,None]
             result[li]['queries'].append(cpu(dict(step=counts[li],query_id=f'decode_{counts[li]}',
-                visual_probabilities=av,text_numerator=text_num,text_mass=text_mass,dense_y=dense_y,
-                target_total_mass=total_mass,
-                probability_sum=probabilities.sum(-1),cache_length=keys.shape[1],
-                target='Explicit FP32 attention, split text/visual numerator normalized by same stored total mass; diagnostic only')))
+                query_phase='future_dense_decode',
+                **query_statistics(probabilities,values,start,end))))
         return hook
 
     try:
@@ -108,7 +117,8 @@ def collect(engine,item,target,expected,reference_payload_sha256):
     report=dict(item_id=item['item_id'],parent_id=item['parent_id'],token_ids=ids,expected_token_ids=expected_tokens,
         text=text,natural_token_identity=identity,actual_decode_calls=counts,
         expected_decode_calls=max(0,len(ids)-int(len(ids)>=16)),
-        query_steps={li:[q['step'] for q in row['queries']] for li,row in result.items()},
+        query_steps={li:[q['step'] for q in row['queries'] if q['query_phase']=='future_dense_decode'] for li,row in result.items()},
+        prefill_design_queries={li:sum(q['query_phase']=='prefill_design' for q in row['queries']) for li,row in result.items()},
         full_reference_payload_sha256=reference_payload_sha256,
         full_reference_canonical_json_sha256=hashlib.sha256(json.dumps(expected,sort_keys=True).encode()).hexdigest())
     atomic_json(target/'identity.json',report)
@@ -138,6 +148,7 @@ def main():
         source_sha256={str(f.resolve()):hashlib.sha256(f.read_bytes()).hexdigest() for f in sources}
         atomic_json(out/'protocol.json',dict(model_identity=identity,created_utc=datetime.now(timezone.utc).isoformat(),
             items=[i['item_id'] for i in items],layers=LAYERS,steps=STEPS,cap=16,
+            prefill_design_queries='All captured last-at-most-eight input probes, separate from future decode queries; never additional independent images',
             confirmation_used=False,answer_used_in_inference=False,diagnostic_only=True,
             source_sha256=source_sha256,original_source_dependency_hashes=original_freeze['files'],
             original_freeze_path=str(original_freeze_path.resolve()),
