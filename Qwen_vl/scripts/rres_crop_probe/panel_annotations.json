@@ -1,0 +1,235 @@
+{
+  "scope": "Outcome-aware, fixed oracle ROIs on exposed images. Bboxes are normalized xyxy; no gold text or hints in generation.",
+  "items": [
+    {
+      "id": "TextVQA_VAL_36820",
+      "roi": [
+        0.46,
+        0.32,
+        0.56,
+        0.6
+      ],
+      "role": "loss"
+    },
+    {
+      "id": "TextVQA_VAL_35229",
+      "roi": [
+        0.22,
+        0.57,
+        0.58,
+        0.71
+      ],
+      "role": "loss"
+    },
+    {
+      "id": "TextVQA_VAL_36105",
+      "roi": [
+        0.625,
+        0.665,
+        0.79,
+        0.77
+      ],
+      "role": "loss"
+    },
+    {
+      "id": "TextVQA_VAL_34805",
+      "roi": [
+        0.8,
+        0.69,
+        0.98,
+        0.81
+      ],
+      "role": "loss"
+    },
+    {
+      "id": "TextVQA_VAL_37663",
+      "roi": [
+        0.1,
+        0.85,
+        0.25,
+        0.94
+      ],
+      "role": "loss"
+    },
+    {
+      "id": "TextVQA_VAL_38438",
+      "roi": [
+        0.12,
+        0.9,
+        0.3,
+        0.97
+      ],
+      "role": "loss"
+    },
+    {
+      "id": "TextVQA_VAL_35903",
+      "roi": [
+        0.41,
+        0.5,
+        0.52,
+        0.66
+      ],
+      "role": "loss"
+    },
+    {
+      "id": "TextVQA_VAL_38265",
+      "roi": [
+        0.38,
+        0.245,
+        0.555,
+        0.32
+      ],
+      "role": "loss"
+    },
+    {
+      "id": "TextVQA_VAL_36513",
+      "roi": [
+        0.205,
+        0.58,
+        0.72,
+        0.68
+      ],
+      "role": "agreement"
+    },
+    {
+      "id": "TextVQA_VAL_37402",
+      "roi": [
+        0.39,
+        0.22,
+        0.55,
+        0.3
+      ],
+      "role": "agreement"
+    },
+    {
+      "id": "TextVQA_VAL_38150",
+      "roi": [
+        0.265,
+        0.41,
+        0.55,
+        0.62
+      ],
+      "role": "reverse"
+    },
+    {
+      "id": "ChartQA_TEST_74",
+      "roi": [
+        0.0,
+        0.205,
+        1.0,
+        0.71
+      ],
+      "role": "full_correct_rres_wrong"
+    },
+    {
+      "id": "ChartQA_TEST_324",
+      "roi": [
+        0.0,
+        0.12,
+        0.99,
+        0.935
+      ],
+      "role": "full_correct_rres_wrong"
+    },
+    {
+      "id": "ChartQA_TEST_964",
+      "roi": [
+        0.095,
+        0.185,
+        0.92,
+        0.83
+      ],
+      "role": "full_correct_rres_wrong"
+    },
+    {
+      "id": "ChartQA_TEST_673",
+      "roi": [
+        0.38,
+        0.53,
+        0.79,
+        0.85
+      ],
+      "role": "full_correct_rres_wrong"
+    },
+    {
+      "id": "ChartQA_TEST_1024",
+      "roi": [
+        0.105,
+        0.08,
+        0.915,
+        0.83
+      ],
+      "role": "full_wrong_rres_correct"
+    },
+    {
+      "id": "ChartQA_TEST_699",
+      "roi": [
+        0.065,
+        0.055,
+        0.925,
+        0.865
+      ],
+      "role": "full_wrong_rres_correct"
+    },
+    {
+      "id": "ChartQA_TEST_1001",
+      "roi": [
+        0.09,
+        0.165,
+        0.92,
+        0.835
+      ],
+      "role": "full_and_rres_correct"
+    },
+    {
+      "id": "ChartQA_TEST_1044",
+      "roi": [
+        0.1,
+        0.06,
+        0.92,
+        0.83
+      ],
+      "role": "full_and_rres_wrong"
+    },
+    {
+      "id": "RealWorldQA_457",
+      "roi": [
+        0.58,
+        0.35,
+        0.81,
+        0.56
+      ],
+      "role": "full_correct_rres_wrong"
+    },
+    {
+      "id": "RealWorldQA_250",
+      "roi": [
+        0.685,
+        0.445,
+        0.75,
+        0.585
+      ],
+      "role": "full_correct_rres_wrong"
+    },
+    {
+      "id": "RealWorldQA_686",
+      "roi": [
+        0.44,
+        0.43,
+        0.56,
+        0.59
+      ],
+      "role": "rres_correct_hawk_wrong"
+    },
+    {
+      "id": "RealWorldQA_719",
+      "roi": [
+        0.2,
+        0.38,
+        1.0,
+        0.86
+      ],
+      "role": "rres_correct_hawk_wrong"
+    }
+  ]
+}
