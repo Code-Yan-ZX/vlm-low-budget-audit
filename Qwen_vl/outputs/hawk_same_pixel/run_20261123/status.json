@@ -1,0 +1,22 @@
+{
+  "stage": "complete",
+  "pid": 1637283,
+  "updated_unix": 1795451034.6988306,
+  "count": {
+    "calibration": 192,
+    "gate": 24,
+    "qa": 2811,
+    "timing": 288,
+    "warmup": 6
+  },
+  "expected": {
+    "gate": 24,
+    "warmup": 6,
+    "calibration": 192,
+    "timing": 288,
+    "qa": 2811
+  },
+  "post_load_seconds": 4178.846521742642,
+  "latency_confirmed": true,
+  "exit_code": 0
+}

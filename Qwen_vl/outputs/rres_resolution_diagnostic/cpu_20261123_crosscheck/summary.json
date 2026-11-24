@@ -1,0 +1,1965 @@
+{
+  "scope": "Post-hoc CPU join of exposed Qwen2.5-VL-7B TextVQA_VAL outputs. No model runs. Full-score witnesses are answer-score attainability on this particular chain; they do not attribute HAWK behavior or prove a human-readable target.",
+  "sources": {
+    "moderate_and_hawk": {
+      "path": "Qwen_vl/outputs/rres_blank_trim/run_20261122/analysis/scores.jsonl",
+      "sha256": "5334c533a2248dc41470f70057c2fe23c14a8fb8f6150c5e50efb51079d9d785"
+    },
+    "other_grid": {
+      "path": "Qwen_vl/outputs/rres_night_uniform/run_20261120/analysis/scores.jsonl",
+      "sha256": "06cc556b25bd275945a546ef64a8973dcd2754e405546d7bc6c353bc82a71072"
+    },
+    "same_pixels": {
+      "path": "Qwen_vl/outputs/rres_resolution_abc/run_20261122/analysis_v2/scores.jsonl",
+      "sha256": "90ccf368c760b66c40776a2067f94c52e288c64e775c63e384203963cd83dd47"
+    }
+  },
+  "total_questions": 5000,
+  "join_checks": "One row per question ID in each source. Parent ID and shared baseline scores matched. For all 283 replay questions, A generated token IDs exactly matched the historical +6% arm.",
+  "strict_hawk_wins_over_plus6": {
+    "definition": "Original-image HAWK20 score 1 and native uniform106 score 0. uniform106 is +6% requested area relative to R-res, not native R-res20.",
+    "total": 315,
+    "with_existing_same_pixel_dense_replay": 132,
+    "full_score_on_replay": 98,
+    "full_by_replay_cohort": {
+      "high_only": 95,
+      "ordinary": 3
+    },
+    "untested": 183,
+    "verified_fraction_of_all_strict_wins_lower_bound": 0.3111111111111111,
+    "definition_of_replay": "The unpruned dense model consumes an enlargement of the exact uniform106 RGB at the historical Full grid. HAWK on that enlargement has not been run."
+  },
+  "four_area_settings": [
+    "uniform85",
+    "rres20",
+    "uniform106",
+    "uniform112"
+  ],
+  "paired_score_changes": {
+    "both_directions": 442,
+    "strict_zero_full_zero_or_inverse_subsequence": 235,
+    "from_106_to_112_gain": 161,
+    "from_106_to_112_loss": 157
+  },
+  "race_example": {
+    "id": "TextVQA_VAL_36674",
+    "human_answers": [
+      "250",
+      "250",
+      "250",
+      "250",
+      "250",
+      "250",
+      "250",
+      "250",
+      "250",
+      "250"
+    ],
+    "visual_tokens": [
+      216,
+      247,
+      260,
+      294
+    ],
+    "predictions": [
+      "250",
+      "260",
+      "260",
+      "250"
+    ],
+    "hawk_original": "250",
+    "dense_replay": "250"
+  },
+  "strict_hawk_wins_roster": [
+    {
+      "id": "TextVQA_VAL_34610",
+      "parent": "pixel_231e6169962565cbf5841c324f880e54e4096053d16df5ed335905867dff6504",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_34613",
+      "parent": "pixel_dbaa181b7929906ced015759aaec62a9e2639314f59c151dd0d4f97bf9c8d53d",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_34627",
+      "parent": "pixel_f4fd0b7d24db567f197fe1a4fa3dd9452410b546434760845a8f4632e267d26e",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_34629",
+      "parent": "pixel_6877ab1b63cd805ce36c02592e35b26f9660d79e0148387588004ec8f57319ef",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "ordinary"
+    },
+    {
+      "id": "TextVQA_VAL_34653",
+      "parent": "pixel_a2de66df2dd3a291bfdd183e9e05b2980ead2a2c157d1aa7e8d995eb06672670",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_34656",
+      "parent": "pixel_dccb5115c67c7d7d2916269539d4d68daa12d90c62441022db84d711033bc4a0",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_34658",
+      "parent": "pixel_6e1b487288c242965ec4d2012241c5f287cf100ee194a3843292e6b1355d397d",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_34659",
+      "parent": "pixel_6e1b487288c242965ec4d2012241c5f287cf100ee194a3843292e6b1355d397d",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_34696",
+      "parent": "pixel_0a20c4746ddbd590989923685f2d41cceaf3577c24e83a1ab0a815e6862da5c2",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_34702",
+      "parent": "pixel_a48ce3a6c28838216696074b688b697ee8c9ceac81d7bae031ff97f9fda28b32",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_34719",
+      "parent": "pixel_009051e0eb0bb48ba361270828502149e338d4c363cfc9ef5ac5afadc3d292de",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_34726",
+      "parent": "pixel_4d6e750af0648847125e436feef1256605eb68cd910f2332bd5c41f51c25d9ed",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_34733",
+      "parent": "pixel_e59e4c358481e85165d4bf2e9c7c31d392492045b4288847ba6f4833a5cf020a",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_34736",
+      "parent": "pixel_8c1c26cc143e4be57e819208434785784853e6829336e28a918e0b2623e7bffa",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_34751",
+      "parent": "pixel_8acf451f2aa7ef0c5c378ecd5eb86aa3fe81432f0019270904a0985977d1aea3",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_34805",
+      "parent": "pixel_6a513deca781556091c09a3fba18a9d6ca818e11b71ca64f96f6ba66c1c6d21b",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_34843",
+      "parent": "pixel_b31f6d4928c89783eaaaa0cee8a08f03d3e49a8e7b1aa3d0dc482d20b27db633",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_34879",
+      "parent": "pixel_626f4d2815ab9744442bf191ada8659934f242fc58d861ff34f188ac5e0dd740",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_34900",
+      "parent": "pixel_71aa342e4d21f5aef0ff870ab5d23576dcb29f7284344e3d4e0a022b223fba78",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_34924",
+      "parent": "pixel_e7be56ae094c0f507c16421f316526d13fb3253e03bb99faca422f71fedfa41d",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_34949",
+      "parent": "pixel_c7d7e0ed94e94130ab9a2d4b26466fb1cc0416a1d7cf1302f8629a61159b1332",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_34954",
+      "parent": "pixel_f12aaedb5dd27519397bf014734eac8fa8e1d8fc04ef7d4185ce361042073649",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_34955",
+      "parent": "pixel_da9008ac844c37c6c4f17887f16c25275ff722577f368e1b58eba9caf8aa4f5a",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_34959",
+      "parent": "pixel_3d2c696dbd6b91a01081d3cdc082572794e91a2f98594a8da2f07284e033dbe1",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_34968",
+      "parent": "pixel_cd8fb6d4a3cf449b1fda65586fe5e74325105c3967e95cad2d0af6ac0fff4732",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_34979",
+      "parent": "pixel_7de9a4ca29e93425fc64d67fbea19209e892027d516ca24fa768c390a83dadf7",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_34997",
+      "parent": "pixel_512635dac789c94e20b7524781ae30cbd4b9ff906b9611422a80570bffb3bb01",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35001",
+      "parent": "pixel_7eadec883c9d23df861ae6dafa9766e0eda9c40b19aa7c4e1b7b51cba64069b9",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35048",
+      "parent": "pixel_3b6ef050aa2b54f66e31d71d618c347f3ebdf15bea1115578ac7e517ada7f2b9",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35055",
+      "parent": "pixel_c7ed5a238cd83fc985e4a925219b18a240933faebf63c86074d0e70157182177",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35083",
+      "parent": "pixel_5b741d5157714df20fcf764dafbf1c874f26838293ff3aa41f51084ce90085d1",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35120",
+      "parent": "pixel_0297ac576eaa56c8360e067f7f9463e2906377d4745ad0621df0eac127d3fdc8",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35186",
+      "parent": "pixel_90174c9a4f0e06dd209f0f37a4518bd87c6531fbdba314ca0e81546957d61b84",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35202",
+      "parent": "pixel_76e6085aae7949ed23180d24d91769ca01706492cca2ff11b3f45c51c378ec3c",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35230",
+      "parent": "pixel_d04828774b2aef0b3497c0b90005dffe291e4cb85800a019dd7933181f64635d",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35264",
+      "parent": "pixel_adcc52325dd0fa319e15809664063af31db78fa3de3d3325a52700e3929d5e31",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35265",
+      "parent": "pixel_81ebc32d8665a59f489c9072cc78dc6f31695996dd16c8fbd4b840e396714091",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35267",
+      "parent": "pixel_f568946e202c1fc12e53f415ca3b670c4893323fa47468364708de3842b4d45c",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35268",
+      "parent": "pixel_f568946e202c1fc12e53f415ca3b670c4893323fa47468364708de3842b4d45c",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35269",
+      "parent": "pixel_68d6c911efcb09ff3de1024f442fbce9bfff95eb2d0b56dfcf7a22b8e5da5323",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35270",
+      "parent": "pixel_68d6c911efcb09ff3de1024f442fbce9bfff95eb2d0b56dfcf7a22b8e5da5323",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35307",
+      "parent": "pixel_398cc2ceeec164c7c10c9c8ea58bbdf5b01c74814f73ecc7007e5e6920abd261",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35311",
+      "parent": "pixel_3df729d8b8447fd93502a98c0da6088ac38cb1584b2389bd13b5f85713b0d8a5",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35324",
+      "parent": "pixel_f6b1afd0c91c662abacee72a9c45cec034694e43d94444990a9741b43f443cb7",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35361",
+      "parent": "pixel_230f59f9e45a6d765de7a5e52292533362299085f8913f2b1f9938c0688e8a9e",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35377",
+      "parent": "pixel_83983586d53885166e13be8ee4f4412b0078825aaed983bb1289e1bdb8f5a3be",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35384",
+      "parent": "pixel_027e933035625f16d005ec5dcc78e0513a0206d8fb92245d7ad52f4d6224f954",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35387",
+      "parent": "pixel_38e7b2395a91533a8416659883476406167815e50bd89831b83400cbf5988357",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35395",
+      "parent": "pixel_64db97b32376f22f6233bc67367b2528b1c745d0c2796fac040ff2a6bbecd413",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35404",
+      "parent": "pixel_cd9de86be6cf0d14897f1c6b215d26b7cac32c3c9a4bb365da76a5a926590072",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35423",
+      "parent": "pixel_c40a8864c8ebf7618fb9d63648c779075337930617c87a5758b2e4545464d86b",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35428",
+      "parent": "pixel_b47e20f14f596a5c48574a1e4362928bc9c159975ec989b00a3e0d2f9804e85c",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35471",
+      "parent": "pixel_567fcca195ad67cdf48aed65191b22febfd907ed715d90214f845c3bf6af7d2f",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35479",
+      "parent": "pixel_0d10a165dc4a904fc737c033db1ca66305b4e46c4f5350d18dc800cef030c358",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35482",
+      "parent": "pixel_b4819217039edee580182888babb9189437ca131ffb04c367a2152b7dd4b8fd1",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35491",
+      "parent": "pixel_d431e04453e35b2333214227261bb17e3775e92e143280068598fe4f343c673f",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35501",
+      "parent": "pixel_3fa5724f1dfd290fa2cb09a3b516b0ca1fb4cae1b4524af90dafa7e7b2496051",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35552",
+      "parent": "pixel_08b1573cb7a5811f38e99ff49358a699d40bf9c8076e2778518547d141c1ea29",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35564",
+      "parent": "pixel_03bcef5072750933c2fbebdf19d65238aa824f1b3b917afd83367abf8af0b2ee",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35567",
+      "parent": "pixel_500660dab81d74692bd77216e733b73fc5a0e0fbb4d6f54e9838c42fac0c69a2",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35569",
+      "parent": "pixel_0c56e713e33e01037934eb3eb746f89bf7ebc8241c32dbba9e523c5b50fccb26",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35582",
+      "parent": "pixel_111c80f9ff89b1ebb00a10ffec89ba7a5dccb1a0284ad3216b2afb48b775d313",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35584",
+      "parent": "pixel_be266a11c58ec567de8dc8ecdf8154c28496380c29576fb30f8509b293c542ce",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35596",
+      "parent": "pixel_d6a76c4bdc54c8ddc656fdb0edeca8527546111739e61eba46cc0976e6e781e6",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35603",
+      "parent": "pixel_283c8ace28ef5b3ab49f895a999c160c79bb23fce2f4ae62af1e06430cb6a731",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35626",
+      "parent": "pixel_bfaf75fecb55b5c9aef5da8ffabcf37b1c537208c58329e7392c92df04d7da05",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35628",
+      "parent": "pixel_cc812bcf6751ed80b5d93e59b4d9997a59dbaeb496045d110183e75246ee7626",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35674",
+      "parent": "pixel_7f43747c86aae108a310857627efb8aeca11399f861d7c74f095a756a7896ff2",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35703",
+      "parent": "pixel_d2b642d2cad64ba19ae3e70ebb8b5229b5e2075f2ea7d4350747ee791afce57f",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35758",
+      "parent": "pixel_faba29bb3aa1bed6631814f849e74172c0fd596b30ebbe7b92a856e18b30596e",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35759",
+      "parent": "pixel_e9bc8fee17251ae4ac4cc9bc9e3fc92c7c47186b3a2b36b63daae1906ef65ffc",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35765",
+      "parent": "pixel_b27dda12f0041b28e63a990cca7a56285fce5139a9c69ec426206b36ff07a57b",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35766",
+      "parent": "pixel_b27dda12f0041b28e63a990cca7a56285fce5139a9c69ec426206b36ff07a57b",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35822",
+      "parent": "pixel_a7700bfcc2adbb8330a36e1293207fe95a2c015b0f7def67f7c09f1b30a9315c",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35825",
+      "parent": "pixel_5bcd7bce3a474c547dd60b4378721aab0062f7f8fa50984964bc99f2fa9d2bc5",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35833",
+      "parent": "pixel_8ee5f12a76e3bd706c62b185f459ac1c060c43dd913f9666e3540e8695637964",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35841",
+      "parent": "pixel_d4a3d43a60029b4ce132a297146cef7ab3d2d4cd3e11a099bba09c432c7b9f21",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35850",
+      "parent": "pixel_265c7373a872422f0771425ab8a6b701ec97d620a850450960d5a8999d451b76",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35859",
+      "parent": "pixel_20ab6def0947c105a66cc23ca3061067444b445206aaa9b0ad6b6b1832f3c13d",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35881",
+      "parent": "pixel_9de5dd9f5e95cd24aa96ca0a9e505c2e9c111157beb84ad0268097e947ddd80e",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35897",
+      "parent": "pixel_38afcdefc5ac2a34adc6c2a8df8bdc06e548bcad78ded1cd836aa2ecc5cdc643",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35898",
+      "parent": "pixel_38afcdefc5ac2a34adc6c2a8df8bdc06e548bcad78ded1cd836aa2ecc5cdc643",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35901",
+      "parent": "pixel_0867e5722a8bd8b49bed9dadb9c844d44125c165513b8222daa14850dddeff4c",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35903",
+      "parent": "pixel_7f1e922c00b80fc47017e9d197bbbeec70be3230b7895ad58d84b99199902965",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35924",
+      "parent": "pixel_9d2c911530cc17bcfd79944dbb9e5e260748a67046855ef67af7958771615eb9",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_35945",
+      "parent": "pixel_470d6bb23f9e6cff8fd182e817a890615a5f5c5184cfdd0a4f7ced57125b8b3b",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35956",
+      "parent": "pixel_73d46438313618693b031b0b7b3ebae67aee8d73910a762a53d75f6e9526899e",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_35992",
+      "parent": "pixel_e2f4872f9f507ecfc92fc3e1fc0bb0742a5bae6fe909146f18bdfcb0d08c9632",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36009",
+      "parent": "pixel_b9b3f1bf164f3cad4719ceafd915d2605000a739455abd234f442dc1a0f9e7e8",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_36015",
+      "parent": "pixel_6259957ab4a6c1b705d964295dc113eb77eff1b1905facccc239e33bb92e6507",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36026",
+      "parent": "pixel_c566e82d2da8da29c247bf5aa90001fe8e8d830e3a110a25ae43e3aeaba6f8b7",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_36060",
+      "parent": "pixel_a91c847cc4a54c1ddfb6f3e18e757e54eb7e8e125f62a82189d9e1c08615a033",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36068",
+      "parent": "pixel_0fb96104c14c454fbd2094371ab879c52af6211601429d60b0d70aab64d4b93a",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36072",
+      "parent": "pixel_326c12748234fbae40f1658644cd98577a85afa02ec10ad6a67d1ce187a3ec80",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_36085",
+      "parent": "pixel_ad5410141a347880eaebf4c7feac3aaf87c8d4f6a9d548aef845ee960d202b47",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36117",
+      "parent": "pixel_fa34b52153be21a4899c56b024f378a2f7248fc30cf932a332b03338540eb7d7",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36165",
+      "parent": "pixel_2d2fe63d688b43a8ceefc46f4ff71a0abbd369c3ee06b798c55b08a516682ece",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36168",
+      "parent": "pixel_1c2b5857be6d05259646a711b769cfcd2a6580d4204cac3c0f51373ffe46ebf4",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "ordinary"
+    },
+    {
+      "id": "TextVQA_VAL_36172",
+      "parent": "pixel_66543ac4709bcf40d325204a1de32b058b9e19f3157cc3897f5457eefcbe5a51",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_36194",
+      "parent": "pixel_f02d42108484f57a6a8137b1decc9f7907cea896ec9ebf1b69a84a06651e7d42",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36223",
+      "parent": "pixel_3edf5346918bb81039bb77d8230502e28bc0dc9d9ce2b654a363d88f70f63a58",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36236",
+      "parent": "pixel_4c058b1c300bc459be08d48a8935d481fa0bf62fbcae4aaf24c74cdd488a5e80",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36241",
+      "parent": "pixel_74eb176dced3d41437cad05fde6978104c7310f8fad5625177a57856bfc47a39",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36251",
+      "parent": "pixel_eab43114ee203f6cfc56493a241379aaad3eb13ec58b22344539a4cc68175e04",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_36264",
+      "parent": "pixel_9bae6db2ab852114652316a55bc3d1b3a4df84ed3b6b8fff4983149aa5b26011",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_36275",
+      "parent": "pixel_d599246a2f7f09366d617970cec3f2e0358539775db32a8a290b6e678b0e78a1",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_36310",
+      "parent": "pixel_3789479aca74fde318d401fabdb0d6d4b609984c03581e7d0e3ef58cceb727be",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36346",
+      "parent": "pixel_d75551414c0fbcf25f7f9022e95b77fde2e566d21b8a074fc20c520b796a0caf",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36376",
+      "parent": "pixel_01ce77843c42cd5092ccb4009d3c8adc64441a9fdaa46196eb6c9ea25dc00a22",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36381",
+      "parent": "pixel_cf7a6c5395437f95e482eda79bdb6c38d5d0923adc11db2b609fb5d81d6774d5",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36389",
+      "parent": "pixel_a515a7dee4aee89148f5739393f965295f00c208b23320363faefc1f0bf19e3d",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36406",
+      "parent": "pixel_0a4b1596606645ce400c6f2d25636c27bb0bf25e0207ec65c3e40b8e1de3446f",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_36422",
+      "parent": "pixel_c39496db30bb7a3bd5b440bf82dfa1fbd713654c2ba8f7b70ee34f60dd547ce0",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_36430",
+      "parent": "pixel_115012045334d58638752160bc41ee126598b126aa93b574910eee5fa17a9b76",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36455",
+      "parent": "pixel_5ffb9a4a72501e9196a60ddd60ea462a210b8af72cae71d86d954ff0cefb4002",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36507",
+      "parent": "pixel_9ce3f0af23c71ddbb71ba70500e6b959ae302176c331681ee1c122413b0021bc",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36532",
+      "parent": "pixel_8d28bc5fa9359ee4a580c04058469517e6468666b5ee14b16f144aaf78d38652",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36549",
+      "parent": "pixel_899ba31c6afc757e3fd60047e4f89838a1da437bb6465dd6dbc665dbae29d58d",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_36562",
+      "parent": "pixel_96606aa8c605d9d3b0c5239b675e87f7980ca26237d87fb60c85964af9dc32b2",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36604",
+      "parent": "pixel_2e34c956ede70b96337a352717bc4e3e595dbb7aca3c55f9878ab9ebbd778579",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_36619",
+      "parent": "pixel_25648e56fb212e6d5ba8e56588aaf43bbe4654e0bce91cc00450b810fa07d22f",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_36620",
+      "parent": "pixel_25648e56fb212e6d5ba8e56588aaf43bbe4654e0bce91cc00450b810fa07d22f",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_36644",
+      "parent": "pixel_03ed48e52b974f9c9e219c8ae7181ab0b68c4edbdeab2f381541e9b71dedfc06",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36674",
+      "parent": "pixel_7ff0193855479dbd6c44fe4e3db39b2d77f7a02023769df2fd90594e0a9b9da4",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "ordinary"
+    },
+    {
+      "id": "TextVQA_VAL_36679",
+      "parent": "pixel_a783eb03a00bf034e9c87c3c3cc96ce822b9f1248834f63e5d4892678d50b822",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_36702",
+      "parent": "pixel_a977607c20ccae15ab4ba1df70f01b6931872832107f9e8bd5d7addd17f6f977",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_36734",
+      "parent": "pixel_19e02467bdbd0ae51103e262cb1970a2e60b75c696cc7e6f5992bdbcb22babae",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36737",
+      "parent": "pixel_c8238d3151bf33652ab237c3b45bc20ca61e4241cfe73361df6a7692283035ea",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36740",
+      "parent": "pixel_2a816a60bc5420a9dd991cc6aae50e0b454bf9d2ba73f8d1ab35f1fb3e91f751",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36742",
+      "parent": "pixel_250f8dd13d1078ec6644630ba7055fb92bb42cb8a2fab04039292a8b57e2245c",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_36760",
+      "parent": "pixel_3a60bb33395fe324eb2c7110bf93c93fb430b787abb53c98094ec9038aa7644d",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36776",
+      "parent": "pixel_675077a0284243e401f0fa1bc4fd97fe7f1844b54fb39d4e0b177c0e3bf8104f",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36794",
+      "parent": "pixel_db94919fd9b8f05ea99e1d7ddadbd93ab2defb15638a70c736e8b4beb24a292e",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_36806",
+      "parent": "pixel_ab90ac66e74e038b78a5152270d05d1e094da8972462f92df1c4dbd29c7c7a57",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_36820",
+      "parent": "pixel_a03e0ae3a5fc074750645936c11326e606468c9196fd875d4d68b55d676e51b3",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36834",
+      "parent": "pixel_8508859fbe3e08f0c79ba22a32dce100e48f13747622096ff507a6a13ba0f31d",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36856",
+      "parent": "pixel_ba35b2c49958aea27b82f99aa5465d53f642ff1e61146874facb90c75ff876bc",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36865",
+      "parent": "pixel_c7e290bd8975cfee5c6d52c7331273bca43aa461d2cc95575b7644fbc3c8a266",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36881",
+      "parent": "pixel_d26af008d39ed5ee0784c497e34ee5a88f297196972777cd5f8d26e4ce9a2aa6",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36887",
+      "parent": "pixel_4f208030b6e2b5cc10f9af26b47152427fb05f6d63ca5ccb37a4b61fa1004e02",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_36921",
+      "parent": "pixel_4db4a70e0263589a8d95eb7ab7ebe1a091ee958dbd959110b463fde9660dd98d",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36934",
+      "parent": "pixel_26dc87af1cad2009151b2319f19bbf67966bb1cb15f59cbbda04ee8c05e5f724",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36939",
+      "parent": "pixel_e28f099387012f2ca6e6a25b0d1d79d34c13b09d19596a2ff50b0cf2867531ef",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_36942",
+      "parent": "pixel_5d9c422b6d8dc04f774c78869e8869ea8f1571c6a9a3a4392c0f394cce39e86f",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_36952",
+      "parent": "pixel_e2965e3a9920c5102b0e33f33d3a7d6db6f64fa9361b99d3968588f0f73561d5",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_36963",
+      "parent": "pixel_72b474197975ad4bf9edb81f2433e445a7134db800aa8e3c1c1be89178f471d9",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_36965",
+      "parent": "pixel_f79e11b5bda00ec34e5adbd5753405d40e774262589570d02318cecd7cbe70fe",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_36975",
+      "parent": "pixel_f58b60025e704a9386abd97a276cea4b4c595c86cd8a5da714b95141b32e8eb9",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37013",
+      "parent": "pixel_f579522c8356992aad35f839d94ddcd37edb3ab780d429f8a636d4d1a335b601",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37050",
+      "parent": "pixel_83f23f5252ee3b4dc9f0551957c78f3fbedec2fdc79439b28ca5e70b988f1292",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37091",
+      "parent": "pixel_2d00fbaeec081bbeba863a84dd65cfba49f42f201a2c9cb8dc5fbf3988d6d265",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37092",
+      "parent": "pixel_861e9e98d5ed81353d398949de76e4f4c2cf58f77af2da9857ad4ed11c28b0f1",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37094",
+      "parent": "pixel_3aa30010e879034972e61464dae9a3f6f31c40e58b3d0f31f9b0390803d5eb95",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37096",
+      "parent": "pixel_591c995b2b73884070cd3a48f785af56754dd350c2c7367c2a84c17ab46bffb5",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37116",
+      "parent": "pixel_0d4cf260823379386df1c962ae093d50a87187412cda3a6b68e6358811386c73",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37160",
+      "parent": "pixel_d31b0e8af45761da8955aa0614a55e7ae1577b0fd811f1e27f5ee92e50b75594",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37203",
+      "parent": "pixel_39951d937b2cab9e2059101afc3f7c0fca5a8ce9cfec26037f59405aa596233e",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37210",
+      "parent": "pixel_2a5a2e0eb823e96c8424fc97f1532e453b3c728bc5a82395be44579731b8ad8f",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37217",
+      "parent": "pixel_19e808e223f69fabde851fccd13fd060afb819240869e2647e162297875a04b9",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37233",
+      "parent": "pixel_a2efab0c68d236d07e5435574be334ff19b9a50bb6c612af519408fc2d0fd909",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37237",
+      "parent": "pixel_0703b31a533645ac34a94976817808bb14fb981d9215c3e7e870f205c4ae2f25",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37245",
+      "parent": "pixel_63dcd6ebf37956b618e53435e3d98fe29f97257ac568ddac8a3c1a6b637d4ee1",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37258",
+      "parent": "pixel_96e24109bc66fc03f1a553a4553864ad247ee92254bbfe19d8d1a9c1982b76a7",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37266",
+      "parent": "pixel_6a41845968f1624d9a5225eb7fb63cf0817d1b05dfb320fe4f67cdeec20d5a44",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37275",
+      "parent": "pixel_d027a38259b4a6a8c113d2c4dec45e75505c0cf66d5664dd1db4bde8514efb22",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37281",
+      "parent": "pixel_878943fbe4a1db412ca12126bcf83cc17b279d789b714cd3d1691bba26eb49a4",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37326",
+      "parent": "pixel_7b14c6f5b49f3eb73a54ec8f23a1385444d047e60a579e6a977c692f514819df",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37338",
+      "parent": "pixel_afba4116397f3ac35b3f378a67021fec8f82efdffda82d9ffd6e67ca28a446b0",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37341",
+      "parent": "pixel_8ba2d578a4611342e9ad5a840f5c39a2c81355b2cd1fd5c0845e399bb6c727ce",
+      "up_replay_score": 0.6,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37374",
+      "parent": "pixel_5644009770a6f6f5ed009981cd61803f856a1e0d9e7c6c41a49d9235c98c31c0",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37385",
+      "parent": "pixel_14d5a69f2da1e61fc4bb0b66345d3e6ad7ab0b6349e70e7eb74dfe86a6eb4049",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37387",
+      "parent": "pixel_0a2c229a56ace4889c47ab0bf63e534c51252add031461d8219415de25fd8a45",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37422",
+      "parent": "pixel_129c53b944fcb65fc63513eab2fe661143916fffc022b2c1ac06b0aa57efdeb7",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37443",
+      "parent": "pixel_8eca82bdc494871beac2dd40ae9c75a607c6988111f3cfdf97ff93b83df07451",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37445",
+      "parent": "pixel_97416f3d3f70f76e8a6721cc190a1668730e308382f6817582b8e5842235a72c",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37447",
+      "parent": "pixel_5ee9de6adfe1c2caf323bdf717c8ede128e4885f175b7dbb5398fa3e8b09c800",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37461",
+      "parent": "pixel_6b38d9cfdaaa9510fca8e710e5a866e15eaed45d775e359e1af660c1d1f4e522",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37483",
+      "parent": "pixel_0ed7ceed0e0b53a35c2912565e3618c8c6566956d1e82c23aefa33f3a0687a0b",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37486",
+      "parent": "pixel_335b2271ea909dd19253cd19624e93b2a1b384dd64088267bd231979efde56cb",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37487",
+      "parent": "pixel_335b2271ea909dd19253cd19624e93b2a1b384dd64088267bd231979efde56cb",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37534",
+      "parent": "pixel_dcc9da61b34e4f001547688be33db881c3b2cc6f03dc856391242d49a3aaa676",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37550",
+      "parent": "pixel_8266119cbdc4485cd3d0ebf2457e899d2d0b98abcf271b4ff5c3fe7372ec87ca",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37569",
+      "parent": "pixel_69922b51d253b7fdfd29cf7fda0828678096a08debb0ae643b5d6b4b6951055a",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37590",
+      "parent": "pixel_00e5a406eb2f9b3ae21d767a70d50260d6b411f0083690dcf7cb72be9553fe8f",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37634",
+      "parent": "pixel_d3074b5b5b7b054441f50989ff27bb255dc21826c16a62dd97855e6079224fee",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37644",
+      "parent": "pixel_4945287ac6e213b5ce627cbd75529515a76cc2606839b8bd34dfeeb72c288382",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37652",
+      "parent": "pixel_7eddc3fc1aae03cbac4ee433899a8b16df25a64daca87c857e57a0ece7cdbac6",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37707",
+      "parent": "pixel_955173a673f78c5a3198f41828305a1a2c8c84505b81fbbf1545ca7612dca983",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37734",
+      "parent": "pixel_73bd7aa55e8c70594248d4ae1c3e178269d11e49a4d349ee8c6f8f38891867ff",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37741",
+      "parent": "pixel_e22a28f7582e49b495d7f1bb42ec54b11067fc7c6a87aa53f99f0e91c36a18ac",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37752",
+      "parent": "pixel_8993b213d32098c6db3ae9cd01978840e0d828bc204f76f2351c784dd88fb291",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37765",
+      "parent": "pixel_96309781c1734a6f4492c21f5ae998ae8605ee5a9b1982d600f131906063f441",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37773",
+      "parent": "pixel_854fc8d73790903af9bb4164c9f8e25c2a4857716de648e859c7b6a7b335ee12",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37783",
+      "parent": "pixel_1afb81d2dcf3421d14b773cda355090bd63c3b4b5c63c5a8163d337dcbc39d64",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37798",
+      "parent": "pixel_967b6899195df3648a637874e32fb102940e8db509b206ef40c3c542b9e19254",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37824",
+      "parent": "pixel_ebf7cb4e99f60910d1a6728d78dd196a77c044f3d26edd4d4cf76ce1ef9de584",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37828",
+      "parent": "pixel_0fe56207505678d21d0e90da0561694893f04450e48b8928a403e5da0da7c0af",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37829",
+      "parent": "pixel_0fe56207505678d21d0e90da0561694893f04450e48b8928a403e5da0da7c0af",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37837",
+      "parent": "pixel_e7eca0764b9ed97a37f42504e07c583b3e1669d6795051f5111a390e9c3d5b0e",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37838",
+      "parent": "pixel_e7eca0764b9ed97a37f42504e07c583b3e1669d6795051f5111a390e9c3d5b0e",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37848",
+      "parent": "pixel_1db63a8ba49a2047ede51583ac1d57792f2256a749d82745255cd3ab99a5eb8b",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37862",
+      "parent": "pixel_2140f6f9fec68ff75b6cde65d7fd4af97cba239185c708682e4444dda5dd36d9",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37865",
+      "parent": "pixel_727097662b22d20ae6f063aa6017dbcdcfaeda4d89a9a11d4c58820a7a7f805d",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37883",
+      "parent": "pixel_0709e67ff2ecf0d6b5ea471530518186be65836fc60ea25543d118db693a8cab",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37896",
+      "parent": "pixel_f9f5f82ac66e0b80ef075f1d0dcf2322f61c381518a2ae311bdac4df5e254e55",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37898",
+      "parent": "pixel_2d49cc4adaf4a6a187b459def1aeba256d5a11a9b555daee47d1a330ed0685bd",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37900",
+      "parent": "pixel_0329dfe6366882a0c94bc6ff726cda555c3340716ad6f009fa2cb61866d424f4",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37944",
+      "parent": "pixel_9ae3017fc5057424d67eb030feb74103978d0ee7618996d19bd9c1b3fde803d7",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37954",
+      "parent": "pixel_af9261efe935b254c3bf0036646015e165f198ef6bff7c9df55f0c1c1fd4ce09",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_37955",
+      "parent": "pixel_f89a0fd337dc933414ab717188daf0aed053bce3e62aba31c35b2f303eb2ab48",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37967",
+      "parent": "pixel_9c15851c7a578f1d869aa592017a9819f1c1c56e2863728ba93e88b00e006993",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_37972",
+      "parent": "pixel_88b04ae0a4cfbcb95d513b955c8b71281a00b3a1218912c24b38a66df7cd9682",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38028",
+      "parent": "pixel_ec842d8625c096cda9f8e6781ba398408acd87ae39d6ce2378e7a2f4458ae9be",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38055",
+      "parent": "pixel_b89a57b3db15d5f4f6bb7ef1cde2a1bedf1d2fc65be2b8c8da81df78cef04cc9",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38081",
+      "parent": "pixel_4931e2403ababd31aea2298599a1dfc761ee6c6d2955083bb66ae56aecd29cb6",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_38094",
+      "parent": "pixel_b9e7aae117bbdd05c7aeb64098687092afd319ceb0228c446f2cd124afe77cdf",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38137",
+      "parent": "pixel_1b7efffa4d6d0bc4d3375566fea4c56c603ff4bde754fcacba26d31cf9255582",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38148",
+      "parent": "pixel_638666ef1b136d44d6a75d5fae195f38f9ed7e0957de616663546b459c6bd022",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38194",
+      "parent": "pixel_ee787592e7a96d549deaa244989d6aae3e014379346c922fdfddf3469a808d82",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_38226",
+      "parent": "pixel_79166028e6ce9a255984b4786a109becd30d5cda3cc3a21ad0701ac3d072115f",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_38232",
+      "parent": "pixel_967c45676aea1fa7a5bb4140709d999cb0220287af63efd076acd371832334db",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38235",
+      "parent": "pixel_be23b6b2ebae30d15860d4d90da1355911fbff9e4c0e18ec8528f29c000c6f6a",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38265",
+      "parent": "pixel_56181b570059522247d87f072c64f2cbe413889ade7f51e2eaf9215a2aacd62e",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38273",
+      "parent": "pixel_bb67c99d1f195590b58d833e69d4f329b987b5107d5680ec4d0b8aff1a78083d",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_38286",
+      "parent": "pixel_b3cd6f8aab2379d92241af0115bec7c4e44467bd0de9bbaa396f89373942500d",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_38296",
+      "parent": "pixel_651d608e185542e04ed96ca1d71e43c3d241a8ae48cb866437bc406f14c98502",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38322",
+      "parent": "pixel_40212d3b7a1567fa3335385f88a14f2f667c26448d477e09838c8173807a202d",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38326",
+      "parent": "pixel_7b23192e763e5312a00c189a92561d087e24833965a85b5989d46b2bec7e48a7",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38336",
+      "parent": "pixel_ee7e99b121295b250327ae9be03925645c9b7c6c09f40c265fc1344eaf25aeda",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38356",
+      "parent": "pixel_7fbb131720413bf81706d228a11f71701731031457c6708b85e43df6225e0fa8",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38380",
+      "parent": "pixel_f1e362a96e9e14fcf52258cb0174d4d66c6e935c620b07116442d4fb4b8114af",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38443",
+      "parent": "pixel_4d0ac71cf2e10e94dd9779e178459fe7e72d9f510f1213bf2bb36fd92f7623f6",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38450",
+      "parent": "pixel_5ab614ee4728af7419d167d9b9206bfc1eb3ff4494a50efc8c5507a6a3409b46",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_38495",
+      "parent": "pixel_67c5c75b5ac9a1e0a2a7c58a6ffe623a5b4e271ed7abf2ec2522f755a6dfbf7f",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38496",
+      "parent": "pixel_56a3586de24cf753dd828b3395971b507a170e5313f90c81855fb3bbd35f5353",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_38508",
+      "parent": "pixel_9becae5f2194031a4026edd83568e3f40539498f1ae2676622ec03f837273f34",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_38515",
+      "parent": "pixel_d5000ed5e67b1c52540f3ef4b2ebc7dc510785ebe2a682f70664219c82b174a1",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38518",
+      "parent": "pixel_f78aca07dd43c0eb7182647a7767cfd3315535c2cb0fe2d96dca630fa956f2c0",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38520",
+      "parent": "pixel_34ff0c61a4e971fad1dd32bac1ded0c05f7abf710a787d5ffcf2a04cffaf091c",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_38537",
+      "parent": "pixel_b818580e1fea71080f86185cec94fc1d57187f0648ef43874c2c1531965c25e8",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38541",
+      "parent": "pixel_04d5d8c361a0518ab6599e8bea8ffb9f8d991ba570e42228f405ff952cecc7e2",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_38550",
+      "parent": "pixel_7958524dde0403e9b69a8e1f422f9dc3c925cca443fc532808474f1703e46550",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38553",
+      "parent": "pixel_d48416cd3024663de087f2458014bf56a682ab7348a2dd754ecbe3f39012f621",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_38560",
+      "parent": "pixel_02208cd597a1ef7c4a7839446ee1679028f3c36107c1c46f2321b8316ebe596d",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38578",
+      "parent": "pixel_080abf61f8c2eae531e33173473ff481ee1e5df87e731f5c9ed8fe48193c7439",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_38591",
+      "parent": "pixel_8296b553b8f03e433abd880dce70c4aa996d036317cf85a7c594ef5f7d6b498f",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_38612",
+      "parent": "pixel_879efdc2ff1165151caf3a662045296e4b0e62a44d443f04611537c92543c99b",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_38613",
+      "parent": "pixel_879efdc2ff1165151caf3a662045296e4b0e62a44d443f04611537c92543c99b",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38630",
+      "parent": "pixel_8320e4a5776b84d77e615fb4b4b9968d23c43c6bb3bb64d4df59c5a2a85797a8",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_38637",
+      "parent": "pixel_c6f3b693797ee975b47ba026cc529af813ed48a9ca9ccf91f84db0d1b2f78ba5",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38666",
+      "parent": "pixel_9de949d52bdad97be72d8cad4efe2b541935f147c305c73be0164e54d9dab2eb",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_38693",
+      "parent": "pixel_ce26c734ff769b93d78cd100bb39959ecb3396f1cf8b46745b7dfe1d1375439d",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_38695",
+      "parent": "pixel_4d4b40d2c8125284c10ff4b4426c7f3631db5487bc19cc1d6afea8980fe8ec2b",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_38713",
+      "parent": "pixel_b1b915840f50470938bea6ed9bf07452877cd37ab26f0425ae0e9f95de8ed21b",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38724",
+      "parent": "pixel_b8430c1f7bd52fe3b1c934f2fb271a40f15dd4d78425c5c4e34457d51e588480",
+      "up_replay_score": 0.3,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_38729",
+      "parent": "pixel_a11c317593fe981efc3b65cfc2af27dc698909b34c470d3f42a85c28e9f517d9",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38766",
+      "parent": "pixel_8a09b53fef0286c9cdf95b6695f5d79560346a07ac0a7a0eb66cd2a91b83deef",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38780",
+      "parent": "pixel_294ead91c91f1ffde8df932ffda43096f836aebfa44997f2792d9138eddcc0df",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38785",
+      "parent": "pixel_3863bb1d28402cf72e3174b8567ba78e6c90c306c351f2b1304f59fcc77019bf",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38818",
+      "parent": "pixel_461515c986fdbba8f9fa2649b3afa3924c1603b01ac965b8b624d4841f56b047",
+      "up_replay_score": 0.3,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_38823",
+      "parent": "pixel_9d1f3248ef505bce60cb3119509176d8e14cb32fce5ac31e9da5c461ac339cf7",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38843",
+      "parent": "pixel_06223572e79ba79188459d0536429c3de7c0f0ac07bcf7943538eac187dc19fa",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38853",
+      "parent": "pixel_650469dd0cb338d27c5490879e30373e02f215f3adc4ed334c80892c409ec657",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_38862",
+      "parent": "pixel_ada6b23bf4152a3bddc3da58af1a27c2d28e5988ac2c3b5abf7339ae9c3efb0a",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38923",
+      "parent": "pixel_5df19000be097cfaab25a46621690157a9a9f24522b40c8c46d20fe3779a5060",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38924",
+      "parent": "pixel_5df19000be097cfaab25a46621690157a9a9f24522b40c8c46d20fe3779a5060",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38925",
+      "parent": "pixel_8c5650921db967ca27caa061f662157c2ee39de2924e741a6e378176faa6a769",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38928",
+      "parent": "pixel_3a45b6676ec775d9eff9bc29c5726e1ca63a02c18c01b816f8306fa32132b889",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38944",
+      "parent": "pixel_704855afdaff1d11c2a324bc4d2481d7fb7b7dbe9a30040c14631be56b93699c",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38947",
+      "parent": "pixel_8dad51c6a9c88336fbf690897f6551741d8fb1e84fe64b4bcabc03dc79a2e768",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38952",
+      "parent": "pixel_07f5126f1c927da5b3a95281c27ff1f180cee251937bd1d68cfc9b887c27c98e",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38964",
+      "parent": "pixel_e80866db1a39050b11f42bdde19e9fc02e1c44815f337c10d4f68e182f784404",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_38976",
+      "parent": "pixel_04202a0373b1d6ffab78350d5c8f1a5934fc17277f311ced3a64c58420034229",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39006",
+      "parent": "pixel_e0b6303b237b7831fa8d8e8e29b68fb7b8c82eedcf9b3f1cd4baadf667bf3e75",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_39024",
+      "parent": "pixel_fe4cdf4d40fb6ec36957ee02c87e49f864b7005afed67ba44ff9a60c931fb878",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_39035",
+      "parent": "pixel_10a5b6805c35c0a8d7efc13827dfabb5317c587297c65ad7244f25d0705dc469",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39048",
+      "parent": "pixel_fe302f90e2f652a879c09ae1597ed405b1c2ac4e3fe0c9e0a062741cc575c4b8",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_39051",
+      "parent": "pixel_7531c97bbd7567ca944af9d85494a983caaf2fbb19c3baa59e82f22849fa9086",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_39082",
+      "parent": "pixel_c0651303d6a799ddd68fcbe600783befb0878b6d5ee30e2f552adc56f1336bfd",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39085",
+      "parent": "pixel_3a965a1a83c66a2ff9dcd9873377654b22b7723c5e273bd6b7b4bb537abb0655",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39089",
+      "parent": "pixel_04ee6009afa26eaee993c1998e1d8e34837c37cf07c4b0faf19dc45f3b0760a4",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_39129",
+      "parent": "pixel_1c9067435a05d6234fee06675c1c31d77a8b8607657742a728801d9895157079",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_39145",
+      "parent": "pixel_62937cde592bb280b958c5b3ecd781f03bf8858ce6352171ce94757291d3bacc",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39148",
+      "parent": "pixel_ff86e2cae826a775c7a2101c0858e5f987d8f80231a79363592c38594a8dac2f",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_39164",
+      "parent": "pixel_6a1b4d3fa91940c21b4616647bd69e0f0fccbcd258d888153aa523e30455ff68",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39165",
+      "parent": "pixel_6a1b4d3fa91940c21b4616647bd69e0f0fccbcd258d888153aa523e30455ff68",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39174",
+      "parent": "pixel_e02c2d38ee1685e1026fca594aed7d2d467c3a205d4bca27165e7c72df0c9849",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39190",
+      "parent": "pixel_fa9832f7d1e7a67eaff94867ba69ca4a80a13ffd965d6cc6e33af79842b6f6db",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39217",
+      "parent": "pixel_65b860ab83a4a61240cb05dc92f1d8c8585546b47ac307bf04c6e0089dcbf869",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39231",
+      "parent": "pixel_e3b6b618da95c6b5ad03e8599c3a0c35099585265c5a2bb10733058805f4a921",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39232",
+      "parent": "pixel_d7e5b7fcb6158e73b5f04ed4acd8291af7249219ade7b09b96b8053683fa7743",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39253",
+      "parent": "pixel_f2c28f16ffbded782da0536c0d384e469fccdc76cc4fcc31665c343dc18b2b28",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39277",
+      "parent": "pixel_5a55c7a9f87dbd6584b99fbdf508eabb058a30cd3d2c21fee8cf11a474149f1e",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_39293",
+      "parent": "pixel_e7c5a7288f42dc0023d2d071760ff3667f687b1fae2999e13cd731fb65b8785d",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39294",
+      "parent": "pixel_61c3f49ffc8a6e7ba4578b0d968220065f66c43708be2f4c9e81baa461f7b97f",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39302",
+      "parent": "pixel_701d107540a26597028c53102cdf6f438dec013b613dc60b358efa30d7598db0",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_39303",
+      "parent": "pixel_e9522aba7df200ad6d8dad388973d5e59da65fac54f456e5c02ded67e26c55da",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_39331",
+      "parent": "pixel_9de2dcc38a5b0139483d80430626ba346b76242292e8f8c680bfe85c7b11098f",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_39332",
+      "parent": "pixel_9de2dcc38a5b0139483d80430626ba346b76242292e8f8c680bfe85c7b11098f",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39336",
+      "parent": "pixel_9209547cfada60ff299a7f97a45dd27f0c30521280fea83cdf063c3fb33a7745",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39338",
+      "parent": "pixel_d3e15fbeea2d0cf5c3c4fcf391dcedf371800f564f3bafd532710957a86c22c4",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39384",
+      "parent": "pixel_016c1eef6d5378b1b97d6ff132089e01b6d46e7242d8dd31bb6e73ffa3a5f79f",
+      "up_replay_score": 0.9,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_39410",
+      "parent": "pixel_4204f8d4c03f3154e403652c0af9f0dec6c2680522ede969ef85ad5ae51ac2bd",
+      "up_replay_score": 0.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_39422",
+      "parent": "pixel_192597b5873ab12a706a6228ddb7953b8fbf5a95e4dfb455d903acce7d194d30",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39426",
+      "parent": "pixel_539f4a22107ffe851b3febfcdb07533e83479da4bd36d375360e8db082aa38a8",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39429",
+      "parent": "pixel_c2bb115197808337f0629a7601176a448d57f4116429995f4f2da6ec2d553ca1",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39430",
+      "parent": "pixel_c2bb115197808337f0629a7601176a448d57f4116429995f4f2da6ec2d553ca1",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39445",
+      "parent": "pixel_7604b93e1e4932e8061cf312b6054b0f8187fdde233be2ae55e24877d7017f1f",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39472",
+      "parent": "pixel_2221e10c82c55ad5fdd3970fb5f8e3ac7015384fcb82367948d97816753c7457",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39481",
+      "parent": "pixel_e79de02ada2e9b21a30efaa0469efb3ee0813604bed5dbf09395663bb7a7a316",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39501",
+      "parent": "pixel_cd8ad37690f8cb46e1ec71393f81be42abf443beda69ed47a055370c828990e6",
+      "up_replay_score": 1.0,
+      "historical_replay_group": "high_only"
+    },
+    {
+      "id": "TextVQA_VAL_39502",
+      "parent": "pixel_cd8ad37690f8cb46e1ec71393f81be42abf443beda69ed47a055370c828990e6",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39575",
+      "parent": "pixel_d54dda368974c525b75ff1e0cdeda78a9bc8d0b993306f55f0abedf823aec44f",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39579",
+      "parent": "pixel_da30c53a2a877f88d93ac3be302fdd220d2e2cb6cfee8ebe3133ee356a063df7",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    },
+    {
+      "id": "TextVQA_VAL_39596",
+      "parent": "pixel_4d28c9cbf0117853e9976f10a97e475a88b81268cf8a75e0b8df5b19f6c184a5",
+      "up_replay_score": null,
+      "historical_replay_group": null
+    }
+  ]
+}

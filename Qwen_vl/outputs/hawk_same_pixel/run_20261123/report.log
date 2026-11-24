@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/home/dell/miniconda3/envs/vllm_prod/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/dell/miniconda3/envs/vllm_prod/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/snapshot/Qwen_vl/scripts/hawk_same_pixel/analyze.py", line 552, in <module>
+    main()
+  File "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/snapshot/Qwen_vl/scripts/hawk_same_pixel/analyze.py", line 545, in main
+    report, scores = build_report(run, allow_partial=args.allow_partial)
+  File "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/snapshot/Qwen_vl/scripts/hawk_same_pixel/analyze.py", line 386, in build_report
+    check_matched_interface(audit_rows)
+  File "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/snapshot/Qwen_vl/scripts/hawk_same_pixel/analyze.py", line 238, in check_matched_interface
+    if len(compressed) > 1 and any(len({r[field] for r in compressed}) != 1 for field in (
+  File "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/snapshot/Qwen_vl/scripts/hawk_same_pixel/analyze.py", line 238, in <genexpr>
+    if len(compressed) > 1 and any(len({r[field] for r in compressed}) != 1 for field in (
+  File "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/snapshot/Qwen_vl/scripts/hawk_same_pixel/analyze.py", line 238, in <setcomp>
+    if len(compressed) > 1 and any(len({r[field] for r in compressed}) != 1 for field in (
+TypeError: unhashable type: 'list'

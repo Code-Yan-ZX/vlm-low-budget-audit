@@ -1,0 +1,21 @@
+{
+  "stage": "complete",
+  "source_sha256": {
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/analysis_v2_source/Qwen_vl/scripts/hawk_same_pixel/analyze.py": "83a2256946aa397bc703698f93bd47c8b855d352672a52b74f2b197e41a511c2",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/analysis_v2_source/Qwen_vl/scripts/hawk_same_pixel/audit.py": "197ee50a95363a14cccfca7f3b617202d7d6e8756144c7ae017edeaecc107f2c"
+  },
+  "frozen_inference_sources_changed": false,
+  "repair": "Match rendered prompt lists by direct equality instead of set membership. Read the frozen SQLite journal for all scoring. Add a separately named output and audit input.",
+  "predecessor_analyzer_sha256": "e3c0131d7e88e5d368a3085161225d7d60cbaf5793678c0791507facb193d8c2",
+  "frozen_worker_snapshot": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/snapshot/Qwen_vl",
+  "worker_count": {
+    "calibration": 192,
+    "gate": 24,
+    "qa": 2811,
+    "timing": 288,
+    "warmup": 6
+  },
+  "worker_exit_code": 0,
+  "original_pipeline_stage": "failed",
+  "verified_freeze_sha256": "553bec4254d04886a78719d5b56e0e162f2a37937cc020840324c77438811a75"
+}

@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "counts": {
+    "calibration": 192,
+    "gate": 24,
+    "qa": 2811,
+    "timing": 288,
+    "warmup": 6
+  },
+  "attempts": {
+    "qualified": 3321
+  },
+  "raster_checks": 3321,
+  "matched_interfaces": 485,
+  "scored_questions": 747,
+  "scored_requests": 2811,
+  "historical_hawk_up": {
+    "full": 242,
+    "zero": 65,
+    "partial": 8
+  },
+  "fresh_scores_pct": {
+    "hawk_hd": 86.71875,
+    "hawk_up": 85.72916666666667,
+    "uniform_hd": 74.89583333333334,
+    "uniform_up": 76.796875,
+    "rres106": 82.08333333333333,
+    "scaled": 87.65625
+  },
+  "interaction_pp": 2.890625,
+  "edit_all_correct": {
+    "hawk_hd": 8,
+    "hawk_up": 8,
+    "uniform_hd": 5,
+    "uniform_up": 5
+  },
+  "timing_ms": {
+    "hawk_hd": 1833.3611085933323,
+    "hawk_up": 1824.4908566121012,
+    "uniform_hd": 1823.2565749591838,
+    "uniform_up": 1856.478751792262,
+    "rres106": 847.7800624289861,
+    "scaled": 1901.7771631867315
+  },
+  "heldout_ratio": 1.0373172825979122,
+  "report_sha256": "d09ab0b8f5e677a0ebfe2a3511062591c228c28510df74ebcd53e0e8d5919017",
+  "scores_sha256": "0e05460c2f362ecc2f5d0affea28ae1fce00bed7054f5611eca5fe4f4101015d"
+}

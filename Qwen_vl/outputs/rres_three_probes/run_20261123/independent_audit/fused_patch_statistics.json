@@ -1,0 +1,309 @@
+{
+  "source_freeze_sha256": "e9aed336ed667c61b1b403d53df328dc817822c0929bae13fb9dcc44d1e9ffe2",
+  "pretrained_weight_key": "visual.patch_embed.proj.weight",
+  "weight_shard": "model-00001-of-00005.safetensors",
+  "source": "24 frozen timing images; actual BF16 processor values, FP32 original and fused spatial convolutions on CPU; center each channel spatially",
+  "summary": {
+    "text": {
+      "spatial_centered_cosine": 0.5178951323032379,
+      "spatial_rms_ratio": 0.5862316787242889,
+      "relative_rmse": 0.8046284019947052
+    },
+    "chart": {
+      "spatial_centered_cosine": 0.4839342385530472,
+      "spatial_rms_ratio": 0.5812250077724457,
+      "relative_rmse": 0.6528326272964478
+    }
+  },
+  "rows": [
+    {
+      "id": "TextVQA_TRAIN_15380",
+      "role": "text",
+      "grid": [
+        42,
+        24
+      ],
+      "image_sha256": "252081481cdeb1375d09aa92180e97f91d3a69a33d1bd84a15b624f98710af89",
+      "spatial_centered_cosine": 0.21556580066680908,
+      "spatial_rms_ratio": 0.4319915473461151,
+      "relative_rmse": 0.9404910802841187
+    },
+    {
+      "id": "TextVQA_TRAIN_31627",
+      "role": "text",
+      "grid": [
+        32,
+        32
+      ],
+      "image_sha256": "53fd2ae517ada47d8ee2b079ff617fda45ced57b95b7d728ae7c2c66609d6dac",
+      "spatial_centered_cosine": 0.5681767463684082,
+      "spatial_rms_ratio": 0.5987811088562012,
+      "relative_rmse": 0.7857606410980225
+    },
+    {
+      "id": "TextVQA_TRAIN_26667",
+      "role": "text",
+      "grid": [
+        26,
+        36
+      ],
+      "image_sha256": "2dab5d98f2eff1a0c9132ddab7bd9fba679fd391c27a5e86777442cd03b0ad66",
+      "spatial_centered_cosine": 0.6183130145072937,
+      "spatial_rms_ratio": 0.6398140788078308,
+      "relative_rmse": 0.7588667869567871
+    },
+    {
+      "id": "TextVQA_TRAIN_12651",
+      "role": "text",
+      "grid": [
+        26,
+        38
+      ],
+      "image_sha256": "4b607469afb9a35af0023c1d8fbc22595f63c03b0cd85089e98994022f56dd73",
+      "spatial_centered_cosine": 0.6951723098754883,
+      "spatial_rms_ratio": 0.7198854088783264,
+      "relative_rmse": 0.687987744808197
+    },
+    {
+      "id": "TextVQA_TRAIN_4584",
+      "role": "text",
+      "grid": [
+        34,
+        28
+      ],
+      "image_sha256": "400ec6147eeab7f028a2c502be6b5fa292da6e557fdf700cd6b252bd4df936cf",
+      "spatial_centered_cosine": 0.2398325353860855,
+      "spatial_rms_ratio": 0.5104001760482788,
+      "relative_rmse": 0.9703099727630615
+    },
+    {
+      "id": "TextVQA_TRAIN_19929",
+      "role": "text",
+      "grid": [
+        24,
+        42
+      ],
+      "image_sha256": "25f6fc214b195f0070ef0ed4705fd6430a6130943c297f99a69bc3efd81a19c7",
+      "spatial_centered_cosine": 0.32740357518196106,
+      "spatial_rms_ratio": 0.5231078267097473,
+      "relative_rmse": 0.896897554397583
+    },
+    {
+      "id": "TextVQA_TRAIN_12480",
+      "role": "text",
+      "grid": [
+        34,
+        30
+      ],
+      "image_sha256": "5c75f0cb77e1ad6b2095bcc6dea0ba58a39a95f04cb0a0fb7737395bb4f67928",
+      "spatial_centered_cosine": 0.48340851068496704,
+      "spatial_rms_ratio": 0.5574197173118591,
+      "relative_rmse": 0.7273263335227966
+    },
+    {
+      "id": "TextVQA_TRAIN_24080",
+      "role": "text",
+      "grid": [
+        38,
+        26
+      ],
+      "image_sha256": "848bcb42cef411ad57ece4bf54b9d131ce78a19531980ce03c6090372fa3f407",
+      "spatial_centered_cosine": 0.6590198278427124,
+      "spatial_rms_ratio": 0.6730883121490479,
+      "relative_rmse": 0.7150178551673889
+    },
+    {
+      "id": "TextVQA_TRAIN_10136",
+      "role": "text",
+      "grid": [
+        26,
+        38
+      ],
+      "image_sha256": "983467170e52b8dbaf53459d143f3dfb191001a8be8ac873afde3466e036096d",
+      "spatial_centered_cosine": 0.56321120262146,
+      "spatial_rms_ratio": 0.6167464256286621,
+      "relative_rmse": 0.7874281406402588
+    },
+    {
+      "id": "TextVQA_TRAIN_192",
+      "role": "text",
+      "grid": [
+        26,
+        38
+      ],
+      "image_sha256": "27fcf8b470732b8ca62cbc9f9f1f50438858d9c2f70036857cff213c65bbc1ab",
+      "spatial_centered_cosine": 0.5523817539215088,
+      "spatial_rms_ratio": 0.6548348069190979,
+      "relative_rmse": 0.8218286633491516
+    },
+    {
+      "id": "TextVQA_TRAIN_4844",
+      "role": "text",
+      "grid": [
+        26,
+        36
+      ],
+      "image_sha256": "df4196fe7fb007598bfcfc5e7df2198c17824623eb0b94e54b1090778d74b5b2",
+      "spatial_centered_cosine": 0.32003137469291687,
+      "spatial_rms_ratio": 0.5407184958457947,
+      "relative_rmse": 0.8698053359985352
+    },
+    {
+      "id": "TextVQA_TRAIN_34305",
+      "role": "text",
+      "grid": [
+        36,
+        26
+      ],
+      "image_sha256": "dc7eb1995a0339e713f2cef5e1c054002b1f19bc3e9c76e857d4581ca8d00460",
+      "spatial_centered_cosine": 0.43566808104515076,
+      "spatial_rms_ratio": 0.5736822485923767,
+      "relative_rmse": 0.888322114944458
+    },
+    {
+      "id": "ChartQA_TEST_370",
+      "role": "chart",
+      "grid": [
+        26,
+        38
+      ],
+      "image_sha256": "f504f34771c58810f8c25b1c99b6d05dfc49ebef91ccbf98a1cdaf882df3fe38",
+      "spatial_centered_cosine": 0.0767473578453064,
+      "spatial_rms_ratio": 0.3999578356742859,
+      "relative_rmse": 0.609623372554779
+    },
+    {
+      "id": "ChartQA_TEST_173",
+      "role": "chart",
+      "grid": [
+        34,
+        34
+      ],
+      "image_sha256": "77580daa7227aaba84ff0e8ac4647b3d0dc16436d88ef542139306f93a8a88d5",
+      "spatial_centered_cosine": 0.2723562717437744,
+      "spatial_rms_ratio": 0.5361910462379456,
+      "relative_rmse": 0.8540023565292358
+    },
+    {
+      "id": "ChartQA_TEST_2404",
+      "role": "chart",
+      "grid": [
+        30,
+        32
+      ],
+      "image_sha256": "449561182463ca52fbb73a886e7293d47a292367830963399934396ac57fc452",
+      "spatial_centered_cosine": 0.48070359230041504,
+      "spatial_rms_ratio": 0.581707239151001,
+      "relative_rmse": 0.5313056707382202
+    },
+    {
+      "id": "ChartQA_TEST_1239",
+      "role": "chart",
+      "grid": [
+        26,
+        38
+      ],
+      "image_sha256": "eace96e78f5b8c9fe323f37fd25a2090c4319f8269e475b4dad70d7e7b6b7e07",
+      "spatial_centered_cosine": 0.7697328329086304,
+      "spatial_rms_ratio": 0.8136720657348633,
+      "relative_rmse": 0.4561191201210022
+    },
+    {
+      "id": "ChartQA_TEST_2081",
+      "role": "chart",
+      "grid": [
+        26,
+        38
+      ],
+      "image_sha256": "1c104f336a6401f2def1188d36b26f138af51d5b8b18f87e9c6e74fa282e2538",
+      "spatial_centered_cosine": 0.519639253616333,
+      "spatial_rms_ratio": 0.5987213850021362,
+      "relative_rmse": 0.7142167687416077
+    },
+    {
+      "id": "ChartQA_TEST_945",
+      "role": "chart",
+      "grid": [
+        26,
+        38
+      ],
+      "image_sha256": "42994a99ac4025bb4224c51a28f6b5bb4dc5b90d42d3fee203c25acc0d711c6c",
+      "spatial_centered_cosine": 0.392177939414978,
+      "spatial_rms_ratio": 0.5680602192878723,
+      "relative_rmse": 0.6606922149658203
+    },
+    {
+      "id": "ChartQA_TEST_676",
+      "role": "chart",
+      "grid": [
+        26,
+        38
+      ],
+      "image_sha256": "6a16d7b06858f281be48b53427dbbf496b60148a3571d660f4971b5c40cafe2b",
+      "spatial_centered_cosine": 0.8193334341049194,
+      "spatial_rms_ratio": 0.8235833048820496,
+      "relative_rmse": 0.4013371765613556
+    },
+    {
+      "id": "ChartQA_TEST_1129",
+      "role": "chart",
+      "grid": [
+        26,
+        38
+      ],
+      "image_sha256": "dac6ee6843d17623719114d08f55be1ab5ac165813388a424a13889745321b47",
+      "spatial_centered_cosine": 0.5935576558113098,
+      "spatial_rms_ratio": 0.6804168224334717,
+      "relative_rmse": 0.603667140007019
+    },
+    {
+      "id": "ChartQA_TEST_1811",
+      "role": "chart",
+      "grid": [
+        26,
+        38
+      ],
+      "image_sha256": "79ac68daef663a991b0c92363815ad23f6ef455f469846ff7e05018bcb973e16",
+      "spatial_centered_cosine": 0.47579389810562134,
+      "spatial_rms_ratio": 0.5635241866111755,
+      "relative_rmse": 0.7472130656242371
+    },
+    {
+      "id": "ChartQA_TEST_1333",
+      "role": "chart",
+      "grid": [
+        26,
+        38
+      ],
+      "image_sha256": "e88f6baf54fc7f97d3de0c0e4d700ae9dd4f8ffec940c8dc37738d349594e53e",
+      "spatial_centered_cosine": 0.4871648848056793,
+      "spatial_rms_ratio": 0.5807427763938904,
+      "relative_rmse": 0.7318058013916016
+    },
+    {
+      "id": "ChartQA_TEST_1226",
+      "role": "chart",
+      "grid": [
+        26,
+        38
+      ],
+      "image_sha256": "6092b3abc71e1ab4772226afe496c410560a6ef1106cb8ddf1d8fd121220de19",
+      "spatial_centered_cosine": 0.3898274898529053,
+      "spatial_rms_ratio": 0.5656516551971436,
+      "relative_rmse": 0.6848358511924744
+    },
+    {
+      "id": "ChartQA_TEST_1095",
+      "role": "chart",
+      "grid": [
+        26,
+        38
+      ],
+      "image_sha256": "0f090b6581c4430a8427a272f667fef1efa90ccf405fe13dde4409344f87b785",
+      "spatial_centered_cosine": 0.4891756772994995,
+      "spatial_rms_ratio": 0.5939152836799622,
+      "relative_rmse": 0.6449730396270752
+    }
+  ],
+  "limitation": "Post-hoc feature statistics, no inference, no proof that attenuation causes QA changes."
+}

@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "freeze_sha256": "8211f13824c91d16a9fc219f094ff8d8df390f50a38959f72fe0cef7b9d5362d",
+  "journal_sha256": "18f3bea3d89c5af28d53eaa53b1426ba66091372411d70172905022ffbb21d37",
+  "report_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_abc/run_20261122/analysis_v2/report.json",
+  "report_sha256": "20492a4e3efc2d46baa701e7d1fce7b365e147ce28bd40854985477104ca7985",
+  "per_question_report_sha256": "90ccf368c760b66c40776a2067f94c52e288c64e775c63e384203963cd83dd47",
+  "audit_source_sha256": "5e718317759174727527067b1b80ec86eb3341a91b3a1e7ad14dc837ebcdb062",
+  "counts": {
+    "gate": 12,
+    "qa": 849,
+    "timing": 72,
+    "warmup": 3
+  },
+  "attempts": {
+    "qualified": 936
+  },
+  "official_scores_recomputed": 849,
+  "official_score_disagreements": 0,
+  "paired_interface_checks": 307,
+  "independently_reconstructed_raster_matches": 921,
+  "historical_exact_matches": {
+    "A": {
+      "text": 283,
+      "output_token_ids": 283,
+      "input_ids_sha256": 283
+    },
+    "C": {
+      "text": 283,
+      "output_token_ids": 283,
+      "input_ids_sha256": 283
+    }
+  },
+  "qa_observations": {
+    "empty_answers": 0,
+    "truncations": 0,
+    "qa_competition": 0
+  }
+}

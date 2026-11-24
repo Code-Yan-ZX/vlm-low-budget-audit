@@ -1,0 +1,24 @@
+{
+  "candidate_calibration": "scale90",
+  "multiplier": 0.9,
+  "scale_percent": 90,
+  "calibration_ms": {
+    "hawk_hd": 1800.2686470281333,
+    "rres106": 855.7673138566315,
+    "scale60": 1351.1204484966584,
+    "scale75": 1552.7907480136491,
+    "scale90": 1914.2858037375845,
+    "scale100": 2036.585786321666
+  },
+  "heldout_ratio": 1.0373172825979122,
+  "confirmed": true,
+  "match_absolute_ratio_tolerance": 0.05,
+  "heldout_ms": {
+    "hawk_hd": 1833.3611085933323,
+    "hawk_up": 1824.4908566121012,
+    "uniform_hd": 1823.2565749591838,
+    "uniform_up": 1856.478751792262,
+    "rres106": 847.7800624289861,
+    "scaled": 1901.7771631867315
+  }
+}

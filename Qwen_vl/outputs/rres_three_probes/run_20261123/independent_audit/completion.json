@@ -1,0 +1,22 @@
+{
+  "sqlite_quick_check": "ok",
+  "counts": {
+    "gate": 24,
+    "qa": 6152,
+    "timing": 492,
+    "warmup": 11
+  },
+  "attempts": {
+    "qualified": 6679
+  },
+  "qa_anomalies": {
+    "empty": 0,
+    "truncated": 0,
+    "competed": 0
+  },
+  "rescore_mismatches": 0,
+  "timing_mean_mismatches": 0,
+  "freeze_sha256": "e9aed336ed667c61b1b403d53df328dc817822c0929bae13fb9dcc44d1e9ffe2",
+  "raw_db_sha256": "2d637e1116c586cc34739519cdcfa6560b1751969158d076409a391bce93a51c",
+  "published_report_sha256": "d22db73094f5d0c56bb55f9236f164d4a3d8305284665b8bd0629d99e25373c5"
+}

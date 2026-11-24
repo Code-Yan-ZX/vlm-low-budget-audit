@@ -1,0 +1,11 @@
+{
+  "reason": "TextVQA_VAL_39041 has three matching normalized votes for each arm; reordering the annotator terms gave the published A score 0.8999999999999998 and B/C 0.9 in the official floating-point implementation. The first independent recomputation rejected the two spurious comparison gains.",
+  "change": "Keep the exact original raw scores in JSONL. Round only group quality arrays to 12 decimal places before calculating paired difference directions and intervals.",
+  "affected": "Ordinary B−A and C−A each have one fewer gain; group quality at reported precision, recovery, and timing are unchanged.",
+  "inputs": {
+    "freeze.json": "8211f13824c91d16a9fc219f094ff8d8df390f50a38959f72fe0cef7b9d5362d",
+    "analysis/report.json": "ee9b0405f30402a61950d5cfffe9083d6ed8cf5b8d4b657e419ae4b31c1e7ba7",
+    "analysis_v2_source/report.py": "cd5f5fc3c410a6cc3856ab9223ec41c4cc150dd82f78365481c391e4c131ec5f",
+    "analysis_v2_source/audit.py": "5e718317759174727527067b1b80ec86eb3341a91b3a1e7ad14dc837ebcdb062"
+  }
+}
