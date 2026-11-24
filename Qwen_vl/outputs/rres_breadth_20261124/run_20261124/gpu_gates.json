@@ -1,0 +1,2463 @@
+{
+  "connector_dense_identity": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "grid": [
+          [
+            1,
+            26,
+            36
+          ]
+        ],
+        "k": 234,
+        "same_logits_as_stock": true,
+        "operator": {
+          "arm": "connector_dense_identity",
+          "vision_forwards": 1,
+          "resize_factor": 1,
+          "connector_point": "postmerger",
+          "native_grid_thw": [
+            1,
+            26,
+            36
+          ],
+          "llm_grid_thw": [
+            1,
+            26,
+            36
+          ],
+          "encoder_grid_thw": [
+            1,
+            26,
+            36
+          ],
+          "encoder_pixels_match_native_processor": true,
+          "output_tokens": 234,
+          "low_rgb_sha256": "d787ceee86928ae9533793a6ee1564099b3a8aa7a6f4941a6bf197f83f34853d",
+          "dense_rgb_sha256": "d787ceee86928ae9533793a6ee1564099b3a8aa7a6f4941a6bf197f83f34853d",
+          "vision_output_sha256": "21a6cc94cfc2cde0963fb6111bbf4b94196471c99edca8b67d0268d895c2d2bd"
+        }
+      },
+      "ChartQA_TEST_1248": {
+        "grid": [
+          [
+            1,
+            26,
+            38
+          ]
+        ],
+        "k": 247,
+        "same_logits_as_stock": true,
+        "operator": {
+          "arm": "connector_dense_identity",
+          "vision_forwards": 1,
+          "resize_factor": 1,
+          "connector_point": "postmerger",
+          "native_grid_thw": [
+            1,
+            26,
+            38
+          ],
+          "llm_grid_thw": [
+            1,
+            26,
+            38
+          ],
+          "encoder_grid_thw": [
+            1,
+            26,
+            38
+          ],
+          "encoder_pixels_match_native_processor": true,
+          "output_tokens": 247,
+          "low_rgb_sha256": "259d007c5087666dccec012210bbc492f2a870e08450835e93e15bc23e4ebeab",
+          "dense_rgb_sha256": "259d007c5087666dccec012210bbc492f2a870e08450835e93e15bc23e4ebeab",
+          "vision_output_sha256": "9b7cfe53392bf5173cd73b2d721f3366d0b8182928ac149164da8069cf76fd8c"
+        }
+      }
+    }
+  },
+  "connector_premerger_identity": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "grid": [
+          [
+            1,
+            26,
+            36
+          ]
+        ],
+        "k": 234,
+        "same_logits_as_stock": true,
+        "operator": {
+          "arm": "connector_premerger_identity",
+          "vision_forwards": 1,
+          "resize_factor": 1,
+          "connector_point": "premerger",
+          "native_grid_thw": [
+            1,
+            26,
+            36
+          ],
+          "llm_grid_thw": [
+            1,
+            26,
+            36
+          ],
+          "encoder_grid_thw": [
+            1,
+            26,
+            36
+          ],
+          "encoder_pixels_match_native_processor": true,
+          "output_tokens": 234,
+          "low_rgb_sha256": "d787ceee86928ae9533793a6ee1564099b3a8aa7a6f4941a6bf197f83f34853d",
+          "dense_rgb_sha256": "d787ceee86928ae9533793a6ee1564099b3a8aa7a6f4941a6bf197f83f34853d",
+          "vision_output_sha256": "21a6cc94cfc2cde0963fb6111bbf4b94196471c99edca8b67d0268d895c2d2bd"
+        }
+      },
+      "ChartQA_TEST_1248": {
+        "grid": [
+          [
+            1,
+            26,
+            38
+          ]
+        ],
+        "k": 247,
+        "same_logits_as_stock": true,
+        "operator": {
+          "arm": "connector_premerger_identity",
+          "vision_forwards": 1,
+          "resize_factor": 1,
+          "connector_point": "premerger",
+          "native_grid_thw": [
+            1,
+            26,
+            38
+          ],
+          "llm_grid_thw": [
+            1,
+            26,
+            38
+          ],
+          "encoder_grid_thw": [
+            1,
+            26,
+            38
+          ],
+          "encoder_pixels_match_native_processor": true,
+          "output_tokens": 247,
+          "low_rgb_sha256": "259d007c5087666dccec012210bbc492f2a870e08450835e93e15bc23e4ebeab",
+          "dense_rgb_sha256": "259d007c5087666dccec012210bbc492f2a870e08450835e93e15bc23e4ebeab",
+          "vision_output_sha256": "9b7cfe53392bf5173cd73b2d721f3366d0b8182928ac149164da8069cf76fd8c"
+        }
+      }
+    }
+  },
+  "decoder_identity": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "grid": [
+          [
+            1,
+            26,
+            36
+          ]
+        ],
+        "k": 234,
+        "same_logits_as_stock": true,
+        "operator": {
+          "arm": "decoder_identity",
+          "layers": [
+            10,
+            16,
+            18,
+            19,
+            21,
+            23
+          ],
+          "query_heads": {
+            "10": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "16": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "18": [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "19": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "21": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "23": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "kv_groups": {
+            "10": [
+              2
+            ],
+            "16": [
+              1,
+              3
+            ],
+            "18": [
+              3
+            ],
+            "19": [
+              0
+            ],
+            "21": [
+              0,
+              2
+            ],
+            "23": [
+              1
+            ]
+          },
+          "gain_visual_odds_factor": null,
+          "image_prefix_calls": 1,
+          "prefill_calls": {
+            "10": 1,
+            "16": 1,
+            "18": 1,
+            "19": 1,
+            "21": 1,
+            "23": 1
+          },
+          "decode_calls": {
+            "10": 0,
+            "16": 0,
+            "18": 0,
+            "19": 0,
+            "21": 0,
+            "23": 0
+          },
+          "image_tokens": 234,
+          "prompt_tokens": 273,
+          "first_post_image_text": 250,
+          "operator_checks": {
+            "calls": 6,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        }
+      },
+      "ChartQA_TEST_1248": {
+        "grid": [
+          [
+            1,
+            26,
+            38
+          ]
+        ],
+        "k": 247,
+        "same_logits_as_stock": true,
+        "operator": {
+          "arm": "decoder_identity",
+          "layers": [
+            10,
+            16,
+            18,
+            19,
+            21,
+            23
+          ],
+          "query_heads": {
+            "10": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "16": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "18": [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "19": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "21": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "23": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "kv_groups": {
+            "10": [
+              2
+            ],
+            "16": [
+              1,
+              3
+            ],
+            "18": [
+              3
+            ],
+            "19": [
+              0
+            ],
+            "21": [
+              0,
+              2
+            ],
+            "23": [
+              1
+            ]
+          },
+          "gain_visual_odds_factor": null,
+          "image_prefix_calls": 1,
+          "prefill_calls": {
+            "10": 1,
+            "16": 1,
+            "18": 1,
+            "19": 1,
+            "21": 1,
+            "23": 1
+          },
+          "decode_calls": {
+            "10": 0,
+            "16": 0,
+            "18": 0,
+            "19": 0,
+            "21": 0,
+            "23": 0
+          },
+          "image_tokens": 247,
+          "prompt_tokens": 287,
+          "first_post_image_text": 263,
+          "operator_checks": {
+            "calls": 6,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        }
+      }
+    }
+  },
+  "uniform118": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "grid": [
+          [
+            1,
+            30,
+            40
+          ]
+        ],
+        "k": 300,
+        "same_logits_as_stock": false,
+        "operator": {}
+      },
+      "ChartQA_TEST_1248": {
+        "grid": [
+          [
+            1,
+            28,
+            40
+          ]
+        ],
+        "k": 280,
+        "same_logits_as_stock": false,
+        "operator": {}
+      }
+    }
+  },
+  "hawk20": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "grid": [
+          [
+            1,
+            62,
+            84
+          ]
+        ],
+        "k": 261,
+        "same_logits_as_stock": false,
+        "operator": {}
+      },
+      "ChartQA_TEST_1248": {
+        "grid": [
+          [
+            1,
+            60,
+            86
+          ]
+        ],
+        "k": 258,
+        "same_logits_as_stock": false,
+        "operator": {}
+      }
+    }
+  },
+  "connector_dense_mean": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "grid": [
+          [
+            1,
+            26,
+            36
+          ]
+        ],
+        "k": 234,
+        "same_logits_as_stock": false,
+        "operator": {
+          "arm": "connector_dense_mean",
+          "vision_forwards": 1,
+          "resize_factor": 2,
+          "connector_point": "postmerger",
+          "native_grid_thw": [
+            1,
+            26,
+            36
+          ],
+          "llm_grid_thw": [
+            1,
+            26,
+            36
+          ],
+          "encoder_grid_thw": [
+            1,
+            52,
+            72
+          ],
+          "encoder_pixels_match_native_processor": true,
+          "output_tokens": 234,
+          "low_rgb_sha256": "d787ceee86928ae9533793a6ee1564099b3a8aa7a6f4941a6bf197f83f34853d",
+          "dense_rgb_sha256": "3c54bbb3adbffa4a9ce63a308bbb2e2d19fde8a3df2205982eeb685e80630e3e",
+          "vision_output_sha256": "275c33df899def69c444c1a7d7d907b1d5f6092b2098cd701a7f3e4c0e733a94"
+        }
+      },
+      "ChartQA_TEST_1248": {
+        "grid": [
+          [
+            1,
+            26,
+            38
+          ]
+        ],
+        "k": 247,
+        "same_logits_as_stock": false,
+        "operator": {
+          "arm": "connector_dense_mean",
+          "vision_forwards": 1,
+          "resize_factor": 2,
+          "connector_point": "postmerger",
+          "native_grid_thw": [
+            1,
+            26,
+            38
+          ],
+          "llm_grid_thw": [
+            1,
+            26,
+            38
+          ],
+          "encoder_grid_thw": [
+            1,
+            52,
+            76
+          ],
+          "encoder_pixels_match_native_processor": true,
+          "output_tokens": 247,
+          "low_rgb_sha256": "259d007c5087666dccec012210bbc492f2a870e08450835e93e15bc23e4ebeab",
+          "dense_rgb_sha256": "de6db9d3fafaad3679d943f5fd63ba4610777db3a940b4095baa49bee2054153",
+          "vision_output_sha256": "0043a6b1644bb463f853c0b613a4ca1eb600e670ec14458a37f16dc7cfc4a3d7"
+        }
+      }
+    }
+  },
+  "connector_dense_premerger": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "grid": [
+          [
+            1,
+            26,
+            36
+          ]
+        ],
+        "k": 234,
+        "same_logits_as_stock": false,
+        "operator": {
+          "arm": "connector_dense_premerger",
+          "vision_forwards": 1,
+          "resize_factor": 2,
+          "connector_point": "premerger",
+          "native_grid_thw": [
+            1,
+            26,
+            36
+          ],
+          "llm_grid_thw": [
+            1,
+            26,
+            36
+          ],
+          "encoder_grid_thw": [
+            1,
+            52,
+            72
+          ],
+          "encoder_pixels_match_native_processor": true,
+          "output_tokens": 234,
+          "low_rgb_sha256": "d787ceee86928ae9533793a6ee1564099b3a8aa7a6f4941a6bf197f83f34853d",
+          "dense_rgb_sha256": "3c54bbb3adbffa4a9ce63a308bbb2e2d19fde8a3df2205982eeb685e80630e3e",
+          "vision_output_sha256": "9f0bb7ad3933c8251a90df79a5dd799c03a656286481f23689c4064fa0c2fe91"
+        }
+      },
+      "ChartQA_TEST_1248": {
+        "grid": [
+          [
+            1,
+            26,
+            38
+          ]
+        ],
+        "k": 247,
+        "same_logits_as_stock": false,
+        "operator": {
+          "arm": "connector_dense_premerger",
+          "vision_forwards": 1,
+          "resize_factor": 2,
+          "connector_point": "premerger",
+          "native_grid_thw": [
+            1,
+            26,
+            38
+          ],
+          "llm_grid_thw": [
+            1,
+            26,
+            38
+          ],
+          "encoder_grid_thw": [
+            1,
+            52,
+            76
+          ],
+          "encoder_pixels_match_native_processor": true,
+          "output_tokens": 247,
+          "low_rgb_sha256": "259d007c5087666dccec012210bbc492f2a870e08450835e93e15bc23e4ebeab",
+          "dense_rgb_sha256": "de6db9d3fafaad3679d943f5fd63ba4610777db3a940b4095baa49bee2054153",
+          "vision_output_sha256": "1baa8c815f0d1142274f6a64a2ac76fa692adf507822d62f010823ab6a81ece5"
+        }
+      }
+    }
+  },
+  "connector_dense_long": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "grid": [
+          [
+            1,
+            52,
+            72
+          ]
+        ],
+        "k": 936,
+        "same_logits_as_stock": false,
+        "operator": {
+          "arm": "connector_dense_long",
+          "vision_forwards": 1,
+          "resize_factor": 2,
+          "connector_point": "postmerger",
+          "native_grid_thw": [
+            1,
+            26,
+            36
+          ],
+          "llm_grid_thw": [
+            1,
+            52,
+            72
+          ],
+          "encoder_grid_thw": [
+            1,
+            52,
+            72
+          ],
+          "output_tokens": 936,
+          "low_rgb_sha256": "d787ceee86928ae9533793a6ee1564099b3a8aa7a6f4941a6bf197f83f34853d",
+          "dense_rgb_sha256": "3c54bbb3adbffa4a9ce63a308bbb2e2d19fde8a3df2205982eeb685e80630e3e",
+          "vision_output_sha256": "dd88576eb60c5c8229d96abdb12c8cf59b97854e90455f166b65187bc3a32447"
+        }
+      },
+      "ChartQA_TEST_1248": {
+        "grid": [
+          [
+            1,
+            52,
+            76
+          ]
+        ],
+        "k": 988,
+        "same_logits_as_stock": false,
+        "operator": {
+          "arm": "connector_dense_long",
+          "vision_forwards": 1,
+          "resize_factor": 2,
+          "connector_point": "postmerger",
+          "native_grid_thw": [
+            1,
+            26,
+            38
+          ],
+          "llm_grid_thw": [
+            1,
+            52,
+            76
+          ],
+          "encoder_grid_thw": [
+            1,
+            52,
+            76
+          ],
+          "output_tokens": 988,
+          "low_rgb_sha256": "259d007c5087666dccec012210bbc492f2a870e08450835e93e15bc23e4ebeab",
+          "dense_rgb_sha256": "de6db9d3fafaad3679d943f5fd63ba4610777db3a940b4095baa49bee2054153",
+          "vision_output_sha256": "fc3254121251549b7720b554dfd8e91f360afc173b29c7da4a1af984de57949a"
+        }
+      }
+    }
+  },
+  "connector_sparse_long": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "grid": [
+          [
+            1,
+            52,
+            72
+          ]
+        ],
+        "k": 936,
+        "same_logits_as_stock": false,
+        "operator": {
+          "arm": "connector_sparse_long",
+          "vision_forwards": 1,
+          "resize_factor": 2,
+          "connector_point": "postmerger",
+          "native_grid_thw": [
+            1,
+            26,
+            36
+          ],
+          "llm_grid_thw": [
+            1,
+            52,
+            72
+          ],
+          "encoder_grid_thw": [
+            1,
+            26,
+            36
+          ],
+          "encoder_pixels_match_native_processor": true,
+          "output_tokens": 936,
+          "low_rgb_sha256": "d787ceee86928ae9533793a6ee1564099b3a8aa7a6f4941a6bf197f83f34853d",
+          "dense_rgb_sha256": "3c54bbb3adbffa4a9ce63a308bbb2e2d19fde8a3df2205982eeb685e80630e3e",
+          "vision_output_sha256": "39afb35cee367404581cf5917692b5529a08ffae52f49904ea59ad0a076e582f"
+        }
+      },
+      "ChartQA_TEST_1248": {
+        "grid": [
+          [
+            1,
+            52,
+            76
+          ]
+        ],
+        "k": 988,
+        "same_logits_as_stock": false,
+        "operator": {
+          "arm": "connector_sparse_long",
+          "vision_forwards": 1,
+          "resize_factor": 2,
+          "connector_point": "postmerger",
+          "native_grid_thw": [
+            1,
+            26,
+            38
+          ],
+          "llm_grid_thw": [
+            1,
+            52,
+            76
+          ],
+          "encoder_grid_thw": [
+            1,
+            26,
+            38
+          ],
+          "encoder_pixels_match_native_processor": true,
+          "output_tokens": 988,
+          "low_rgb_sha256": "259d007c5087666dccec012210bbc492f2a870e08450835e93e15bc23e4ebeab",
+          "dense_rgb_sha256": "de6db9d3fafaad3679d943f5fd63ba4610777db3a940b4095baa49bee2054153",
+          "vision_output_sha256": "7fba9782dedb5ecab0a1d70e3eab041338d090a65d5a5910d56a41ff3529fbf4"
+        }
+      }
+    }
+  },
+  "connector_native_detail": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "grid": [
+          [
+            1,
+            26,
+            36
+          ]
+        ],
+        "k": 234,
+        "same_logits_as_stock": false,
+        "operator": {
+          "arm": "connector_native_detail",
+          "vision_forwards": 1,
+          "resize_factor": 1,
+          "connector_point": "premerger",
+          "native_grid_thw": [
+            1,
+            26,
+            36
+          ],
+          "llm_grid_thw": [
+            1,
+            26,
+            36
+          ],
+          "encoder_grid_thw": [
+            1,
+            26,
+            36
+          ],
+          "within_group_gain": 0.25,
+          "output_tokens": 234,
+          "low_rgb_sha256": "d787ceee86928ae9533793a6ee1564099b3a8aa7a6f4941a6bf197f83f34853d",
+          "dense_rgb_sha256": "d787ceee86928ae9533793a6ee1564099b3a8aa7a6f4941a6bf197f83f34853d",
+          "vision_output_sha256": "f6abc55c2af6ce3d2dfafe38f55783585feec38e273b16c3d0330b62a39ab4fe"
+        }
+      },
+      "ChartQA_TEST_1248": {
+        "grid": [
+          [
+            1,
+            26,
+            38
+          ]
+        ],
+        "k": 247,
+        "same_logits_as_stock": false,
+        "operator": {
+          "arm": "connector_native_detail",
+          "vision_forwards": 1,
+          "resize_factor": 1,
+          "connector_point": "premerger",
+          "native_grid_thw": [
+            1,
+            26,
+            38
+          ],
+          "llm_grid_thw": [
+            1,
+            26,
+            38
+          ],
+          "encoder_grid_thw": [
+            1,
+            26,
+            38
+          ],
+          "within_group_gain": 0.25,
+          "output_tokens": 247,
+          "low_rgb_sha256": "259d007c5087666dccec012210bbc492f2a870e08450835e93e15bc23e4ebeab",
+          "dense_rgb_sha256": "259d007c5087666dccec012210bbc492f2a870e08450835e93e15bc23e4ebeab",
+          "vision_output_sha256": "f4916c0325d65061f481c0619ad73b6ac4e6b1f8841109135a6ac6fd3317557e"
+        }
+      }
+    }
+  },
+  "connector_native_smooth": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "grid": [
+          [
+            1,
+            26,
+            36
+          ]
+        ],
+        "k": 234,
+        "same_logits_as_stock": false,
+        "operator": {
+          "arm": "connector_native_smooth",
+          "vision_forwards": 1,
+          "resize_factor": 1,
+          "connector_point": "premerger",
+          "native_grid_thw": [
+            1,
+            26,
+            36
+          ],
+          "llm_grid_thw": [
+            1,
+            26,
+            36
+          ],
+          "encoder_grid_thw": [
+            1,
+            26,
+            36
+          ],
+          "within_group_gain": -0.25,
+          "output_tokens": 234,
+          "low_rgb_sha256": "d787ceee86928ae9533793a6ee1564099b3a8aa7a6f4941a6bf197f83f34853d",
+          "dense_rgb_sha256": "d787ceee86928ae9533793a6ee1564099b3a8aa7a6f4941a6bf197f83f34853d",
+          "vision_output_sha256": "b8d639453712b37ee213000802024d315a3fa304b5b649814b1904675744fe80"
+        }
+      },
+      "ChartQA_TEST_1248": {
+        "grid": [
+          [
+            1,
+            26,
+            38
+          ]
+        ],
+        "k": 247,
+        "same_logits_as_stock": false,
+        "operator": {
+          "arm": "connector_native_smooth",
+          "vision_forwards": 1,
+          "resize_factor": 1,
+          "connector_point": "premerger",
+          "native_grid_thw": [
+            1,
+            26,
+            38
+          ],
+          "llm_grid_thw": [
+            1,
+            26,
+            38
+          ],
+          "encoder_grid_thw": [
+            1,
+            26,
+            38
+          ],
+          "within_group_gain": -0.25,
+          "output_tokens": 247,
+          "low_rgb_sha256": "259d007c5087666dccec012210bbc492f2a870e08450835e93e15bc23e4ebeab",
+          "dense_rgb_sha256": "259d007c5087666dccec012210bbc492f2a870e08450835e93e15bc23e4ebeab",
+          "vision_output_sha256": "349011462b95cf643697360cf806634e81709574e4194d4de19ab19efe5af1e3"
+        }
+      }
+    }
+  },
+  "decoder_block_early": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "grid": [
+          [
+            1,
+            26,
+            36
+          ]
+        ],
+        "k": 234,
+        "same_logits_as_stock": false,
+        "operator": {
+          "arm": "decoder_block_early",
+          "layers": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "query_heads": {},
+          "kv_groups": {},
+          "gain_visual_odds_factor": null,
+          "image_prefix_calls": 1,
+          "prefill_calls": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "decode_calls": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "image_tokens": 234,
+          "prompt_tokens": 273,
+          "first_post_image_text": 250,
+          "operator_checks": {
+            "calls": 7,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        }
+      },
+      "ChartQA_TEST_1248": {
+        "grid": [
+          [
+            1,
+            26,
+            38
+          ]
+        ],
+        "k": 247,
+        "same_logits_as_stock": false,
+        "operator": {
+          "arm": "decoder_block_early",
+          "layers": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "query_heads": {},
+          "kv_groups": {},
+          "gain_visual_odds_factor": null,
+          "image_prefix_calls": 1,
+          "prefill_calls": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "decode_calls": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "image_tokens": 247,
+          "prompt_tokens": 287,
+          "first_post_image_text": 263,
+          "operator_checks": {
+            "calls": 7,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        }
+      }
+    }
+  },
+  "decoder_block_middle": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "grid": [
+          [
+            1,
+            26,
+            36
+          ]
+        ],
+        "k": 234,
+        "same_logits_as_stock": false,
+        "operator": {
+          "arm": "decoder_block_middle",
+          "layers": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "query_heads": {},
+          "kv_groups": {},
+          "gain_visual_odds_factor": null,
+          "image_prefix_calls": 1,
+          "prefill_calls": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1
+          },
+          "decode_calls": {
+            "10": 0,
+            "11": 0,
+            "12": 0,
+            "13": 0,
+            "14": 0,
+            "15": 0,
+            "16": 0
+          },
+          "image_tokens": 234,
+          "prompt_tokens": 273,
+          "first_post_image_text": 250,
+          "operator_checks": {
+            "calls": 7,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        }
+      },
+      "ChartQA_TEST_1248": {
+        "grid": [
+          [
+            1,
+            26,
+            38
+          ]
+        ],
+        "k": 247,
+        "same_logits_as_stock": false,
+        "operator": {
+          "arm": "decoder_block_middle",
+          "layers": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "query_heads": {},
+          "kv_groups": {},
+          "gain_visual_odds_factor": null,
+          "image_prefix_calls": 1,
+          "prefill_calls": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1
+          },
+          "decode_calls": {
+            "10": 0,
+            "11": 0,
+            "12": 0,
+            "13": 0,
+            "14": 0,
+            "15": 0,
+            "16": 0
+          },
+          "image_tokens": 247,
+          "prompt_tokens": 287,
+          "first_post_image_text": 263,
+          "operator_checks": {
+            "calls": 7,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        }
+      }
+    }
+  },
+  "decoder_block_late": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "grid": [
+          [
+            1,
+            26,
+            36
+          ]
+        ],
+        "k": 234,
+        "same_logits_as_stock": false,
+        "operator": {
+          "arm": "decoder_block_late",
+          "layers": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "query_heads": {},
+          "kv_groups": {},
+          "gain_visual_odds_factor": null,
+          "image_prefix_calls": 1,
+          "prefill_calls": {
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "decode_calls": {
+            "21": 0,
+            "22": 0,
+            "23": 0,
+            "24": 0,
+            "25": 0,
+            "26": 0,
+            "27": 0
+          },
+          "image_tokens": 234,
+          "prompt_tokens": 273,
+          "first_post_image_text": 250,
+          "operator_checks": {
+            "calls": 7,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        }
+      },
+      "ChartQA_TEST_1248": {
+        "grid": [
+          [
+            1,
+            26,
+            38
+          ]
+        ],
+        "k": 247,
+        "same_logits_as_stock": false,
+        "operator": {
+          "arm": "decoder_block_late",
+          "layers": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "query_heads": {},
+          "kv_groups": {},
+          "gain_visual_odds_factor": null,
+          "image_prefix_calls": 1,
+          "prefill_calls": {
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "decode_calls": {
+            "21": 0,
+            "22": 0,
+            "23": 0,
+            "24": 0,
+            "25": 0,
+            "26": 0,
+            "27": 0
+          },
+          "image_tokens": 247,
+          "prompt_tokens": 287,
+          "first_post_image_text": 263,
+          "operator_checks": {
+            "calls": 7,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        }
+      }
+    }
+  },
+  "decoder_head_ablate_target": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "grid": [
+          [
+            1,
+            26,
+            36
+          ]
+        ],
+        "k": 234,
+        "same_logits_as_stock": false,
+        "operator": {
+          "arm": "decoder_head_ablate_target",
+          "layers": [
+            10,
+            16,
+            18,
+            19,
+            21,
+            23
+          ],
+          "query_heads": {
+            "10": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "16": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "18": [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "19": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "21": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "23": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "kv_groups": {
+            "10": [
+              2
+            ],
+            "16": [
+              1,
+              3
+            ],
+            "18": [
+              3
+            ],
+            "19": [
+              0
+            ],
+            "21": [
+              0,
+              2
+            ],
+            "23": [
+              1
+            ]
+          },
+          "gain_visual_odds_factor": null,
+          "image_prefix_calls": 1,
+          "prefill_calls": {
+            "10": 1,
+            "16": 1,
+            "18": 1,
+            "19": 1,
+            "21": 1,
+            "23": 1
+          },
+          "decode_calls": {
+            "10": 0,
+            "16": 0,
+            "18": 0,
+            "19": 0,
+            "21": 0,
+            "23": 0
+          },
+          "image_tokens": 234,
+          "prompt_tokens": 273,
+          "first_post_image_text": 250,
+          "operator_checks": {
+            "calls": 6,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        }
+      },
+      "ChartQA_TEST_1248": {
+        "grid": [
+          [
+            1,
+            26,
+            38
+          ]
+        ],
+        "k": 247,
+        "same_logits_as_stock": false,
+        "operator": {
+          "arm": "decoder_head_ablate_target",
+          "layers": [
+            10,
+            16,
+            18,
+            19,
+            21,
+            23
+          ],
+          "query_heads": {
+            "10": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "16": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "18": [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "19": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "21": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "23": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "kv_groups": {
+            "10": [
+              2
+            ],
+            "16": [
+              1,
+              3
+            ],
+            "18": [
+              3
+            ],
+            "19": [
+              0
+            ],
+            "21": [
+              0,
+              2
+            ],
+            "23": [
+              1
+            ]
+          },
+          "gain_visual_odds_factor": null,
+          "image_prefix_calls": 1,
+          "prefill_calls": {
+            "10": 1,
+            "16": 1,
+            "18": 1,
+            "19": 1,
+            "21": 1,
+            "23": 1
+          },
+          "decode_calls": {
+            "10": 0,
+            "16": 0,
+            "18": 0,
+            "19": 0,
+            "21": 0,
+            "23": 0
+          },
+          "image_tokens": 247,
+          "prompt_tokens": 287,
+          "first_post_image_text": 263,
+          "operator_checks": {
+            "calls": 6,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        }
+      }
+    }
+  },
+  "decoder_head_ablate_random": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "grid": [
+          [
+            1,
+            26,
+            36
+          ]
+        ],
+        "k": 234,
+        "same_logits_as_stock": false,
+        "operator": {
+          "arm": "decoder_head_ablate_random",
+          "layers": [
+            10,
+            16,
+            18,
+            19,
+            21,
+            23
+          ],
+          "query_heads": {
+            "10": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "16": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "18": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "19": [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "21": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "23": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ]
+          },
+          "kv_groups": {
+            "10": [
+              0
+            ],
+            "16": [
+              0,
+              2
+            ],
+            "18": [
+              2
+            ],
+            "19": [
+              3
+            ],
+            "21": [
+              1,
+              3
+            ],
+            "23": [
+              2
+            ]
+          },
+          "gain_visual_odds_factor": null,
+          "image_prefix_calls": 1,
+          "prefill_calls": {
+            "10": 1,
+            "16": 1,
+            "18": 1,
+            "19": 1,
+            "21": 1,
+            "23": 1
+          },
+          "decode_calls": {
+            "10": 0,
+            "16": 0,
+            "18": 0,
+            "19": 0,
+            "21": 0,
+            "23": 0
+          },
+          "image_tokens": 234,
+          "prompt_tokens": 273,
+          "first_post_image_text": 250,
+          "operator_checks": {
+            "calls": 6,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        }
+      },
+      "ChartQA_TEST_1248": {
+        "grid": [
+          [
+            1,
+            26,
+            38
+          ]
+        ],
+        "k": 247,
+        "same_logits_as_stock": false,
+        "operator": {
+          "arm": "decoder_head_ablate_random",
+          "layers": [
+            10,
+            16,
+            18,
+            19,
+            21,
+            23
+          ],
+          "query_heads": {
+            "10": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "16": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "18": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "19": [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "21": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "23": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ]
+          },
+          "kv_groups": {
+            "10": [
+              0
+            ],
+            "16": [
+              0,
+              2
+            ],
+            "18": [
+              2
+            ],
+            "19": [
+              3
+            ],
+            "21": [
+              1,
+              3
+            ],
+            "23": [
+              2
+            ]
+          },
+          "gain_visual_odds_factor": null,
+          "image_prefix_calls": 1,
+          "prefill_calls": {
+            "10": 1,
+            "16": 1,
+            "18": 1,
+            "19": 1,
+            "21": 1,
+            "23": 1
+          },
+          "decode_calls": {
+            "10": 0,
+            "16": 0,
+            "18": 0,
+            "19": 0,
+            "21": 0,
+            "23": 0
+          },
+          "image_tokens": 247,
+          "prompt_tokens": 287,
+          "first_post_image_text": 263,
+          "operator_checks": {
+            "calls": 6,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        }
+      }
+    }
+  },
+  "decoder_visual_gain_target": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "grid": [
+          [
+            1,
+            26,
+            36
+          ]
+        ],
+        "k": 234,
+        "same_logits_as_stock": false,
+        "operator": {
+          "arm": "decoder_visual_gain_target",
+          "layers": [
+            10,
+            16,
+            18,
+            19,
+            21,
+            23
+          ],
+          "query_heads": {
+            "10": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "16": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "18": [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "19": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "21": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "23": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "kv_groups": {
+            "10": [
+              2
+            ],
+            "16": [
+              1,
+              3
+            ],
+            "18": [
+              3
+            ],
+            "19": [
+              0
+            ],
+            "21": [
+              0,
+              2
+            ],
+            "23": [
+              1
+            ]
+          },
+          "gain_visual_odds_factor": 2.0,
+          "image_prefix_calls": 1,
+          "prefill_calls": {
+            "10": 1,
+            "16": 1,
+            "18": 1,
+            "19": 1,
+            "21": 1,
+            "23": 1
+          },
+          "decode_calls": {
+            "10": 0,
+            "16": 0,
+            "18": 0,
+            "19": 0,
+            "21": 0,
+            "23": 0
+          },
+          "image_tokens": 234,
+          "prompt_tokens": 273,
+          "first_post_image_text": 250,
+          "operator_checks": {
+            "calls": 6,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        }
+      },
+      "ChartQA_TEST_1248": {
+        "grid": [
+          [
+            1,
+            26,
+            38
+          ]
+        ],
+        "k": 247,
+        "same_logits_as_stock": false,
+        "operator": {
+          "arm": "decoder_visual_gain_target",
+          "layers": [
+            10,
+            16,
+            18,
+            19,
+            21,
+            23
+          ],
+          "query_heads": {
+            "10": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "16": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "18": [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "19": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "21": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "23": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          "kv_groups": {
+            "10": [
+              2
+            ],
+            "16": [
+              1,
+              3
+            ],
+            "18": [
+              3
+            ],
+            "19": [
+              0
+            ],
+            "21": [
+              0,
+              2
+            ],
+            "23": [
+              1
+            ]
+          },
+          "gain_visual_odds_factor": 2.0,
+          "image_prefix_calls": 1,
+          "prefill_calls": {
+            "10": 1,
+            "16": 1,
+            "18": 1,
+            "19": 1,
+            "21": 1,
+            "23": 1
+          },
+          "decode_calls": {
+            "10": 0,
+            "16": 0,
+            "18": 0,
+            "19": 0,
+            "21": 0,
+            "23": 0
+          },
+          "image_tokens": 247,
+          "prompt_tokens": 287,
+          "first_post_image_text": 263,
+          "operator_checks": {
+            "calls": 6,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        }
+      }
+    }
+  },
+  "decoder_visual_gain_random": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "grid": [
+          [
+            1,
+            26,
+            36
+          ]
+        ],
+        "k": 234,
+        "same_logits_as_stock": false,
+        "operator": {
+          "arm": "decoder_visual_gain_random",
+          "layers": [
+            10,
+            16,
+            18,
+            19,
+            21,
+            23
+          ],
+          "query_heads": {
+            "10": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "16": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "18": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "19": [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "21": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "23": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ]
+          },
+          "kv_groups": {
+            "10": [
+              0
+            ],
+            "16": [
+              0,
+              2
+            ],
+            "18": [
+              2
+            ],
+            "19": [
+              3
+            ],
+            "21": [
+              1,
+              3
+            ],
+            "23": [
+              2
+            ]
+          },
+          "gain_visual_odds_factor": 2.0,
+          "image_prefix_calls": 1,
+          "prefill_calls": {
+            "10": 1,
+            "16": 1,
+            "18": 1,
+            "19": 1,
+            "21": 1,
+            "23": 1
+          },
+          "decode_calls": {
+            "10": 0,
+            "16": 0,
+            "18": 0,
+            "19": 0,
+            "21": 0,
+            "23": 0
+          },
+          "image_tokens": 234,
+          "prompt_tokens": 273,
+          "first_post_image_text": 250,
+          "operator_checks": {
+            "calls": 6,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        }
+      },
+      "ChartQA_TEST_1248": {
+        "grid": [
+          [
+            1,
+            26,
+            38
+          ]
+        ],
+        "k": 247,
+        "same_logits_as_stock": false,
+        "operator": {
+          "arm": "decoder_visual_gain_random",
+          "layers": [
+            10,
+            16,
+            18,
+            19,
+            21,
+            23
+          ],
+          "query_heads": {
+            "10": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "16": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "18": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ],
+            "19": [
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "21": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "23": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20
+            ]
+          },
+          "kv_groups": {
+            "10": [
+              0
+            ],
+            "16": [
+              0,
+              2
+            ],
+            "18": [
+              2
+            ],
+            "19": [
+              3
+            ],
+            "21": [
+              1,
+              3
+            ],
+            "23": [
+              2
+            ]
+          },
+          "gain_visual_odds_factor": 2.0,
+          "image_prefix_calls": 1,
+          "prefill_calls": {
+            "10": 1,
+            "16": 1,
+            "18": 1,
+            "19": 1,
+            "21": 1,
+            "23": 1
+          },
+          "decode_calls": {
+            "10": 0,
+            "16": 0,
+            "18": 0,
+            "19": 0,
+            "21": 0,
+            "23": 0
+          },
+          "image_tokens": 247,
+          "prompt_tokens": 287,
+          "first_post_image_text": 263,
+          "operator_checks": {
+            "calls": 6,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        }
+      }
+    }
+  },
+  "sfpruner": {
+    "passed": false,
+    "error": "RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu! (when checking argument for argument index in method wrapper_CUDA__index_select)')",
+    "traceback": "Traceback (most recent call last):\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124/snapshot/Qwen_vl/scripts/rres_breadth_20261124/worker.py\", line 144, in gates\n    row = self.call(uid, arm, \"gate\")\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124/snapshot/Qwen_vl/scripts/rres_breadth_20261124/worker.py\", line 99, in call\n    result = self.engine.answer(\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124/snapshot/Qwen_vl/scripts/hawk_full/engine.py\", line 432, in answer\n    generated = self.model.generate(\n  File \"/home/dell/miniconda3/envs/vllm_prod/lib/python3.10/site-packages/torch/utils/_contextlib.py\", line 116, in decorate_context\n    return func(*args, **kwargs)\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/generation/utils.py\", line 2597, in generate\n    result = self._sample(\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/generation/utils.py\", line 3557, in _sample\n    outputs = self(**model_inputs, return_dict=True)\n  File \"/home/dell/miniconda3/envs/vllm_prod/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1736, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/dell/miniconda3/envs/vllm_prod/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1747, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/utils/generic.py\", line 969, in wrapper\n    output = func(self, *args, **kwargs)\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py\", line 1942, in forward\n    outputs = self.model(\n  File \"/home/dell/miniconda3/envs/vllm_prod/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1736, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/dell/miniconda3/envs/vllm_prod/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1747, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py\", line 1747, in forward\n    hawk_prefill = prune_qwen_prefill(\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124/snapshot/Qwen_vl/scripts/rres_breadth_20261124/sfpruner.py\", line 162, in prune\n    saliency = saliency.reshape(num_visual, merge_unit).mean(dim=1).index_select(0, inverse_window)\nRuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu! (when checking argument for argument index in method wrapper_CUDA__index_select)\n"
+  },
+  "sfpruner_saliency": {
+    "passed": false,
+    "error": "RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu! (when checking argument for argument index in method wrapper_CUDA__index_select)')",
+    "traceback": "Traceback (most recent call last):\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124/snapshot/Qwen_vl/scripts/rres_breadth_20261124/worker.py\", line 144, in gates\n    row = self.call(uid, arm, \"gate\")\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124/snapshot/Qwen_vl/scripts/rres_breadth_20261124/worker.py\", line 99, in call\n    result = self.engine.answer(\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124/snapshot/Qwen_vl/scripts/hawk_full/engine.py\", line 432, in answer\n    generated = self.model.generate(\n  File \"/home/dell/miniconda3/envs/vllm_prod/lib/python3.10/site-packages/torch/utils/_contextlib.py\", line 116, in decorate_context\n    return func(*args, **kwargs)\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/generation/utils.py\", line 2597, in generate\n    result = self._sample(\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/generation/utils.py\", line 3557, in _sample\n    outputs = self(**model_inputs, return_dict=True)\n  File \"/home/dell/miniconda3/envs/vllm_prod/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1736, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/dell/miniconda3/envs/vllm_prod/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1747, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/utils/generic.py\", line 969, in wrapper\n    output = func(self, *args, **kwargs)\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py\", line 1942, in forward\n    outputs = self.model(\n  File \"/home/dell/miniconda3/envs/vllm_prod/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1736, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/dell/miniconda3/envs/vllm_prod/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1747, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py\", line 1747, in forward\n    hawk_prefill = prune_qwen_prefill(\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124/snapshot/Qwen_vl/scripts/rres_breadth_20261124/sfpruner.py\", line 162, in prune\n    saliency = saliency.reshape(num_visual, merge_unit).mean(dim=1).index_select(0, inverse_window)\nRuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu! (when checking argument for argument index in method wrapper_CUDA__index_select)\n"
+  },
+  "sfpruner_ridge": {
+    "passed": false,
+    "error": "RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu! (when checking argument for argument index in method wrapper_CUDA__index_select)')",
+    "traceback": "Traceback (most recent call last):\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124/snapshot/Qwen_vl/scripts/rres_breadth_20261124/worker.py\", line 144, in gates\n    row = self.call(uid, arm, \"gate\")\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124/snapshot/Qwen_vl/scripts/rres_breadth_20261124/worker.py\", line 99, in call\n    result = self.engine.answer(\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124/snapshot/Qwen_vl/scripts/hawk_full/engine.py\", line 432, in answer\n    generated = self.model.generate(\n  File \"/home/dell/miniconda3/envs/vllm_prod/lib/python3.10/site-packages/torch/utils/_contextlib.py\", line 116, in decorate_context\n    return func(*args, **kwargs)\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/generation/utils.py\", line 2597, in generate\n    result = self._sample(\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/generation/utils.py\", line 3557, in _sample\n    outputs = self(**model_inputs, return_dict=True)\n  File \"/home/dell/miniconda3/envs/vllm_prod/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1736, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/dell/miniconda3/envs/vllm_prod/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1747, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/utils/generic.py\", line 969, in wrapper\n    output = func(self, *args, **kwargs)\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py\", line 1942, in forward\n    outputs = self.model(\n  File \"/home/dell/miniconda3/envs/vllm_prod/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1736, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/home/dell/miniconda3/envs/vllm_prod/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1747, in _call_impl\n    return forward_call(*args, **kwargs)\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py\", line 1747, in forward\n    hawk_prefill = prune_qwen_prefill(\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124/snapshot/Qwen_vl/scripts/rres_breadth_20261124/sfpruner.py\", line 162, in prune\n    saliency = saliency.reshape(num_visual, merge_unit).mean(dim=1).index_select(0, inverse_window)\nRuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu! (when checking argument for argument index in method wrapper_CUDA__index_select)\n"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "arm": "divt",
+  "records": 43,
+  "model_load_seconds": 167.17579963244498,
+  "source_revision": "5ebbb162d5808d8ad3efc2514cc990487ac9296a",
+  "plan_sha256": "fa9937a1bb57ca7a05290b42d8b9612e1b836130db9fb0a1ba3c18240f735182",
+  "checkpoint_manifest_sha256": "a4d2e12136aea7310ab13449a8ff76ba728100649d6b6b1f84b887de827d5ab5",
+  "request_sha256": "5bd9533d41ce2bdcded51c1989b4a9328efbb609709b0bc7c98043a14c3f17a0",
+  "runner_sha256": "9c1485cf183c44503abd5882acf22b09e81dce81f6ccaccd7d5b2ee734d791f7",
+  "clip_revision": "ce19dc912ca5cd21c8a653c79e251e808ccabcd1"
+}

@@ -1,0 +1,10 @@
+{
+  "state": "failed",
+  "pid": 3382839,
+  "exits": {
+    "divt": 1,
+    "dense": 1
+  },
+  "adaptvision_exit": 1,
+  "freeze_sha256": "db60181e666df0ab0e623ab98a8fa62347c480abd8f8d23688ed732fa2956435"
+}

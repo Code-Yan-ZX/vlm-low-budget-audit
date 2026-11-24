@@ -1,0 +1,51 @@
+{
+  "scope": "Question-only shared 24-question panel, native FP16 LLaVA models, separately timed arms",
+  "arms": {
+    "divt": {
+      "quality": {
+        "TextVQA_VAL": {
+          "n": 8,
+          "score_percent": 32.5
+        },
+        "ChartQA_TEST": {
+          "n": 8,
+          "score_percent": 37.5
+        },
+        "RealWorldQA": {
+          "n": 8,
+          "score_percent": 37.5
+        }
+      },
+      "mean_visual_tokens": 73.375,
+      "timing_groups_with_all_repeats": 6,
+      "timing_groups_expected": 6,
+      "fixed16_ms_parent_median": 701.3930222019553,
+      "first_token_ms_parent_median": 183.0912409350276,
+      "natural_truncated": 0,
+      "natural_empty": 0
+    },
+    "dense": {
+      "quality": {
+        "TextVQA_VAL": {
+          "n": 8,
+          "score_percent": 32.5
+        },
+        "ChartQA_TEST": {
+          "n": 8,
+          "score_percent": 25.0
+        },
+        "RealWorldQA": {
+          "n": 8,
+          "score_percent": 50.0
+        }
+      },
+      "mean_visual_tokens": 576,
+      "timing_groups_with_all_repeats": 6,
+      "timing_groups_expected": 6,
+      "fixed16_ms_parent_median": 766.0812716931105,
+      "first_token_ms_parent_median": 214.73691705614328,
+      "natural_truncated": 0,
+      "natural_empty": 0
+    }
+  }
+}

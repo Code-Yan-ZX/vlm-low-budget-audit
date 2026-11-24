@@ -1,0 +1,284 @@
+{
+  "arms": [
+    "adaptvision_official",
+    "adaptvision_low_no_tool",
+    "adaptvision_full_no_tool"
+  ],
+  "question_policy": "RealWorldQA frozen option-bearing prompt; TextVQA and ChartQA raw question",
+  "scored": [
+    {
+      "author_question": "is hsbc plastered on this building?",
+      "dataset": "TextVQA_TRAIN",
+      "group": "text_train",
+      "id": "TextVQA_TRAIN_8160",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/3e9e2386b5ae224cb7864dc4b4745b30aeecda8b2b39560ca4cfb70c7f38ed58.jpg",
+      "image_sha256": "3e9e2386b5ae224cb7864dc4b4745b30aeecda8b2b39560ca4cfb70c7f38ed58",
+      "parent": "TextVQA:image:cfa053eb1dc307bd",
+      "question": "is hsbc plastered on this building?"
+    },
+    {
+      "author_question": "what year is mentioned on the sign?",
+      "dataset": "TextVQA_TRAIN",
+      "group": "text_train",
+      "id": "TextVQA_TRAIN_12123",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/664e470397e0a2a4f5bf52fbcf1fcaf09b9410d2be2a4688727761399538e63f.jpg",
+      "image_sha256": "664e470397e0a2a4f5bf52fbcf1fcaf09b9410d2be2a4688727761399538e63f",
+      "parent": "TextVQA:image:68ae28e4e92f4505",
+      "question": "what year is mentioned on the sign?"
+    },
+    {
+      "author_question": "wolfcop is armed with bullets and what?",
+      "dataset": "TextVQA_TRAIN",
+      "group": "text_train",
+      "id": "TextVQA_TRAIN_11173",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/4bf26aeeb315d7111a9024981c2b392108bec17f4185e5219a924613499d7f22.jpg",
+      "image_sha256": "4bf26aeeb315d7111a9024981c2b392108bec17f4185e5219a924613499d7f22",
+      "parent": "TextVQA:image:2e2e82f069f8cab1",
+      "question": "wolfcop is armed with bullets and what?"
+    },
+    {
+      "author_question": "who sis these nails?",
+      "dataset": "TextVQA_TRAIN",
+      "group": "text_train",
+      "id": "TextVQA_TRAIN_14680",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/b5275ba4c9cb2d30121739c1ff1fe7af005c1170b4996ddb47905f36de2edf6a.jpg",
+      "image_sha256": "b5275ba4c9cb2d30121739c1ff1fe7af005c1170b4996ddb47905f36de2edf6a",
+      "parent": "TextVQA:image:03bbf08d4273fd4c",
+      "question": "who sis these nails?"
+    },
+    {
+      "author_question": "what does it say on the yellow sign on the left?",
+      "dataset": "TextVQA_TRAIN",
+      "group": "text_train",
+      "id": "TextVQA_TRAIN_10580",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/a0d94df163e444da528c040ab1b5115180865dce5d4eb5a608748d941cadd1c9.jpg",
+      "image_sha256": "a0d94df163e444da528c040ab1b5115180865dce5d4eb5a608748d941cadd1c9",
+      "parent": "TextVQA:image:5570ef88d970e9b4",
+      "question": "what does it say on the yellow sign on the left?"
+    },
+    {
+      "author_question": "what does his jersey say?",
+      "dataset": "TextVQA_TRAIN",
+      "group": "text_train",
+      "id": "TextVQA_TRAIN_23665",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/b588c519fc47891ff9c6d43757d0397a4dbcffdac9dd69f3e781e4d429861084.jpg",
+      "image_sha256": "b588c519fc47891ff9c6d43757d0397a4dbcffdac9dd69f3e781e4d429861084",
+      "parent": "TextVQA:image:c4ab8a851bd85a4f",
+      "question": "what does his jersey say?"
+    },
+    {
+      "author_question": "what did someone write after road ends?",
+      "dataset": "TextVQA_VAL",
+      "group": "text_val",
+      "id": "TextVQA_VAL_36037",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/d0de4652f53ccd6f453daab67fc582ee0736e213e096afbe59a8160ca93cd808.jpg",
+      "image_sha256": "d0de4652f53ccd6f453daab67fc582ee0736e213e096afbe59a8160ca93cd808",
+      "parent": "pixel_ed88d59dc13bddafea161c73fe267b4c268657d7ec52a4e55d797dfd6beafa50",
+      "question": "what did someone write after road ends?"
+    },
+    {
+      "author_question": "what is the brand of this beverage?",
+      "dataset": "TextVQA_VAL",
+      "group": "text_val",
+      "id": "TextVQA_VAL_35928",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/b23ff87402b47cb4049500ca7dac67f8584dfee069ed0349e255ef791baf484b.jpg",
+      "image_sha256": "b23ff87402b47cb4049500ca7dac67f8584dfee069ed0349e255ef791baf484b",
+      "parent": "pixel_7b2ad3fec91bdbbb87b90984257e34f56ba1d275b0b3b4a8a856c7c5070591fd",
+      "question": "what is the brand of this beverage?"
+    },
+    {
+      "author_question": "what year is displayed?",
+      "dataset": "TextVQA_VAL",
+      "group": "text_val",
+      "id": "TextVQA_VAL_37728",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/745c8c9af9c3aaa288fbbb356191039c35296b24e3cb06af331697b056db6c14.jpg",
+      "image_sha256": "745c8c9af9c3aaa288fbbb356191039c35296b24e3cb06af331697b056db6c14",
+      "parent": "pixel_48ca1eb33603495c47df6f89b9ea12a54570ca1a94e7f909352bc696364e398d",
+      "question": "what year is displayed?"
+    },
+    {
+      "author_question": "what brand of alcohol is advertised on the wall of the stands?",
+      "dataset": "TextVQA_VAL",
+      "group": "text_val",
+      "id": "TextVQA_VAL_36781",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/9c2fce1df4d6157ea01778cdf2b42dc8b094f013dfb909f11b9b32d48133d50e.jpg",
+      "image_sha256": "9c2fce1df4d6157ea01778cdf2b42dc8b094f013dfb909f11b9b32d48133d50e",
+      "parent": "pixel_7980fc8c889045a1f14ef72e17d44f1f747ddc49c8c979736f450da13c537c61",
+      "question": "what brand of alcohol is advertised on the wall of the stands?"
+    },
+    {
+      "author_question": "what is the name of the bottle on the right?",
+      "dataset": "TextVQA_VAL",
+      "group": "text_val",
+      "id": "TextVQA_VAL_36576",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/babf788eb5e3a619958d55a5a0c35e74a545b2338bf23421e0aa8101352e3640.jpg",
+      "image_sha256": "babf788eb5e3a619958d55a5a0c35e74a545b2338bf23421e0aa8101352e3640",
+      "parent": "pixel_ac34adea56c5a37190c9b198216be4fa94632573152638e00d9faf29286c4ed8",
+      "question": "what is the name of the bottle on the right?"
+    },
+    {
+      "author_question": "what is the price of a bottle?",
+      "dataset": "TextVQA_VAL",
+      "group": "text_val",
+      "id": "TextVQA_VAL_39011",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/c42c9dcccbb3a1659e52a64d2cab1a3a0bca3b3560747dc3566c4382b57d471e.jpg",
+      "image_sha256": "c42c9dcccbb3a1659e52a64d2cab1a3a0bca3b3560747dc3566c4382b57d471e",
+      "parent": "pixel_8dea5e29b0b89cefb7f097b5faa59bfc1489a3327835d042339584d7209535b8",
+      "question": "what is the price of a bottle?"
+    },
+    {
+      "author_question": "What is the largest value of red bar?",
+      "dataset": "ChartQA_TEST",
+      "group": "chart_color",
+      "id": "ChartQA_TEST_1248",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/895750d7e3fe67a1bf61cd541f15c6aa854dd110f46e7fd0e61da20dd2472704.jpg",
+      "image_sha256": "895750d7e3fe67a1bf61cd541f15c6aa854dd110f46e7fd0e61da20dd2472704",
+      "parent": "pixel_6b5ff5def46a950019a01b20d5c7dc4ec0b93d266d0d0457629297e5fb03f6b8",
+      "question": "What is the largest value of red bar?"
+    },
+    {
+      "author_question": "What color represent Female share in service ?",
+      "dataset": "ChartQA_TEST",
+      "group": "chart_color",
+      "id": "ChartQA_TEST_273",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/7671d95f07233dcc39752bb697cd0478070eefb997b3e1bdbd57873e2260d8f0.jpg",
+      "image_sha256": "7671d95f07233dcc39752bb697cd0478070eefb997b3e1bdbd57873e2260d8f0",
+      "parent": "pixel_c6c7cba9fac0fcb496106ef041f62aebe526687dde6c0fb50d6b49d54ffa4b26",
+      "question": "What color represent Female share in service ?"
+    },
+    {
+      "author_question": "Is the color of right-side bars lightest?",
+      "dataset": "ChartQA_TEST",
+      "group": "chart_color",
+      "id": "ChartQA_TEST_189",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/f745abb6479228b5bcc1ea6b31d3c80e0a31bb697d82559ecb0f65cdf101cafc.jpg",
+      "image_sha256": "f745abb6479228b5bcc1ea6b31d3c80e0a31bb697d82559ecb0f65cdf101cafc",
+      "parent": "pixel_531c75c71b42752473bb59d2761b25ca84e47804d53eab5e9a1c9595e089d44d",
+      "question": "Is the color of right-side bars lightest?"
+    },
+    {
+      "author_question": "How many color are shown in the bar graph?",
+      "dataset": "ChartQA_TEST",
+      "group": "chart_color",
+      "id": "ChartQA_TEST_547",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/61e0891d56c1817453a5961e13ecebd3407fe9fcd4bccbe3b5a337967b79b055.jpg",
+      "image_sha256": "61e0891d56c1817453a5961e13ecebd3407fe9fcd4bccbe3b5a337967b79b055",
+      "parent": "pixel_7ab7ba98516db3015c7e5b49ea9f64a5035fecf043ebb4c2145679c85363f6f1",
+      "question": "How many color are shown in the bar graph?"
+    },
+    {
+      "author_question": "What is the value of the longest blue bar??",
+      "dataset": "ChartQA_TEST",
+      "group": "chart_color",
+      "id": "ChartQA_TEST_503",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/6a2f0326873251fbda19c40f10fd60ff64097ac6e16caf2e9f4fc62be1bcb6de.jpg",
+      "image_sha256": "6a2f0326873251fbda19c40f10fd60ff64097ac6e16caf2e9f4fc62be1bcb6de",
+      "parent": "pixel_240ef40e2c78bec57ffb2c7e255a8e245569647e3e9691acc9f42877380f64ef",
+      "question": "What is the value of the longest blue bar??"
+    },
+    {
+      "author_question": "Is the median of the green bar greater than the median of the blue bar?",
+      "dataset": "ChartQA_TEST",
+      "group": "chart_color",
+      "id": "ChartQA_TEST_138",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/58e7fe3713ae78b0fe12faa00e3b16abbf9f7ba29c535b30897398f806547ac7.jpg",
+      "image_sha256": "58e7fe3713ae78b0fe12faa00e3b16abbf9f7ba29c535b30897398f806547ac7",
+      "parent": "pixel_a94b1122c4d9d9a5f5fd65eab7e57f092c003b5865a5c3e4202e9623471ee61d",
+      "question": "Is the median of the green bar greater than the median of the blue bar?"
+    },
+    {
+      "author_question": "What percentage of the votes would Newt Gingrich get?",
+      "dataset": "ChartQA_TEST",
+      "group": "chart_general",
+      "id": "ChartQA_TEST_1629",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/2d4ac6a554ffbf3cb9e14d61c2de21e6399bea4808a0009a17b1ec262de32b7a.jpg",
+      "image_sha256": "2d4ac6a554ffbf3cb9e14d61c2de21e6399bea4808a0009a17b1ec262de32b7a",
+      "parent": "pixel_72cb91f2774f72be30c037405594686aeb3fdc53e4c1d8998886cc47cf4e7bfc",
+      "question": "What percentage of the votes would Newt Gingrich get?"
+    },
+    {
+      "author_question": "What was the net sales of 3M's safety and industrial segment in 2020?",
+      "dataset": "ChartQA_TEST",
+      "group": "chart_general",
+      "id": "ChartQA_TEST_2088",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/f07444f461368b380fa930d72ddef6806f5d3b24767e92e5f56983bec6c948b2.jpg",
+      "image_sha256": "f07444f461368b380fa930d72ddef6806f5d3b24767e92e5f56983bec6c948b2",
+      "parent": "pixel_36dea27f371a51366d93dfd583b481411b1df7ed0aa7a9294804736e6ed20647",
+      "question": "What was the net sales of 3M's safety and industrial segment in 2020?"
+    },
+    {
+      "author_question": "What percentage of voters in Belarus cast their ballots for Alexander Lukashenko?",
+      "dataset": "ChartQA_TEST",
+      "group": "chart_general",
+      "id": "ChartQA_TEST_2365",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/6430f8acbab7a17520e225362d453548319f984843dbaa9291e0306a93f8c6c9.jpg",
+      "image_sha256": "6430f8acbab7a17520e225362d453548319f984843dbaa9291e0306a93f8c6c9",
+      "parent": "pixel_5c326b89b1ad577950fe3bf0dcec83078fb2e26dae851b31e27ae8d0bc153617",
+      "question": "What percentage of voters in Belarus cast their ballots for Alexander Lukashenko?"
+    },
+    {
+      "author_question": "What was the total income from ticketing of all 22 clubs in the 2011/12 season?",
+      "dataset": "ChartQA_TEST",
+      "group": "chart_general",
+      "id": "ChartQA_TEST_1646",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/8767e9086fd465e0c4acf5718a5661244270b7fcb712db52cc62eaab99ecc53a.jpg",
+      "image_sha256": "8767e9086fd465e0c4acf5718a5661244270b7fcb712db52cc62eaab99ecc53a",
+      "parent": "pixel_d41ecf7955bc11d22c6e7088b8000e6b270eb456bf6e2d50267ace2023b12173",
+      "question": "What was the total income from ticketing of all 22 clubs in the 2011/12 season?"
+    },
+    {
+      "author_question": "Question: How many plants are in this image?\nOptions:\nA. There are no plants in this image.\nB. There are two plants in this image.\nC. There three plants in this image.\nPlease select the correct answer from the options above.",
+      "dataset": "RealWorldQA",
+      "group": "real",
+      "id": "RealWorldQA_43",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/5881a8a5c4aec4af1186892f09c8dd4050a522e6447ceeadbc3bbc9ba5cdbf56.jpg",
+      "image_sha256": "5881a8a5c4aec4af1186892f09c8dd4050a522e6447ceeadbc3bbc9ba5cdbf56",
+      "parent": "pixel_2fb017ad6766259d6dae047173492081c941ec07c1e0affeac34cca5a8db7019",
+      "question": "How many plants are in this image?"
+    },
+    {
+      "author_question": "Question: How many knobs are in this picture?\nOptions:\nA. There are two knobs in this photo.\nB. There are three knobs in this photo.\nC. There are five knobs in this photo.\nPlease select the correct answer from the options above.",
+      "dataset": "RealWorldQA",
+      "group": "real",
+      "id": "RealWorldQA_355",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/b91e9c177c4f0dc8966447778caa001fceca2235ebe5bf7888626050eeed47e6.jpg",
+      "image_sha256": "b91e9c177c4f0dc8966447778caa001fceca2235ebe5bf7888626050eeed47e6",
+      "parent": "pixel_035e171865037b134660c30b3a21dad7b0b03e72ae56f986ca0ed583b20e5921",
+      "question": "How many knobs are in this picture?"
+    },
+    {
+      "author_question": "Question: How many cabinets are there here?\nOptions:\nA. There are seven cabinets here.\nB. There are four cabinets here.\nC. There are six cabinets here.\nPlease select the correct answer from the options above.",
+      "dataset": "RealWorldQA",
+      "group": "real",
+      "id": "RealWorldQA_401",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/e82bcc38b6251f65beab75fa0975918a2de4d77085333624253cf077f76e7b54.jpg",
+      "image_sha256": "e82bcc38b6251f65beab75fa0975918a2de4d77085333624253cf077f76e7b54",
+      "parent": "pixel_3e2cb7716196f2e727c350fc8795b1547c2697694fe57a9c3968e41b0015c7ef",
+      "question": "How many cabinets are there here?"
+    },
+    {
+      "author_question": "Question: Which panel door is bigger?\nOptions:\nA. Both panel doors are the same size.\nB. The panel door on the left is larger.\nC. The panel door on the right is larger.\nPlease select the correct answer from the options above.",
+      "dataset": "RealWorldQA",
+      "group": "real",
+      "id": "RealWorldQA_712",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/ea8466b68f2be83ae6a24ae8841010605d2d12bf5188a22996a575224c290021.jpg",
+      "image_sha256": "ea8466b68f2be83ae6a24ae8841010605d2d12bf5188a22996a575224c290021",
+      "parent": "pixel_60d545e5d8d4fdd9dd670ed8575fa802b360d6d4385c8acd0c0d6d2d56a05bb6",
+      "question": "Which panel door is bigger?"
+    }
+  ],
+  "source_panel": {
+    "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124/panel.json",
+    "sha256": "901fa515ef497b42b0b3d4081e746bd991d39ac8921f74474547b03261a62d80"
+  },
+  "warmup": {
+    "author_question": "what does this sign ask for in the beginning?>?",
+    "dataset": "TextVQA_TRAIN",
+    "group": "text_train",
+    "id": "TextVQA_TRAIN_27489",
+    "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/3fdba2622ba8c054dcab7f50dac956abe6a08e0921811b3a0cbcf3d651639142.jpg",
+    "image_sha256": "3fdba2622ba8c054dcab7f50dac956abe6a08e0921811b3a0cbcf3d651639142",
+    "parent": "TextVQA:image:3e53451ef20ba32a",
+    "question": "what does this sign ask for in the beginning?>?"
+  }
+}

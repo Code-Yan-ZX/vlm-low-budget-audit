@@ -1,0 +1,52 @@
+{
+  "repository": "hyunlee86/llava-v1.5-7b-divt-0.65",
+  "revision": "f59c75e9a5709c880ede2540c07b36772e4dcedd",
+  "path": "/media/disk2/YZX/research/model/official_reproduction/llava-v1.5-7b-divt-0.65-f59c75e9",
+  "files": {
+    "config.json": {
+      "size": 1245,
+      "sha256": "8f6d50820809fb58a58661a5207f85627d6a83df74f95a16a9977a459e1d1b4d",
+      "verified_hub_lfs": false
+    },
+    "generation_config.json": {
+      "size": 183,
+      "sha256": "b765f00449c8cb111a5d2bbaff56cf3525298899ab8bf878cac21c044cf4cc79",
+      "verified_hub_lfs": false
+    },
+    "special_tokens_map.json": {
+      "size": 438,
+      "sha256": "719833ff26ac897a3ec8ed946028a135de2a351470af59b4008744ab1f0ee9b7",
+      "verified_hub_lfs": false
+    },
+    "tokenizer.model": {
+      "size": 499723,
+      "sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+      "verified_hub_lfs": true
+    },
+    "tokenizer_config.json": {
+      "size": 936,
+      "sha256": "b9dbbc4e94fa11210a21800939bd17da1e91b43f083833fb031b394111de6a9a",
+      "verified_hub_lfs": false
+    },
+    "model.safetensors.index.json": {
+      "size": 74757,
+      "sha256": "128b0843b3a4b4d71c5d51c03963f224d767bfdc171085b7e8aeb2026e97832d",
+      "verified_hub_lfs": false
+    },
+    "model-00001-of-00003.safetensors": {
+      "size": 4938985352,
+      "sha256": "01affa2320d7099e1e58da9f01ffcd0ef3260881ab37b6e0010f7e4669e969b7",
+      "verified_hub_lfs": true
+    },
+    "model-00002-of-00003.safetensors": {
+      "size": 4947390880,
+      "sha256": "fbca19203016b9f97b884aefe01356ecbfc4592115bb62fb3e389e7001dda787",
+      "verified_hub_lfs": true
+    },
+    "model-00003-of-00003.safetensors": {
+      "size": 4259609880,
+      "sha256": "e844d5abff8ab05cdbc9be77817140d636d413b1718e4b62b661a538eecf382a",
+      "verified_hub_lfs": true
+    }
+  }
+}

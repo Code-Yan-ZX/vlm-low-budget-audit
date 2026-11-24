@@ -1,0 +1,26 @@
+{
+  "stage": "inference_complete",
+  "pid": 3405808,
+  "updated_unix": 1795521600.0433397,
+  "count": {
+    "gate": 26,
+    "qa": 660,
+    "timing": 176,
+    "warmup": 11
+  },
+  "arms": [
+    "rres20",
+    "uniform118",
+    "hawk20",
+    "full_stock",
+    "vrh_ablate_target",
+    "vrh_ablate_random",
+    "full_vrh_ablate_target",
+    "full_vrh_ablate_random",
+    "sfpruner",
+    "sfpruner_saliency",
+    "sfpruner_ridge"
+  ],
+  "interrupted_arms": {},
+  "exit_code": 0
+}

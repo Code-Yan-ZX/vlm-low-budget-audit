@@ -1,0 +1,1139 @@
+{
+  "vrh_identity": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "operator": {
+          "arm": "vrh_identity",
+          "head_source": "https://arxiv.org/html/2608.27417",
+          "source_table": "Appendix D.1, Table A2, RefCOCO",
+          "scope": "all query positions across prefill and decode, individual head output before o_proj",
+          "layers": [
+            14,
+            16,
+            17,
+            18,
+            19
+          ],
+          "query_heads": {
+            "14": [
+              11,
+              16,
+              23
+            ],
+            "16": [
+              0,
+              1,
+              6,
+              7,
+              17,
+              20
+            ],
+            "17": [
+              14,
+              18
+            ],
+            "18": [
+              15,
+              16
+            ],
+            "19": [
+              15,
+              17,
+              19,
+              20,
+              22,
+              23,
+              26
+            ]
+          },
+          "image_prefix_calls": 1,
+          "image_tokens": 234,
+          "prompt_tokens": 273,
+          "prefill_calls": {
+            "14": 1,
+            "16": 1,
+            "17": 1,
+            "18": 1,
+            "19": 1
+          },
+          "decode_calls": {
+            "14": 0,
+            "16": 0,
+            "17": 0,
+            "18": 0,
+            "19": 0
+          },
+          "operator_checks": {
+            "calls": 5,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        },
+        "grid": [
+          [
+            1,
+            26,
+            36
+          ]
+        ],
+        "keep": 234,
+        "same_first_logits": true
+      },
+      "ChartQA_TEST_1248": {
+        "operator": {
+          "arm": "vrh_identity",
+          "head_source": "https://arxiv.org/html/2608.27417",
+          "source_table": "Appendix D.1, Table A2, RefCOCO",
+          "scope": "all query positions across prefill and decode, individual head output before o_proj",
+          "layers": [
+            14,
+            16,
+            17,
+            18,
+            19
+          ],
+          "query_heads": {
+            "14": [
+              11,
+              16,
+              23
+            ],
+            "16": [
+              0,
+              1,
+              6,
+              7,
+              17,
+              20
+            ],
+            "17": [
+              14,
+              18
+            ],
+            "18": [
+              15,
+              16
+            ],
+            "19": [
+              15,
+              17,
+              19,
+              20,
+              22,
+              23,
+              26
+            ]
+          },
+          "image_prefix_calls": 1,
+          "image_tokens": 247,
+          "prompt_tokens": 287,
+          "prefill_calls": {
+            "14": 1,
+            "16": 1,
+            "17": 1,
+            "18": 1,
+            "19": 1
+          },
+          "decode_calls": {
+            "14": 0,
+            "16": 0,
+            "17": 0,
+            "18": 0,
+            "19": 0
+          },
+          "operator_checks": {
+            "calls": 5,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        },
+        "grid": [
+          [
+            1,
+            26,
+            38
+          ]
+        ],
+        "keep": 247,
+        "same_first_logits": true
+      }
+    }
+  },
+  "full_vrh_identity": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "operator": {
+          "arm": "vrh_identity",
+          "head_source": "https://arxiv.org/html/2608.27417",
+          "source_table": "Appendix D.1, Table A2, RefCOCO",
+          "scope": "all query positions across prefill and decode, individual head output before o_proj",
+          "layers": [
+            14,
+            16,
+            17,
+            18,
+            19
+          ],
+          "query_heads": {
+            "14": [
+              11,
+              16,
+              23
+            ],
+            "16": [
+              0,
+              1,
+              6,
+              7,
+              17,
+              20
+            ],
+            "17": [
+              14,
+              18
+            ],
+            "18": [
+              15,
+              16
+            ],
+            "19": [
+              15,
+              17,
+              19,
+              20,
+              22,
+              23,
+              26
+            ]
+          },
+          "image_prefix_calls": 1,
+          "image_tokens": 1302,
+          "prompt_tokens": 1341,
+          "prefill_calls": {
+            "14": 1,
+            "16": 1,
+            "17": 1,
+            "18": 1,
+            "19": 1
+          },
+          "decode_calls": {
+            "14": 0,
+            "16": 0,
+            "17": 0,
+            "18": 0,
+            "19": 0
+          },
+          "operator_checks": {
+            "calls": 5,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        },
+        "grid": [
+          [
+            1,
+            62,
+            84
+          ]
+        ],
+        "keep": 1302,
+        "same_first_logits": true
+      },
+      "ChartQA_TEST_1248": {
+        "operator": {
+          "arm": "vrh_identity",
+          "head_source": "https://arxiv.org/html/2608.27417",
+          "source_table": "Appendix D.1, Table A2, RefCOCO",
+          "scope": "all query positions across prefill and decode, individual head output before o_proj",
+          "layers": [
+            14,
+            16,
+            17,
+            18,
+            19
+          ],
+          "query_heads": {
+            "14": [
+              11,
+              16,
+              23
+            ],
+            "16": [
+              0,
+              1,
+              6,
+              7,
+              17,
+              20
+            ],
+            "17": [
+              14,
+              18
+            ],
+            "18": [
+              15,
+              16
+            ],
+            "19": [
+              15,
+              17,
+              19,
+              20,
+              22,
+              23,
+              26
+            ]
+          },
+          "image_prefix_calls": 1,
+          "image_tokens": 1290,
+          "prompt_tokens": 1330,
+          "prefill_calls": {
+            "14": 1,
+            "16": 1,
+            "17": 1,
+            "18": 1,
+            "19": 1
+          },
+          "decode_calls": {
+            "14": 0,
+            "16": 0,
+            "17": 0,
+            "18": 0,
+            "19": 0
+          },
+          "operator_checks": {
+            "calls": 5,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        },
+        "grid": [
+          [
+            1,
+            60,
+            86
+          ]
+        ],
+        "keep": 1290,
+        "same_first_logits": true
+      }
+    }
+  },
+  "vrh_ablate_target": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "operator": {
+          "arm": "vrh_ablate_target",
+          "head_source": "https://arxiv.org/html/2608.27417",
+          "source_table": "Appendix D.1, Table A2, RefCOCO",
+          "scope": "all query positions across prefill and decode, individual head output before o_proj",
+          "layers": [
+            14,
+            16,
+            17,
+            18,
+            19
+          ],
+          "query_heads": {
+            "14": [
+              11,
+              16,
+              23
+            ],
+            "16": [
+              0,
+              1,
+              6,
+              7,
+              17,
+              20
+            ],
+            "17": [
+              14,
+              18
+            ],
+            "18": [
+              15,
+              16
+            ],
+            "19": [
+              15,
+              17,
+              19,
+              20,
+              22,
+              23,
+              26
+            ]
+          },
+          "image_prefix_calls": 1,
+          "image_tokens": 234,
+          "prompt_tokens": 273,
+          "prefill_calls": {
+            "14": 1,
+            "16": 1,
+            "17": 1,
+            "18": 1,
+            "19": 1
+          },
+          "decode_calls": {
+            "14": 0,
+            "16": 0,
+            "17": 0,
+            "18": 0,
+            "19": 0
+          },
+          "operator_checks": {
+            "calls": 5,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        },
+        "grid": [
+          [
+            1,
+            26,
+            36
+          ]
+        ],
+        "keep": 234,
+        "same_first_logits": false
+      },
+      "ChartQA_TEST_1248": {
+        "operator": {
+          "arm": "vrh_ablate_target",
+          "head_source": "https://arxiv.org/html/2608.27417",
+          "source_table": "Appendix D.1, Table A2, RefCOCO",
+          "scope": "all query positions across prefill and decode, individual head output before o_proj",
+          "layers": [
+            14,
+            16,
+            17,
+            18,
+            19
+          ],
+          "query_heads": {
+            "14": [
+              11,
+              16,
+              23
+            ],
+            "16": [
+              0,
+              1,
+              6,
+              7,
+              17,
+              20
+            ],
+            "17": [
+              14,
+              18
+            ],
+            "18": [
+              15,
+              16
+            ],
+            "19": [
+              15,
+              17,
+              19,
+              20,
+              22,
+              23,
+              26
+            ]
+          },
+          "image_prefix_calls": 1,
+          "image_tokens": 247,
+          "prompt_tokens": 287,
+          "prefill_calls": {
+            "14": 1,
+            "16": 1,
+            "17": 1,
+            "18": 1,
+            "19": 1
+          },
+          "decode_calls": {
+            "14": 0,
+            "16": 0,
+            "17": 0,
+            "18": 0,
+            "19": 0
+          },
+          "operator_checks": {
+            "calls": 5,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        },
+        "grid": [
+          [
+            1,
+            26,
+            38
+          ]
+        ],
+        "keep": 247,
+        "same_first_logits": false
+      }
+    }
+  },
+  "vrh_ablate_random": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "operator": {
+          "arm": "vrh_ablate_random",
+          "head_source": "https://arxiv.org/html/2608.27417",
+          "source_table": "Appendix D.1, Table A2, RefCOCO",
+          "scope": "all query positions across prefill and decode, individual head output before o_proj",
+          "layers": [
+            14,
+            16,
+            17,
+            18,
+            19
+          ],
+          "query_heads": {
+            "14": [
+              0,
+              5,
+              24
+            ],
+            "16": [
+              3,
+              8,
+              9,
+              19,
+              21,
+              25
+            ],
+            "17": [
+              15,
+              26
+            ],
+            "18": [
+              13,
+              26
+            ],
+            "19": [
+              0,
+              1,
+              2,
+              4,
+              7,
+              10,
+              24
+            ]
+          },
+          "image_prefix_calls": 1,
+          "image_tokens": 234,
+          "prompt_tokens": 273,
+          "prefill_calls": {
+            "14": 1,
+            "16": 1,
+            "17": 1,
+            "18": 1,
+            "19": 1
+          },
+          "decode_calls": {
+            "14": 0,
+            "16": 0,
+            "17": 0,
+            "18": 0,
+            "19": 0
+          },
+          "operator_checks": {
+            "calls": 5,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        },
+        "grid": [
+          [
+            1,
+            26,
+            36
+          ]
+        ],
+        "keep": 234,
+        "same_first_logits": false
+      },
+      "ChartQA_TEST_1248": {
+        "operator": {
+          "arm": "vrh_ablate_random",
+          "head_source": "https://arxiv.org/html/2608.27417",
+          "source_table": "Appendix D.1, Table A2, RefCOCO",
+          "scope": "all query positions across prefill and decode, individual head output before o_proj",
+          "layers": [
+            14,
+            16,
+            17,
+            18,
+            19
+          ],
+          "query_heads": {
+            "14": [
+              0,
+              5,
+              24
+            ],
+            "16": [
+              3,
+              8,
+              9,
+              19,
+              21,
+              25
+            ],
+            "17": [
+              15,
+              26
+            ],
+            "18": [
+              13,
+              26
+            ],
+            "19": [
+              0,
+              1,
+              2,
+              4,
+              7,
+              10,
+              24
+            ]
+          },
+          "image_prefix_calls": 1,
+          "image_tokens": 247,
+          "prompt_tokens": 287,
+          "prefill_calls": {
+            "14": 1,
+            "16": 1,
+            "17": 1,
+            "18": 1,
+            "19": 1
+          },
+          "decode_calls": {
+            "14": 0,
+            "16": 0,
+            "17": 0,
+            "18": 0,
+            "19": 0
+          },
+          "operator_checks": {
+            "calls": 5,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        },
+        "grid": [
+          [
+            1,
+            26,
+            38
+          ]
+        ],
+        "keep": 247,
+        "same_first_logits": false
+      }
+    }
+  },
+  "full_vrh_ablate_target": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "operator": {
+          "arm": "vrh_ablate_target",
+          "head_source": "https://arxiv.org/html/2608.27417",
+          "source_table": "Appendix D.1, Table A2, RefCOCO",
+          "scope": "all query positions across prefill and decode, individual head output before o_proj",
+          "layers": [
+            14,
+            16,
+            17,
+            18,
+            19
+          ],
+          "query_heads": {
+            "14": [
+              11,
+              16,
+              23
+            ],
+            "16": [
+              0,
+              1,
+              6,
+              7,
+              17,
+              20
+            ],
+            "17": [
+              14,
+              18
+            ],
+            "18": [
+              15,
+              16
+            ],
+            "19": [
+              15,
+              17,
+              19,
+              20,
+              22,
+              23,
+              26
+            ]
+          },
+          "image_prefix_calls": 1,
+          "image_tokens": 1302,
+          "prompt_tokens": 1341,
+          "prefill_calls": {
+            "14": 1,
+            "16": 1,
+            "17": 1,
+            "18": 1,
+            "19": 1
+          },
+          "decode_calls": {
+            "14": 0,
+            "16": 0,
+            "17": 0,
+            "18": 0,
+            "19": 0
+          },
+          "operator_checks": {
+            "calls": 5,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        },
+        "grid": [
+          [
+            1,
+            62,
+            84
+          ]
+        ],
+        "keep": 1302,
+        "same_first_logits": false
+      },
+      "ChartQA_TEST_1248": {
+        "operator": {
+          "arm": "vrh_ablate_target",
+          "head_source": "https://arxiv.org/html/2608.27417",
+          "source_table": "Appendix D.1, Table A2, RefCOCO",
+          "scope": "all query positions across prefill and decode, individual head output before o_proj",
+          "layers": [
+            14,
+            16,
+            17,
+            18,
+            19
+          ],
+          "query_heads": {
+            "14": [
+              11,
+              16,
+              23
+            ],
+            "16": [
+              0,
+              1,
+              6,
+              7,
+              17,
+              20
+            ],
+            "17": [
+              14,
+              18
+            ],
+            "18": [
+              15,
+              16
+            ],
+            "19": [
+              15,
+              17,
+              19,
+              20,
+              22,
+              23,
+              26
+            ]
+          },
+          "image_prefix_calls": 1,
+          "image_tokens": 1290,
+          "prompt_tokens": 1330,
+          "prefill_calls": {
+            "14": 1,
+            "16": 1,
+            "17": 1,
+            "18": 1,
+            "19": 1
+          },
+          "decode_calls": {
+            "14": 0,
+            "16": 0,
+            "17": 0,
+            "18": 0,
+            "19": 0
+          },
+          "operator_checks": {
+            "calls": 5,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        },
+        "grid": [
+          [
+            1,
+            60,
+            86
+          ]
+        ],
+        "keep": 1290,
+        "same_first_logits": false
+      }
+    }
+  },
+  "full_vrh_ablate_random": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "operator": {
+          "arm": "vrh_ablate_random",
+          "head_source": "https://arxiv.org/html/2608.27417",
+          "source_table": "Appendix D.1, Table A2, RefCOCO",
+          "scope": "all query positions across prefill and decode, individual head output before o_proj",
+          "layers": [
+            14,
+            16,
+            17,
+            18,
+            19
+          ],
+          "query_heads": {
+            "14": [
+              0,
+              5,
+              24
+            ],
+            "16": [
+              3,
+              8,
+              9,
+              19,
+              21,
+              25
+            ],
+            "17": [
+              15,
+              26
+            ],
+            "18": [
+              13,
+              26
+            ],
+            "19": [
+              0,
+              1,
+              2,
+              4,
+              7,
+              10,
+              24
+            ]
+          },
+          "image_prefix_calls": 1,
+          "image_tokens": 1302,
+          "prompt_tokens": 1341,
+          "prefill_calls": {
+            "14": 1,
+            "16": 1,
+            "17": 1,
+            "18": 1,
+            "19": 1
+          },
+          "decode_calls": {
+            "14": 0,
+            "16": 0,
+            "17": 0,
+            "18": 0,
+            "19": 0
+          },
+          "operator_checks": {
+            "calls": 5,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        },
+        "grid": [
+          [
+            1,
+            62,
+            84
+          ]
+        ],
+        "keep": 1302,
+        "same_first_logits": false
+      },
+      "ChartQA_TEST_1248": {
+        "operator": {
+          "arm": "vrh_ablate_random",
+          "head_source": "https://arxiv.org/html/2608.27417",
+          "source_table": "Appendix D.1, Table A2, RefCOCO",
+          "scope": "all query positions across prefill and decode, individual head output before o_proj",
+          "layers": [
+            14,
+            16,
+            17,
+            18,
+            19
+          ],
+          "query_heads": {
+            "14": [
+              0,
+              5,
+              24
+            ],
+            "16": [
+              3,
+              8,
+              9,
+              19,
+              21,
+              25
+            ],
+            "17": [
+              15,
+              26
+            ],
+            "18": [
+              13,
+              26
+            ],
+            "19": [
+              0,
+              1,
+              2,
+              4,
+              7,
+              10,
+              24
+            ]
+          },
+          "image_prefix_calls": 1,
+          "image_tokens": 1290,
+          "prompt_tokens": 1330,
+          "prefill_calls": {
+            "14": 1,
+            "16": 1,
+            "17": 1,
+            "18": 1,
+            "19": 1
+          },
+          "decode_calls": {
+            "14": 0,
+            "16": 0,
+            "17": 0,
+            "18": 0,
+            "19": 0
+          },
+          "operator_checks": {
+            "calls": 5,
+            "only_intended_entries_change": true,
+            "intended_replacement_matches": true
+          }
+        },
+        "grid": [
+          [
+            1,
+            60,
+            86
+          ]
+        ],
+        "keep": 1290,
+        "same_first_logits": false
+      }
+    }
+  },
+  "sfpruner": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "operator": {
+          "arm": "sfpruner",
+          "provenance": "paper-derived SFPruner",
+          "saliency": "mean incoming last full ViT attention grouped by native merger",
+          "vision_block": 31,
+          "scored": true,
+          "patches": 5208,
+          "actual_n": 1302,
+          "actual_k": 261,
+          "finite_scores": true,
+          "saliency_sums_to_one": true,
+          "sorted_unique_kept": true,
+          "native_window_index_device": "cpu",
+          "inverse_window_matches_saliency_device": true
+        },
+        "grid": [
+          [
+            1,
+            62,
+            84
+          ]
+        ],
+        "keep": 261,
+        "same_first_logits": false
+      },
+      "ChartQA_TEST_1248": {
+        "operator": {
+          "arm": "sfpruner",
+          "provenance": "paper-derived SFPruner",
+          "saliency": "mean incoming last full ViT attention grouped by native merger",
+          "vision_block": 31,
+          "scored": true,
+          "patches": 5160,
+          "actual_n": 1290,
+          "actual_k": 258,
+          "finite_scores": true,
+          "saliency_sums_to_one": true,
+          "sorted_unique_kept": true,
+          "native_window_index_device": "cpu",
+          "inverse_window_matches_saliency_device": true
+        },
+        "grid": [
+          [
+            1,
+            60,
+            86
+          ]
+        ],
+        "keep": 258,
+        "same_first_logits": false
+      }
+    }
+  },
+  "sfpruner_saliency": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "operator": {
+          "arm": "sfpruner_saliency",
+          "provenance": "paper-derived SFPruner",
+          "saliency": "mean incoming last full ViT attention grouped by native merger",
+          "vision_block": 31,
+          "scored": true,
+          "patches": 5208,
+          "actual_n": 1302,
+          "actual_k": 261,
+          "finite_scores": true,
+          "saliency_sums_to_one": true,
+          "sorted_unique_kept": true,
+          "native_window_index_device": "cpu",
+          "inverse_window_matches_saliency_device": true
+        },
+        "grid": [
+          [
+            1,
+            62,
+            84
+          ]
+        ],
+        "keep": 261,
+        "same_first_logits": false
+      },
+      "ChartQA_TEST_1248": {
+        "operator": {
+          "arm": "sfpruner_saliency",
+          "provenance": "paper-derived SFPruner",
+          "saliency": "mean incoming last full ViT attention grouped by native merger",
+          "vision_block": 31,
+          "scored": true,
+          "patches": 5160,
+          "actual_n": 1290,
+          "actual_k": 258,
+          "finite_scores": true,
+          "saliency_sums_to_one": true,
+          "sorted_unique_kept": true,
+          "native_window_index_device": "cpu",
+          "inverse_window_matches_saliency_device": true
+        },
+        "grid": [
+          [
+            1,
+            60,
+            86
+          ]
+        ],
+        "keep": 258,
+        "same_first_logits": false
+      }
+    }
+  },
+  "sfpruner_ridge": {
+    "passed": true,
+    "items": {
+      "TextVQA_VAL_36037": {
+        "operator": {
+          "arm": "sfpruner_ridge",
+          "provenance": "paper-derived SFPruner",
+          "saliency": "mean incoming last full ViT attention grouped by native merger",
+          "vision_block": 31,
+          "scored": true,
+          "patches": 5208,
+          "actual_n": 1302,
+          "actual_k": 261,
+          "finite_scores": true,
+          "saliency_sums_to_one": true,
+          "sorted_unique_kept": true,
+          "native_window_index_device": "cpu",
+          "inverse_window_matches_saliency_device": true
+        },
+        "grid": [
+          [
+            1,
+            62,
+            84
+          ]
+        ],
+        "keep": 261,
+        "same_first_logits": false
+      },
+      "ChartQA_TEST_1248": {
+        "operator": {
+          "arm": "sfpruner_ridge",
+          "provenance": "paper-derived SFPruner",
+          "saliency": "mean incoming last full ViT attention grouped by native merger",
+          "vision_block": 31,
+          "scored": true,
+          "patches": 5160,
+          "actual_n": 1290,
+          "actual_k": 258,
+          "finite_scores": true,
+          "saliency_sums_to_one": true,
+          "sorted_unique_kept": true,
+          "native_window_index_device": "cpu",
+          "inverse_window_matches_saliency_device": true
+        },
+        "grid": [
+          [
+            1,
+            60,
+            86
+          ]
+        ],
+        "keep": 258,
+        "same_first_logits": false
+      }
+    }
+  }
+}

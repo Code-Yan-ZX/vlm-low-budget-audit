@@ -1,0 +1,458 @@
+{
+  "files": [
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/chat_template.json",
+      "sha256": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/config.json",
+      "sha256": "77d9ec7321cc572e3579e2c84799c9cadaded63c49ce93b101733349fc330c43"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/generation_config.json",
+      "sha256": "0a3aea82869fe29f20dc95ccf3e2bcff380eca1f5ad6447a4a4b37110b08e43e"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/merges.txt",
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/model.safetensors.index.json",
+      "sha256": "73b333b0b16e5286ddba615d2caebcd495cf7e616f52eb217a81781393d79de9"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/preprocessor_config.json",
+      "sha256": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/tokenizer.json",
+      "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/tokenizer_config.json",
+      "sha256": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/vocab.json",
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/generation/utils.py",
+      "sha256": "d41edd728b20578a49a47b6e393b458b68af26235d246d796a5c056eab306483"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py",
+      "sha256": "5f2ed3702008df1379f4f4c00fdbc00450ca54479e2b3dc9f1d742c5f4674ff7"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/src/hawk/config.py",
+      "sha256": "b7f66434a35becde84f849c0aa161d1d8c33ac7f16858ccd3740fe9f70537381"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/src/hawk/pruning.py",
+      "sha256": "d1bae73c832ae9229b3c413ed240f2189e21a26b7f9d1d817d9dc0083c766d86"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/manifest.json",
+      "sha256": "00eb10051d3e486f94ebd1c83cdf94e83487cd876ab3d53f34c9a657a6704076"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/1092c8c58355bd2216ea7be7771b5542887326fc8cd60678d33032ff7b6481aa.jpg",
+      "sha256": "1092c8c58355bd2216ea7be7771b5542887326fc8cd60678d33032ff7b6481aa"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/1e854a1ee1cc6cfa5a31e9c2446c28a401e06eaa7f49bb766c992d7ec082b50b.jpg",
+      "sha256": "1e854a1ee1cc6cfa5a31e9c2446c28a401e06eaa7f49bb766c992d7ec082b50b"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/251178bdc02ac7772e7be7c36cf63e107f6f40a585203fbf510b93d38d1b838f.jpg",
+      "sha256": "251178bdc02ac7772e7be7c36cf63e107f6f40a585203fbf510b93d38d1b838f"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/2d4ac6a554ffbf3cb9e14d61c2de21e6399bea4808a0009a17b1ec262de32b7a.jpg",
+      "sha256": "2d4ac6a554ffbf3cb9e14d61c2de21e6399bea4808a0009a17b1ec262de32b7a"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/339cb800fa2491f747ae65d2fbcae83592d7262bcf5ea024ea0c7a6e0c745e4c.jpg",
+      "sha256": "339cb800fa2491f747ae65d2fbcae83592d7262bcf5ea024ea0c7a6e0c745e4c"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/46f15348660a83043ba6c7e38aa950e77a51ba6c83b40de3ec4b2d7e14adaa37.jpg",
+      "sha256": "46f15348660a83043ba6c7e38aa950e77a51ba6c83b40de3ec4b2d7e14adaa37"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/50eab2c72ad7e16697ceb1ad8c6347d2aac8f15d7ec0586e8fd132ad43b12154.jpg",
+      "sha256": "50eab2c72ad7e16697ceb1ad8c6347d2aac8f15d7ec0586e8fd132ad43b12154"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/5881a8a5c4aec4af1186892f09c8dd4050a522e6447ceeadbc3bbc9ba5cdbf56.jpg",
+      "sha256": "5881a8a5c4aec4af1186892f09c8dd4050a522e6447ceeadbc3bbc9ba5cdbf56"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/58e7fe3713ae78b0fe12faa00e3b16abbf9f7ba29c535b30897398f806547ac7.jpg",
+      "sha256": "58e7fe3713ae78b0fe12faa00e3b16abbf9f7ba29c535b30897398f806547ac7"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/61e0891d56c1817453a5961e13ecebd3407fe9fcd4bccbe3b5a337967b79b055.jpg",
+      "sha256": "61e0891d56c1817453a5961e13ecebd3407fe9fcd4bccbe3b5a337967b79b055"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/6430f8acbab7a17520e225362d453548319f984843dbaa9291e0306a93f8c6c9.jpg",
+      "sha256": "6430f8acbab7a17520e225362d453548319f984843dbaa9291e0306a93f8c6c9"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/69907b58781f39b5b36105c96a26ea76df25878166978cfc53a9497297f1b050.jpg",
+      "sha256": "69907b58781f39b5b36105c96a26ea76df25878166978cfc53a9497297f1b050"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/6a2f0326873251fbda19c40f10fd60ff64097ac6e16caf2e9f4fc62be1bcb6de.jpg",
+      "sha256": "6a2f0326873251fbda19c40f10fd60ff64097ac6e16caf2e9f4fc62be1bcb6de"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/72c344a2aa0975659c570e9dbef14a847efbb7baed33df8288f4636763fb055f.jpg",
+      "sha256": "72c344a2aa0975659c570e9dbef14a847efbb7baed33df8288f4636763fb055f"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/745c8c9af9c3aaa288fbbb356191039c35296b24e3cb06af331697b056db6c14.jpg",
+      "sha256": "745c8c9af9c3aaa288fbbb356191039c35296b24e3cb06af331697b056db6c14"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/7671d95f07233dcc39752bb697cd0478070eefb997b3e1bdbd57873e2260d8f0.jpg",
+      "sha256": "7671d95f07233dcc39752bb697cd0478070eefb997b3e1bdbd57873e2260d8f0"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/7b40a313a91363421d414359592bdb2494107219268247a92b19ede5e090302c.jpg",
+      "sha256": "7b40a313a91363421d414359592bdb2494107219268247a92b19ede5e090302c"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/842a10444a77c11e37dc0c87374644f5f3965c77b84e86ffb0763e52fda0bbf3.jpg",
+      "sha256": "842a10444a77c11e37dc0c87374644f5f3965c77b84e86ffb0763e52fda0bbf3"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/8767e9086fd465e0c4acf5718a5661244270b7fcb712db52cc62eaab99ecc53a.jpg",
+      "sha256": "8767e9086fd465e0c4acf5718a5661244270b7fcb712db52cc62eaab99ecc53a"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/895750d7e3fe67a1bf61cd541f15c6aa854dd110f46e7fd0e61da20dd2472704.jpg",
+      "sha256": "895750d7e3fe67a1bf61cd541f15c6aa854dd110f46e7fd0e61da20dd2472704"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/9104a633b3c3e185f987b20d3ca25fd90cc9315a889a10fa490ec44c2e987e8c.jpg",
+      "sha256": "9104a633b3c3e185f987b20d3ca25fd90cc9315a889a10fa490ec44c2e987e8c"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/9c2fce1df4d6157ea01778cdf2b42dc8b094f013dfb909f11b9b32d48133d50e.jpg",
+      "sha256": "9c2fce1df4d6157ea01778cdf2b42dc8b094f013dfb909f11b9b32d48133d50e"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/aec3710401dbed6056a5011580b2f6efe75e13a650375aaf01f6d23aea31272d.jpg",
+      "sha256": "aec3710401dbed6056a5011580b2f6efe75e13a650375aaf01f6d23aea31272d"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/b23ff87402b47cb4049500ca7dac67f8584dfee069ed0349e255ef791baf484b.jpg",
+      "sha256": "b23ff87402b47cb4049500ca7dac67f8584dfee069ed0349e255ef791baf484b"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/b91e9c177c4f0dc8966447778caa001fceca2235ebe5bf7888626050eeed47e6.jpg",
+      "sha256": "b91e9c177c4f0dc8966447778caa001fceca2235ebe5bf7888626050eeed47e6"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/babf788eb5e3a619958d55a5a0c35e74a545b2338bf23421e0aa8101352e3640.jpg",
+      "sha256": "babf788eb5e3a619958d55a5a0c35e74a545b2338bf23421e0aa8101352e3640"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/c42c9dcccbb3a1659e52a64d2cab1a3a0bca3b3560747dc3566c4382b57d471e.jpg",
+      "sha256": "c42c9dcccbb3a1659e52a64d2cab1a3a0bca3b3560747dc3566c4382b57d471e"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/c66aae98703287b30fce4e45b9c89c2d414309a2f7da29269cc39b953eb1fa0a.jpg",
+      "sha256": "c66aae98703287b30fce4e45b9c89c2d414309a2f7da29269cc39b953eb1fa0a"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/d0de4652f53ccd6f453daab67fc582ee0736e213e096afbe59a8160ca93cd808.jpg",
+      "sha256": "d0de4652f53ccd6f453daab67fc582ee0736e213e096afbe59a8160ca93cd808"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/d264eedff38ed74c3b50aedb45ef149e01de551b8c28c740dab25f77989dd053.jpg",
+      "sha256": "d264eedff38ed74c3b50aedb45ef149e01de551b8c28c740dab25f77989dd053"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/e428a682d43129a4b72200431be9dae175db4b59a36a8a2367061696c1399b3f.jpg",
+      "sha256": "e428a682d43129a4b72200431be9dae175db4b59a36a8a2367061696c1399b3f"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/e5ef3510aaef29d755af7efb752ba95f1c1b30d858ff8ac024a6f8f635dadd46.jpg",
+      "sha256": "e5ef3510aaef29d755af7efb752ba95f1c1b30d858ff8ac024a6f8f635dadd46"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/e82bcc38b6251f65beab75fa0975918a2de4d77085333624253cf077f76e7b54.jpg",
+      "sha256": "e82bcc38b6251f65beab75fa0975918a2de4d77085333624253cf077f76e7b54"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/ea8466b68f2be83ae6a24ae8841010605d2d12bf5188a22996a575224c290021.jpg",
+      "sha256": "ea8466b68f2be83ae6a24ae8841010605d2d12bf5188a22996a575224c290021"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/f07444f461368b380fa930d72ddef6806f5d3b24767e92e5f56983bec6c948b2.jpg",
+      "sha256": "f07444f461368b380fa930d72ddef6806f5d3b24767e92e5f56983bec6c948b2"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/f745abb6479228b5bcc1ea6b31d3c80e0a31bb697d82559ecb0f65cdf101cafc.jpg",
+      "sha256": "f745abb6479228b5bcc1ea6b31d3c80e0a31bb697d82559ecb0f65cdf101cafc"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/targets_private.json",
+      "sha256": "6ade5c74737bfbea8e330d220d61f56a13d061bc10f20fdeccc1e15f4606a858"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/3c696a379c38caa9e53a57cbcb8aa03e67e757abaa0590fb850de0d8f2db62e4.jpg",
+      "sha256": "3c696a379c38caa9e53a57cbcb8aa03e67e757abaa0590fb850de0d8f2db62e4"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/3e9e2386b5ae224cb7864dc4b4745b30aeecda8b2b39560ca4cfb70c7f38ed58.jpg",
+      "sha256": "3e9e2386b5ae224cb7864dc4b4745b30aeecda8b2b39560ca4cfb70c7f38ed58"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/3fdba2622ba8c054dcab7f50dac956abe6a08e0921811b3a0cbcf3d651639142.jpg",
+      "sha256": "3fdba2622ba8c054dcab7f50dac956abe6a08e0921811b3a0cbcf3d651639142"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/43ead350a3bff9fbdf97ee78ea7ed4d54b89e9678167690c0f03948eb7c2dae5.jpg",
+      "sha256": "43ead350a3bff9fbdf97ee78ea7ed4d54b89e9678167690c0f03948eb7c2dae5"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/4bf26aeeb315d7111a9024981c2b392108bec17f4185e5219a924613499d7f22.jpg",
+      "sha256": "4bf26aeeb315d7111a9024981c2b392108bec17f4185e5219a924613499d7f22"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/664e470397e0a2a4f5bf52fbcf1fcaf09b9410d2be2a4688727761399538e63f.jpg",
+      "sha256": "664e470397e0a2a4f5bf52fbcf1fcaf09b9410d2be2a4688727761399538e63f"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/7678a4471e2058fcab097183339b61af32299490b3ae5587eae023ef2cddf0fb.jpg",
+      "sha256": "7678a4471e2058fcab097183339b61af32299490b3ae5587eae023ef2cddf0fb"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/a0d94df163e444da528c040ab1b5115180865dce5d4eb5a608748d941cadd1c9.jpg",
+      "sha256": "a0d94df163e444da528c040ab1b5115180865dce5d4eb5a608748d941cadd1c9"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/b5275ba4c9cb2d30121739c1ff1fe7af005c1170b4996ddb47905f36de2edf6a.jpg",
+      "sha256": "b5275ba4c9cb2d30121739c1ff1fe7af005c1170b4996ddb47905f36de2edf6a"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/b588c519fc47891ff9c6d43757d0397a4dbcffdac9dd69f3e781e4d429861084.jpg",
+      "sha256": "b588c519fc47891ff9c6d43757d0397a4dbcffdac9dd69f3e781e4d429861084"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/c56e4283bb76f82a693608b21418083a82f30d145236eb8f762f14a9d9a89e93.jpg",
+      "sha256": "c56e4283bb76f82a693608b21418083a82f30d145236eb8f762f14a9d9a89e93"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/d731cba22bb9014f9c011a595e9bbfccbe0af1660d4106f29fb1a8285445db04.jpg",
+      "sha256": "d731cba22bb9014f9c011a595e9bbfccbe0af1660d4106f29fb1a8285445db04"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/manifest.json",
+      "sha256": "80255258a3f6dce05f528d25fb84564a11fbd2bd2e4be60ad70abd933fae39b6"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/targets_private.json",
+      "sha256": "018bf7f58460784403884c223465e80c8b4d6f3377e9f962d351107896ca2941"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124_addendum/panel.json",
+      "sha256": "aa90840675d5e10a0c7032bad8b4b7147dfcdc5acfde558cb43ffc8fa8b900c6"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124_addendum/snapshot/Qwen_vl/model/pruner.py",
+      "sha256": "bf809614c207142b8a4fc945f29a8828688c88a2896ebd349d55c4a0b1a917e6"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124_addendum/snapshot/Qwen_vl/scripts/hawk_full/analyze_full.py",
+      "sha256": "c399a5dd31623dab26cfa721cb0f57ebd465c1d45e902b2ca170720c877f6b7f"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124_addendum/snapshot/Qwen_vl/scripts/hawk_full/engine.py",
+      "sha256": "f21f4f94774718c1962d1548694b5c989a1c7a7399d39ffcb998d5660852e876"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124_addendum/snapshot/Qwen_vl/scripts/hawk_full/resources.py",
+      "sha256": "64c5b9237350350fd9fda095dc392c12f71c4b92e394b79c1604b8001709a036"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124_addendum/snapshot/Qwen_vl/scripts/hawk_full/storage.py",
+      "sha256": "def966fc990c8c8de057cbeb6849d3da717f55781514c57055ebec7ef8bb60a0"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124_addendum/snapshot/Qwen_vl/scripts/hawk_full/variants.py",
+      "sha256": "1f71242df726f66486aff6b59acad8894dedad9f8aee0187663cc984a3181d8f"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124_addendum/snapshot/Qwen_vl/scripts/rres_breadth_20261124/addendum.py",
+      "sha256": "a7391934b97a59bdfe2b4852616b7b21ce813f66a442fe4f1899db6c84c9a367"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124_addendum/snapshot/Qwen_vl/scripts/rres_breadth_20261124/connector.py",
+      "sha256": "5715fad958035886090fafa298a874c88bb16f9170527eee2f42a4657cecfb90"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124_addendum/snapshot/Qwen_vl/scripts/rres_breadth_20261124/decoder.py",
+      "sha256": "75d817d74d1dbf640a2b7a495df90080afe6d7fe89347f58708055a4004f9e9c"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124_addendum/snapshot/Qwen_vl/scripts/rres_breadth_20261124/prepare.py",
+      "sha256": "dadd076a23116cb2be9edbf45523d9b5619423718a33051628f36fcce8e0fe99"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124_addendum/snapshot/Qwen_vl/scripts/rres_breadth_20261124/sfpruner.py",
+      "sha256": "80417296502eca5252ef11ae6da25055c486f4f4e16c4b3c23fb1a2784095c2c"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124_addendum/snapshot/Qwen_vl/scripts/rres_breadth_20261124/vrh.py",
+      "sha256": "27f3aa2b3836093b2da72b07767ea09e74c376a6f6d481505013c7b94eab6e5e"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124_addendum/snapshot/Qwen_vl/scripts/rres_breadth_20261124/worker.py",
+      "sha256": "bf834f80f5686cc2dbd3c56b71905e44db66d558eece34e822118f341d344322"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124_addendum/snapshot/Qwen_vl/scripts/rres_repair/common.py",
+      "sha256": "8db0d63c3f40de7195f005d5e298b7712fd1cb3bd8e3b9b6995023aba19b1192"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124_addendum/snapshot/Qwen_vl/scripts/rres_repair/telemetry.py",
+      "sha256": "9777ea578645eee3e0eb398b343e3912248cc3ff0480616dbeb9aeacf463ede2"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124_addendum/snapshot/Qwen_vl/scripts/rres_shallow_dense/runtime.py",
+      "sha256": "49089b33ed19ff05c91237f757423d3dad9f5a107130ab3ca4b55b0a9d2a0f75"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124_addendum/snapshot/navigation/AGENTS.md",
+      "sha256": "05c5665c8699cc066790868060b651b5c8b562d09291aa29eb6093dc61c5c635"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124_addendum/snapshot/navigation/docs/RESEARCH_CURRENT.md",
+      "sha256": "6fa8a204b5eaaa06115a5361c6ac93829e9afadf1414b596e6fefbd083aa356d"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124_addendum/snapshot/navigation/docs/rres_breadth_addendum_prereg_20261124.md",
+      "sha256": "61e0d764eb25a145d4d28ef6c3920b11852dca6fe44f401887d4c039606bba52"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124_addendum/snapshot/navigation/docs/rres_breadth_prereg_20261124.md",
+      "sha256": "ffdd696c9161b825f6c4fc66b7ce35969648b42bbdae4469218ddea8e0f37bac"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/run_20261124_addendum/targets_private.json",
+      "sha256": "04ba41d7cef4742a2e45d913f55fd8f5bf2e30f93dc35eaa2d4d02654939e68e"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/data/images/06da9ec3ff1d894c07130c09285ded6189f5c7b0a64c8d788501f3ea63a61490.jpg",
+      "sha256": "06da9ec3ff1d894c07130c09285ded6189f5c7b0a64c8d788501f3ea63a61490"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/data/images/29b5dde1a65934923bb792712a01350cf14cc0aaebc4ff958293ce18b7e5a464.png",
+      "sha256": "29b5dde1a65934923bb792712a01350cf14cc0aaebc4ff958293ce18b7e5a464"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/data/images/683bed2e95afe622d88b31f54f7e1661025f8164e10498a7f2ba99cf2f0e29a9.png",
+      "sha256": "683bed2e95afe622d88b31f54f7e1661025f8164e10498a7f2ba99cf2f0e29a9"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/data/images/70555f8942356762b90119793bbb0a6bee6f254b18b72fc03069b95133d31d5d.jpg",
+      "sha256": "70555f8942356762b90119793bbb0a6bee6f254b18b72fc03069b95133d31d5d"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/data/images/7eceb49248990ae2eb6d4bd725a1d19a0a45555c444f9c22f651db21a5cd7b0f.png",
+      "sha256": "7eceb49248990ae2eb6d4bd725a1d19a0a45555c444f9c22f651db21a5cd7b0f"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/data/images/846e48eb6dba88e958d4617fc2f0adce16f54760dee16cd9a8c29d647428eca3.png",
+      "sha256": "846e48eb6dba88e958d4617fc2f0adce16f54760dee16cd9a8c29d647428eca3"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/data/images/8bb8f1914d0b3a459583eb9ebf42fe9300ca5ffd7c4b5740fdcaf74f0511ea00.png",
+      "sha256": "8bb8f1914d0b3a459583eb9ebf42fe9300ca5ffd7c4b5740fdcaf74f0511ea00"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/data/images/9315f0b51f61a209d1f8427399548731f7ccded8c80633ee26d80a91a6d30675.jpg",
+      "sha256": "9315f0b51f61a209d1f8427399548731f7ccded8c80633ee26d80a91a6d30675"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/data/images/9d65f00f5f0a7e82a3432a10cb8aee0496249d2639e3b791b61058a48bf21ef7.jpg",
+      "sha256": "9d65f00f5f0a7e82a3432a10cb8aee0496249d2639e3b791b61058a48bf21ef7"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/data/images/b7581c2d9535c616ae488ef10f83297392cbfc998055dc90e41b65e063a37a58.png",
+      "sha256": "b7581c2d9535c616ae488ef10f83297392cbfc998055dc90e41b65e063a37a58"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/data/images/d8a3f51417c396979db4d5aef2b5ba77a76d88d92614984fa23ff6e55d5b0478.png",
+      "sha256": "d8a3f51417c396979db4d5aef2b5ba77a76d88d92614984fa23ff6e55d5b0478"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/data/images/e0418b264b14cae7a1cf10a626592528110fba3563ccfbffcf1a053474c6653e.png",
+      "sha256": "e0418b264b14cae7a1cf10a626592528110fba3563ccfbffcf1a053474c6653e"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_shallow_supplement/run_20261124_v2/panel.json",
+      "sha256": "d0fb1f196b7e08cac090456482d34d96c248cb3a2d80deac858021b5581abe60"
+    },
+    {
+      "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/image_mcq.py",
+      "sha256": "bdf951e14f87ba3aace8dc2d0074beca4a3daa000119b954c0b6ba97f7976d02"
+    },
+    {
+      "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/image_vqa.py",
+      "sha256": "a5d3ab3c9706e7db74ebedb4be6d591ffaf0a1f6c4c250e6a73be6ce16df80be"
+    },
+    {
+      "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/utils/multiple_choice.py",
+      "sha256": "8d687d8d9144b2bef99cb3794d5002ce06505171af153e272454fd9eb7a117e6"
+    },
+    {
+      "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/utils/vqa_eval.py",
+      "sha256": "4fd073a60605403d71860f60fee72c41f447e906b16c91135db21a9db5bac465"
+    },
+    {
+      "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/smp/misc.py",
+      "sha256": "934019395db14064a37c979e272628ed2cbfd08eac5b44ee0b77a40582763bd0"
+    },
+    {
+      "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/utils/matching_util.py",
+      "sha256": "16978f97ce18765dd982115253aa5c8f598ac8120b687089b267ecfbe6a7abd7"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/model-00001-of-00005.safetensors",
+      "size": 3900233256,
+      "mtime_ns": 1784022690725155614,
+      "verified_weight_stat": true
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/model-00002-of-00005.safetensors",
+      "size": 3864726320,
+      "mtime_ns": 1784022943372807703,
+      "verified_weight_stat": true
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/model-00003-of-00005.safetensors",
+      "size": 3864726424,
+      "mtime_ns": 1784022686757161821,
+      "verified_weight_stat": true
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/model-00004-of-00005.safetensors",
+      "size": 3864733680,
+      "mtime_ns": 1784022669137189711,
+      "verified_weight_stat": true
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/model-00005-of-00005.safetensors",
+      "size": 1089994880,
+      "mtime_ns": 1784022528713433392,
+      "verified_weight_stat": true
+    }
+  ]
+}

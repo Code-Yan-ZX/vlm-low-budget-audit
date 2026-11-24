@@ -1,0 +1,81 @@
+{
+  "SFPruner": {
+    "venue": "ECCV 2026",
+    "paper": "https://arxiv.org/html/2607.23046v1",
+    "repo": "https://github.com/cvsp-lab/SFPruner",
+    "commit": "acb55b2c18275e774c1d0bae23afd0eb5fdaf8c9",
+    "official_code_available": false,
+    "tracked_files": [
+      "README.md",
+      "figure2.png"
+    ],
+    "local_qualification": "Paper-derived SFPruner selector and separately labeled native Qwen2.5-VL proxy. Uses final full-attention block, spatial incoming mass, 2×2 native averaging; selection offloads no vision encoder work."
+  },
+  "AdaptVision": {
+    "venue": "CVPR 2026",
+    "repo": "https://github.com/AdaptVision/AdaptVision",
+    "commit": "1b53728f745396693903fde5a6e4b98c149448ea",
+    "official_code_available": true,
+    "model": "AdaptVision/AdaptVision-7B",
+    "model_revision": "f3a98cbc25f67d4050bd7b31855b8e93cc5c5c03",
+    "author_backend_requirement": "vllm==0.8.5",
+    "local_backend": "vllm==0.10.2, transformers==5.9.0",
+    "local_qualification": "Pinned author evaluator AST image methods and released checkpoint; vLLM 0.10.2 image processor CPU gate passes. New run uses 26 scored rows and single warmup, paired no-tool full and low controls."
+  },
+  "DiVT": {
+    "venue": "CVPR 2026",
+    "repo": "https://github.com/snuviplab/DiVT",
+    "commit": "5ebbb162d5808d8ad3efc2514cc990487ac9296a",
+    "official_code_available": true,
+    "models": [
+      {
+        "id": "hyunlee86/llava-v1.5-7b-divt-0.5",
+        "sha": "50584b13da1de87529b4dccfd13fb83200c52c4e",
+        "model_type": "llava_llama",
+        "weight_metadata": {
+          "parameters": {
+            "BF16": 7072944128
+          },
+          "total": 7072944128
+        }
+      },
+      {
+        "id": "hyunlee86/llava-v1.5-7b-divt-0.65",
+        "sha": "f59c75e9a5709c880ede2540c07b36772e4dcedd",
+        "model_type": "llava_llama",
+        "weight_metadata": {
+          "parameters": {
+            "BF16": 7072944128
+          },
+          "total": 7072944128
+        }
+      },
+      {
+        "id": "hyunlee86/llava-v1.5-7b-divt-0.75",
+        "sha": "93a75cf40a8cdb7a95bee1b476aabb870bf92754",
+        "model_type": "llava_llama",
+        "weight_metadata": {
+          "parameters": {
+            "BF16": 7072944128
+          },
+          "total": 7072944128
+        }
+      }
+    ],
+    "local_qualification": "Released weights target pretrained CLIP plus Vicuna 7B under LLaVA v1.5. Official supplied model is a different backbone. Retain as connector precedent and avoid combining absolute scores with Qwen results."
+  },
+  "VISOR": {
+    "venue": "CVPR 2026",
+    "paper": "https://arxiv.org/abs/2603.23495",
+    "publisher": "https://research.samsung.com/research-papers/VISion-On-Request-Enhanced-VLLM-efficiency-with-sparse-dynamically-selected-vision-language-interactions",
+    "official_code_available": null,
+    "local_qualification": "Paper and Samsung page verified. Public implementation and architecture-specific trained checkpoint not located on author links. Layer-masking diagnoses cannot reproduce cross-attention or universal-network/policy training."
+  },
+  "Retrieval Heads Meet Vision": {
+    "venue": "NeurIPS 2026",
+    "paper": "https://arxiv.org/abs/2608.27417",
+    "project": "https://visual-retrieval-heads.github.io/",
+    "official_code_available": null,
+    "local_qualification": "Official paper Appendix D.1 gives exact RefCOCO Qwen2.5-VL-7B head list. Gives same-layout causal prior research control at fixed R-res input, not a latency-driven pruning benchmark."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "quality_scores_recomputed": 78,
+  "raw_records_compared": 79,
+  "frozen_pair_matrix": "exact",
+  "same_single_observed_gpu_process_before_and_after": true,
+  "latency_medians_recomputed": 3,
+  "counts": {
+    "adaptvision_full_no_tool": {
+      "scored": 26,
+      "tag_missing": 0,
+      "tool_calls": 0,
+      "two_rounds": 0,
+      "crop_added": 0,
+      "length_stop": 0
+    },
+    "adaptvision_official": {
+      "scored": 26,
+      "tag_missing": 0,
+      "tool_calls": 6,
+      "two_rounds": 6,
+      "crop_added": 6,
+      "length_stop": 0
+    },
+    "adaptvision_low_no_tool": {
+      "scored": 26,
+      "tag_missing": 0,
+      "tool_calls": 0,
+      "two_rounds": 0,
+      "crop_added": 0,
+      "length_stop": 0
+    }
+  },
+  "errors": 0
+}

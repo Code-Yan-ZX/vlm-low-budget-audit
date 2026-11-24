@@ -1,0 +1,12 @@
+{
+  "state": "complete",
+  "pid": 3442846,
+  "exits": {
+    "divt": 0,
+    "dense": 0,
+    "analysis": 0
+  },
+  "adaptvision_exit": 1,
+  "freeze_sha256": "2bf39faa9e5ac7ed20cf7685eb902c40a3c919429ab60818e423c5f463763e83",
+  "reused": {}
+}

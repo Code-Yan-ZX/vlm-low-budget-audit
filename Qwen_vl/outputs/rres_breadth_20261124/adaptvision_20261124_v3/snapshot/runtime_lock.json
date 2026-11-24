@@ -1,0 +1,157 @@
+{
+  "cpu_preflight": "passed",
+  "cpu_checks": [
+    "exact init_tokenizer_from_configs and special tokens",
+    "author Qwen tokenizer token-ID equality",
+    "native vLLM multimodal placeholder expansion"
+  ],
+  "visual_counts": [
+    {
+      "image_wh": [
+        [
+          168,
+          112
+        ]
+      ],
+      "visual_prompt_tokens": 24
+    },
+    {
+      "image_wh": [
+        [
+          168,
+          112
+        ],
+        [
+          84,
+          56
+        ]
+      ],
+      "visual_prompt_tokens": 30
+    }
+  ],
+  "python_executable": "/home/dell/miniconda3/envs/vllm_qwen3vl/bin/python3.10",
+  "overlay_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/reference_sources/adaptvision_vllm0102_tf4576/python",
+  "model_path": "/media/disk2/YZX/research/model/official_reproduction/AdaptVision-7B-f3a98cbc",
+  "packages": {
+    "torch": {
+      "module": "torch",
+      "version": "2.8.0",
+      "origin": "/home/dell/miniconda3/envs/vllm_qwen3vl/lib/python3.10/site-packages/torch/__init__.py"
+    },
+    "vllm": {
+      "module": "vllm",
+      "version": "0.10.2",
+      "origin": "/home/dell/miniconda3/envs/vllm_qwen3vl/lib/python3.10/site-packages/vllm/__init__.py"
+    },
+    "transformers": {
+      "module": "transformers",
+      "version": "4.57.6",
+      "origin": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/reference_sources/adaptvision_vllm0102_tf4576/python/transformers/__init__.py"
+    },
+    "tokenizers": {
+      "module": "tokenizers",
+      "version": "0.22.2",
+      "origin": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/reference_sources/adaptvision_vllm0102_tf4576/python/tokenizers/__init__.py"
+    },
+    "huggingface-hub": {
+      "module": "huggingface_hub",
+      "version": "0.36.2",
+      "origin": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/reference_sources/adaptvision_vllm0102_tf4576/python/huggingface_hub/__init__.py"
+    },
+    "qwen-vl-utils": {
+      "module": "qwen_vl_utils",
+      "version": "0.0.14",
+      "origin": "/home/dell/miniconda3/envs/vllm_qwen3vl/lib/python3.10/site-packages/qwen_vl_utils/__init__.py"
+    }
+  },
+  "verified_files": [
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/reference_sources/adaptvision_vllm0102_tf4576/preflight.py",
+      "sha256": "842a3f8daa2cff17fd50abce702323492789ff75e4968d4a46767820c727f3b2"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/reference_sources/adaptvision_vllm0102_tf4576/wheels/huggingface_hub-0.36.2-py3-none-any.whl",
+      "sha256": "48f0c8eac16145dfce371e9d2d7772854a4f591bcb56c9cf548accf531d54270"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/reference_sources/adaptvision_vllm0102_tf4576/wheels/tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "sha256": "369cc9fc8cc10cb24143873a0d95438bb8ee257bb80c71989e3ee290e8d72c67"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/reference_sources/adaptvision_vllm0102_tf4576/wheels/transformers-4.57.6-py3-none-any.whl",
+      "sha256": "4c9e9de11333ddfe5114bc872c9f370509198acf0b87a832a0ab9458e2bd0550"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/reference_sources/adaptvision_vllm0102_tf4576/python/huggingface_hub-0.36.2.dist-info/RECORD",
+      "sha256": "ceedf2b7584496ccc276908cc77c719b7f5a8371636a5279913ef15ccbec754c"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/reference_sources/adaptvision_vllm0102_tf4576/python/tokenizers-0.22.2.dist-info/RECORD",
+      "sha256": "8fe968f9c2080f8cc1ab8543235a279e8aba469d548adf50011dd14137782906"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/reference_sources/adaptvision_vllm0102_tf4576/python/transformers-4.57.6.dist-info/RECORD",
+      "sha256": "b899e032430e799834f354f53421bd975852f09048b9742961ab3615eea6b85c"
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/vllm_qwen3vl/lib/python3.10/site-packages/torch/__init__.py",
+      "sha256": "2f0deb66d5dff6b9c02a62832c3bf3824c2ee031c462a3afeb9ca170466da5bf"
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/vllm_qwen3vl/lib/python3.10/site-packages/vllm/__init__.py",
+      "sha256": "ec99b5ce98760e00a254442f7d7268239c956ac4ac97c3b345796dac5ae3e565"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/reference_sources/adaptvision_vllm0102_tf4576/python/transformers/__init__.py",
+      "sha256": "aa8cb54da488cf43ba37b9955bb6c0d84d2000db0306f6a5f1c20b6842482d04"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/reference_sources/adaptvision_vllm0102_tf4576/python/tokenizers/__init__.py",
+      "sha256": "148ecb122f3fee03be9abb1fe213dd85fbc691bf2ad2b437ff531533781a6a3a"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/reference_sources/adaptvision_vllm0102_tf4576/python/huggingface_hub/__init__.py",
+      "sha256": "e586b64612482128fd24119364bc4dc6dca938407134e454a5e876341b364e35"
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/vllm_qwen3vl/lib/python3.10/site-packages/qwen_vl_utils/__init__.py",
+      "sha256": "a0c454a56f2ba478731013afe1ba5d5d9caff652fe0ce51be1c315476e5c7905"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/reference_sources/adaptvision_vllm0102_tf4576/python/transformers/tokenization_utils_base.py",
+      "sha256": "a2d62f7e5d58f908b3a2d0b24ce6329e1e52c815082cedde29a5c007a23e7e83"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/reference_sources/adaptvision_vllm0102_tf4576/python/transformers/tokenization_utils_fast.py",
+      "sha256": "558e454ee6850e90e8bc5d1782e35878dfda1da9bfdf997ae113fa7ff771a0f3"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/reference_sources/adaptvision_vllm0102_tf4576/python/transformers/models/qwen2/tokenization_qwen2_fast.py",
+      "sha256": "1025a3b86526283bd86a447f0fe2d991d09775b32d3fdcc233c9e447b0611049"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/reference_sources/adaptvision_vllm0102_tf4576/python/transformers/models/qwen2_5_vl/processing_qwen2_5_vl.py",
+      "sha256": "6a88107b85320ca9ee1154731530db584ba048a12aff1ebab2f7bdc77062184d"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/reference_sources/adaptvision_vllm0102_tf4576/python/tokenizers/tokenizers.abi3.so",
+      "sha256": "c116fcf1e80d461ce0a35c332974f25949e8359416f50b3d53371810d2ce1ccc"
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/vllm_qwen3vl/lib/python3.10/site-packages/vllm/transformers_utils/tokenizer.py",
+      "sha256": "a80633ac3a8f1b565b37dc3c650c3efa18a9100cd798ffe920757a947ca8df53"
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/vllm_qwen3vl/lib/python3.10/site-packages/vllm/transformers_utils/tokenizer_group.py",
+      "sha256": "65fff5b4888b824ffd1e7201247127bb34470480895014a2645281f6ed7ab4f9"
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/vllm_qwen3vl/lib/python3.10/site-packages/vllm/v1/sample/ops/topk_topp_sampler.py",
+      "sha256": "3504d8d11ea24b35cca9437903930f3151080fb514cfdccc523a77ff8b9c620a"
+    }
+  ],
+  "environment": {
+    "VLLM_USE_FLASHINFER_SAMPLER": "0"
+  },
+  "sampler_repair": "Use vLLM native top-k/top-p sampler after the v2 FlashInfer nvcc launch path failed. Author temperature remains 0."
+}

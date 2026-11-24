@@ -1,0 +1,1692 @@
+{
+  "items": [
+    {
+      "source_row": 1238,
+      "source_parquet": "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00004-of-00020.parquet",
+      "dataset": "TextVQA_TRAIN",
+      "source_image_id": "cfa053eb1dc307bd",
+      "parent": "TextVQA:image:cfa053eb1dc307bd",
+      "id": "TextVQA_TRAIN_8160",
+      "question": "is hsbc plastered on this building?",
+      "prompt": "is hsbc plastered on this building?\nAnswer the question using a single word or phrase.",
+      "source_wh": [
+        1024,
+        782
+      ],
+      "A_grid": [
+        1,
+        28,
+        38
+      ],
+      "C_grid": [
+        1,
+        64,
+        82
+      ],
+      "A_pixels": 218736,
+      "native_visual_tokens": 1312,
+      "group": "text_train",
+      "image_sha256": "3e9e2386b5ae224cb7864dc4b4745b30aeecda8b2b39560ca4cfb70c7f38ed58",
+      "pixel_sha256": "be8e599f202604c15098f4734bb5fd047b274b597fbf906759d0fca583404e1a",
+      "qwen_rgb_pixel_sha256": "be8e599f202604c15098f4734bb5fd047b274b597fbf906759d0fca583404e1a",
+      "image_size": [
+        1024,
+        782
+      ],
+      "image_mode": "RGB",
+      "image_format": "JPEG",
+      "encoded_bytes": 207876,
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/3e9e2386b5ae224cb7864dc4b4745b30aeecda8b2b39560ca4cfb70c7f38ed58.jpg"
+    },
+    {
+      "source_row": 11,
+      "source_parquet": "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00007-of-00020.parquet",
+      "dataset": "TextVQA_TRAIN",
+      "source_image_id": "68ae28e4e92f4505",
+      "parent": "TextVQA:image:68ae28e4e92f4505",
+      "id": "TextVQA_TRAIN_12123",
+      "question": "what year is mentioned on the sign?",
+      "prompt": "what year is mentioned on the sign?\nAnswer the question using a single word or phrase.",
+      "source_wh": [
+        1024,
+        768
+      ],
+      "A_grid": [
+        1,
+        28,
+        38
+      ],
+      "C_grid": [
+        1,
+        62,
+        84
+      ],
+      "A_pixels": 217168,
+      "native_visual_tokens": 1302,
+      "group": "text_train",
+      "image_sha256": "664e470397e0a2a4f5bf52fbcf1fcaf09b9410d2be2a4688727761399538e63f",
+      "pixel_sha256": "62ecc0dd295336148888602c3f4a455618302e2c857557e54a62a4f3201bddd9",
+      "qwen_rgb_pixel_sha256": "62ecc0dd295336148888602c3f4a455618302e2c857557e54a62a4f3201bddd9",
+      "image_size": [
+        1024,
+        768
+      ],
+      "image_mode": "RGB",
+      "image_format": "JPEG",
+      "encoded_bytes": 118292,
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/664e470397e0a2a4f5bf52fbcf1fcaf09b9410d2be2a4688727761399538e63f.jpg"
+    },
+    {
+      "source_row": 791,
+      "source_parquet": "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00006-of-00020.parquet",
+      "dataset": "TextVQA_TRAIN",
+      "source_image_id": "2e2e82f069f8cab1",
+      "parent": "TextVQA:image:2e2e82f069f8cab1",
+      "id": "TextVQA_TRAIN_11173",
+      "question": "wolfcop is armed with bullets and what?",
+      "prompt": "wolfcop is armed with bullets and what?\nAnswer the question using a single word or phrase.",
+      "source_wh": [
+        1024,
+        1024
+      ],
+      "A_grid": [
+        1,
+        34,
+        34
+      ],
+      "C_grid": [
+        1,
+        74,
+        74
+      ],
+      "A_pixels": 228144,
+      "native_visual_tokens": 1369,
+      "group": "text_train",
+      "image_sha256": "4bf26aeeb315d7111a9024981c2b392108bec17f4185e5219a924613499d7f22",
+      "pixel_sha256": "d9fc7634549acc512e003a613420af96b469ebd39f51b240020237b2ba0dabb3",
+      "qwen_rgb_pixel_sha256": "d9fc7634549acc512e003a613420af96b469ebd39f51b240020237b2ba0dabb3",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "image_mode": "RGB",
+      "image_format": "JPEG",
+      "encoded_bytes": 194117,
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/4bf26aeeb315d7111a9024981c2b392108bec17f4185e5219a924613499d7f22.jpg"
+    },
+    {
+      "source_row": 838,
+      "source_parquet": "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00008-of-00020.parquet",
+      "dataset": "TextVQA_TRAIN",
+      "source_image_id": "03bbf08d4273fd4c",
+      "parent": "TextVQA:image:03bbf08d4273fd4c",
+      "id": "TextVQA_TRAIN_14680",
+      "question": "who sis these nails?",
+      "prompt": "who sis these nails?\nAnswer the question using a single word or phrase.",
+      "source_wh": [
+        1024,
+        947
+      ],
+      "A_grid": [
+        1,
+        32,
+        34
+      ],
+      "C_grid": [
+        1,
+        70,
+        76
+      ],
+      "A_pixels": 221088,
+      "native_visual_tokens": 1330,
+      "group": "text_train",
+      "image_sha256": "b5275ba4c9cb2d30121739c1ff1fe7af005c1170b4996ddb47905f36de2edf6a",
+      "pixel_sha256": "da6544e15c31d7e4549b8b57df571aa49e806bda9efd0433309367d61fa8fbf8",
+      "qwen_rgb_pixel_sha256": "da6544e15c31d7e4549b8b57df571aa49e806bda9efd0433309367d61fa8fbf8",
+      "image_size": [
+        1024,
+        947
+      ],
+      "image_mode": "RGB",
+      "image_format": "JPEG",
+      "encoded_bytes": 122064,
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/b5275ba4c9cb2d30121739c1ff1fe7af005c1170b4996ddb47905f36de2edf6a.jpg"
+    },
+    {
+      "source_row": 198,
+      "source_parquet": "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00006-of-00020.parquet",
+      "dataset": "TextVQA_TRAIN",
+      "source_image_id": "5570ef88d970e9b4",
+      "parent": "TextVQA:image:5570ef88d970e9b4",
+      "id": "TextVQA_TRAIN_10580",
+      "question": "what does it say on the yellow sign on the left?",
+      "prompt": "what does it say on the yellow sign on the left?\nAnswer the question using a single word or phrase.",
+      "source_wh": [
+        1024,
+        768
+      ],
+      "A_grid": [
+        1,
+        28,
+        38
+      ],
+      "C_grid": [
+        1,
+        62,
+        84
+      ],
+      "A_pixels": 217168,
+      "native_visual_tokens": 1302,
+      "group": "text_train",
+      "image_sha256": "a0d94df163e444da528c040ab1b5115180865dce5d4eb5a608748d941cadd1c9",
+      "pixel_sha256": "2fe5d888ba0acb797daeffd7337efa3c064373cd53c93191a3e33f43e98e108a",
+      "qwen_rgb_pixel_sha256": "2fe5d888ba0acb797daeffd7337efa3c064373cd53c93191a3e33f43e98e108a",
+      "image_size": [
+        1024,
+        768
+      ],
+      "image_mode": "RGB",
+      "image_format": "JPEG",
+      "encoded_bytes": 457402,
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/a0d94df163e444da528c040ab1b5115180865dce5d4eb5a608748d941cadd1c9.jpg"
+    },
+    {
+      "source_row": 1173,
+      "source_parquet": "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00013-of-00020.parquet",
+      "dataset": "TextVQA_TRAIN",
+      "source_image_id": "c4ab8a851bd85a4f",
+      "parent": "TextVQA:image:c4ab8a851bd85a4f",
+      "id": "TextVQA_TRAIN_23665",
+      "question": "what does his jersey say?",
+      "prompt": "what does his jersey say?\nAnswer the question using a single word or phrase.",
+      "source_wh": [
+        683,
+        1024
+      ],
+      "A_grid": [
+        1,
+        40,
+        26
+      ],
+      "C_grid": [
+        1,
+        88,
+        60
+      ],
+      "A_pixels": 219520,
+      "native_visual_tokens": 1320,
+      "group": "text_train",
+      "image_sha256": "b588c519fc47891ff9c6d43757d0397a4dbcffdac9dd69f3e781e4d429861084",
+      "pixel_sha256": "7a9852c2ec9fe5c70b61f68a01a6867e03fc6fbb5a9e62fca66838c828cbf47a",
+      "qwen_rgb_pixel_sha256": "7a9852c2ec9fe5c70b61f68a01a6867e03fc6fbb5a9e62fca66838c828cbf47a",
+      "image_size": [
+        683,
+        1024
+      ],
+      "image_mode": "RGB",
+      "image_format": "JPEG",
+      "encoded_bytes": 64055,
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/b588c519fc47891ff9c6d43757d0397a4dbcffdac9dd69f3e781e4d429861084.jpg"
+    },
+    {
+      "source_row": 1537,
+      "source_parquet": "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00015-of-00020.parquet",
+      "dataset": "TextVQA_TRAIN",
+      "source_image_id": "3e53451ef20ba32a",
+      "parent": "TextVQA:image:3e53451ef20ba32a",
+      "id": "TextVQA_TRAIN_27489",
+      "question": "what does this sign ask for in the beginning?>?",
+      "prompt": "what does this sign ask for in the beginning?>?\nAnswer the question using a single word or phrase.",
+      "source_wh": [
+        1024,
+        1024
+      ],
+      "A_grid": [
+        1,
+        34,
+        34
+      ],
+      "C_grid": [
+        1,
+        74,
+        74
+      ],
+      "A_pixels": 228144,
+      "native_visual_tokens": 1369,
+      "group": "text_train",
+      "image_sha256": "3fdba2622ba8c054dcab7f50dac956abe6a08e0921811b3a0cbcf3d651639142",
+      "pixel_sha256": "c425d1ac8a3bd2a3c2cc0e71596b8d82444a38d8eccdb300399ba3fd21e15974",
+      "qwen_rgb_pixel_sha256": "c425d1ac8a3bd2a3c2cc0e71596b8d82444a38d8eccdb300399ba3fd21e15974",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "image_mode": "RGB",
+      "image_format": "JPEG",
+      "encoded_bytes": 185140,
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/3fdba2622ba8c054dcab7f50dac956abe6a08e0921811b3a0cbcf3d651639142.jpg"
+    },
+    {
+      "source_row": 80,
+      "source_parquet": "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00017-of-00020.parquet",
+      "dataset": "TextVQA_TRAIN",
+      "source_image_id": "e1c7067e2b9af397",
+      "parent": "TextVQA:image:e1c7067e2b9af397",
+      "id": "TextVQA_TRAIN_29492",
+      "question": "what number is the big hand on?",
+      "prompt": "what number is the big hand on?\nAnswer the question using a single word or phrase.",
+      "source_wh": [
+        788,
+        1024
+      ],
+      "A_grid": [
+        1,
+        38,
+        28
+      ],
+      "C_grid": [
+        1,
+        82,
+        64
+      ],
+      "A_pixels": 218736,
+      "native_visual_tokens": 1312,
+      "group": "text_train",
+      "image_sha256": "d731cba22bb9014f9c011a595e9bbfccbe0af1660d4106f29fb1a8285445db04",
+      "pixel_sha256": "73f15baa58159946771d6e80e0c01843ba826282d6aae475a441a53a4161533e",
+      "qwen_rgb_pixel_sha256": "73f15baa58159946771d6e80e0c01843ba826282d6aae475a441a53a4161533e",
+      "image_size": [
+        788,
+        1024
+      ],
+      "image_mode": "RGB",
+      "image_format": "JPEG",
+      "encoded_bytes": 158735,
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/d731cba22bb9014f9c011a595e9bbfccbe0af1660d4106f29fb1a8285445db04.jpg"
+    },
+    {
+      "source_row": 1437,
+      "source_parquet": "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00003-of-00020.parquet",
+      "dataset": "TextVQA_TRAIN",
+      "source_image_id": "989e2b6ec4fe638b",
+      "parent": "TextVQA:image:989e2b6ec4fe638b",
+      "id": "TextVQA_TRAIN_6629",
+      "question": "what kind of soda is this?",
+      "prompt": "what kind of soda is this?\nAnswer the question using a single word or phrase.",
+      "source_wh": [
+        1024,
+        768
+      ],
+      "A_grid": [
+        1,
+        28,
+        38
+      ],
+      "C_grid": [
+        1,
+        62,
+        84
+      ],
+      "A_pixels": 217168,
+      "native_visual_tokens": 1302,
+      "group": "text_train",
+      "image_sha256": "3c696a379c38caa9e53a57cbcb8aa03e67e757abaa0590fb850de0d8f2db62e4",
+      "pixel_sha256": "6697b8d3629bbc63fa0856b896f132ee85545cf70ead891ee76ebb96dd5f4481",
+      "qwen_rgb_pixel_sha256": "6697b8d3629bbc63fa0856b896f132ee85545cf70ead891ee76ebb96dd5f4481",
+      "image_size": [
+        1024,
+        768
+      ],
+      "image_mode": "RGB",
+      "image_format": "JPEG",
+      "encoded_bytes": 366279,
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/3c696a379c38caa9e53a57cbcb8aa03e67e757abaa0590fb850de0d8f2db62e4.jpg"
+    },
+    {
+      "source_row": 938,
+      "source_parquet": "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00013-of-00020.parquet",
+      "dataset": "TextVQA_TRAIN",
+      "source_image_id": "b6efdd34ea30e8bb",
+      "parent": "TextVQA:image:b6efdd34ea30e8bb",
+      "id": "TextVQA_TRAIN_23430",
+      "question": "what number is the back player?",
+      "prompt": "what number is the back player?\nAnswer the question using a single word or phrase.",
+      "source_wh": [
+        1024,
+        680
+      ],
+      "A_grid": [
+        1,
+        26,
+        40
+      ],
+      "C_grid": [
+        1,
+        60,
+        88
+      ],
+      "A_pixels": 219520,
+      "native_visual_tokens": 1320,
+      "group": "text_train",
+      "image_sha256": "c56e4283bb76f82a693608b21418083a82f30d145236eb8f762f14a9d9a89e93",
+      "pixel_sha256": "0518b4aabe387eeff991459d5dc981cca6688492589f98bd30ee82e34499ea72",
+      "qwen_rgb_pixel_sha256": "0518b4aabe387eeff991459d5dc981cca6688492589f98bd30ee82e34499ea72",
+      "image_size": [
+        1024,
+        680
+      ],
+      "image_mode": "RGB",
+      "image_format": "JPEG",
+      "encoded_bytes": 191849,
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/c56e4283bb76f82a693608b21418083a82f30d145236eb8f762f14a9d9a89e93.jpg"
+    },
+    {
+      "source_row": 1466,
+      "source_parquet": "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00006-of-00020.parquet",
+      "dataset": "TextVQA_TRAIN",
+      "source_image_id": "11819c815c1eb7ee",
+      "parent": "TextVQA:image:11819c815c1eb7ee",
+      "id": "TextVQA_TRAIN_11848",
+      "question": "how many calories in this dish?",
+      "prompt": "how many calories in this dish?\nAnswer the question using a single word or phrase.",
+      "source_wh": [
+        1024,
+        899
+      ],
+      "A_grid": [
+        1,
+        30,
+        34
+      ],
+      "C_grid": [
+        1,
+        68,
+        78
+      ],
+      "A_pixels": 221088,
+      "native_visual_tokens": 1326,
+      "group": "text_train",
+      "image_sha256": "7678a4471e2058fcab097183339b61af32299490b3ae5587eae023ef2cddf0fb",
+      "pixel_sha256": "79856697a391b8ba4373f9b7ac98307d50d7b814a63188abae517bde07e75278",
+      "qwen_rgb_pixel_sha256": "79856697a391b8ba4373f9b7ac98307d50d7b814a63188abae517bde07e75278",
+      "image_size": [
+        1024,
+        899
+      ],
+      "image_mode": "RGB",
+      "image_format": "JPEG",
+      "encoded_bytes": 504755,
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/7678a4471e2058fcab097183339b61af32299490b3ae5587eae023ef2cddf0fb.jpg"
+    },
+    {
+      "source_row": 1142,
+      "source_parquet": "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00005-of-00020.parquet",
+      "dataset": "TextVQA_TRAIN",
+      "source_image_id": "2b8800b25c6427f9",
+      "parent": "TextVQA:image:2b8800b25c6427f9",
+      "id": "TextVQA_TRAIN_9794",
+      "question": "is that a toy model of a kwik mart?",
+      "prompt": "is that a toy model of a kwik mart?\nAnswer the question using a single word or phrase.",
+      "source_wh": [
+        1024,
+        1024
+      ],
+      "A_grid": [
+        1,
+        34,
+        34
+      ],
+      "C_grid": [
+        1,
+        74,
+        74
+      ],
+      "A_pixels": 228144,
+      "native_visual_tokens": 1369,
+      "group": "text_train",
+      "image_sha256": "43ead350a3bff9fbdf97ee78ea7ed4d54b89e9678167690c0f03948eb7c2dae5",
+      "pixel_sha256": "a58cb598b6348dd2df67ef89cf931172211fd99644e0febc54c7bcc0e6cd5a2c",
+      "qwen_rgb_pixel_sha256": "a58cb598b6348dd2df67ef89cf931172211fd99644e0febc54c7bcc0e6cd5a2c",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "image_mode": "RGB",
+      "image_format": "JPEG",
+      "encoded_bytes": 213822,
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123/data/images/43ead350a3bff9fbdf97ee78ea7ed4d54b89e9678167690c0f03948eb7c2dae5.jpg"
+    },
+    {
+      "id": "TextVQA_VAL_36037",
+      "dataset": "TextVQA_VAL",
+      "parent": "pixel_ed88d59dc13bddafea161c73fe267b4c268657d7ec52a4e55d797dfd6beafa50",
+      "source_id": "36037",
+      "source_line": 1437,
+      "source_ordinal": 1435,
+      "image_source_index": "36036",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/d0de4652f53ccd6f453daab67fc582ee0736e213e096afbe59a8160ca93cd808.jpg",
+      "image_sha256": "d0de4652f53ccd6f453daab67fc582ee0736e213e096afbe59a8160ca93cd808",
+      "pixel_sha256": "ed88d59dc13bddafea161c73fe267b4c268657d7ec52a4e55d797dfd6beafa50",
+      "question": "what did someone write after road ends?",
+      "prompt": "what did someone write after road ends?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1302,
+      "image_grid_thw": [
+        1,
+        62,
+        84
+      ],
+      "group": "text_val"
+    },
+    {
+      "id": "TextVQA_VAL_35928",
+      "dataset": "TextVQA_VAL",
+      "parent": "pixel_7b2ad3fec91bdbbb87b90984257e34f56ba1d275b0b3b4a8a856c7c5070591fd",
+      "source_id": "35928",
+      "source_line": 1328,
+      "source_ordinal": 1326,
+      "image_source_index": "35928",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/b23ff87402b47cb4049500ca7dac67f8584dfee069ed0349e255ef791baf484b.jpg",
+      "image_sha256": "b23ff87402b47cb4049500ca7dac67f8584dfee069ed0349e255ef791baf484b",
+      "pixel_sha256": "7b2ad3fec91bdbbb87b90984257e34f56ba1d275b0b3b4a8a856c7c5070591fd",
+      "question": "what is the brand of this beverage?",
+      "prompt": "what is the brand of this beverage?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1302,
+      "image_grid_thw": [
+        1,
+        84,
+        62
+      ],
+      "group": "text_val"
+    },
+    {
+      "id": "TextVQA_VAL_37728",
+      "dataset": "TextVQA_VAL",
+      "parent": "pixel_48ca1eb33603495c47df6f89b9ea12a54570ca1a94e7f909352bc696364e398d",
+      "source_id": "37728",
+      "source_line": 3128,
+      "source_ordinal": 3126,
+      "image_source_index": "37728",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/745c8c9af9c3aaa288fbbb356191039c35296b24e3cb06af331697b056db6c14.jpg",
+      "image_sha256": "745c8c9af9c3aaa288fbbb356191039c35296b24e3cb06af331697b056db6c14",
+      "pixel_sha256": "48ca1eb33603495c47df6f89b9ea12a54570ca1a94e7f909352bc696364e398d",
+      "question": "what year is displayed?",
+      "prompt": "what year is displayed?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1302,
+      "image_grid_thw": [
+        1,
+        62,
+        84
+      ],
+      "group": "text_val"
+    },
+    {
+      "id": "TextVQA_VAL_36781",
+      "dataset": "TextVQA_VAL",
+      "parent": "pixel_7980fc8c889045a1f14ef72e17d44f1f747ddc49c8c979736f450da13c537c61",
+      "source_id": "36781",
+      "source_line": 2181,
+      "source_ordinal": 2179,
+      "image_source_index": "36780",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/9c2fce1df4d6157ea01778cdf2b42dc8b094f013dfb909f11b9b32d48133d50e.jpg",
+      "image_sha256": "9c2fce1df4d6157ea01778cdf2b42dc8b094f013dfb909f11b9b32d48133d50e",
+      "pixel_sha256": "7980fc8c889045a1f14ef72e17d44f1f747ddc49c8c979736f450da13c537c61",
+      "question": "what brand of alcohol is advertised on the wall of the stands?",
+      "prompt": "what brand of alcohol is advertised on the wall of the stands?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1326,
+      "image_grid_thw": [
+        1,
+        78,
+        68
+      ],
+      "group": "text_val"
+    },
+    {
+      "id": "TextVQA_VAL_36576",
+      "dataset": "TextVQA_VAL",
+      "parent": "pixel_ac34adea56c5a37190c9b198216be4fa94632573152638e00d9faf29286c4ed8",
+      "source_id": "36576",
+      "source_line": 1976,
+      "source_ordinal": 1974,
+      "image_source_index": "36575",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/babf788eb5e3a619958d55a5a0c35e74a545b2338bf23421e0aa8101352e3640.jpg",
+      "image_sha256": "babf788eb5e3a619958d55a5a0c35e74a545b2338bf23421e0aa8101352e3640",
+      "pixel_sha256": "ac34adea56c5a37190c9b198216be4fa94632573152638e00d9faf29286c4ed8",
+      "question": "what is the name of the bottle on the right?",
+      "prompt": "what is the name of the bottle on the right?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1369,
+      "image_grid_thw": [
+        1,
+        74,
+        74
+      ],
+      "group": "text_val"
+    },
+    {
+      "id": "TextVQA_VAL_39011",
+      "dataset": "TextVQA_VAL",
+      "parent": "pixel_8dea5e29b0b89cefb7f097b5faa59bfc1489a3327835d042339584d7209535b8",
+      "source_id": "39011",
+      "source_line": 4411,
+      "source_ordinal": 4409,
+      "image_source_index": "39011",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/c42c9dcccbb3a1659e52a64d2cab1a3a0bca3b3560747dc3566c4382b57d471e.jpg",
+      "image_sha256": "c42c9dcccbb3a1659e52a64d2cab1a3a0bca3b3560747dc3566c4382b57d471e",
+      "pixel_sha256": "8dea5e29b0b89cefb7f097b5faa59bfc1489a3327835d042339584d7209535b8",
+      "question": "what is the price of a bottle?",
+      "prompt": "what is the price of a bottle?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1302,
+      "image_grid_thw": [
+        1,
+        84,
+        62
+      ],
+      "group": "text_val"
+    },
+    {
+      "id": "TextVQA_VAL_36767",
+      "dataset": "TextVQA_VAL",
+      "parent": "pixel_98eb9bf5656fdc63f3e0d3b6a182d1331ab1d66f585cb91ff95bed3e6a2315ed",
+      "source_id": "36767",
+      "source_line": 2167,
+      "source_ordinal": 2165,
+      "image_source_index": "36766",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/842a10444a77c11e37dc0c87374644f5f3965c77b84e86ffb0763e52fda0bbf3.jpg",
+      "image_sha256": "842a10444a77c11e37dc0c87374644f5f3965c77b84e86ffb0763e52fda0bbf3",
+      "pixel_sha256": "98eb9bf5656fdc63f3e0d3b6a182d1331ab1d66f585cb91ff95bed3e6a2315ed",
+      "question": "what is this planes id number on the wing?",
+      "prompt": "what is this planes id number on the wing?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1320,
+      "image_grid_thw": [
+        1,
+        60,
+        88
+      ],
+      "group": "text_val"
+    },
+    {
+      "id": "TextVQA_VAL_39516",
+      "dataset": "TextVQA_VAL",
+      "parent": "pixel_30787eee1dcf8bcb3dc04d367a4ef23bd4ac102c2141b7af95bdf334d384a946",
+      "source_id": "39516",
+      "source_line": 4916,
+      "source_ordinal": 4914,
+      "image_source_index": "39516",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/1e854a1ee1cc6cfa5a31e9c2446c28a401e06eaa7f49bb766c992d7ec082b50b.jpg",
+      "image_sha256": "1e854a1ee1cc6cfa5a31e9c2446c28a401e06eaa7f49bb766c992d7ec082b50b",
+      "pixel_sha256": "30787eee1dcf8bcb3dc04d367a4ef23bd4ac102c2141b7af95bdf334d384a946",
+      "question": "what time is displayed here?",
+      "prompt": "what time is displayed here?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1332,
+      "image_grid_thw": [
+        1,
+        72,
+        74
+      ],
+      "group": "text_val"
+    },
+    {
+      "id": "TextVQA_VAL_35692",
+      "dataset": "TextVQA_VAL",
+      "parent": "pixel_a30204441c7d1479bd38bed28ce4293484c42768c6dc44e8a0585ff3f2d4efeb",
+      "source_id": "35692",
+      "source_line": 1092,
+      "source_ordinal": 1090,
+      "image_source_index": "35692",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/339cb800fa2491f747ae65d2fbcae83592d7262bcf5ea024ea0c7a6e0c745e4c.jpg",
+      "image_sha256": "339cb800fa2491f747ae65d2fbcae83592d7262bcf5ea024ea0c7a6e0c745e4c",
+      "pixel_sha256": "a30204441c7d1479bd38bed28ce4293484c42768c6dc44e8a0585ff3f2d4efeb",
+      "question": "what is the company on the jet?",
+      "prompt": "what is the company on the jet?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1302,
+      "image_grid_thw": [
+        1,
+        62,
+        84
+      ],
+      "group": "text_val"
+    },
+    {
+      "id": "TextVQA_VAL_36171",
+      "dataset": "TextVQA_VAL",
+      "parent": "pixel_19595a3053f40f0371e42accce10541a42c7f32cf555e8aa900b49789c05e03c",
+      "source_id": "36171",
+      "source_line": 1571,
+      "source_ordinal": 1569,
+      "image_source_index": "36170",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/69907b58781f39b5b36105c96a26ea76df25878166978cfc53a9497297f1b050.jpg",
+      "image_sha256": "69907b58781f39b5b36105c96a26ea76df25878166978cfc53a9497297f1b050",
+      "pixel_sha256": "19595a3053f40f0371e42accce10541a42c7f32cf555e8aa900b49789c05e03c",
+      "question": "who called swan lake a 'global phenomenon'?",
+      "prompt": "who called swan lake a 'global phenomenon'?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1302,
+      "image_grid_thw": [
+        1,
+        62,
+        84
+      ],
+      "group": "text_val"
+    },
+    {
+      "id": "TextVQA_VAL_36689",
+      "dataset": "TextVQA_VAL",
+      "parent": "pixel_0b16a06750015b98051a8a962a24273fa0969d26ea8f7eae2c0945dea00b5341",
+      "source_id": "36689",
+      "source_line": 2089,
+      "source_ordinal": 2087,
+      "image_source_index": "36689",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/aec3710401dbed6056a5011580b2f6efe75e13a650375aaf01f6d23aea31272d.jpg",
+      "image_sha256": "aec3710401dbed6056a5011580b2f6efe75e13a650375aaf01f6d23aea31272d",
+      "pixel_sha256": "0b16a06750015b98051a8a962a24273fa0969d26ea8f7eae2c0945dea00b5341",
+      "question": "what is the name of the tour company?",
+      "prompt": "what is the name of the tour company?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1302,
+      "image_grid_thw": [
+        1,
+        62,
+        84
+      ],
+      "group": "text_val"
+    },
+    {
+      "id": "TextVQA_VAL_38505",
+      "dataset": "TextVQA_VAL",
+      "parent": "pixel_374b6fd0e57be5b833182bb16adbec320f7bb3168afcb8361c88252feaa35d8f",
+      "source_id": "38505",
+      "source_line": 3905,
+      "source_ordinal": 3903,
+      "image_source_index": "38505",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/1092c8c58355bd2216ea7be7771b5542887326fc8cd60678d33032ff7b6481aa.jpg",
+      "image_sha256": "1092c8c58355bd2216ea7be7771b5542887326fc8cd60678d33032ff7b6481aa",
+      "pixel_sha256": "374b6fd0e57be5b833182bb16adbec320f7bb3168afcb8361c88252feaa35d8f",
+      "question": "who is wanted?",
+      "prompt": "who is wanted?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1302,
+      "image_grid_thw": [
+        1,
+        62,
+        84
+      ],
+      "group": "text_val"
+    },
+    {
+      "id": "ChartQA_TEST_1248",
+      "dataset": "ChartQA_TEST",
+      "parent": "pixel_6b5ff5def46a950019a01b20d5c7dc4ec0b93d266d0d0457629297e5fb03f6b8",
+      "source_id": "1248",
+      "source_line": 1249,
+      "source_ordinal": 1247,
+      "image_source_index": "1248",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/895750d7e3fe67a1bf61cd541f15c6aa854dd110f46e7fd0e61da20dd2472704.jpg",
+      "image_sha256": "895750d7e3fe67a1bf61cd541f15c6aa854dd110f46e7fd0e61da20dd2472704",
+      "pixel_sha256": "6b5ff5def46a950019a01b20d5c7dc4ec0b93d266d0d0457629297e5fb03f6b8",
+      "question": "What is the largest value of red bar?",
+      "prompt": "What is the largest value of red bar?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1290,
+      "image_grid_thw": [
+        1,
+        60,
+        86
+      ],
+      "group": "chart_color"
+    },
+    {
+      "id": "ChartQA_TEST_273",
+      "dataset": "ChartQA_TEST",
+      "parent": "pixel_c6c7cba9fac0fcb496106ef041f62aebe526687dde6c0fb50d6b49d54ffa4b26",
+      "source_id": "273",
+      "source_line": 274,
+      "source_ordinal": 272,
+      "image_source_index": "273",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/7671d95f07233dcc39752bb697cd0478070eefb997b3e1bdbd57873e2260d8f0.jpg",
+      "image_sha256": "7671d95f07233dcc39752bb697cd0478070eefb997b3e1bdbd57873e2260d8f0",
+      "pixel_sha256": "c6c7cba9fac0fcb496106ef041f62aebe526687dde6c0fb50d6b49d54ffa4b26",
+      "question": "What color represent Female share in service ?",
+      "prompt": "What color represent Female share in service ?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1333,
+      "image_grid_thw": [
+        1,
+        62,
+        86
+      ],
+      "group": "chart_color"
+    },
+    {
+      "id": "ChartQA_TEST_189",
+      "dataset": "ChartQA_TEST",
+      "parent": "pixel_531c75c71b42752473bb59d2761b25ca84e47804d53eab5e9a1c9595e089d44d",
+      "source_id": "189",
+      "source_line": 190,
+      "source_ordinal": 188,
+      "image_source_index": "189",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/f745abb6479228b5bcc1ea6b31d3c80e0a31bb697d82559ecb0f65cdf101cafc.jpg",
+      "image_sha256": "f745abb6479228b5bcc1ea6b31d3c80e0a31bb697d82559ecb0f65cdf101cafc",
+      "pixel_sha256": "531c75c71b42752473bb59d2761b25ca84e47804d53eab5e9a1c9595e089d44d",
+      "question": "Is the color of right-side bars lightest?",
+      "prompt": "Is the color of right-side bars lightest?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1295,
+      "image_grid_thw": [
+        1,
+        74,
+        70
+      ],
+      "group": "chart_color"
+    },
+    {
+      "id": "ChartQA_TEST_547",
+      "dataset": "ChartQA_TEST",
+      "parent": "pixel_7ab7ba98516db3015c7e5b49ea9f64a5035fecf043ebb4c2145679c85363f6f1",
+      "source_id": "547",
+      "source_line": 548,
+      "source_ordinal": 546,
+      "image_source_index": "547",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/61e0891d56c1817453a5961e13ecebd3407fe9fcd4bccbe3b5a337967b79b055.jpg",
+      "image_sha256": "61e0891d56c1817453a5961e13ecebd3407fe9fcd4bccbe3b5a337967b79b055",
+      "pixel_sha256": "7ab7ba98516db3015c7e5b49ea9f64a5035fecf043ebb4c2145679c85363f6f1",
+      "question": "How many color are shown in the bar graph?",
+      "prompt": "How many color are shown in the bar graph?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1316,
+      "image_grid_thw": [
+        1,
+        56,
+        94
+      ],
+      "group": "chart_color"
+    },
+    {
+      "id": "ChartQA_TEST_503",
+      "dataset": "ChartQA_TEST",
+      "parent": "pixel_240ef40e2c78bec57ffb2c7e255a8e245569647e3e9691acc9f42877380f64ef",
+      "source_id": "503",
+      "source_line": 504,
+      "source_ordinal": 502,
+      "image_source_index": "503",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/6a2f0326873251fbda19c40f10fd60ff64097ac6e16caf2e9f4fc62be1bcb6de.jpg",
+      "image_sha256": "6a2f0326873251fbda19c40f10fd60ff64097ac6e16caf2e9f4fc62be1bcb6de",
+      "pixel_sha256": "240ef40e2c78bec57ffb2c7e255a8e245569647e3e9691acc9f42877380f64ef",
+      "question": "What is the value of the longest blue bar??",
+      "prompt": "What is the value of the longest blue bar??\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1320,
+      "image_grid_thw": [
+        1,
+        66,
+        80
+      ],
+      "group": "chart_color"
+    },
+    {
+      "id": "ChartQA_TEST_138",
+      "dataset": "ChartQA_TEST",
+      "parent": "pixel_a94b1122c4d9d9a5f5fd65eab7e57f092c003b5865a5c3e4202e9623471ee61d",
+      "source_id": "138",
+      "source_line": 139,
+      "source_ordinal": 137,
+      "image_source_index": "138",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/58e7fe3713ae78b0fe12faa00e3b16abbf9f7ba29c535b30897398f806547ac7.jpg",
+      "image_sha256": "58e7fe3713ae78b0fe12faa00e3b16abbf9f7ba29c535b30897398f806547ac7",
+      "pixel_sha256": "a94b1122c4d9d9a5f5fd65eab7e57f092c003b5865a5c3e4202e9623471ee61d",
+      "question": "Is the median of the green bar greater than the median of the blue bar?",
+      "prompt": "Is the median of the green bar greater than the median of the blue bar?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1305,
+      "image_grid_thw": [
+        1,
+        90,
+        58
+      ],
+      "group": "chart_color"
+    },
+    {
+      "id": "ChartQA_TEST_195",
+      "dataset": "ChartQA_TEST",
+      "parent": "pixel_a91f88515a8536229e4b9ae125764127dee022f98be8e66875ba4d02b8515ad6",
+      "source_id": "195",
+      "source_line": 196,
+      "source_ordinal": 194,
+      "image_source_index": "195",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/72c344a2aa0975659c570e9dbef14a847efbb7baed33df8288f4636763fb055f.jpg",
+      "image_sha256": "72c344a2aa0975659c570e9dbef14a847efbb7baed33df8288f4636763fb055f",
+      "pixel_sha256": "a91f88515a8536229e4b9ae125764127dee022f98be8e66875ba4d02b8515ad6",
+      "question": "What does Green bar represents?",
+      "prompt": "What does Green bar represents?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1330,
+      "image_grid_thw": [
+        1,
+        70,
+        76
+      ],
+      "group": "chart_color"
+    },
+    {
+      "id": "ChartQA_TEST_911",
+      "dataset": "ChartQA_TEST",
+      "parent": "pixel_adc4c2236425ff525df628998223c1b0fbe5ef3f589bc2017e03af7e9e49d335",
+      "source_id": "911",
+      "source_line": 912,
+      "source_ordinal": 910,
+      "image_source_index": "911",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/e428a682d43129a4b72200431be9dae175db4b59a36a8a2367061696c1399b3f.jpg",
+      "image_sha256": "e428a682d43129a4b72200431be9dae175db4b59a36a8a2367061696c1399b3f",
+      "pixel_sha256": "adc4c2236425ff525df628998223c1b0fbe5ef3f589bc2017e03af7e9e49d335",
+      "question": "Was the light blue dot higher than the dark blue dot in any of the year?",
+      "prompt": "Was the light blue dot higher than the dark blue dot in any of the year?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1290,
+      "image_grid_thw": [
+        1,
+        60,
+        86
+      ],
+      "group": "chart_color"
+    },
+    {
+      "id": "ChartQA_TEST_1055",
+      "dataset": "ChartQA_TEST",
+      "parent": "pixel_e563998ef630a64635ee712a04f1d5c92f8e8f0b88ef4be6c120f520b71c8a45",
+      "source_id": "1055",
+      "source_line": 1056,
+      "source_ordinal": 1054,
+      "image_source_index": "1055",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/e5ef3510aaef29d755af7efb752ba95f1c1b30d858ff8ac024a6f8f635dadd46.jpg",
+      "image_sha256": "e5ef3510aaef29d755af7efb752ba95f1c1b30d858ff8ac024a6f8f635dadd46",
+      "pixel_sha256": "e563998ef630a64635ee712a04f1d5c92f8e8f0b88ef4be6c120f520b71c8a45",
+      "question": "What color changed the most in Google advertising metrics for medical advertisers as a result of coronavirus pandemic in the United States as of March 2020?",
+      "prompt": "What color changed the most in Google advertising metrics for medical advertisers as a result of coronavirus pandemic in the United States as of March 2020?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1290,
+      "image_grid_thw": [
+        1,
+        60,
+        86
+      ],
+      "group": "chart_color"
+    },
+    {
+      "id": "ChartQA_TEST_65",
+      "dataset": "ChartQA_TEST",
+      "parent": "pixel_9c8ca5e6a9acff0b5226b6719d7981c989612bc8d0ad9ea2e69d9865930361a3",
+      "source_id": "65",
+      "source_line": 66,
+      "source_ordinal": 64,
+      "image_source_index": "65",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/c66aae98703287b30fce4e45b9c89c2d414309a2f7da29269cc39b953eb1fa0a.jpg",
+      "image_sha256": "c66aae98703287b30fce4e45b9c89c2d414309a2f7da29269cc39b953eb1fa0a",
+      "pixel_sha256": "9c8ca5e6a9acff0b5226b6719d7981c989612bc8d0ad9ea2e69d9865930361a3",
+      "question": "What's the value of the largest yellow bar?",
+      "prompt": "What's the value of the largest yellow bar?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1287,
+      "image_grid_thw": [
+        1,
+        66,
+        78
+      ],
+      "group": "chart_color"
+    },
+    {
+      "id": "ChartQA_TEST_12",
+      "dataset": "ChartQA_TEST",
+      "parent": "pixel_334e0e20262fff0c020e3e956e5c8015af460310dc87b1720cfa556c3bf1ab98",
+      "source_id": "12",
+      "source_line": 13,
+      "source_ordinal": 11,
+      "image_source_index": "12",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/d264eedff38ed74c3b50aedb45ef149e01de551b8c28c740dab25f77989dd053.jpg",
+      "image_sha256": "d264eedff38ed74c3b50aedb45ef149e01de551b8c28c740dab25f77989dd053",
+      "pixel_sha256": "334e0e20262fff0c020e3e956e5c8015af460310dc87b1720cfa556c3bf1ab98",
+      "question": "What is the difference in value between Green bar and Orange bar?",
+      "prompt": "What is the difference in value between Green bar and Orange bar?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1333,
+      "image_grid_thw": [
+        1,
+        62,
+        86
+      ],
+      "group": "chart_color"
+    },
+    {
+      "id": "ChartQA_TEST_943",
+      "dataset": "ChartQA_TEST",
+      "parent": "pixel_497d6d255099eb4eabaaa3dfb8d771c8c29dc15ec430786c0eb0e6c859921281",
+      "source_id": "943",
+      "source_line": 944,
+      "source_ordinal": 942,
+      "image_source_index": "943",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/50eab2c72ad7e16697ceb1ad8c6347d2aac8f15d7ec0586e8fd132ad43b12154.jpg",
+      "image_sha256": "50eab2c72ad7e16697ceb1ad8c6347d2aac8f15d7ec0586e8fd132ad43b12154",
+      "pixel_sha256": "497d6d255099eb4eabaaa3dfb8d771c8c29dc15ec430786c0eb0e6c859921281",
+      "question": "Which two year the blue bar and dark blue bar value equal?",
+      "prompt": "Which two year the blue bar and dark blue bar value equal?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1290,
+      "image_grid_thw": [
+        1,
+        60,
+        86
+      ],
+      "group": "chart_color"
+    },
+    {
+      "id": "ChartQA_TEST_1629",
+      "dataset": "ChartQA_TEST",
+      "parent": "pixel_72cb91f2774f72be30c037405594686aeb3fdc53e4c1d8998886cc47cf4e7bfc",
+      "source_id": "1629",
+      "source_line": 1630,
+      "source_ordinal": 1628,
+      "image_source_index": "1629",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/2d4ac6a554ffbf3cb9e14d61c2de21e6399bea4808a0009a17b1ec262de32b7a.jpg",
+      "image_sha256": "2d4ac6a554ffbf3cb9e14d61c2de21e6399bea4808a0009a17b1ec262de32b7a",
+      "pixel_sha256": "72cb91f2774f72be30c037405594686aeb3fdc53e4c1d8998886cc47cf4e7bfc",
+      "question": "What percentage of the votes would Newt Gingrich get?",
+      "prompt": "What percentage of the votes would Newt Gingrich get?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1290,
+      "image_grid_thw": [
+        1,
+        60,
+        86
+      ],
+      "group": "chart_general"
+    },
+    {
+      "id": "ChartQA_TEST_2088",
+      "dataset": "ChartQA_TEST",
+      "parent": "pixel_36dea27f371a51366d93dfd583b481411b1df7ed0aa7a9294804736e6ed20647",
+      "source_id": "2088",
+      "source_line": 2089,
+      "source_ordinal": 2087,
+      "image_source_index": "2088",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/f07444f461368b380fa930d72ddef6806f5d3b24767e92e5f56983bec6c948b2.jpg",
+      "image_sha256": "f07444f461368b380fa930d72ddef6806f5d3b24767e92e5f56983bec6c948b2",
+      "pixel_sha256": "36dea27f371a51366d93dfd583b481411b1df7ed0aa7a9294804736e6ed20647",
+      "question": "What was the net sales of 3M's safety and industrial segment in 2020?",
+      "prompt": "What was the net sales of 3M's safety and industrial segment in 2020?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1290,
+      "image_grid_thw": [
+        1,
+        60,
+        86
+      ],
+      "group": "chart_general"
+    },
+    {
+      "id": "ChartQA_TEST_2365",
+      "dataset": "ChartQA_TEST",
+      "parent": "pixel_5c326b89b1ad577950fe3bf0dcec83078fb2e26dae851b31e27ae8d0bc153617",
+      "source_id": "2365",
+      "source_line": 2366,
+      "source_ordinal": 2364,
+      "image_source_index": "2365",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/6430f8acbab7a17520e225362d453548319f984843dbaa9291e0306a93f8c6c9.jpg",
+      "image_sha256": "6430f8acbab7a17520e225362d453548319f984843dbaa9291e0306a93f8c6c9",
+      "pixel_sha256": "5c326b89b1ad577950fe3bf0dcec83078fb2e26dae851b31e27ae8d0bc153617",
+      "question": "What percentage of voters in Belarus cast their ballots for Alexander Lukashenko?",
+      "prompt": "What percentage of voters in Belarus cast their ballots for Alexander Lukashenko?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1290,
+      "image_grid_thw": [
+        1,
+        60,
+        86
+      ],
+      "group": "chart_general"
+    },
+    {
+      "id": "ChartQA_TEST_1646",
+      "dataset": "ChartQA_TEST",
+      "parent": "pixel_d41ecf7955bc11d22c6e7088b8000e6b270eb456bf6e2d50267ace2023b12173",
+      "source_id": "1646",
+      "source_line": 1647,
+      "source_ordinal": 1645,
+      "image_source_index": "1646",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/8767e9086fd465e0c4acf5718a5661244270b7fcb712db52cc62eaab99ecc53a.jpg",
+      "image_sha256": "8767e9086fd465e0c4acf5718a5661244270b7fcb712db52cc62eaab99ecc53a",
+      "pixel_sha256": "d41ecf7955bc11d22c6e7088b8000e6b270eb456bf6e2d50267ace2023b12173",
+      "question": "What was the total income from ticketing of all 22 clubs in the 2011/12 season?",
+      "prompt": "What was the total income from ticketing of all 22 clubs in the 2011/12 season?\nAnswer the question using a single word or phrase.",
+      "native_visual_tokens": 1290,
+      "image_grid_thw": [
+        1,
+        60,
+        86
+      ],
+      "group": "chart_general"
+    },
+    {
+      "id": "RealWorldQA_43",
+      "dataset": "RealWorldQA",
+      "parent": "pixel_2fb017ad6766259d6dae047173492081c941ec07c1e0affeac34cca5a8db7019",
+      "source_id": "43",
+      "source_line": 45,
+      "source_ordinal": 43,
+      "image_source_index": "43",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/5881a8a5c4aec4af1186892f09c8dd4050a522e6447ceeadbc3bbc9ba5cdbf56.jpg",
+      "image_sha256": "5881a8a5c4aec4af1186892f09c8dd4050a522e6447ceeadbc3bbc9ba5cdbf56",
+      "pixel_sha256": "2fb017ad6766259d6dae047173492081c941ec07c1e0affeac34cca5a8db7019",
+      "question": "How many plants are in this image?",
+      "prompt": "Question: How many plants are in this image?\nOptions:\nA. There are no plants in this image.\nB. There are two plants in this image.\nC. There three plants in this image.\nPlease select the correct answer from the options above. \n",
+      "native_visual_tokens": 1430,
+      "image_grid_thw": [
+        1,
+        110,
+        52
+      ],
+      "options": {
+        "A": "There are no plants in this image.",
+        "B": "There are two plants in this image.",
+        "C": "There three plants in this image."
+      },
+      "group": "real"
+    },
+    {
+      "id": "RealWorldQA_355",
+      "dataset": "RealWorldQA",
+      "parent": "pixel_035e171865037b134660c30b3a21dad7b0b03e72ae56f986ca0ed583b20e5921",
+      "source_id": "355",
+      "source_line": 357,
+      "source_ordinal": 355,
+      "image_source_index": "355",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/b91e9c177c4f0dc8966447778caa001fceca2235ebe5bf7888626050eeed47e6.jpg",
+      "image_sha256": "b91e9c177c4f0dc8966447778caa001fceca2235ebe5bf7888626050eeed47e6",
+      "pixel_sha256": "035e171865037b134660c30b3a21dad7b0b03e72ae56f986ca0ed583b20e5921",
+      "question": "How many knobs are in this picture?",
+      "prompt": "Question: How many knobs are in this picture?\nOptions:\nA. There are two knobs in this photo.\nB. There are three knobs in this photo.\nC. There are five knobs in this photo.\nPlease select the correct answer from the options above. \n",
+      "native_visual_tokens": 1302,
+      "image_grid_thw": [
+        1,
+        62,
+        84
+      ],
+      "options": {
+        "A": "There are two knobs in this photo.",
+        "B": "There are three knobs in this photo.",
+        "C": "There are five knobs in this photo."
+      },
+      "group": "real"
+    },
+    {
+      "id": "RealWorldQA_401",
+      "dataset": "RealWorldQA",
+      "parent": "pixel_3e2cb7716196f2e727c350fc8795b1547c2697694fe57a9c3968e41b0015c7ef",
+      "source_id": "401",
+      "source_line": 403,
+      "source_ordinal": 401,
+      "image_source_index": "401",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/e82bcc38b6251f65beab75fa0975918a2de4d77085333624253cf077f76e7b54.jpg",
+      "image_sha256": "e82bcc38b6251f65beab75fa0975918a2de4d77085333624253cf077f76e7b54",
+      "pixel_sha256": "3e2cb7716196f2e727c350fc8795b1547c2697694fe57a9c3968e41b0015c7ef",
+      "question": "How many cabinets are there here?",
+      "prompt": "Question: How many cabinets are there here?\nOptions:\nA. There are seven cabinets here.\nB. There are four cabinets here.\nC. There are six cabinets here.\nPlease select the correct answer from the options above. \n",
+      "native_visual_tokens": 1302,
+      "image_grid_thw": [
+        1,
+        62,
+        84
+      ],
+      "options": {
+        "A": "There are seven cabinets here.",
+        "B": "There are four cabinets here.",
+        "C": "There are six cabinets here."
+      },
+      "group": "real"
+    },
+    {
+      "id": "RealWorldQA_712",
+      "dataset": "RealWorldQA",
+      "parent": "pixel_60d545e5d8d4fdd9dd670ed8575fa802b360d6d4385c8acd0c0d6d2d56a05bb6",
+      "source_id": "712",
+      "source_line": 714,
+      "source_ordinal": 712,
+      "image_source_index": "712",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/ea8466b68f2be83ae6a24ae8841010605d2d12bf5188a22996a575224c290021.jpg",
+      "image_sha256": "ea8466b68f2be83ae6a24ae8841010605d2d12bf5188a22996a575224c290021",
+      "pixel_sha256": "60d545e5d8d4fdd9dd670ed8575fa802b360d6d4385c8acd0c0d6d2d56a05bb6",
+      "question": "Which panel door is bigger?",
+      "prompt": "Question: Which panel door is bigger?\nOptions:\nA. Both panel doors are the same size.\nB. The panel door on the left is larger.\nC. The panel door on the right is larger.\nPlease select the correct answer from the options above. \n",
+      "native_visual_tokens": 1320,
+      "image_grid_thw": [
+        1,
+        88,
+        60
+      ],
+      "options": {
+        "A": "Both panel doors are the same size.",
+        "B": "The panel door on the left is larger.",
+        "C": "The panel door on the right is larger."
+      },
+      "group": "real"
+    },
+    {
+      "id": "RealWorldQA_759",
+      "dataset": "RealWorldQA",
+      "parent": "pixel_bfb22d12a9f4c96f5f88a2072e7df7d30afb2dc8928d7a139cdfd796dd16e59d",
+      "source_id": "759",
+      "source_line": 761,
+      "source_ordinal": 759,
+      "image_source_index": "759",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/251178bdc02ac7772e7be7c36cf63e107f6f40a585203fbf510b93d38d1b838f.jpg",
+      "image_sha256": "251178bdc02ac7772e7be7c36cf63e107f6f40a585203fbf510b93d38d1b838f",
+      "pixel_sha256": "bfb22d12a9f4c96f5f88a2072e7df7d30afb2dc8928d7a139cdfd796dd16e59d",
+      "question": "Where are the dogs relative to the apples?",
+      "prompt": "Question: Where are the dogs relative to the apples?\nOptions:\nA. The dogs are in front of the apples.\nB. The dogs are sitting right behind the apples.\nC. The dogs are to the right of the apples.\nPlease select the correct answer from the options above. \n",
+      "native_visual_tokens": 1320,
+      "image_grid_thw": [
+        1,
+        60,
+        88
+      ],
+      "options": {
+        "A": "The dogs are in front of the apples.",
+        "B": "The dogs are sitting right behind the apples.",
+        "C": "The dogs are to the right of the apples."
+      },
+      "group": "real"
+    },
+    {
+      "id": "RealWorldQA_440",
+      "dataset": "RealWorldQA",
+      "parent": "pixel_9bd8d5f634003a7ae8a90a6f50eeb3802fb2d8380898349928c1be09e96ce8c6",
+      "source_id": "440",
+      "source_line": 442,
+      "source_ordinal": 440,
+      "image_source_index": "440",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/46f15348660a83043ba6c7e38aa950e77a51ba6c83b40de3ec4b2d7e14adaa37.jpg",
+      "image_sha256": "46f15348660a83043ba6c7e38aa950e77a51ba6c83b40de3ec4b2d7e14adaa37",
+      "pixel_sha256": "9bd8d5f634003a7ae8a90a6f50eeb3802fb2d8380898349928c1be09e96ce8c6",
+      "question": "Where is the chapstick relative to the other items?",
+      "prompt": "Question: Where is the chapstick relative to the other items?\nOptions:\nA. The chapstick is located to the left of the other 2 items.\nB. There is no chapstick in the image.\nC. The chapstick is on top of the other items.\nPlease select the correct answer from the options above. \n",
+      "native_visual_tokens": 1540,
+      "image_grid_thw": [
+        1,
+        110,
+        56
+      ],
+      "options": {
+        "A": "The chapstick is located to the left of the other 2 items.",
+        "B": "There is no chapstick in the image.",
+        "C": "The chapstick is on top of the other items."
+      },
+      "group": "real"
+    },
+    {
+      "id": "RealWorldQA_695",
+      "dataset": "RealWorldQA",
+      "parent": "pixel_2e2b0f31a3511e8cd4963e44947702415464ece9b2c6e003c211ea4fcb590461",
+      "source_id": "695",
+      "source_line": 697,
+      "source_ordinal": 695,
+      "image_source_index": "695",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/9104a633b3c3e185f987b20d3ca25fd90cc9315a889a10fa490ec44c2e987e8c.jpg",
+      "image_sha256": "9104a633b3c3e185f987b20d3ca25fd90cc9315a889a10fa490ec44c2e987e8c",
+      "pixel_sha256": "2e2b0f31a3511e8cd4963e44947702415464ece9b2c6e003c211ea4fcb590461",
+      "question": "Which direction is the one way sign pointing?",
+      "prompt": "Question: Which direction is the one way sign pointing?\nOptions:\nA. Straight.\nB. To the right.\nC. To the left.\nPlease select the correct answer from the options above. \n",
+      "native_visual_tokens": 1430,
+      "image_grid_thw": [
+        1,
+        110,
+        52
+      ],
+      "options": {
+        "A": "Straight.",
+        "B": "To the right.",
+        "C": "To the left."
+      },
+      "group": "real"
+    },
+    {
+      "id": "RealWorldQA_242",
+      "dataset": "RealWorldQA",
+      "parent": "pixel_4871844835e0efdc0abe26d1086b4fed12ac76c65afaadb13a4215eab7b50cab",
+      "source_id": "242",
+      "source_line": 244,
+      "source_ordinal": 242,
+      "image_source_index": "242",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/7b40a313a91363421d414359592bdb2494107219268247a92b19ede5e090302c.jpg",
+      "image_sha256": "7b40a313a91363421d414359592bdb2494107219268247a92b19ede5e090302c",
+      "pixel_sha256": "4871844835e0efdc0abe26d1086b4fed12ac76c65afaadb13a4215eab7b50cab",
+      "question": "Where the blanket relative to the grey bench?",
+      "prompt": "Question: Where the blanket relative to the grey bench?\nOptions:\nA. The blanket is below the bench.\nB. The blanket is on top of the grey bench.\nC. The blanket is on the wall.\nPlease select the correct answer from the options above. \n",
+      "native_visual_tokens": 1302,
+      "image_grid_thw": [
+        1,
+        84,
+        62
+      ],
+      "options": {
+        "A": "The blanket is below the bench.",
+        "B": "The blanket is on top of the grey bench.",
+        "C": "The blanket is on the wall."
+      },
+      "group": "real"
+    },
+    {
+      "id": "TextVQA_TRAIN_14443__base",
+      "parent": "TextVQA:image:e1ca6d8af87bc0e2",
+      "dataset": "TextVQA_TRAIN",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/data/images/9d65f00f5f0a7e82a3432a10cb8aee0496249d2639e3b791b61058a48bf21ef7.jpg",
+      "image_sha256": "9d65f00f5f0a7e82a3432a10cb8aee0496249d2639e3b791b61058a48bf21ef7",
+      "pixel_sha256": "1dc9dd14761d45369934a66e5918e3c6c69456a503e91a1914812e787fa47a82",
+      "question": "what does the largest button say?",
+      "prompt": "what does the largest button say?\nAnswer the question using a single word or phrase.",
+      "source_wh": [
+        1024,
+        683
+      ],
+      "A_grid": [
+        1,
+        26,
+        40
+      ],
+      "C_grid": [
+        1,
+        60,
+        88
+      ],
+      "A_pixels": 219520,
+      "native_visual_tokens": 1320,
+      "group": "edit",
+      "family_id": "TextVQA_TRAIN_14443",
+      "variant": "base"
+    },
+    {
+      "id": "TextVQA_TRAIN_14443__target_edit",
+      "parent": "TextVQA:image:e1ca6d8af87bc0e2",
+      "dataset": "TextVQA_TRAIN",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/data/images/8bb8f1914d0b3a459583eb9ebf42fe9300ca5ffd7c4b5740fdcaf74f0511ea00.png",
+      "image_sha256": "8bb8f1914d0b3a459583eb9ebf42fe9300ca5ffd7c4b5740fdcaf74f0511ea00",
+      "pixel_sha256": "5be1e061c5d4cd84248b1cb8466687eb1ce623c8c9da66f456c9b5da072a11d0",
+      "question": "what does the largest button say?",
+      "prompt": "what does the largest button say?\nAnswer the question using a single word or phrase.",
+      "source_wh": [
+        1024,
+        683
+      ],
+      "A_grid": [
+        1,
+        26,
+        40
+      ],
+      "C_grid": [
+        1,
+        60,
+        88
+      ],
+      "A_pixels": 219520,
+      "native_visual_tokens": 1320,
+      "group": "edit",
+      "family_id": "TextVQA_TRAIN_14443",
+      "variant": "target"
+    },
+    {
+      "id": "TextVQA_TRAIN_14443__distractor_edit",
+      "parent": "TextVQA:image:e1ca6d8af87bc0e2",
+      "dataset": "TextVQA_TRAIN",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/data/images/e0418b264b14cae7a1cf10a626592528110fba3563ccfbffcf1a053474c6653e.png",
+      "image_sha256": "e0418b264b14cae7a1cf10a626592528110fba3563ccfbffcf1a053474c6653e",
+      "pixel_sha256": "4efe6f53d530e17773cc7d70aeaff6cca1df4b5374fc9d6d92a6082f97dedfff",
+      "question": "what does the largest button say?",
+      "prompt": "what does the largest button say?\nAnswer the question using a single word or phrase.",
+      "source_wh": [
+        1024,
+        683
+      ],
+      "A_grid": [
+        1,
+        26,
+        40
+      ],
+      "C_grid": [
+        1,
+        60,
+        88
+      ],
+      "A_pixels": 219520,
+      "native_visual_tokens": 1320,
+      "group": "edit",
+      "family_id": "TextVQA_TRAIN_14443",
+      "variant": "distractor"
+    },
+    {
+      "id": "TextVQA_TRAIN_31075__base",
+      "parent": "TextVQA:image:fa8b2a04e931691a",
+      "dataset": "TextVQA_TRAIN",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/data/images/70555f8942356762b90119793bbb0a6bee6f254b18b72fc03069b95133d31d5d.jpg",
+      "image_sha256": "70555f8942356762b90119793bbb0a6bee6f254b18b72fc03069b95133d31d5d",
+      "pixel_sha256": "871910d9a8ef0a86cc60a2421af8b95892ee74945be0760513e898be88dd06ed",
+      "question": "what is the top number on the watch?",
+      "prompt": "what is the top number on the watch?\nAnswer the question using a single word or phrase.",
+      "source_wh": [
+        1024,
+        575
+      ],
+      "A_grid": [
+        1,
+        24,
+        44
+      ],
+      "C_grid": [
+        1,
+        54,
+        96
+      ],
+      "A_pixels": 216384,
+      "native_visual_tokens": 1296,
+      "group": "edit",
+      "family_id": "TextVQA_TRAIN_31075",
+      "variant": "base"
+    },
+    {
+      "id": "TextVQA_TRAIN_31075__target_edit",
+      "parent": "TextVQA:image:fa8b2a04e931691a",
+      "dataset": "TextVQA_TRAIN",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/data/images/7eceb49248990ae2eb6d4bd725a1d19a0a45555c444f9c22f651db21a5cd7b0f.png",
+      "image_sha256": "7eceb49248990ae2eb6d4bd725a1d19a0a45555c444f9c22f651db21a5cd7b0f",
+      "pixel_sha256": "bf103884b42674685dbf786b8d3bfbf5a81b65af4b964566d1ee7587f08a93f0",
+      "question": "what is the top number on the watch?",
+      "prompt": "what is the top number on the watch?\nAnswer the question using a single word or phrase.",
+      "source_wh": [
+        1024,
+        575
+      ],
+      "A_grid": [
+        1,
+        24,
+        44
+      ],
+      "C_grid": [
+        1,
+        54,
+        96
+      ],
+      "A_pixels": 216384,
+      "native_visual_tokens": 1296,
+      "group": "edit",
+      "family_id": "TextVQA_TRAIN_31075",
+      "variant": "target"
+    },
+    {
+      "id": "TextVQA_TRAIN_31075__distractor_edit",
+      "parent": "TextVQA:image:fa8b2a04e931691a",
+      "dataset": "TextVQA_TRAIN",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/data/images/846e48eb6dba88e958d4617fc2f0adce16f54760dee16cd9a8c29d647428eca3.png",
+      "image_sha256": "846e48eb6dba88e958d4617fc2f0adce16f54760dee16cd9a8c29d647428eca3",
+      "pixel_sha256": "e2ff3a96f3285cbab255b2526a1c1e4b49952cd8f1ca1f6bf6bbb0ffd7dd6634",
+      "question": "what is the top number on the watch?",
+      "prompt": "what is the top number on the watch?\nAnswer the question using a single word or phrase.",
+      "source_wh": [
+        1024,
+        575
+      ],
+      "A_grid": [
+        1,
+        24,
+        44
+      ],
+      "C_grid": [
+        1,
+        54,
+        96
+      ],
+      "A_pixels": 216384,
+      "native_visual_tokens": 1296,
+      "group": "edit",
+      "family_id": "TextVQA_TRAIN_31075",
+      "variant": "distractor"
+    },
+    {
+      "id": "TextVQA_TRAIN_30993__base",
+      "parent": "TextVQA:image:e5a7685fe2d8686c",
+      "dataset": "TextVQA_TRAIN",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/data/images/9315f0b51f61a209d1f8427399548731f7ccded8c80633ee26d80a91a6d30675.jpg",
+      "image_sha256": "9315f0b51f61a209d1f8427399548731f7ccded8c80633ee26d80a91a6d30675",
+      "pixel_sha256": "42a73e45afd6510aea5e555638920d7815270200eb8d8c9e58c10f2c886b2cc5",
+      "question": "what number is displayed on the watch?",
+      "prompt": "what number is displayed on the watch?\nAnswer the question using a single word or phrase.",
+      "source_wh": [
+        1024,
+        576
+      ],
+      "A_grid": [
+        1,
+        24,
+        44
+      ],
+      "C_grid": [
+        1,
+        54,
+        96
+      ],
+      "A_pixels": 216384,
+      "native_visual_tokens": 1296,
+      "group": "edit",
+      "family_id": "TextVQA_TRAIN_30993",
+      "variant": "base"
+    },
+    {
+      "id": "TextVQA_TRAIN_30993__target_edit",
+      "parent": "TextVQA:image:e5a7685fe2d8686c",
+      "dataset": "TextVQA_TRAIN",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/data/images/29b5dde1a65934923bb792712a01350cf14cc0aaebc4ff958293ce18b7e5a464.png",
+      "image_sha256": "29b5dde1a65934923bb792712a01350cf14cc0aaebc4ff958293ce18b7e5a464",
+      "pixel_sha256": "09fb27f28aefa60a0ee34d99277f2cabb2a977dee0e3389d5f17a7b5973c7f90",
+      "question": "what number is displayed on the watch?",
+      "prompt": "what number is displayed on the watch?\nAnswer the question using a single word or phrase.",
+      "source_wh": [
+        1024,
+        576
+      ],
+      "A_grid": [
+        1,
+        24,
+        44
+      ],
+      "C_grid": [
+        1,
+        54,
+        96
+      ],
+      "A_pixels": 216384,
+      "native_visual_tokens": 1296,
+      "group": "edit",
+      "family_id": "TextVQA_TRAIN_30993",
+      "variant": "target"
+    },
+    {
+      "id": "TextVQA_TRAIN_30993__distractor_edit",
+      "parent": "TextVQA:image:e5a7685fe2d8686c",
+      "dataset": "TextVQA_TRAIN",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/data/images/b7581c2d9535c616ae488ef10f83297392cbfc998055dc90e41b65e063a37a58.png",
+      "image_sha256": "b7581c2d9535c616ae488ef10f83297392cbfc998055dc90e41b65e063a37a58",
+      "pixel_sha256": "9912067954976cca6712b36d6b23ca16bc92de5660edac6b9840e3b9ce338ddc",
+      "question": "what number is displayed on the watch?",
+      "prompt": "what number is displayed on the watch?\nAnswer the question using a single word or phrase.",
+      "source_wh": [
+        1024,
+        576
+      ],
+      "A_grid": [
+        1,
+        24,
+        44
+      ],
+      "C_grid": [
+        1,
+        54,
+        96
+      ],
+      "A_pixels": 216384,
+      "native_visual_tokens": 1296,
+      "group": "edit",
+      "family_id": "TextVQA_TRAIN_30993",
+      "variant": "distractor"
+    },
+    {
+      "id": "TextVQA_TRAIN_1513__base",
+      "parent": "TextVQA:image:431967a54cb13eea",
+      "dataset": "TextVQA_TRAIN",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/data/images/06da9ec3ff1d894c07130c09285ded6189f5c7b0a64c8d788501f3ea63a61490.jpg",
+      "image_sha256": "06da9ec3ff1d894c07130c09285ded6189f5c7b0a64c8d788501f3ea63a61490",
+      "pixel_sha256": "a7e0f07492b17589b7029f34e200166b575faadf1986271baaa4576616af4842",
+      "question": "what does the screen say?",
+      "prompt": "what does the screen say?\nAnswer the question using a single word or phrase.",
+      "source_wh": [
+        1024,
+        683
+      ],
+      "A_grid": [
+        1,
+        26,
+        40
+      ],
+      "C_grid": [
+        1,
+        60,
+        88
+      ],
+      "A_pixels": 219520,
+      "native_visual_tokens": 1320,
+      "group": "edit",
+      "family_id": "TextVQA_TRAIN_1513",
+      "variant": "base"
+    },
+    {
+      "id": "TextVQA_TRAIN_1513__target_edit",
+      "parent": "TextVQA:image:431967a54cb13eea",
+      "dataset": "TextVQA_TRAIN",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/data/images/d8a3f51417c396979db4d5aef2b5ba77a76d88d92614984fa23ff6e55d5b0478.png",
+      "image_sha256": "d8a3f51417c396979db4d5aef2b5ba77a76d88d92614984fa23ff6e55d5b0478",
+      "pixel_sha256": "ed9ef5fd7fd078f3f01e16a5a36077a8f127881fa90c3a231890f204299b883c",
+      "question": "what does the screen say?",
+      "prompt": "what does the screen say?\nAnswer the question using a single word or phrase.",
+      "source_wh": [
+        1024,
+        683
+      ],
+      "A_grid": [
+        1,
+        26,
+        40
+      ],
+      "C_grid": [
+        1,
+        60,
+        88
+      ],
+      "A_pixels": 219520,
+      "native_visual_tokens": 1320,
+      "group": "edit",
+      "family_id": "TextVQA_TRAIN_1513",
+      "variant": "target"
+    },
+    {
+      "id": "TextVQA_TRAIN_1513__distractor_edit",
+      "parent": "TextVQA:image:431967a54cb13eea",
+      "dataset": "TextVQA_TRAIN",
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/data/images/683bed2e95afe622d88b31f54f7e1661025f8164e10498a7f2ba99cf2f0e29a9.png",
+      "image_sha256": "683bed2e95afe622d88b31f54f7e1661025f8164e10498a7f2ba99cf2f0e29a9",
+      "pixel_sha256": "9c7568c6b844fe39fdc1200e41ce9ace5feda5334198e4aaa33d5e6825cc5886",
+      "question": "what does the screen say?",
+      "prompt": "what does the screen say?\nAnswer the question using a single word or phrase.",
+      "source_wh": [
+        1024,
+        683
+      ],
+      "A_grid": [
+        1,
+        26,
+        40
+      ],
+      "C_grid": [
+        1,
+        60,
+        88
+      ],
+      "A_pixels": 219520,
+      "native_visual_tokens": 1320,
+      "group": "edit",
+      "family_id": "TextVQA_TRAIN_1513",
+      "variant": "distractor"
+    }
+  ],
+  "groups": {
+    "text_train": [
+      "TextVQA_TRAIN_8160",
+      "TextVQA_TRAIN_12123",
+      "TextVQA_TRAIN_11173",
+      "TextVQA_TRAIN_14680",
+      "TextVQA_TRAIN_10580",
+      "TextVQA_TRAIN_23665",
+      "TextVQA_TRAIN_27489",
+      "TextVQA_TRAIN_29492",
+      "TextVQA_TRAIN_6629",
+      "TextVQA_TRAIN_23430",
+      "TextVQA_TRAIN_11848",
+      "TextVQA_TRAIN_9794"
+    ],
+    "text_val": [
+      "TextVQA_VAL_36037",
+      "TextVQA_VAL_35928",
+      "TextVQA_VAL_37728",
+      "TextVQA_VAL_36781",
+      "TextVQA_VAL_36576",
+      "TextVQA_VAL_39011",
+      "TextVQA_VAL_36767",
+      "TextVQA_VAL_39516",
+      "TextVQA_VAL_35692",
+      "TextVQA_VAL_36171",
+      "TextVQA_VAL_36689",
+      "TextVQA_VAL_38505"
+    ],
+    "chart_color": [
+      "ChartQA_TEST_1248",
+      "ChartQA_TEST_273",
+      "ChartQA_TEST_189",
+      "ChartQA_TEST_547",
+      "ChartQA_TEST_503",
+      "ChartQA_TEST_138",
+      "ChartQA_TEST_195",
+      "ChartQA_TEST_911",
+      "ChartQA_TEST_1055",
+      "ChartQA_TEST_65",
+      "ChartQA_TEST_12",
+      "ChartQA_TEST_943"
+    ],
+    "chart_general": [
+      "ChartQA_TEST_1629",
+      "ChartQA_TEST_2088",
+      "ChartQA_TEST_2365",
+      "ChartQA_TEST_1646"
+    ],
+    "real": [
+      "RealWorldQA_43",
+      "RealWorldQA_355",
+      "RealWorldQA_401",
+      "RealWorldQA_712",
+      "RealWorldQA_759",
+      "RealWorldQA_440",
+      "RealWorldQA_695",
+      "RealWorldQA_242"
+    ],
+    "edit": [
+      "TextVQA_TRAIN_14443__base",
+      "TextVQA_TRAIN_14443__target_edit",
+      "TextVQA_TRAIN_14443__distractor_edit",
+      "TextVQA_TRAIN_31075__base",
+      "TextVQA_TRAIN_31075__target_edit",
+      "TextVQA_TRAIN_31075__distractor_edit",
+      "TextVQA_TRAIN_30993__base",
+      "TextVQA_TRAIN_30993__target_edit",
+      "TextVQA_TRAIN_30993__distractor_edit",
+      "TextVQA_TRAIN_1513__base",
+      "TextVQA_TRAIN_1513__target_edit",
+      "TextVQA_TRAIN_1513__distractor_edit"
+    ]
+  },
+  "gates": [
+    "TextVQA_VAL_36037",
+    "ChartQA_TEST_1248"
+  ],
+  "timing": [
+    "TextVQA_TRAIN_12123",
+    "TextVQA_TRAIN_11173",
+    "TextVQA_VAL_35928",
+    "TextVQA_VAL_37728",
+    "ChartQA_TEST_273",
+    "ChartQA_TEST_189",
+    "RealWorldQA_355",
+    "RealWorldQA_401"
+  ]
+}

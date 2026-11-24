@@ -1,0 +1,311 @@
+{
+  "post_hoc": true,
+  "uses_gold_for_extraction": false,
+  "groups": {
+    "adaptvision_full_no_tool": {
+      "text_train": {
+        "n": 6,
+        "strict_score_pct": 50.0,
+        "extracted_score_pct": 66.66666666666667
+      },
+      "text_all": {
+        "n": 12,
+        "strict_score_pct": 33.333333333333336,
+        "extracted_score_pct": 50.0
+      },
+      "text_val": {
+        "n": 6,
+        "strict_score_pct": 16.666666666666668,
+        "extracted_score_pct": 33.333333333333336
+      },
+      "chart_color": {
+        "n": 6,
+        "strict_score_pct": 50.0,
+        "extracted_score_pct": 66.66666666666667
+      },
+      "chart_general": {
+        "n": 4,
+        "strict_score_pct": 0.0,
+        "extracted_score_pct": 50.0
+      },
+      "real": {
+        "n": 4,
+        "strict_score_pct": 75.0,
+        "extracted_score_pct": 75.0
+      }
+    },
+    "adaptvision_official": {
+      "text_train": {
+        "n": 6,
+        "strict_score_pct": 16.666666666666668,
+        "extracted_score_pct": 50.0
+      },
+      "text_all": {
+        "n": 12,
+        "strict_score_pct": 16.666666666666668,
+        "extracted_score_pct": 49.166666666666664
+      },
+      "text_val": {
+        "n": 6,
+        "strict_score_pct": 16.666666666666668,
+        "extracted_score_pct": 48.333333333333336
+      },
+      "chart_color": {
+        "n": 6,
+        "strict_score_pct": 0.0,
+        "extracted_score_pct": 50.0
+      },
+      "chart_general": {
+        "n": 4,
+        "strict_score_pct": 0.0,
+        "extracted_score_pct": 75.0
+      },
+      "real": {
+        "n": 4,
+        "strict_score_pct": 75.0,
+        "extracted_score_pct": 75.0
+      }
+    },
+    "adaptvision_low_no_tool": {
+      "text_train": {
+        "n": 6,
+        "strict_score_pct": 60.0,
+        "extracted_score_pct": 76.66666666666666
+      },
+      "text_all": {
+        "n": 12,
+        "strict_score_pct": 46.666666666666664,
+        "extracted_score_pct": 63.333333333333336
+      },
+      "text_val": {
+        "n": 6,
+        "strict_score_pct": 33.333333333333336,
+        "extracted_score_pct": 50.0
+      },
+      "chart_color": {
+        "n": 6,
+        "strict_score_pct": 33.333333333333336,
+        "extracted_score_pct": 50.0
+      },
+      "chart_general": {
+        "n": 4,
+        "strict_score_pct": 0.0,
+        "extracted_score_pct": 75.0
+      },
+      "real": {
+        "n": 4,
+        "strict_score_pct": 75.0,
+        "extracted_score_pct": 75.0
+      }
+    }
+  },
+  "rewrites": [
+    {
+      "id": "TextVQA_TRAIN_8160",
+      "arm": "adaptvision_full_no_tool",
+      "rule": "yes_no_prefix",
+      "original_response": "Yes, HSBC is plastered on this building.",
+      "extracted_response": "Yes",
+      "original_score": 0.0,
+      "extracted_score": 1.0
+    },
+    {
+      "id": "TextVQA_TRAIN_8160",
+      "arm": "adaptvision_official",
+      "rule": "yes_no_prefix",
+      "original_response": "Yes, HSBC is plastered on this building.",
+      "extracted_response": "Yes",
+      "original_score": 0.0,
+      "extracted_score": 1.0
+    },
+    {
+      "id": "TextVQA_TRAIN_8160",
+      "arm": "adaptvision_low_no_tool",
+      "rule": "yes_no_prefix",
+      "original_response": "Yes, HSBC is plastered on this building.",
+      "extracted_response": "Yes",
+      "original_score": 0.0,
+      "extracted_score": 1.0
+    },
+    {
+      "id": "TextVQA_TRAIN_12123",
+      "arm": "adaptvision_official",
+      "rule": "single_box",
+      "original_response": "The year mentioned on the sign is \\boxed{2008}.",
+      "extracted_response": "2008",
+      "original_score": 0.0,
+      "extracted_score": 1.0
+    },
+    {
+      "id": "TextVQA_VAL_37728",
+      "arm": "adaptvision_full_no_tool",
+      "rule": "single_box",
+      "original_response": "The year displayed is \\boxed{1928}.",
+      "extracted_response": "1928",
+      "original_score": 0.0,
+      "extracted_score": 1.0
+    },
+    {
+      "id": "TextVQA_VAL_37728",
+      "arm": "adaptvision_low_no_tool",
+      "rule": "single_box",
+      "original_response": "The year displayed is \\boxed{1928}.",
+      "extracted_response": "1928",
+      "original_score": 0.0,
+      "extracted_score": 1.0
+    },
+    {
+      "id": "TextVQA_VAL_37728",
+      "arm": "adaptvision_official",
+      "rule": "single_box",
+      "original_response": "The year displayed is \\boxed{1928}.",
+      "extracted_response": "1928",
+      "original_score": 0.0,
+      "extracted_score": 1.0
+    },
+    {
+      "id": "TextVQA_VAL_39011",
+      "arm": "adaptvision_official",
+      "rule": "single_box",
+      "original_response": "The price of a bottle is \\boxed{0.69}.",
+      "extracted_response": "0.69",
+      "original_score": 0.0,
+      "extracted_score": 0.9
+    },
+    {
+      "id": "ChartQA_TEST_1248",
+      "arm": "adaptvision_low_no_tool",
+      "rule": "single_box",
+      "original_response": "The largest value of the red bar is \\boxed{25}.",
+      "extracted_response": "25",
+      "original_score": 0.0,
+      "extracted_score": 1.0
+    },
+    {
+      "id": "ChartQA_TEST_1248",
+      "arm": "adaptvision_full_no_tool",
+      "rule": "single_box",
+      "original_response": "The largest value of the red bar is \\boxed{25}.",
+      "extracted_response": "25",
+      "original_score": 0.0,
+      "extracted_score": 1.0
+    },
+    {
+      "id": "ChartQA_TEST_1248",
+      "arm": "adaptvision_official",
+      "rule": "single_box",
+      "original_response": "The largest value of the red bar is \\boxed{25}.",
+      "extracted_response": "25",
+      "original_score": 0.0,
+      "extracted_score": 1.0
+    },
+    {
+      "id": "ChartQA_TEST_189",
+      "arm": "adaptvision_official",
+      "rule": "yes_no_prefix",
+      "original_response": "Yes, the color of the right-side bars is the lightest.",
+      "extracted_response": "Yes",
+      "original_score": 0.0,
+      "extracted_score": 1.0
+    },
+    {
+      "id": "ChartQA_TEST_547",
+      "arm": "adaptvision_official",
+      "rule": "single_box",
+      "original_response": "There are \\boxed{2} colors shown in the bar graph.",
+      "extracted_response": "2",
+      "original_score": 0.0,
+      "extracted_score": 1.0
+    },
+    {
+      "id": "ChartQA_TEST_503",
+      "arm": "adaptvision_official",
+      "rule": "single_box",
+      "original_response": "The value of the longest blue bar is \\boxed{67}.",
+      "extracted_response": "67",
+      "original_score": 0.0,
+      "extracted_score": 0.0
+    },
+    {
+      "id": "ChartQA_TEST_1629",
+      "arm": "adaptvision_official",
+      "rule": "single_box",
+      "original_response": "The percentage of the votes Newt Gingrich would get is \\boxed{40}.",
+      "extracted_response": "40",
+      "original_score": 0.0,
+      "extracted_score": 0.0
+    },
+    {
+      "id": "ChartQA_TEST_2088",
+      "arm": "adaptvision_low_no_tool",
+      "rule": "single_box",
+      "original_response": "The net sales of 3M's safety and industrial segment in 2020 were \\boxed{11767} million U.S. dollars.",
+      "extracted_response": "11767",
+      "original_score": 0.0,
+      "extracted_score": 1.0
+    },
+    {
+      "id": "ChartQA_TEST_2088",
+      "arm": "adaptvision_official",
+      "rule": "single_box",
+      "original_response": "The net sales of 3M's safety and industrial segment in 2020 was \\boxed{11767} million U.S. dollars.",
+      "extracted_response": "11767",
+      "original_score": 0.0,
+      "extracted_score": 1.0
+    },
+    {
+      "id": "ChartQA_TEST_2088",
+      "arm": "adaptvision_full_no_tool",
+      "rule": "single_box",
+      "original_response": "The net sales of 3M's safety and industrial segment in 2020 was \\boxed{11767} million U.S. dollars.",
+      "extracted_response": "11767",
+      "original_score": 0.0,
+      "extracted_score": 1.0
+    },
+    {
+      "id": "ChartQA_TEST_2365",
+      "arm": "adaptvision_low_no_tool",
+      "rule": "single_box",
+      "original_response": "The percentage of voters in Belarus who cast their ballots for Alexander Lukashenko is \\boxed{80.1}.",
+      "extracted_response": "80.1",
+      "original_score": 0.0,
+      "extracted_score": 1.0
+    },
+    {
+      "id": "ChartQA_TEST_2365",
+      "arm": "adaptvision_official",
+      "rule": "single_box",
+      "original_response": "The percentage of voters in Belarus who cast their ballots for Alexander Lukashenko is \\boxed{80.1}.",
+      "extracted_response": "80.1",
+      "original_score": 0.0,
+      "extracted_score": 1.0
+    },
+    {
+      "id": "ChartQA_TEST_1646",
+      "arm": "adaptvision_full_no_tool",
+      "rule": "single_box",
+      "original_response": "The total income from ticketing of all 22 clubs in the 2011/12 season was \\boxed{46.5} million euros.",
+      "extracted_response": "46.5",
+      "original_score": 0.0,
+      "extracted_score": 1.0
+    },
+    {
+      "id": "ChartQA_TEST_1646",
+      "arm": "adaptvision_official",
+      "rule": "single_box",
+      "original_response": "The total income from ticketing of all 22 clubs in the 2011/12 season was \\boxed{46.5} million euros.",
+      "extracted_response": "46.5",
+      "original_score": 0.0,
+      "extracted_score": 1.0
+    },
+    {
+      "id": "ChartQA_TEST_1646",
+      "arm": "adaptvision_low_no_tool",
+      "rule": "single_box",
+      "original_response": "The total income from ticketing of all 22 clubs in the 2011/12 season was \\boxed{46.5} million euros.",
+      "extracted_response": "46.5",
+      "original_score": 0.0,
+      "extracted_score": 1.0
+    }
+  ]
+}

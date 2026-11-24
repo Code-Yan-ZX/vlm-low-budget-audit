@@ -1,0 +1,31 @@
+{
+  "stage": "inference_complete",
+  "pid": 3366780,
+  "updated_unix": 1795520463.256977,
+  "count": {
+    "gate": 38,
+    "qa": 1792,
+    "timing": 256,
+    "warmup": 16
+  },
+  "arms": [
+    "rres20",
+    "uniform118",
+    "hawk20",
+    "connector_dense_mean",
+    "connector_dense_premerger",
+    "connector_dense_long",
+    "connector_sparse_long",
+    "connector_native_detail",
+    "connector_native_smooth",
+    "decoder_block_early",
+    "decoder_block_middle",
+    "decoder_block_late",
+    "decoder_head_ablate_target",
+    "decoder_head_ablate_random",
+    "decoder_visual_gain_target",
+    "decoder_visual_gain_random"
+  ],
+  "interrupted_arms": {},
+  "exit_code": 0
+}

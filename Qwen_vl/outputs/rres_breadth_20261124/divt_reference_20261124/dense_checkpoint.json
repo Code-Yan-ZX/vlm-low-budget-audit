@@ -1,0 +1,47 @@
+{
+  "repository": "liuhaotian/llava-v1.5-7b",
+  "revision": "4481d270cc22fd5c4d1bb5df129622006ccd9234",
+  "path": "/media/disk2/YZX/research/model/official_reproduction/llava-v1.5-7b-dense-4481d270",
+  "files": {
+    "config.json": {
+      "size": 1161,
+      "sha256": "f112de882e31171a105f0d3f69d9e6e8700a40149f0944f4b507d3a41789e492",
+      "verified_hub_lfs": false
+    },
+    "generation_config.json": {
+      "size": 124,
+      "sha256": "e453057ea6a89d902d7326b3addbe312a7a6c8faabf777a521c9f2d563f79b8d",
+      "verified_hub_lfs": false
+    },
+    "special_tokens_map.json": {
+      "size": 438,
+      "sha256": "719833ff26ac897a3ec8ed946028a135de2a351470af59b4008744ab1f0ee9b7",
+      "verified_hub_lfs": false
+    },
+    "tokenizer.model": {
+      "size": 499723,
+      "sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+      "verified_hub_lfs": true
+    },
+    "tokenizer_config.json": {
+      "size": 749,
+      "sha256": "cf01145c6de57f061991ff871e85d0402c38481f968daea8874c431cd0c7740f",
+      "verified_hub_lfs": false
+    },
+    "pytorch_model.bin.index.json": {
+      "size": 27068,
+      "sha256": "487578d3f7ec21c057596d0f9dc71084acc349eb8f13bd8b5af86c26460f2d31",
+      "verified_hub_lfs": false
+    },
+    "pytorch_model-00001-of-00002.bin": {
+      "size": 9976634558,
+      "sha256": "492fdfa63cf314097d99da81a3586d54a97adc1471a0ae0535f5caa269b86314",
+      "verified_hub_lfs": true
+    },
+    "pytorch_model-00002-of-00002.bin": {
+      "size": 3542276251,
+      "sha256": "c0eb94eb3fa578a4c63567f2eca6b0acf6a44a891c257aca0df88ffa891de72e",
+      "verified_hub_lfs": true
+    }
+  }
+}

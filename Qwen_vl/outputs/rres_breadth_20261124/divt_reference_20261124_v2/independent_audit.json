@@ -1,0 +1,72 @@
+{
+  "status": "pass",
+  "freeze_sha256": "2bf39faa9e5ac7ed20cf7685eb902c40a3c919429ab60818e423c5f463763e83",
+  "request_counts": {
+    "divt": {
+      "qa": 24,
+      "timing": 18,
+      "warmup": 1
+    },
+    "dense": {
+      "qa": 24,
+      "timing": 18,
+      "warmup": 1
+    }
+  },
+  "matched_actual_qa_prompts": 24,
+  "resource_competition_observations": 0,
+  "fixed_16_checked": 36,
+  "warmups_also_fixed16": 2,
+  "quality": {
+    "TextVQA_VAL": {
+      "diff_pp": 0.0,
+      "gain": 1,
+      "loss": 1,
+      "n": 8
+    },
+    "ChartQA_TEST": {
+      "diff_pp": 12.5,
+      "gain": 1,
+      "loss": 0,
+      "n": 8
+    },
+    "RealWorldQA": {
+      "diff_pp": -12.5,
+      "gain": 0,
+      "loss": 1,
+      "n": 8
+    }
+  },
+  "runtime": {
+    "divt": {
+      "range": [
+        47,
+        135
+      ],
+      "mean": 73.375,
+      "fixed16_ms": 701.3930222019553,
+      "first_token_ms": 183.0912409350276
+    },
+    "dense": {
+      "range": [
+        576,
+        576
+      ],
+      "mean": 576,
+      "fixed16_ms": 766.0812716931105,
+      "first_token_ms": 214.73691705614328
+    }
+  },
+  "preserved_v1_warmups": {
+    "divt": {
+      "requests_sha256": "bda29e0ad741724304fbfa1933f0e7eef92b4e8bbb5b7f6d523704bbb88fa798",
+      "generated_tokens": 4,
+      "last_token": 2
+    },
+    "dense": {
+      "requests_sha256": "6e7adb35cdc14ccb72d39c1379706dca14b1fd84872f34c4177cc6e0e2530522",
+      "generated_tokens": 3,
+      "last_token": 2
+    }
+  }
+}

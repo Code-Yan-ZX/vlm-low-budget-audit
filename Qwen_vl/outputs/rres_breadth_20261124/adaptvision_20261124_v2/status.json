@@ -1,0 +1,10 @@
+{
+  "failed_at": "2026-11-24T12:09:44.053222+00:00",
+  "phase": "failed",
+  "previous_status": {
+    "gpu_pids": [],
+    "phase": "model_load",
+    "pid": 3441299,
+    "started_at": "2026-11-24T12:06:20.031685+00:00"
+  }
+}

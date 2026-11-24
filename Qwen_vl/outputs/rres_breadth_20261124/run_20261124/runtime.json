@@ -1,0 +1,260 @@
+{
+  "method": "HAWK full benchmark: original release and explicitly defined local combinations",
+  "upstream": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK",
+  "upstream_commit": "3af20714738cb339f687fd9d110a39b257418104",
+  "model_path": "/data/models/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "device": "cuda:0",
+  "torch_version": "2.5.1+cu124",
+  "transformers_version": "4.52.0",
+  "qwen_vl_utils_version": "0.0.11",
+  "dtype": "bfloat16",
+  "attn_implementation": "sdpa",
+  "setup_seconds": 2.0768918450921774,
+  "model_load_seconds": 51.970057506114244,
+  "base_generation_config": {
+    "max_length": 20,
+    "max_new_tokens": null,
+    "min_length": 0,
+    "min_new_tokens": null,
+    "early_stopping": false,
+    "max_time": null,
+    "stop_strings": null,
+    "do_sample": true,
+    "num_beams": 1,
+    "num_beam_groups": 1,
+    "penalty_alpha": null,
+    "dola_layers": null,
+    "use_cache": true,
+    "cache_implementation": null,
+    "cache_config": null,
+    "return_legacy_cache": null,
+    "prefill_chunk_size": null,
+    "temperature": 1e-06,
+    "top_k": 50,
+    "top_p": 1.0,
+    "min_p": null,
+    "typical_p": 1.0,
+    "epsilon_cutoff": 0.0,
+    "eta_cutoff": 0.0,
+    "diversity_penalty": 0.0,
+    "repetition_penalty": 1.05,
+    "encoder_repetition_penalty": 1.0,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "bad_words_ids": null,
+    "force_words_ids": null,
+    "renormalize_logits": false,
+    "constraints": null,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "remove_invalid_values": false,
+    "exponential_decay_length_penalty": null,
+    "suppress_tokens": null,
+    "begin_suppress_tokens": null,
+    "forced_decoder_ids": null,
+    "sequence_bias": null,
+    "token_healing": false,
+    "guidance_scale": null,
+    "low_memory": null,
+    "watermarking_config": null,
+    "num_return_sequences": 1,
+    "output_attentions": false,
+    "output_hidden_states": false,
+    "output_scores": false,
+    "output_logits": null,
+    "return_dict_in_generate": false,
+    "pad_token_id": 151643,
+    "bos_token_id": 151643,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "encoder_no_repeat_ngram_size": 0,
+    "decoder_start_token_id": null,
+    "is_assistant": false,
+    "num_assistant_tokens": 20,
+    "num_assistant_tokens_schedule": "constant",
+    "assistant_confidence_threshold": 0.4,
+    "prompt_lookup_num_tokens": null,
+    "max_matching_ngram_size": null,
+    "assistant_early_exit": null,
+    "assistant_lookbehind": 10,
+    "target_lookbehind": 10,
+    "disable_compile": false,
+    "generation_kwargs": {},
+    "_from_model_config": false,
+    "transformers_version": "4.52.0",
+    "attn_implementation": "sdpa"
+  },
+  "checkpoint_loading_info": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "local_files_only": true,
+  "processor_config": {
+    "processor_class": "Qwen2_5_VLProcessor",
+    "processor": {
+      "processor_class": "Qwen2_5_VLProcessor"
+    },
+    "image_processor": {
+      "_processor_class": "Qwen2_5_VLProcessor",
+      "image_processor_type": "Qwen2VLImageProcessor",
+      "min_pixels": 3136,
+      "max_pixels": 12845056,
+      "size": {
+        "shortest_edge": 3136,
+        "longest_edge": 12845056
+      },
+      "do_resize": true,
+      "resample": 3,
+      "do_rescale": true,
+      "rescale_factor": 0.00392156862745098,
+      "do_normalize": true,
+      "image_mean": [
+        0.48145466,
+        0.4578275,
+        0.40821073
+      ],
+      "image_std": [
+        0.26862954,
+        0.26130258,
+        0.27577711
+      ],
+      "patch_size": 14,
+      "temporal_patch_size": 2,
+      "merge_size": 2,
+      "do_convert_rgb": true
+    },
+    "tokenizer_class": "Qwen2TokenizerFast",
+    "tokenizer_init_kwargs": {
+      "vocab_file": "/data/models/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/vocab.json",
+      "merges_file": "/data/models/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/merges.txt",
+      "unk_token": null,
+      "bos_token": null,
+      "eos_token": "<|im_end|>",
+      "pad_token": "<|endoftext|>",
+      "add_prefix_space": false,
+      "additional_special_tokens": [
+        "<|im_start|>",
+        "<|im_end|>",
+        "<|object_ref_start|>",
+        "<|object_ref_end|>",
+        "<|box_start|>",
+        "<|box_end|>",
+        "<|quad_start|>",
+        "<|quad_end|>",
+        "<|vision_start|>",
+        "<|vision_end|>",
+        "<|vision_pad|>",
+        "<|image_pad|>",
+        "<|video_pad|>"
+      ],
+      "chat_template": "{% set image_count = namespace(value=0) %}{% set video_count = namespace(value=0) %}{% for message in messages %}{% if loop.first and message['role'] != 'system' %}<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n{% endif %}<|im_start|>{{ message['role'] }}\n{% if message['content'] is string %}{{ message['content'] }}<|im_end|>\n{% else %}{% for content in message['content'] %}{% if content['type'] == 'image' or 'image' in content or 'image_url' in content %}{% set image_count.value = image_count.value + 1 %}{% if add_vision_id %}Picture {{ image_count.value }}: {% endif %}<|vision_start|><|image_pad|><|vision_end|>{% elif content['type'] == 'video' or 'video' in content %}{% set video_count.value = video_count.value + 1 %}{% if add_vision_id %}Video {{ video_count.value }}: {% endif %}<|vision_start|><|video_pad|><|vision_end|>{% elif 'text' in content %}{{ content['text'] }}{% endif %}{% endfor %}<|im_end|>\n{% endif %}{% endfor %}{% if add_generation_prompt %}<|im_start|>assistant\n{% endif %}",
+      "clean_up_tokenization_spaces": false,
+      "errors": "replace",
+      "model_max_length": 131072,
+      "split_special_tokens": false,
+      "add_bos_token": false,
+      "name_or_path": "/data/models/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5"
+    },
+    "tokenizer_special_tokens_map": {
+      "eos_token": "<|im_end|>",
+      "pad_token": "<|endoftext|>",
+      "additional_special_tokens": [
+        "<|im_start|>",
+        "<|im_end|>",
+        "<|object_ref_start|>",
+        "<|object_ref_end|>",
+        "<|box_start|>",
+        "<|box_end|>",
+        "<|quad_start|>",
+        "<|quad_end|>",
+        "<|vision_start|>",
+        "<|vision_end|>",
+        "<|vision_pad|>",
+        "<|image_pad|>",
+        "<|video_pad|>"
+      ]
+    },
+    "processor_chat_template": "{% set image_count = namespace(value=0) %}{% set video_count = namespace(value=0) %}{% for message in messages %}{% if loop.first and message['role'] != 'system' %}<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n{% endif %}<|im_start|>{{ message['role'] }}\n{% if message['content'] is string %}{{ message['content'] }}<|im_end|>\n{% else %}{% for content in message['content'] %}{% if content['type'] == 'image' or 'image' in content or 'image_url' in content %}{% set image_count.value = image_count.value + 1 %}{% if add_vision_id %}Picture {{ image_count.value }}: {% endif %}<|vision_start|><|image_pad|><|vision_end|>{% elif content['type'] == 'video' or 'video' in content %}{% set video_count.value = video_count.value + 1 %}{% if add_vision_id %}Video {{ video_count.value }}: {% endif %}<|vision_start|><|video_pad|><|vision_end|>{% elif 'text' in content %}{{ content['text'] }}{% endif %}{% endfor %}<|im_end|>\n{% endif %}{% endfor %}{% if add_generation_prompt %}<|im_start|>assistant\n{% endif %}",
+    "tokenizer_chat_template": "{% set image_count = namespace(value=0) %}{% set video_count = namespace(value=0) %}{% for message in messages %}{% if loop.first and message['role'] != 'system' %}<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n{% endif %}<|im_start|>{{ message['role'] }}\n{% if message['content'] is string %}{{ message['content'] }}<|im_end|>\n{% else %}{% for content in message['content'] %}{% if content['type'] == 'image' or 'image' in content or 'image_url' in content %}{% set image_count.value = image_count.value + 1 %}{% if add_vision_id %}Picture {{ image_count.value }}: {% endif %}<|vision_start|><|image_pad|><|vision_end|>{% elif content['type'] == 'video' or 'video' in content %}{% set video_count.value = video_count.value + 1 %}{% if add_vision_id %}Video {{ video_count.value }}: {% endif %}<|vision_start|><|video_pad|><|vision_end|>{% elif 'text' in content %}{{ content['text'] }}{% endif %}{% endfor %}<|im_end|>\n{% endif %}{% endfor %}{% if add_generation_prompt %}<|im_start|>assistant\n{% endif %}"
+  },
+  "dependency_metadata": {
+    "torchvision": {
+      "version": "0.20.1+cu124",
+      "module_path": "/home/dell/miniconda3/envs/vllm_prod/lib/python3.10/site-packages/torchvision/__init__.py"
+    },
+    "Pillow": {
+      "version": "11.0.0",
+      "module_path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/PIL/__init__.py"
+    },
+    "numpy": {
+      "version": "1.26.4",
+      "module_path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/numpy/__init__.py"
+    },
+    "qwen-vl-utils": {
+      "version": "0.0.11",
+      "module_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/qwen_vl_utils/__init__.py"
+    }
+  },
+  "author_generation_kwargs": {
+    "top_p": 0.001,
+    "top_k": 1,
+    "temperature": 0.01,
+    "repetition_penalty": 1.0
+  },
+  "source_sha256": {
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py": "5f2ed3702008df1379f4f4c00fdbc00450ca54479e2b3dc9f1d742c5f4674ff7",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/generation/utils.py": "d41edd728b20578a49a47b6e393b458b68af26235d246d796a5c056eab306483",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/src/hawk/pruning.py": "d1bae73c832ae9229b3c413ed240f2189e21a26b7f9d1d817d9dc0083c766d86",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/src/hawk/config.py": "b7f66434a35becde84f849c0aa161d1d8c33ac7f16858ccd3740fe9f70537381",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/evaluate_vlmeval.sh": "bfe5182e2af02a292dae4e3220a4593be41bd3823adbe53bcfb150c88c81c0dd"
+  },
+  "timing_scope": "source image open/geometry, author vision preparation, processor, host-to-device, HAWK scoring/selection, full vision encoder, prefill, decode and text decoding; post-generation tensor hashes/serialization excluded; model loading separate",
+  "memory_scope": "peak CUDA allocated/reserved includes resident model; reserved depends on allocator history",
+  "model_metadata_sha256": {
+    "/data/models/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/config.json": "77d9ec7321cc572e3579e2c84799c9cadaded63c49ce93b101733349fc330c43",
+    "/data/models/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/generation_config.json": "0a3aea82869fe29f20dc95ccf3e2bcff380eca1f5ad6447a4a4b37110b08e43e",
+    "/data/models/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/preprocessor_config.json": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0",
+    "/data/models/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/tokenizer_config.json": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56",
+    "/data/models/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/chat_template.json": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96"
+  },
+  "fixed_length_implementation": "min_new_tokens=max_new_tokens plus eos_token_id=None; author's V3 max-length compaction fix unchanged; actual cap1/cap16 output length must pass a separate gate",
+  "variants": {
+    "variants": [
+      "full",
+      "hawk20",
+      "hawk_entropy20",
+      "hawk_facility20",
+      "hawk_entropy_facility20",
+      "eadp20",
+      "rres20"
+    ],
+    "author_score_source_sha256": "9a0ed2407f7e72a1e691efb76bd5ec553410a57dd046f986d1a78c846137461f",
+    "entropy_AST_change": "Only scores.mean(dim=2) -> weighted query reduction; author's remaining body unchanged",
+    "facility_objective": "sum_j importance_j * max_selected_i (1+cos(v_i,v_j))/2",
+    "facility_complexity": "N^2 similarity memory; O(N^2 D) kernel; exact K-round O(KN^2) greedy",
+    "facility_minmax_precision": "FP32; exact mapped-boundary Top-K ties recorded, actual reversals rejected",
+    "stage_timing_scope": {
+      "pruning_total": "Entire pruning function, including LN/QK projections, scoring, selection and compaction; all variants including keep1",
+      "hawk_score": "compute_hawk_scores only, excluding LN/QK projections",
+      "topk_selection": "Original author select_keep_indices call when a request context is active",
+      "aggregation": "Nested durations overlap; do not sum pruning_total with its child stages",
+      "reference": "ContextNone delegates without extra event instrumentation"
+    },
+    "no_candidate_prefilter": true,
+    "off_context_exact_delegation": true
+  },
+  "eadp_source_sha256": "bf809614c207142b8a4fc945f29a8828688c88a2896ebd349d55c4a0b1a917e6",
+  "eadp_reference_scope": "same Qwen2.5 checkpoint/native image recipe; original helpers alpha=.5 beta=2; text-alone task prompt with add_special_tokens; K=ceil(.2N); not paper-number reproduction",
+  "instrumentation": {
+    "request_wall": "image open through synchronized generation and decoded text",
+    "stage_costs": "CUDA events; scorer/entropy/kernel/facility and vision; overlapping stages must not be summed blindly",
+    "first_logits": "wall to synchronized first lm_head output, before token sampling",
+    "first_token": "wall to synchronized first stopping-criterion call, after token sampling/concatenation",
+    "ordinary_runtime": "cache lengths/counters only; no per-token position tensor copies",
+    "gate_runtime": "full source IDs, mRoPE, cache slots, selected prefix and optional first logits"
+  }
+}
