@@ -1,0 +1,346 @@
+{
+  "state": "independent_pass",
+  "freeze_items": 4043,
+  "freeze_sha256": "22769ebb4428ff3dece393eccae86663668913d0480b52d1374bd442f7496d0e",
+  "weights_stat_verified": 5,
+  "current_sqlite_payloads_matched": 6322,
+  "actual_one_vit": 6322,
+  "raw_prior_sqlite_witnesses_matched": 10000,
+  "scored_arm_questions_matched": 16024,
+  "official_val_parents": 3166,
+  "fresh_parents": 256,
+  "attempts": {
+    "qualified": 6322
+  },
+  "qa_flags": {
+    "empty": 0,
+    "truncated": 0,
+    "competed": 0
+  },
+  "quality": {
+    "fresh": {
+      "scores_pct": {
+        "native": 91.875,
+        "auto": 91.2109375,
+        "known_box": 96.0546875,
+        "uniform118": 92.7734375
+      },
+      "score_contrasts": {
+        "auto-native": {
+          "pp": -0.6640625,
+          "gains": 3,
+          "losses": 4,
+          "strict_repair": 2,
+          "strict_damage": 4,
+          "from_full": 4,
+          "baseline_zero": 20,
+          "baseline_full": 234,
+          "ci_pp": [
+            -2.6171875,
+            1.171875
+          ]
+        },
+        "auto-uniform118": {
+          "pp": -1.5625,
+          "gains": 7,
+          "losses": 11,
+          "strict_repair": 7,
+          "strict_damage": 11,
+          "from_full": 11,
+          "baseline_zero": 17,
+          "baseline_full": 236,
+          "ci_pp": [
+            -4.6875,
+            1.5625
+          ]
+        },
+        "known_box-auto": {
+          "pp": 4.84375,
+          "gains": 16,
+          "losses": 3,
+          "strict_repair": 15,
+          "strict_damage": 3,
+          "from_full": 3,
+          "baseline_zero": 21,
+          "baseline_full": 232,
+          "ci_pp": [
+            1.71875,
+            8.125
+          ]
+        },
+        "known_box-native": {
+          "pp": 4.1796875,
+          "gains": 16,
+          "losses": 4,
+          "strict_repair": 14,
+          "strict_damage": 4,
+          "from_full": 4,
+          "baseline_zero": 20,
+          "baseline_full": 234,
+          "ci_pp": [
+            1.0546875,
+            7.5390625
+          ]
+        },
+        "uniform118-native": {
+          "pp": 0.8984375,
+          "gains": 10,
+          "losses": 7,
+          "strict_repair": 9,
+          "strict_damage": 7,
+          "from_full": 7,
+          "baseline_zero": 20,
+          "baseline_full": 234,
+          "ci_pp": [
+            -2.2265625,
+            4.0234375
+          ]
+        }
+      },
+      "literal_exact": {
+        "native": 234,
+        "auto": 232,
+        "known_box": 245,
+        "uniform118": 236
+      },
+      "literal_contrasts": {
+        "auto-native": {
+          "pp": -0.78125,
+          "gains": 2,
+          "losses": 4,
+          "strict_repair": 2,
+          "strict_damage": 4,
+          "from_full": 4,
+          "baseline_zero": 22,
+          "baseline_full": 234,
+          "ci_pp": [
+            -2.734375,
+            1.171875
+          ]
+        },
+        "auto-uniform118": {
+          "pp": -1.5625,
+          "gains": 7,
+          "losses": 11,
+          "strict_repair": 7,
+          "strict_damage": 11,
+          "from_full": 11,
+          "baseline_zero": 20,
+          "baseline_full": 236,
+          "ci_pp": [
+            -4.6875,
+            1.5625
+          ]
+        },
+        "known_box-auto": {
+          "pp": 5.078125,
+          "gains": 16,
+          "losses": 3,
+          "strict_repair": 16,
+          "strict_damage": 3,
+          "from_full": 3,
+          "baseline_zero": 24,
+          "baseline_full": 232,
+          "ci_pp": [
+            1.953125,
+            8.203125
+          ]
+        },
+        "known_box-native": {
+          "pp": 4.296875,
+          "gains": 15,
+          "losses": 4,
+          "strict_repair": 15,
+          "strict_damage": 4,
+          "from_full": 4,
+          "baseline_zero": 22,
+          "baseline_full": 234,
+          "ci_pp": [
+            1.171875,
+            7.8125
+          ]
+        },
+        "uniform118-native": {
+          "pp": 0.78125,
+          "gains": 9,
+          "losses": 7,
+          "strict_repair": 9,
+          "strict_damage": 7,
+          "from_full": 7,
+          "baseline_zero": 22,
+          "baseline_full": 234,
+          "ci_pp": [
+            -2.34375,
+            3.90625
+          ]
+        }
+      }
+    },
+    "val": {
+      "scores_pct": {
+        "native": 77.26,
+        "auto": 76.80999999999999,
+        "uniform118": 79.08800000000001
+      },
+      "score_contrasts": {
+        "auto-native": {
+          "pp": -0.45,
+          "gains": 88,
+          "losses": 113,
+          "strict_repair": 53,
+          "strict_damage": 72,
+          "from_full": 87,
+          "baseline_zero": 903,
+          "baseline_full": 3491,
+          "ci_pp": [
+            -0.9375658962010874,
+            0.03387803905938621
+          ]
+        },
+        "auto-uniform118": {
+          "pp": -2.278,
+          "gains": 272,
+          "losses": 403,
+          "strict_repair": 145,
+          "strict_damage": 234,
+          "from_full": 305,
+          "baseline_zero": 811,
+          "baseline_full": 3574,
+          "ci_pp": [
+            -3.143219894770156,
+            -1.4164273410151447
+          ]
+        },
+        "uniform118-native": {
+          "pp": 1.828,
+          "gains": 368,
+          "losses": 265,
+          "strict_repair": 210,
+          "strict_damage": 141,
+          "from_full": 193,
+          "baseline_zero": 903,
+          "baseline_full": 3491,
+          "ci_pp": [
+            1.0011794801468923,
+            2.6559726175132856
+          ]
+        }
+      }
+    }
+  },
+  "locator": {
+    "fresh": {
+      "active": 128,
+      "fallback": 128,
+      "fallback_text_differences": 0,
+      "fallback_token_differences": 0,
+      "reason_counts": {
+        "ambiguous_separated_components": 66,
+        "text_component": 128,
+        "no_confident_text_component": 61,
+        "question_no_text_cue": 1
+      },
+      "qa_location_mean_ms": 27.204557532968465,
+      "all_overlap_with_known_box": {
+        "mean_iou": 0.14067021168945001,
+        "mean_target_fraction": 0.2507864588829485
+      },
+      "all_warped_overlap_with_known_box": {
+        "mean_iou": 0.09009868081671822,
+        "mean_target_fraction": 0.28483264329837715
+      },
+      "active_only_overlap_with_known_box": {
+        "mean_iou": 0.28134042337890003,
+        "mean_target_fraction": 0.501572917765897
+      },
+      "active_only_warped_overlap_with_known_box": {
+        "mean_iou": 0.18019736163343644,
+        "mean_target_fraction": 0.5696652865967543
+      }
+    },
+    "val": {
+      "active": 1345,
+      "fallback": 3655,
+      "fallback_text_differences": 0,
+      "fallback_token_differences": 0,
+      "reason_counts": {
+        "text_component": 1345,
+        "question_no_text_cue": 2070,
+        "no_confident_text_component": 695,
+        "ambiguous_separated_components": 890
+      },
+      "qa_location_mean_ms": 15.995665089040994
+    }
+  },
+  "fresh_rescue_sidecar": {
+    "literal": {
+      "known_box_repairs": 15,
+      "auto_fallback": 11,
+      "auto_active_cover_half_or_more": 2,
+      "auto_active_cover_under_half": 2,
+      "auto_also_full": 2,
+      "auto_damages": 4,
+      "damage_cover_under_half": 3
+    },
+    "consensus": {
+      "known_box_repairs": 14,
+      "auto_fallback": 10,
+      "auto_active_cover_half_or_more": 2,
+      "auto_active_cover_under_half": 2,
+      "auto_also_full": 2,
+      "auto_damages": 4,
+      "damage_cover_under_half": 3
+    }
+  },
+  "timing": {
+    "fresh": {
+      "native": {
+        "requests": 32,
+        "e2e_mean_ms": 827.1435406641103,
+        "ttft_mean_ms": 263.1613713456318,
+        "image_process_mean_ms": 17.468539183028042
+      },
+      "auto": {
+        "requests": 32,
+        "e2e_mean_ms": 853.4712167456746,
+        "ttft_mean_ms": 289.48342852527276,
+        "image_process_mean_ms": 46.37420130893588,
+        "locator_mean_ms": 28.44667836325243
+      },
+      "known_box": {
+        "requests": 32,
+        "e2e_mean_ms": 827.397030312568,
+        "ttft_mean_ms": 263.30866949865595,
+        "image_process_mean_ms": 17.99187809228897
+      },
+      "uniform118": {
+        "requests": 32,
+        "e2e_mean_ms": 864.7437078179792,
+        "ttft_mean_ms": 301.40934395603836,
+        "image_process_mean_ms": 17.978770832996815
+      }
+    },
+    "val": {
+      "native": {
+        "requests": 48,
+        "e2e_mean_ms": 827.748826588504,
+        "ttft_mean_ms": 263.40343240493286,
+        "image_process_mean_ms": 16.9540037944292
+      },
+      "auto": {
+        "requests": 48,
+        "e2e_mean_ms": 842.2663036423425,
+        "ttft_mean_ms": 278.82233560861397,
+        "image_process_mean_ms": 32.006293341207005,
+        "locator_mean_ms": 14.708428954084715
+      },
+      "uniform118": {
+        "requests": 48,
+        "e2e_mean_ms": 862.5840886185566,
+        "ttft_mean_ms": 298.6333940643817,
+        "image_process_mean_ms": 18.014450130673747
+      }
+    }
+  },
+  "note": "Read-only current and archived SQLite. Pinned normalization with independent integer consensus, replay of paired bootstrap draws, actual snapped ROI coverage."
+}

@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "matched_raw_records": {
+    "A": {
+      "records": 5000,
+      "ledger_sha256": "a7114da1fec3491d12034acb4a63b01cd4b74da0ef14811e9af8409648939d59"
+    },
+    "C": {
+      "records": 5000,
+      "ledger_sha256": "8d81b54d75b516d05b4246a3d2c1329a6371aa4e1a015ac062fa845c15f2dc54"
+    }
+  },
+  "references_sha256": "3de3cda0beb51b47c7e0c06b84fab2f95fb7cca5fe3b200d4ccc081b2940400f"
+}

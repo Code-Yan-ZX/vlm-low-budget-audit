@@ -1,0 +1,291 @@
+{
+  "scope": "Post-hoc localization breakdown on all 256 frozen fresh parents; no change to inputs or decisions. Coverage calculated after snapping auto rectangle to native merge grid.",
+  "manifest_sha256": "a090293dfed5ef02d65464da8bbcef1adfd3619b883baf1deb2807b52184c5dd",
+  "literal": {
+    "known_box_repairs": [
+      {
+        "id": "TextVQA_TRAIN_23013",
+        "fallback": true,
+        "locator_reason": "no_confident_text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_27923",
+        "fallback": true,
+        "locator_reason": "no_confident_text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_18862",
+        "fallback": true,
+        "locator_reason": "no_confident_text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_11276",
+        "fallback": false,
+        "locator_reason": "text_component",
+        "fraction_of_known_box_covered": 1.0,
+        "auto_full": true
+      },
+      {
+        "id": "TextVQA_TRAIN_21483",
+        "fallback": false,
+        "locator_reason": "text_component",
+        "fraction_of_known_box_covered": 0.6186353688532521,
+        "auto_full": true
+      },
+      {
+        "id": "TextVQA_TRAIN_8449",
+        "fallback": true,
+        "locator_reason": "ambiguous_separated_components",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_29033",
+        "fallback": true,
+        "locator_reason": "no_confident_text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_22372",
+        "fallback": true,
+        "locator_reason": "no_confident_text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_33769",
+        "fallback": true,
+        "locator_reason": "no_confident_text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_12467",
+        "fallback": false,
+        "locator_reason": "text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_25460",
+        "fallback": true,
+        "locator_reason": "no_confident_text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_16567",
+        "fallback": false,
+        "locator_reason": "text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_23769",
+        "fallback": true,
+        "locator_reason": "no_confident_text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_19722",
+        "fallback": true,
+        "locator_reason": "ambiguous_separated_components",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_1082",
+        "fallback": true,
+        "locator_reason": "no_confident_text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      }
+    ],
+    "automatic_damage": [
+      {
+        "id": "TextVQA_TRAIN_22836",
+        "fallback": false,
+        "locator_reason": "text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_33277",
+        "fallback": false,
+        "locator_reason": "text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_3676",
+        "fallback": false,
+        "locator_reason": "text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_11452",
+        "fallback": false,
+        "locator_reason": "text_component",
+        "fraction_of_known_box_covered": 0.6684190184704407,
+        "auto_full": false
+      }
+    ],
+    "known_repair_summary": {
+      "fallback/no_confident_text_component": 9,
+      "selected_covers_at_least_half": 2,
+      "fallback/ambiguous_separated_components": 2,
+      "selected_covers_less_than_half": 2
+    },
+    "known_box_repairs_also_auto_full": 2,
+    "damage_with_less_than_half_target_coverage": 3
+  },
+  "consensus": {
+    "known_box_repairs": [
+      {
+        "id": "TextVQA_TRAIN_23013",
+        "fallback": true,
+        "locator_reason": "no_confident_text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_27923",
+        "fallback": true,
+        "locator_reason": "no_confident_text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_11276",
+        "fallback": false,
+        "locator_reason": "text_component",
+        "fraction_of_known_box_covered": 1.0,
+        "auto_full": true
+      },
+      {
+        "id": "TextVQA_TRAIN_21483",
+        "fallback": false,
+        "locator_reason": "text_component",
+        "fraction_of_known_box_covered": 0.6186353688532521,
+        "auto_full": true
+      },
+      {
+        "id": "TextVQA_TRAIN_8449",
+        "fallback": true,
+        "locator_reason": "ambiguous_separated_components",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_29033",
+        "fallback": true,
+        "locator_reason": "no_confident_text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_22372",
+        "fallback": true,
+        "locator_reason": "no_confident_text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_33769",
+        "fallback": true,
+        "locator_reason": "no_confident_text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_12467",
+        "fallback": false,
+        "locator_reason": "text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_25460",
+        "fallback": true,
+        "locator_reason": "no_confident_text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_16567",
+        "fallback": false,
+        "locator_reason": "text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_23769",
+        "fallback": true,
+        "locator_reason": "no_confident_text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_19722",
+        "fallback": true,
+        "locator_reason": "ambiguous_separated_components",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_1082",
+        "fallback": true,
+        "locator_reason": "no_confident_text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      }
+    ],
+    "automatic_damage": [
+      {
+        "id": "TextVQA_TRAIN_22836",
+        "fallback": false,
+        "locator_reason": "text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_33277",
+        "fallback": false,
+        "locator_reason": "text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_3676",
+        "fallback": false,
+        "locator_reason": "text_component",
+        "fraction_of_known_box_covered": 0.0,
+        "auto_full": false
+      },
+      {
+        "id": "TextVQA_TRAIN_11452",
+        "fallback": false,
+        "locator_reason": "text_component",
+        "fraction_of_known_box_covered": 0.6684190184704407,
+        "auto_full": false
+      }
+    ],
+    "known_repair_summary": {
+      "fallback/no_confident_text_component": 8,
+      "selected_covers_at_least_half": 2,
+      "fallback/ambiguous_separated_components": 2,
+      "selected_covers_less_than_half": 2
+    },
+    "known_box_repairs_also_auto_full": 2,
+    "damage_with_less_than_half_target_coverage": 3
+  }
+}
