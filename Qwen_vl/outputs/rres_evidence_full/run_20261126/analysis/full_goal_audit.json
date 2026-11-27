@@ -1,0 +1,293 @@
+{
+  "status": "verified",
+  "checked_at": "2026-11-27T09:53:37+08:00",
+  "run": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_evidence_full/run_20261126",
+  "expected_main": {
+    "qa": 77650,
+    "timing": 1584,
+    "gate": 48,
+    "warmup": 8,
+    "replay": 6
+  },
+  "observed_main": {
+    "gate": 48,
+    "replay": 6,
+    "warmup": 8,
+    "timing": 1584,
+    "qa": 77650
+  },
+  "missing_main": {
+    "qa": 0,
+    "timing": 0,
+    "gate": 0,
+    "warmup": 0,
+    "replay": 0
+  },
+  "distinct_qa_per_full_arm": {
+    "RealWorldQA": 765,
+    "ChartQA_TEST": 2500,
+    "TextVQA_VAL": 5000
+  },
+  "stages": {
+    "baselines": {
+      "state": "inference_complete",
+      "accepted": {
+        "gate": 12,
+        "replay": 6,
+        "warmup": 3,
+        "timing": 432,
+        "qa": 11530
+      },
+      "natural_by_domain": {
+        "RealWorldQA": 1530,
+        "ChartQA_TEST": 5000,
+        "TextVQA_VAL": 5000
+      },
+      "expected_natural": 11530,
+      "attempts": {
+        "qualified": 11983
+      },
+      "freeze_sha256": "ed0103bcde69222a73fcee3d7a352d0195bd0d58cdec8c1be280f5902b34cf14"
+    },
+    "grounded_canvas": {
+      "state": "inference_complete",
+      "accepted": {
+        "gate": 4,
+        "warmup": 1,
+        "timing": 144,
+        "qa": 8265
+      },
+      "natural_by_domain": {
+        "RealWorldQA": 765,
+        "ChartQA_TEST": 2500,
+        "TextVQA_VAL": 5000
+      },
+      "expected_natural": 8265,
+      "attempts": {
+        "qualified": 8414
+      },
+      "freeze_sha256": "260d2e2b4f840f071856782ff3593e25342492a6d5a0d38d50c2e14a331078aa"
+    },
+    "attwarp_teacher": {
+      "state": "inference_complete",
+      "accepted": {
+        "gate": 4,
+        "warmup": 1,
+        "timing": 144,
+        "qa": 8265
+      },
+      "natural_by_domain": {
+        "RealWorldQA": 765,
+        "ChartQA_TEST": 2500,
+        "TextVQA_VAL": 5000
+      },
+      "expected_natural": 8265,
+      "attempts": {
+        "qualified": 8414
+      },
+      "freeze_sha256": "09803989cfa0b1793b686e60b4a703e5dca94ed6c36524ac66b2fc794557d953"
+    },
+    "glance_cosine": {
+      "state": "inference_complete",
+      "accepted": {
+        "gate": 4,
+        "warmup": 1,
+        "timing": 144,
+        "qa": 8265
+      },
+      "natural_by_domain": {
+        "RealWorldQA": 765,
+        "ChartQA_TEST": 2500,
+        "TextVQA_VAL": 5000
+      },
+      "expected_natural": 8265,
+      "attempts": {
+        "qualified": 8414
+      },
+      "freeze_sha256": "c5cdefcce40241d76bcd9d83c74fed2a29134fcf2e735c0d2edff8d12b093575"
+    },
+    "glance_fitted": {
+      "state": "inference_complete",
+      "accepted": {
+        "gate": 4,
+        "warmup": 1,
+        "timing": 144,
+        "qa": 8265
+      },
+      "natural_by_domain": {
+        "RealWorldQA": 765,
+        "ChartQA_TEST": 2500,
+        "TextVQA_VAL": 5000
+      },
+      "expected_natural": 8265,
+      "attempts": {
+        "qualified": 8414
+      },
+      "freeze_sha256": "dd4424bae4d9562410278c14f946b44cdb7fc58157d18d930554e9184b1befdd"
+    },
+    "attwarp_distill": {
+      "state": "inference_complete",
+      "accepted": {
+        "gate": 4,
+        "warmup": 1,
+        "timing": 144,
+        "qa": 8265
+      },
+      "natural_by_domain": {
+        "RealWorldQA": 765,
+        "ChartQA_TEST": 2500,
+        "TextVQA_VAL": 5000
+      },
+      "expected_natural": 8265,
+      "attempts": {
+        "qualified": 8414
+      },
+      "freeze_sha256": "5b39e296944f70e6f8032129571369ac17c6d4d27739043a281409bc4726bcad"
+    },
+    "foveated_official": {
+      "accepted": {
+        "qa": 24795,
+        "timing": 432,
+        "gate": 16
+      },
+      "state": "complete",
+      "training_qa_labels": 1152,
+      "freeze_sha256": "1c857286804f9b210052f17b93e12225390a80e4791fcf4e8ffc2886e4ef6301",
+      "qa_scores_sha256": "9273eae4c598fe707bc87cfc677a269be4f5c3fdeb10bcdf496bcfd9b8ef41f2"
+    }
+  },
+  "trained": {
+    "glance_fit": {
+      "fit": 512,
+      "val": 64,
+      "updates": 96,
+      "checkpoint_sha256": "4a669e9a45dfb11ddc39442ede5c20299634dbbb0ffbd43f1045d4998530a760"
+    },
+    "attwarp_distill": {
+      "fit": 512,
+      "val": 64,
+      "epochs": 20,
+      "updates": 640,
+      "checkpoint_sha256": "6c5dbbf4fb48b535c54853fef014949e65bfe81305ae35578f18efb0b0868831",
+      "selected_epoch": 6,
+      "cache_sha256": "0b9c7862979b1721a695ed69529b93f160974c73e3108a1e99872cdc99ca89c1"
+    }
+  },
+  "diagnostics": {
+    "grounded": {
+      "parents": 256,
+      "natural": 768,
+      "native_replays": 2,
+      "active": 84,
+      "fallback": 172,
+      "raw_sha256": "618ce3acc28ab63f2660e6cfa5a61f08679a8a0c3797f6796b07de8c87c5224b",
+      "cpu_question_swap_pairs": 8
+    },
+    "oracle": {
+      "parents": 128,
+      "actions": 1152,
+      "base_qa": 384,
+      "report_sha256": "d854b0c945caf82ce9ec83576aae69086d4be5709abc72876b366d89a0e15581"
+    }
+  },
+  "shared_report": {
+    "groups": {
+      "TextVQA_VAL": [
+        "attwarp_distill",
+        "attwarp_teacher",
+        "full",
+        "glance_cosine",
+        "glance_fitted",
+        "grounded_canvas",
+        "hawk20",
+        "previous_auto_roi",
+        "question_uniform118",
+        "rres20",
+        "uniform106",
+        "uniform112",
+        "uniform118"
+      ],
+      "ChartQA_TEST": [
+        "attwarp_distill",
+        "attwarp_teacher",
+        "full",
+        "glance_cosine",
+        "glance_fitted",
+        "grounded_canvas",
+        "hawk20",
+        "question_uniform118",
+        "rres20",
+        "uniform106",
+        "uniform112",
+        "uniform118"
+      ],
+      "test_human": [
+        "attwarp_distill",
+        "attwarp_teacher",
+        "full",
+        "glance_cosine",
+        "glance_fitted",
+        "grounded_canvas",
+        "hawk20",
+        "question_uniform118",
+        "rres20",
+        "uniform106",
+        "uniform112",
+        "uniform118"
+      ],
+      "test_human_color": [
+        "attwarp_distill",
+        "attwarp_teacher",
+        "full",
+        "glance_cosine",
+        "glance_fitted",
+        "grounded_canvas",
+        "hawk20",
+        "question_uniform118",
+        "rres20",
+        "uniform106",
+        "uniform112",
+        "uniform118"
+      ],
+      "test_augmented": [
+        "attwarp_distill",
+        "attwarp_teacher",
+        "full",
+        "glance_cosine",
+        "glance_fitted",
+        "grounded_canvas",
+        "hawk20",
+        "question_uniform118",
+        "rres20",
+        "uniform106",
+        "uniform112",
+        "uniform118"
+      ],
+      "RealWorldQA": [
+        "attwarp_distill",
+        "attwarp_teacher",
+        "full",
+        "glance_cosine",
+        "glance_fitted",
+        "grounded_canvas",
+        "hawk20",
+        "question_uniform118",
+        "rres20",
+        "uniform106",
+        "uniform112",
+        "uniform118"
+      ]
+    },
+    "monitor_state": "complete",
+    "monitor_error": null,
+    "shared_report_sha256": "ef61b8977daddc9da2dc501759a9043266f187b5248313e25cb4609bfc52e549",
+    "pending": []
+  },
+  "deferred_video": {
+    "status": "not_started",
+    "gpu_requests": 0,
+    "downloads": 0
+  },
+  "pending": [],
+  "proof_program_sha256": "b1c1a2ec545790d11f817612969c09ce55e005d18ab3bc9a25a8efdb023f4fd9"
+}

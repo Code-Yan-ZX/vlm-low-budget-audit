@@ -1,0 +1,316 @@
+{
+  "provenance": {
+    "checkpoint_sha256": "4a669e9a45dfb11ddc39442ede5c20299634dbbb0ffbd43f1045d4998530a760",
+    "receipt_sha256": "171e9bdefb9e1832a85ac8d86315b60efaa031493414b3a3ea3e06aba0eb83a8",
+    "training_manifest_sha256": "c4a5617d43afcc366d5ab05c122ee93f576181c343775796776c7c3ebe58457f",
+    "freeze_sha256": {
+      "glance_fitted": "dd4424bae4d9562410278c14f946b44cdb7fc58157d18d930554e9184b1befdd",
+      "glance_cosine": "c5cdefcce40241d76bcd9d83c74fed2a29134fcf2e735c0d2edff8d12b093575",
+      "baselines": "ed0103bcde69222a73fcee3d7a352d0195bd0d58cdec8c1be280f5902b34cf14"
+    },
+    "same_adapter_sha256": "af4105b4e2d1b701ed09fccfd28e4fa86ad8464a4f001ae9ce9547be95848fd8",
+    "author_commit": "2bca81342daa3145db2b5848dcd156a1a598b198",
+    "native_geometry": "Qwen2.5 uses windows in 28 of 32 blocks; native global layers 7,15,23,31 (zero-based).",
+    "glance_geometry": "Both arms use global attention in all blocks on both sparse passes with native-position rotary codes. Fine units replace copies in a full, row-major native lattice before ETD; the requested K is the R-res K. Visual patch projection counts are physical hook counts, not LLM K or total FLOPs."
+  },
+  "official_metric": "Pinned VLMEval scoring, including leave-one-out ten-vote TextVQA, relaxed ChartQA and RealWorldQA exact option inference.",
+  "paired_intervals": "Question-weighted, 5000 parent cluster draws for QA; 10000 parent draws averaging repeats for fixed16; seed 20261127.",
+  "mode": "fitted_comparison",
+  "domains": {
+    "ChartQA_TEST": {
+      "status": "complete",
+      "groups": {
+        "ChartQA_TEST": {
+          "questions": 2500,
+          "parents": 1509,
+          "scores_percent": {
+            "glance_fitted": 64.16,
+            "glance_cosine": 53.400000000000006,
+            "rres20": 83.16,
+            "question_uniform118": 83.28
+          },
+          "candidate_minus": {
+            "glance_cosine": {
+              "delta_pp": 10.76,
+              "ci_pp": [
+                8.783677378165567,
+                12.81857326990035
+              ],
+              "improved": 450,
+              "degraded": 181,
+              "zero_to_one": 450,
+              "one_to_zero": 181
+            },
+            "rres20": {
+              "delta_pp": -19.0,
+              "ci_pp": [
+                -20.77575281711481,
+                -17.183768447713213
+              ],
+              "improved": 66,
+              "degraded": 541,
+              "zero_to_one": 66,
+              "one_to_zero": 541
+            },
+            "question_uniform118": {
+              "delta_pp": -19.12,
+              "ci_pp": [
+                -20.92954195496397,
+                -17.30841309365254
+              ],
+              "improved": 70,
+              "degraded": 548,
+              "zero_to_one": 70,
+              "one_to_zero": 548
+            }
+          }
+        },
+        "test_human": {
+          "questions": 1250,
+          "parents": 625,
+          "scores_percent": {
+            "glance_fitted": 51.92,
+            "glance_cosine": 44.4,
+            "rres20": 74.48,
+            "question_uniform118": 74.8
+          },
+          "candidate_minus": {
+            "glance_cosine": {
+              "delta_pp": 7.5200000000000005,
+              "ci_pp": [
+                4.718000000000001,
+                10.32
+              ],
+              "improved": 190,
+              "degraded": 96,
+              "zero_to_one": 190,
+              "one_to_zero": 96
+            },
+            "rres20": {
+              "delta_pp": -22.56,
+              "ci_pp": [
+                -25.28,
+                -19.759999999999998
+              ],
+              "improved": 45,
+              "degraded": 327,
+              "zero_to_one": 45,
+              "one_to_zero": 327
+            },
+            "question_uniform118": {
+              "delta_pp": -22.88,
+              "ci_pp": [
+                -25.679999999999996,
+                -20.080000000000002
+              ],
+              "improved": 46,
+              "degraded": 332,
+              "zero_to_one": 46,
+              "one_to_zero": 332
+            }
+          }
+        },
+        "test_human_color": {
+          "questions": 232,
+          "parents": 194,
+          "scores_percent": {
+            "glance_fitted": 53.01724137931034,
+            "glance_cosine": 47.41379310344828,
+            "rres20": 72.41379310344827,
+            "question_uniform118": 72.41379310344827
+          },
+          "candidate_minus": {
+            "glance_cosine": {
+              "delta_pp": 5.603448275862069,
+              "ci_pp": [
+                -0.8620689655172413,
+                11.966666666666654
+              ],
+              "improved": 33,
+              "degraded": 20,
+              "zero_to_one": 33,
+              "one_to_zero": 20
+            },
+            "rres20": {
+              "delta_pp": -19.396551724137932,
+              "ci_pp": [
+                -25.440491661251897,
+                -13.513513513513514
+              ],
+              "improved": 7,
+              "degraded": 52,
+              "zero_to_one": 7,
+              "one_to_zero": 52
+            },
+            "question_uniform118": {
+              "delta_pp": -19.396551724137932,
+              "ci_pp": [
+                -25.72644746747903,
+                -13.36206896551724
+              ],
+              "improved": 8,
+              "degraded": 53,
+              "zero_to_one": 8,
+              "one_to_zero": 53
+            }
+          }
+        },
+        "test_augmented": {
+          "questions": 1250,
+          "parents": 987,
+          "scores_percent": {
+            "glance_fitted": 76.4,
+            "glance_cosine": 62.4,
+            "rres20": 91.84,
+            "question_uniform118": 91.75999999999999
+          },
+          "candidate_minus": {
+            "glance_cosine": {
+              "delta_pp": 14.000000000000002,
+              "ci_pp": [
+                11.137629276054097,
+                16.828015255937917
+              ],
+              "improved": 260,
+              "degraded": 85,
+              "zero_to_one": 260,
+              "one_to_zero": 85
+            },
+            "rres20": {
+              "delta_pp": -15.440000000000001,
+              "ci_pp": [
+                -17.81494226604824,
+                -13.098852561453727
+              ],
+              "improved": 21,
+              "degraded": 214,
+              "zero_to_one": 21,
+              "one_to_zero": 214
+            },
+            "question_uniform118": {
+              "delta_pp": -15.36,
+              "ci_pp": [
+                -17.783094098883574,
+                -13.00152513561739
+              ],
+              "improved": 24,
+              "degraded": 216,
+              "zero_to_one": 24,
+              "one_to_zero": 216
+            }
+          }
+        }
+      },
+      "natural_output_and_selection": {
+        "selected_changed_vs_cosine": 2500,
+        "zoom_changed_vs_cosine": 2500,
+        "gen_changed_vs_cosine": 1313,
+        "text_changed_vs_cosine": 1313,
+        "same_zoom_and_same_retained": 0,
+        "glance_fitted_truncated": 0,
+        "glance_cosine_truncated": 0
+      },
+      "actual_qa_patch_counts": {
+        "glance_fitted": {
+          "mean_final_K": 250.2904,
+          "mean_coarse_patches": 1339.6288,
+          "mean_fine_patches": 1322.3312,
+          "mean_native_dense_patches": 5210.8624,
+          "total_processed_patches_over_native_dense": 0.5108482618923117,
+          "total_processed_patches_over_Rres": 2.6588714549179673
+        },
+        "glance_cosine": {
+          "mean_final_K": 250.2904,
+          "mean_coarse_patches": 1339.6288,
+          "mean_fine_patches": 1325.1376,
+          "mean_native_dense_patches": 5210.8624,
+          "total_processed_patches_over_native_dense": 0.51138682917438,
+          "total_processed_patches_over_Rres": 2.66167459878605
+        }
+      },
+      "retained_native_mrope_and_dense_cache_gates": {
+        "ChartQA_TEST_1674": {
+          "glance_fitted": {
+            "K": 247,
+            "fine_origin_retained": 167
+          },
+          "glance_cosine": {
+            "K": 247,
+            "fine_origin_retained": 135
+          },
+          "coarse_cells_overlap_count": 9,
+          "retained_indices_overlap_count": 69
+        }
+      },
+      "fixed16_timing_24_parents_2_repeats": {
+        "glance_fitted": {
+          "mean_fixed16_e2e_and_ttft_ms": [
+            1036.7184882828344,
+            471.475453581661
+          ]
+        },
+        "glance_cosine": {
+          "mean_fixed16_e2e_and_ttft_ms": [
+            1064.274978203078,
+            500.457178025196
+          ],
+          "candidate_relative_latency_change_pct": [
+            -2.5892265142576254,
+            -5.791049807277604
+          ],
+          "change_95ci_e2e_then_ttft": [
+            [
+              -5.567006389913211,
+              0.5860494252860133
+            ],
+            [
+              -11.862969788240362,
+              0.9156784150323972
+            ]
+          ]
+        },
+        "rres20": {
+          "mean_fixed16_e2e_and_ttft_ms": [
+            833.2270870062833,
+            260.01770060975105
+          ],
+          "candidate_relative_latency_change_pct": [
+            24.422081860982093,
+            81.32436848569684
+          ],
+          "change_95ci_e2e_then_ttft": [
+            [
+              20.772572747035028,
+              28.386309532616874
+            ],
+            [
+              70.31927660221757,
+              93.93101154666817
+            ]
+          ]
+        },
+        "question_uniform118": {
+          "mean_fixed16_e2e_and_ttft_ms": [
+            845.0061392116671,
+            267.7566915905724
+          ],
+          "candidate_relative_latency_change_pct": [
+            22.687687127341082,
+            76.08353717732498
+          ],
+          "change_95ci_e2e_then_ttft": [
+            [
+              19.231456515084663,
+              26.278329243253104
+            ],
+            [
+              66.30704409731521,
+              86.73889343860438
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "independent_auditor_sha256": "0c8dc04aea2204a5838cf716f716cc0a5815fd21a2b518f0307a523a663b8215"
+}

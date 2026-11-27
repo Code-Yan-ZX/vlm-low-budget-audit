@@ -1,0 +1,593 @@
+{
+  "status": "complete",
+  "rows": {
+    "qa": 768,
+    "native_replay": 2
+  },
+  "raw_journal_sha256": "618ce3acc28ab63f2660e6cfa5a61f08679a8a0c3797f6796b07de8c87c5224b",
+  "inputs": {
+    "source_images": 256,
+    "verified_arm_rasters": 768,
+    "active": 84,
+    "fallback": 172,
+    "fallback_reasons_and_active": {
+      "no_confident_local_object": 100,
+      "no_local_reading_referent": 72,
+      "local_object": 84
+    },
+    "native_replay_ids": [
+      "TextVQA_TRAIN_10075",
+      "TextVQA_TRAIN_10252"
+    ],
+    "active_min_source_to_low_axis_ratio": 1.6623376623376624,
+    "active_half_gold_coverage_cross": {
+      "original_0_shifted_0": 24,
+      "original_1_shifted_0": 55,
+      "original_1_shifted_1": 3,
+      "original_0_shifted_1": 2
+    },
+    "active_original_shifted_box_intersections": 13,
+    "original_touches": 62,
+    "shifted_touches": 11,
+    "shifted_greater_coverage": 6,
+    "score_rule": "TextVQA ten original votes; literal uses frozen exact() normalization against gold_text",
+    "freeze_sha256": "b0f93d42e231e8008d3509903acccacf877db55bd3599dd32e0785b11ad8b2c6"
+  },
+  "groups": {
+    "all": {
+      "questions": 256,
+      "consensus": {
+        "percent": {
+          "native": 91.875,
+          "known_box": 96.05468749999999,
+          "original": 91.640625,
+          "low_pixels": 90.703125,
+          "shifted": 87.34375
+        },
+        "paired": {
+          "original_minus_native": {
+            "pp": -0.234375,
+            "ci95_pp": [
+              -2.34375,
+              1.7968749999999998
+            ],
+            "increased": 4,
+            "decreased": 4
+          },
+          "original_minus_low_pixels": {
+            "pp": 0.9375,
+            "ci95_pp": [
+              -0.46875,
+              2.5
+            ],
+            "increased": 4,
+            "decreased": 1
+          },
+          "original_minus_shifted": {
+            "pp": 4.296875,
+            "ci95_pp": [
+              1.171875,
+              7.421875
+            ],
+            "increased": 14,
+            "decreased": 3
+          },
+          "known_box_minus_original": {
+            "pp": 4.4140625,
+            "ci95_pp": [
+              1.2890625,
+              7.5390625
+            ],
+            "increased": 15,
+            "decreased": 3
+          },
+          "low_pixels_minus_native": {
+            "pp": -1.171875,
+            "ci95_pp": [
+              -3.125,
+              0.390625
+            ],
+            "increased": 1,
+            "decreased": 4
+          },
+          "shifted_minus_native": {
+            "pp": -4.53125,
+            "ci95_pp": [
+              -7.265625000000001,
+              -2.1875
+            ],
+            "increased": 1,
+            "decreased": 12
+          }
+        }
+      },
+      "literal": {
+        "percent": {
+          "native": 91.40625,
+          "known_box": 95.703125,
+          "original": 91.40625,
+          "low_pixels": 90.234375,
+          "shifted": 87.109375
+        },
+        "paired": {
+          "original_minus_native": {
+            "pp": 0.0,
+            "ci95_pp": [
+              -2.34375,
+              2.34375
+            ],
+            "increased": 4,
+            "decreased": 4
+          },
+          "original_minus_low_pixels": {
+            "pp": 1.171875,
+            "ci95_pp": [
+              -0.390625,
+              3.125
+            ],
+            "increased": 4,
+            "decreased": 1
+          },
+          "original_minus_shifted": {
+            "pp": 4.296875,
+            "ci95_pp": [
+              1.171875,
+              7.421875
+            ],
+            "increased": 14,
+            "decreased": 3
+          },
+          "known_box_minus_original": {
+            "pp": 4.296875,
+            "ci95_pp": [
+              1.171875,
+              7.421875
+            ],
+            "increased": 14,
+            "decreased": 3
+          },
+          "low_pixels_minus_native": {
+            "pp": -1.171875,
+            "ci95_pp": [
+              -3.125,
+              0.390625
+            ],
+            "increased": 1,
+            "decreased": 4
+          },
+          "shifted_minus_native": {
+            "pp": -4.296875,
+            "ci95_pp": [
+              -7.03125,
+              -1.5625
+            ],
+            "increased": 1,
+            "decreased": 12
+          }
+        }
+      }
+    },
+    "active": {
+      "questions": 84,
+      "consensus": {
+        "percent": {
+          "native": 91.19047619047619,
+          "known_box": 94.04761904761905,
+          "original": 90.47619047619048,
+          "low_pixels": 87.6190476190476,
+          "shifted": 77.38095238095238
+        },
+        "paired": {
+          "original_minus_native": {
+            "pp": -0.7142857142857143,
+            "ci95_pp": [
+              -7.142857142857142,
+              5.238095238095238
+            ],
+            "increased": 4,
+            "decreased": 4
+          },
+          "original_minus_low_pixels": {
+            "pp": 2.857142857142857,
+            "ci95_pp": [
+              -1.9047619047619049,
+              7.6190476190476195
+            ],
+            "increased": 4,
+            "decreased": 1
+          },
+          "original_minus_shifted": {
+            "pp": 13.095238095238097,
+            "ci95_pp": [
+              3.571428571428571,
+              22.61904761904762
+            ],
+            "increased": 14,
+            "decreased": 3
+          },
+          "known_box_minus_original": {
+            "pp": 3.571428571428571,
+            "ci95_pp": [
+              -2.380952380952381,
+              9.523809523809524
+            ],
+            "increased": 5,
+            "decreased": 2
+          },
+          "low_pixels_minus_native": {
+            "pp": -3.571428571428571,
+            "ci95_pp": [
+              -8.333333333333332,
+              1.1904761904761905
+            ],
+            "increased": 1,
+            "decreased": 4
+          },
+          "shifted_minus_native": {
+            "pp": -13.80952380952381,
+            "ci95_pp": [
+              -21.428571428571427,
+              -6.666666666666667
+            ],
+            "increased": 1,
+            "decreased": 12
+          }
+        }
+      },
+      "literal": {
+        "percent": {
+          "native": 90.47619047619048,
+          "known_box": 94.04761904761905,
+          "original": 90.47619047619048,
+          "low_pixels": 86.90476190476191,
+          "shifted": 77.38095238095238
+        },
+        "paired": {
+          "original_minus_native": {
+            "pp": 0.0,
+            "ci95_pp": [
+              -7.142857142857142,
+              7.142857142857142
+            ],
+            "increased": 4,
+            "decreased": 4
+          },
+          "original_minus_low_pixels": {
+            "pp": 3.571428571428571,
+            "ci95_pp": [
+              -1.1904761904761905,
+              9.523809523809524
+            ],
+            "increased": 4,
+            "decreased": 1
+          },
+          "original_minus_shifted": {
+            "pp": 13.095238095238097,
+            "ci95_pp": [
+              4.761904761904762,
+              22.61904761904762
+            ],
+            "increased": 14,
+            "decreased": 3
+          },
+          "known_box_minus_original": {
+            "pp": 3.571428571428571,
+            "ci95_pp": [
+              -2.380952380952381,
+              9.523809523809524
+            ],
+            "increased": 5,
+            "decreased": 2
+          },
+          "low_pixels_minus_native": {
+            "pp": -3.571428571428571,
+            "ci95_pp": [
+              -9.523809523809524,
+              1.1904761904761905
+            ],
+            "increased": 1,
+            "decreased": 4
+          },
+          "shifted_minus_native": {
+            "pp": -13.095238095238097,
+            "ci95_pp": [
+              -21.428571428571427,
+              -5.952380952380952
+            ],
+            "increased": 1,
+            "decreased": 12
+          }
+        }
+      }
+    },
+    "fallback": {
+      "questions": 172,
+      "consensus": {
+        "percent": {
+          "native": 92.20930232558139,
+          "known_box": 97.03488372093022,
+          "original": 92.20930232558139,
+          "low_pixels": 92.20930232558139,
+          "shifted": 92.20930232558139
+        },
+        "paired": {
+          "original_minus_native": {
+            "pp": 0.0,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "increased": 0,
+            "decreased": 0
+          },
+          "original_minus_low_pixels": {
+            "pp": 0.0,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "increased": 0,
+            "decreased": 0
+          },
+          "original_minus_shifted": {
+            "pp": 0.0,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "increased": 0,
+            "decreased": 0
+          },
+          "known_box_minus_original": {
+            "pp": 4.825581395348837,
+            "ci95_pp": [
+              1.511627906976744,
+              8.662790697674417
+            ],
+            "increased": 10,
+            "decreased": 1
+          },
+          "low_pixels_minus_native": {
+            "pp": 0.0,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "increased": 0,
+            "decreased": 0
+          },
+          "shifted_minus_native": {
+            "pp": 0.0,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "increased": 0,
+            "decreased": 0
+          }
+        }
+      },
+      "literal": {
+        "percent": {
+          "native": 91.86046511627907,
+          "known_box": 96.51162790697676,
+          "original": 91.86046511627907,
+          "low_pixels": 91.86046511627907,
+          "shifted": 91.86046511627907
+        },
+        "paired": {
+          "original_minus_native": {
+            "pp": 0.0,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "increased": 0,
+            "decreased": 0
+          },
+          "original_minus_low_pixels": {
+            "pp": 0.0,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "increased": 0,
+            "decreased": 0
+          },
+          "original_minus_shifted": {
+            "pp": 0.0,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "increased": 0,
+            "decreased": 0
+          },
+          "known_box_minus_original": {
+            "pp": 4.651162790697675,
+            "ci95_pp": [
+              1.1627906976744187,
+              8.13953488372093
+            ],
+            "increased": 9,
+            "decreased": 1
+          },
+          "low_pixels_minus_native": {
+            "pp": 0.0,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "increased": 0,
+            "decreased": 0
+          },
+          "shifted_minus_native": {
+            "pp": 0.0,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "increased": 0,
+            "decreased": 0
+          }
+        }
+      }
+    },
+    "target_half_covered": {
+      "questions": 58,
+      "consensus": {
+        "percent": {
+          "native": 89.65517241379311,
+          "known_box": 93.10344827586206,
+          "original": 93.10344827586206,
+          "low_pixels": 89.65517241379311,
+          "shifted": 72.41379310344827
+        },
+        "paired": {
+          "original_minus_native": {
+            "pp": 3.4482758620689653,
+            "ci95_pp": [
+              -3.4482758620689653,
+              10.344827586206897
+            ],
+            "increased": 3,
+            "decreased": 1
+          },
+          "original_minus_low_pixels": {
+            "pp": 3.4482758620689653,
+            "ci95_pp": [
+              -3.4482758620689653,
+              10.344827586206897
+            ],
+            "increased": 3,
+            "decreased": 1
+          },
+          "original_minus_shifted": {
+            "pp": 20.689655172413794,
+            "ci95_pp": [
+              10.344827586206897,
+              32.758620689655174
+            ],
+            "increased": 13,
+            "decreased": 1
+          },
+          "known_box_minus_original": {
+            "pp": 0.0,
+            "ci95_pp": [
+              -6.896551724137931,
+              6.896551724137931
+            ],
+            "increased": 2,
+            "decreased": 2
+          },
+          "low_pixels_minus_native": {
+            "pp": 0.0,
+            "ci95_pp": [
+              -5.172413793103448,
+              5.172413793103448
+            ],
+            "increased": 1,
+            "decreased": 1
+          },
+          "shifted_minus_native": {
+            "pp": -17.24137931034483,
+            "ci95_pp": [
+              -27.586206896551722,
+              -8.620689655172415
+            ],
+            "increased": 0,
+            "decreased": 10
+          }
+        }
+      },
+      "literal": {
+        "percent": {
+          "native": 89.65517241379311,
+          "known_box": 93.10344827586206,
+          "original": 93.10344827586206,
+          "low_pixels": 89.65517241379311,
+          "shifted": 72.41379310344827
+        },
+        "paired": {
+          "original_minus_native": {
+            "pp": 3.4482758620689653,
+            "ci95_pp": [
+              -3.4482758620689653,
+              10.344827586206897
+            ],
+            "increased": 3,
+            "decreased": 1
+          },
+          "original_minus_low_pixels": {
+            "pp": 3.4482758620689653,
+            "ci95_pp": [
+              -3.4482758620689653,
+              10.344827586206897
+            ],
+            "increased": 3,
+            "decreased": 1
+          },
+          "original_minus_shifted": {
+            "pp": 20.689655172413794,
+            "ci95_pp": [
+              10.344827586206897,
+              32.758620689655174
+            ],
+            "increased": 13,
+            "decreased": 1
+          },
+          "known_box_minus_original": {
+            "pp": 0.0,
+            "ci95_pp": [
+              -6.896551724137931,
+              6.896551724137931
+            ],
+            "increased": 2,
+            "decreased": 2
+          },
+          "low_pixels_minus_native": {
+            "pp": 0.0,
+            "ci95_pp": [
+              -5.172413793103448,
+              5.172413793103448
+            ],
+            "increased": 1,
+            "decreased": 1
+          },
+          "shifted_minus_native": {
+            "pp": -17.24137931034483,
+            "ci95_pp": [
+              -27.586206896551722,
+              -8.620689655172415
+            ],
+            "increased": 0,
+            "decreased": 10
+          }
+        }
+      }
+    }
+  },
+  "outputs": {
+    "original": {
+      "changed_ids_vs_native": 18,
+      "truncated": 0,
+      "empty_text": 0,
+      "resource_competed": 0
+    },
+    "low_pixels": {
+      "changed_ids_vs_native": 16,
+      "truncated": 0,
+      "empty_text": 0,
+      "resource_competed": 0
+    },
+    "shifted": {
+      "changed_ids_vs_native": 26,
+      "truncated": 0,
+      "empty_text": 0,
+      "resource_competed": 0
+    }
+  },
+  "crosschecked_stage_report": true,
+  "interval": "10,000 paired bootstrap draws of image parents per group and metric, seed 20261126; one QA per parent",
+  "independent_auditor_sha256": "5f45023f50475f28617ac580f3071c60aef1fbbdd8682d0409f641453d14fbb6"
+}

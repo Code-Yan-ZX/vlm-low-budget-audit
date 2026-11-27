@@ -1,0 +1,193 @@
+{
+  "provenance": {
+    "checkpoint_sha256": "4a669e9a45dfb11ddc39442ede5c20299634dbbb0ffbd43f1045d4998530a760",
+    "receipt_sha256": "171e9bdefb9e1832a85ac8d86315b60efaa031493414b3a3ea3e06aba0eb83a8",
+    "training_manifest_sha256": "c4a5617d43afcc366d5ab05c122ee93f576181c343775796776c7c3ebe58457f",
+    "freeze_sha256": {
+      "glance_fitted": "dd4424bae4d9562410278c14f946b44cdb7fc58157d18d930554e9184b1befdd",
+      "glance_cosine": "c5cdefcce40241d76bcd9d83c74fed2a29134fcf2e735c0d2edff8d12b093575",
+      "baselines": "ed0103bcde69222a73fcee3d7a352d0195bd0d58cdec8c1be280f5902b34cf14"
+    },
+    "same_adapter_sha256": "af4105b4e2d1b701ed09fccfd28e4fa86ad8464a4f001ae9ce9547be95848fd8",
+    "author_commit": "2bca81342daa3145db2b5848dcd156a1a598b198",
+    "native_geometry": "Qwen2.5 uses windows in 28 of 32 blocks; native global layers 7,15,23,31 (zero-based).",
+    "glance_geometry": "Both arms use global attention in all blocks on both sparse passes with native-position rotary codes. Fine units replace copies in a full, row-major native lattice before ETD; the requested K is the R-res K. Visual patch projection counts are physical hook counts, not LLM K or total FLOPs."
+  },
+  "official_metric": "Pinned VLMEval scoring, including leave-one-out ten-vote TextVQA, relaxed ChartQA and RealWorldQA exact option inference.",
+  "paired_intervals": "Question-weighted, 5000 parent cluster draws for QA; 10000 parent draws averaging repeats for fixed16; seed 20261127.",
+  "mode": "fitted_comparison",
+  "domains": {
+    "TextVQA_VAL": {
+      "status": "complete",
+      "groups": {
+        "TextVQA_VAL": {
+          "questions": 5000,
+          "parents": 3166,
+          "scores_percent": {
+            "glance_fitted": 66.13600000000027,
+            "glance_cosine": 56.966000000000165,
+            "rres20": 77.26000000000039,
+            "question_uniform118": 79.01600000000037
+          },
+          "candidate_minus": {
+            "glance_cosine": {
+              "delta_pp": 9.17,
+              "ci_pp": [
+                7.960079840319363,
+                10.43302327135762
+              ],
+              "improved": 874,
+              "degraded": 355,
+              "zero_to_one": 591,
+              "one_to_zero": 211
+            },
+            "rres20": {
+              "delta_pp": -11.124,
+              "ci_pp": [
+                -12.388611959512604,
+                -9.873446729794813
+              ],
+              "improved": 386,
+              "degraded": 999,
+              "zero_to_one": 199,
+              "one_to_zero": 679
+            },
+            "question_uniform118": {
+              "delta_pp": -12.879999999999999,
+              "ci_pp": [
+                -14.207307129490228,
+                -11.56971686690377
+              ],
+              "improved": 348,
+              "degraded": 1051,
+              "zero_to_one": 163,
+              "one_to_zero": 724
+            }
+          }
+        }
+      },
+      "natural_output_and_selection": {
+        "selected_changed_vs_cosine": 5000,
+        "zoom_changed_vs_cosine": 5000,
+        "gen_changed_vs_cosine": 2441,
+        "text_changed_vs_cosine": 2431,
+        "same_zoom_and_same_retained": 0,
+        "glance_fitted_truncated": 1,
+        "glance_cosine_truncated": 0
+      },
+      "actual_qa_patch_counts": {
+        "glance_fitted": {
+          "mean_final_K": 245.3098,
+          "mean_coarse_patches": 1357.124,
+          "mean_fine_patches": 1345.7216,
+          "mean_native_dense_patches": 5302.6608,
+          "total_processed_patches_over_native_dense": 0.5097149717741705,
+          "total_processed_patches_over_Rres": 2.754522648504055
+        },
+        "glance_cosine": {
+          "mean_final_K": 245.3098,
+          "mean_coarse_patches": 1357.124,
+          "mean_fine_patches": 1326.6264,
+          "mean_native_dense_patches": 5302.6608,
+          "total_processed_patches_over_native_dense": 0.5061139117176795,
+          "total_processed_patches_over_Rres": 2.7350623578837863
+        }
+      },
+      "retained_native_mrope_and_dense_cache_gates": {
+        "TextVQA_VAL_35389": {
+          "glance_fitted": {
+            "K": 3185,
+            "fine_origin_retained": 1882
+          },
+          "glance_cosine": {
+            "K": 3185,
+            "fine_origin_retained": 2193
+          },
+          "coarse_cells_overlap_count": 433,
+          "retained_indices_overlap_count": 853
+        },
+        "TextVQA_VAL_39334": {
+          "glance_fitted": {
+            "K": 247,
+            "fine_origin_retained": 158
+          },
+          "glance_cosine": {
+            "K": 247,
+            "fine_origin_retained": 159
+          },
+          "coarse_cells_overlap_count": 9,
+          "retained_indices_overlap_count": 48
+        }
+      },
+      "fixed16_timing_24_parents_2_repeats": {
+        "glance_fitted": {
+          "mean_fixed16_e2e_and_ttft_ms": [
+            1018.4134714460621,
+            453.4139384826024
+          ]
+        },
+        "glance_cosine": {
+          "mean_fixed16_e2e_and_ttft_ms": [
+            1123.6931738288451,
+            558.7926799586663
+          ],
+          "candidate_relative_latency_change_pct": [
+            -9.369079107605105,
+            -18.85828953304448
+          ],
+          "change_95ci_e2e_then_ttft": [
+            [
+              -13.596039828924395,
+              -5.1267488480785905
+            ],
+            [
+              -26.281942261078036,
+              -10.778865789948338
+            ]
+          ]
+        },
+        "rres20": {
+          "mean_fixed16_e2e_and_ttft_ms": [
+            841.2041160821294,
+            268.0292158232381
+          ],
+          "candidate_relative_latency_change_pct": [
+            21.066154096972014,
+            69.16586391150108
+          ],
+          "change_95ci_e2e_then_ttft": [
+            [
+              18.81798596141182,
+              24.163202620057913
+            ],
+            [
+              62.11767232266839,
+              79.01631409208706
+            ]
+          ]
+        },
+        "question_uniform118": {
+          "mean_fixed16_e2e_and_ttft_ms": [
+            859.5567622299617,
+            286.2116495380178
+          ],
+          "candidate_relative_latency_change_pct": [
+            18.481235468845124,
+            58.41910670459099
+          ],
+          "change_95ci_e2e_then_ttft": [
+            [
+              16.030392439333593,
+              21.74416570899884
+            ],
+            [
+              50.57061484548518,
+              68.97746575457488
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "independent_auditor_sha256": "0c8dc04aea2204a5838cf716f716cc0a5815fd21a2b518f0307a523a663b8215"
+}
