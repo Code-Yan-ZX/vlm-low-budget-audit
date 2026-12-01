@@ -1,0 +1,14 @@
+{
+  "upstream_commit": "29265e3b13ef89ecfd2cbd8803f1678a2ce1bdb6",
+  "upstream_model_sha256": "d9e847c2ec5745f0998f005a39ae2bd14ac2c9d819e0d93499a5e657fe4af673",
+  "patched_model_sha256": "09ba0fadf0b6e9972ac0352a184723b1424ccffd3387c5a3ec046af7ee32cabb",
+  "fixes": [
+    {
+      "id": "undefined_index_cast",
+      "before": "                if top_index_1.numel() == 0:\n                    keep_image_indices = keep_image_indices.to(torch.long)",
+      "after": "                keep_image_indices = keep_image_indices.to(torch.long)",
+      "reason": "top_index_1 is never defined; the guarded operation is only a redundant index dtype cast."
+    }
+  ],
+  "scope": "Implementation compatibility only; selector and fusion algorithm unchanged."
+}

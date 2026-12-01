@@ -1,0 +1,12 @@
+--- official/hilo_prune/models/qwen3_vl/modeling_hilo_qwen3_vl.py
++++ minimal_fix_v1/hilo_prune/models/qwen3_vl/modeling_hilo_qwen3_vl.py
+@@ -1510,8 +1510,7 @@
+ 
+ 
+ 
+-                if top_index_1.numel() == 0:
+-                    keep_image_indices = keep_image_indices.to(torch.long)
++                keep_image_indices = keep_image_indices.to(torch.long)
+ 
+                 keep_indexs = torch.cat((torch.arange(image_start, device=device), keep_image_indices, torch.arange(image_end, text_end, device=device)))
+                 keep_indexs = keep_indexs.sort().values

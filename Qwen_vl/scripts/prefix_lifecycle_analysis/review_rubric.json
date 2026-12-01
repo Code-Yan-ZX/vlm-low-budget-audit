@@ -1,0 +1,17 @@
+{
+  "version": "prefix_lifecycle_20261116_blinded_review_v1",
+  "purpose": "Semantic verification for a tiny exploratory panel; separate from raw official metric and not a substitute for official GPT answer extraction.",
+  "reviewer_visibility": "Question, frozen reference, answer format, anonymous prediction only. Do not consult arm mapping, timing, or other scores while judging.",
+  "judgments": ["correct", "incorrect", "ambiguous"],
+  "rules": {
+    "short_answers": "Judge the factual answer, not whether the wording exactly copies the reference. Extra factual claims that contradict the target answer make it incorrect.",
+    "list": "Require all and only requested entities or numbers. If the question specifies an ordering, require it. Otherwise harmless list order changes are allowed. Missing items, extra mutually exclusive items, or unsupported completion are incorrect. Preserve uncertainty if reference or question is ambiguous.",
+    "numeric": "Honor the question's unit, precision and requested operation. Numerically equivalent formatting is allowed (0.45 and 0.450). Percent versus fraction equivalence is allowed only when units support it. Do not rescue an unrelated number by finding the reference as a substring in a chain of guesses.",
+    "text_alias": "Allow unambiguous aliases, capitalization, punctuation and explanatory phrasing that identify the same answer. Record the accepted alias. Similar but different entities are incorrect.",
+    "not_answerable": "Correct only when the document cannot support an answer and the response abstains accordingly; readability failure is not evidence that the question is unanswerable.",
+    "ambiguity": "If the reference itself may be wrong, the prompt permits multiple interpretations, or an equivalence cannot be settled from the supplied record, mark ambiguous and explain. Do not silently rewrite reference or drop the row.",
+    "truncation": "A truncated response remains in the denominator. If the complete requested factual answer is already present without contradiction, it may be correct; if incomplete or uncertain, mark incorrect or ambiguous and explain."
+  },
+  "aggregation": "Report all rows and uncertain cases. Keep correct/incorrect/ambiguous counts separate; no bootstrap, significance or 1pp non-inferiority claim. Per-document all-questions correctness needs both rows judged correct.",
+  "gold_and_model_boundary": "References are read only by this post-hoc analysis. They must never create model inputs, selectors or new question selection."
+}
