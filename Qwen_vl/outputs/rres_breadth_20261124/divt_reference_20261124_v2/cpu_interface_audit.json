@@ -1,0 +1,41 @@
+{
+  "plan_sha256": "fa9937a1bb57ca7a05290b42d8b9612e1b836130db9fb0a1ba3c18240f735182",
+  "sources": {
+    "divt": "5ebbb162d5808d8ad3efc2514cc990487ac9296a",
+    "dense": "24fa1d065bbeac8a145a796ab7218c6945a2536e"
+  },
+  "question_count": 24,
+  "rendered_prompt_and_input_id_sha256": {
+    "divt": "79ce2c12576d15e713996939099f0eb9cb120b560f0598006ed8cab91cf7f152",
+    "dense": "79ce2c12576d15e713996939099f0eb9cb120b560f0598006ed8cab91cf7f152"
+  },
+  "native_clip_processor_rgb_fp32_sha256": {
+    "divt": "25823cbb9cd3ff23f6214a3f2bb8850ecb9f0e5de60c0fed17f861fce3ef38cb",
+    "dense": "25823cbb9cd3ff23f6214a3f2bb8850ecb9f0e5de60c0fed17f861fce3ef38cb"
+  },
+  "checks": {
+    "tokenizers_and_templates_match": true,
+    "all_actual_clip_processor_tensors_match": true,
+    "ffp32_clip_shapes_all": [
+      1,
+      3,
+      336,
+      336
+    ],
+    "tiny_fixed16_with_bos": {
+      "divt": [
+        1,
+        17
+      ],
+      "dense": [
+        1,
+        17
+      ]
+    },
+    "tiny_divt_two_cluster_output": [
+      1,
+      2,
+      16
+    ]
+  }
+}

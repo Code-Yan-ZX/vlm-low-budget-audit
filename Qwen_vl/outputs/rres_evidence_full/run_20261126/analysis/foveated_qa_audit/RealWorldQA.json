@@ -1,0 +1,105 @@
+{
+  "status": "complete",
+  "dataset": "RealWorldQA",
+  "raw_sorted_qa_sha256": "fba8e70aaf66b1338785e1c889a007a30c21f9c1e8b371b4ff7050cec2bb8dd1",
+  "freeze_sha256": "1c857286804f9b210052f17b93e12225390a80e4791fcf4e8ffc2886e4ef6301",
+  "training_artifacts_sha256": {
+    "labels": "c2e87cf56327a66babdb2d10be4ef072b0ceccd0e5c176fff59a4a7f85cfdebe",
+    "merger": "b636a73b23a95b140b13abd23273ba4bef205e8431075be74160e2ee0f4bdf73",
+    "selector": "c8896d19cf22bd46ffd44b5e76c2e0f7c69b0398a089c320202de41db9aca187"
+  },
+  "frozen_fixed_cell": 7,
+  "cpu_geometry_sha256": "a9812e82069b0fcd0e72c4bfd78939ad5af94da1c54b61d7884583ec059b19bb",
+  "scorer_sources_sha256": {
+    "dataset/utils/vqa_eval.py": "4fd073a60605403d71860f60fee72c41f447e906b16c91135db21a9db5bac465",
+    "smp/misc.py": "934019395db14064a37c979e272628ed2cbfd08eac5b44ee0b77a40582763bd0",
+    "utils/matching_util.py": "16978f97ce18765dd982115253aa5c8f598ac8120b687089b267ecfbe6a7abd7",
+    "dataset/utils/multiple_choice.py": "8d687d8d9144b2bef99cb3794d5002ce06505171af153e272454fd9eb7a117e6",
+    "dataset/image_mcq.py": "bdf951e14f87ba3aace8dc2d0074beca4a3daa000119b954c0b6ba97f7976d02",
+    "dataset/image_vqa.py": "a5d3ab3c9706e7db74ebedb4be6d591ffaf0a1f6c4c250e6a73be6ce16df80be"
+  },
+  "bootstrap": "5000 paired parent resamples, question-weighted, seed 20261127 per group",
+  "groups": {
+    "RealWorldQA": {
+      "questions": 765,
+      "parents": 762,
+      "arms": {
+        "selector": {
+          "percent": 60.26143790849673,
+          "mean_kept_K": 394.06666666666666,
+          "empty_text": 0,
+          "reported_truncated": 0,
+          "full_cap": 0,
+          "resource_competed": 0
+        },
+        "fixed": {
+          "percent": 59.34640522875817,
+          "mean_kept_K": 394.06666666666666,
+          "empty_text": 0,
+          "reported_truncated": 0,
+          "full_cap": 0,
+          "resource_competed": 0
+        },
+        "matched_downsample": {
+          "percent": 64.83660130718954,
+          "mean_kept_K": 389.83790849673204,
+          "empty_text": 0,
+          "reported_truncated": 0,
+          "full_cap": 0,
+          "resource_competed": 0
+        }
+      },
+      "pairs": {
+        "selector_minus_fixed": {
+          "delta_pp": 0.9150326797385622,
+          "parent_ci95_pp": [
+            -0.5242463958060288,
+            2.356020942408377
+          ],
+          "improved": 20,
+          "degraded": 13,
+          "zero_to_one": 20,
+          "one_to_zero": 13,
+          "different_tokens": 44
+        },
+        "selector_minus_matched_downsample": {
+          "delta_pp": -4.57516339869281,
+          "parent_ci95_pp": [
+            -7.712418300653595,
+            -1.5706806282722512
+          ],
+          "improved": 54,
+          "degraded": 89,
+          "zero_to_one": 54,
+          "one_to_zero": 89,
+          "different_tokens": 196
+        },
+        "fixed_minus_matched_downsample": {
+          "delta_pp": -5.490196078431373,
+          "parent_ci95_pp": [
+            -8.51900393184797,
+            -2.604166666666667
+          ],
+          "improved": 50,
+          "degraded": 92,
+          "zero_to_one": 50,
+          "one_to_zero": 92,
+          "different_tokens": 196
+        }
+      },
+      "same_selected_fixed_cell": 509,
+      "same_cell_token_and_text_mismatches": 0,
+      "selected_cell_counts": {
+        "1": 14,
+        "3": 8,
+        "4": 68,
+        "5": 13,
+        "6": 99,
+        "7": 509,
+        "8": 54
+      },
+      "strict_equal_selector_and_matched_K": 0
+    }
+  },
+  "independent_auditor_sha256": "5aa407b38b5040ca1d3c7c6b014fcd385dde06e8d2dc19a17b2c485a55fd6034"
+}

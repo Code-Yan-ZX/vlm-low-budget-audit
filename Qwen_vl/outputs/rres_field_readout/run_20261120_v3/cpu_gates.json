@@ -1,0 +1,291 @@
+{
+  "stock_cpu_inputs": {
+    "TextVQA_TRAIN_30779": {
+      "visual_grid_hw": [
+        12,
+        20
+      ],
+      "actual_k": 240,
+      "low_wh": [
+        560,
+        336
+      ]
+    },
+    "TextVQA_TRAIN_8318": {
+      "visual_grid_hw": [
+        13,
+        18
+      ],
+      "actual_k": 234,
+      "low_wh": [
+        504,
+        364
+      ]
+    },
+    "TextVQA_TRAIN_18503": {
+      "visual_grid_hw": [
+        13,
+        19
+      ],
+      "actual_k": 247,
+      "low_wh": [
+        532,
+        364
+      ]
+    },
+    "TextVQA_TRAIN_4079": {
+      "visual_grid_hw": [
+        13,
+        19
+      ],
+      "actual_k": 247,
+      "low_wh": [
+        532,
+        364
+      ]
+    },
+    "TextVQA_TRAIN_13543": {
+      "visual_grid_hw": [
+        17,
+        15
+      ],
+      "actual_k": 255,
+      "low_wh": [
+        420,
+        476
+      ]
+    },
+    "TextVQA_TRAIN_3456": {
+      "visual_grid_hw": [
+        18,
+        13
+      ],
+      "actual_k": 234,
+      "low_wh": [
+        364,
+        504
+      ]
+    },
+    "TextVQA_TRAIN_5332": {
+      "visual_grid_hw": [
+        13,
+        18
+      ],
+      "actual_k": 234,
+      "low_wh": [
+        504,
+        364
+      ]
+    },
+    "TextVQA_TRAIN_24979": {
+      "visual_grid_hw": [
+        13,
+        18
+      ],
+      "actual_k": 234,
+      "low_wh": [
+        504,
+        364
+      ]
+    },
+    "TextVQA_TRAIN_20000": {
+      "visual_grid_hw": [
+        10,
+        25
+      ],
+      "actual_k": 250,
+      "low_wh": [
+        700,
+        280
+      ]
+    },
+    "TextVQA_TRAIN_18721": {
+      "visual_grid_hw": [
+        13,
+        18
+      ],
+      "actual_k": 234,
+      "low_wh": [
+        504,
+        364
+      ]
+    },
+    "TextVQA_TRAIN_17146": {
+      "visual_grid_hw": [
+        15,
+        16
+      ],
+      "actual_k": 240,
+      "low_wh": [
+        448,
+        420
+      ]
+    },
+    "TextVQA_TRAIN_15821": {
+      "visual_grid_hw": [
+        16,
+        16
+      ],
+      "actual_k": 256,
+      "low_wh": [
+        448,
+        448
+      ]
+    },
+    "TextVQA_TRAIN_12314": {
+      "visual_grid_hw": [
+        17,
+        14
+      ],
+      "actual_k": 238,
+      "low_wh": [
+        392,
+        476
+      ]
+    },
+    "TextVQA_TRAIN_19602": {
+      "visual_grid_hw": [
+        13,
+        19
+      ],
+      "actual_k": 247,
+      "low_wh": [
+        532,
+        364
+      ]
+    },
+    "TextVQA_TRAIN_17263": {
+      "visual_grid_hw": [
+        20,
+        12
+      ],
+      "actual_k": 240,
+      "low_wh": [
+        336,
+        560
+      ]
+    },
+    "TextVQA_TRAIN_10093": {
+      "visual_grid_hw": [
+        13,
+        18
+      ],
+      "actual_k": 234,
+      "low_wh": [
+        504,
+        364
+      ]
+    },
+    "TextVQA_TRAIN_10787": {
+      "visual_grid_hw": [
+        13,
+        18
+      ],
+      "actual_k": 234,
+      "low_wh": [
+        504,
+        364
+      ]
+    },
+    "TextVQA_TRAIN_25740": {
+      "visual_grid_hw": [
+        21,
+        12
+      ],
+      "actual_k": 252,
+      "low_wh": [
+        336,
+        588
+      ]
+    },
+    "TextVQA_TRAIN_21375": {
+      "visual_grid_hw": [
+        13,
+        19
+      ],
+      "actual_k": 247,
+      "low_wh": [
+        532,
+        364
+      ]
+    },
+    "TextVQA_TRAIN_2061": {
+      "visual_grid_hw": [
+        16,
+        16
+      ],
+      "actual_k": 256,
+      "low_wh": [
+        448,
+        448
+      ]
+    },
+    "TextVQA_TRAIN_29625": {
+      "visual_grid_hw": [
+        13,
+        18
+      ],
+      "actual_k": 234,
+      "low_wh": [
+        504,
+        364
+      ]
+    },
+    "TextVQA_TRAIN_1773": {
+      "visual_grid_hw": [
+        12,
+        21
+      ],
+      "actual_k": 252,
+      "low_wh": [
+        588,
+        336
+      ]
+    },
+    "TextVQA_TRAIN_20455": {
+      "visual_grid_hw": [
+        13,
+        19
+      ],
+      "actual_k": 247,
+      "low_wh": [
+        532,
+        364
+      ]
+    },
+    "TextVQA_TRAIN_17161": {
+      "visual_grid_hw": [
+        18,
+        13
+      ],
+      "actual_k": 234,
+      "low_wh": [
+        364,
+        504
+      ]
+    },
+    "TextVQA_TRAIN_4976": {
+      "visual_grid_hw": [
+        13,
+        19
+      ],
+      "actual_k": 247,
+      "low_wh": [
+        532,
+        364
+      ]
+    },
+    "ChartQA_TEST_2286": {
+      "visual_grid_hw": [
+        17,
+        14
+      ],
+      "actual_k": 238,
+      "low_wh": [
+        392,
+        476
+      ]
+    }
+  },
+  "reader_version": "4.1.1"
+}

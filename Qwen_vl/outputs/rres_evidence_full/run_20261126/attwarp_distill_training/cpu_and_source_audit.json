@@ -1,0 +1,41 @@
+{
+  "provenance": {
+    "paper": "https://arxiv.org/html/2510.09741v4",
+    "source": "https://github.com/dwipddalal/AttWarp/tree/5c7aef08c1144e42ae2e96043e245e5c72561ad7",
+    "github_release_page_no_releases": true,
+    "release_tree_has_trainer_and_network_but_no_student_checkpoint": true,
+    "release_trainer_imports_unpublished_LLava_loader": true,
+    "hf_public_model_searches": {
+      "AttWarp": [],
+      "MarginalNet": []
+    },
+    "author_colab_demo_uses_quantized_llava": "https://github.com/Utkarsh-Mishra444/AttwarpDemo/tree/c287e4446de7d8ca0d7b021d13b78b7288e742cd",
+    "distill_status": "local training recipe / local weights, not checkpoint reproduction"
+  },
+  "cpu_gates": {
+    "uniform_identity_rgb": true,
+    "peaked_map_changes_rgb": true,
+    "tiny_qwen17_greedy_tokens": 20,
+    "tiny_qwen17_passive_SDPA_hook_vs_native_eager_tokens_identical": true,
+    "tiny_qwen17_hook_vs_eager_attention_max_abs_error": 7.450580596923828e-09,
+    "tiny_qwen17_processor_grid_hw": [
+      4,
+      5
+    ],
+    "author_marginalnet_gradients_updated_head": true,
+    "author_marginalnet_sample_loss": 0.09237295389175415,
+    "real_CLIP_L14_336_missing_keys": 0,
+    "real_CLIP_L14_336_mismatched_keys": 0,
+    "real_CLIP_L14_336_feature_shape": [
+      1,
+      1024,
+      24,
+      24
+    ],
+    "real_CLIP_and_student_and_nonuniform_source_sampler": true,
+    "full_train_vs_8265_eval_and_256_fresh_pixel_and_file_overlap": 0
+  },
+  "training_protocol_sha256": "74811378a35b83270f9dde06e252b226fe7afe8ab0d935ca8c340dab29fdf268",
+  "attwarp_module_sha256": "8df23babaa0218bdf7d83b3cd407381ea71a0a7a48da984e26989a049198bd3d",
+  "attwarp_distill_module_sha256": "bf11c8e2b9bd03092921cc49381e49c4b96fb5043491ede20b1ba815c76bfbc5"
+}

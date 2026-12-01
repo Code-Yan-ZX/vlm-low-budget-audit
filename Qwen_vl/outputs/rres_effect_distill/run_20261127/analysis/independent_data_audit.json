@@ -1,0 +1,27 @@
+{
+  "status": "verified",
+  "manifest_sha256": "73c8aae2dda55b737cf219377de780da380a5e3c98cc5e621acb67ee6097a6aa",
+  "audit_source_sha256": "83a0c2e2046c9f99f3bcab915afde001efda5a1dbf8f9b8cd898c2a7a743e4b5",
+  "role_counts": {
+    "fit_edit": 236,
+    "fit_natural": 256,
+    "dev_natural": 64,
+    "test_natural": 512
+  },
+  "fresh_parents": 576,
+  "exact_fit_reused_rows": 492,
+  "exact_fit_reused_parents": 374,
+  "fit_edit_families": 118,
+  "prior_fit_raster_and_source_audit_sha256": "57772ca777998b7c592d9ef736ecb02af103833c2d207796cbd58e2b883d5607",
+  "fit_target_sha256": "73b7485debcdfa980649d038449d4df870c8300e40702c5dbb868f3f6a66c990",
+  "checked_previous_parent_count": 950,
+  "checked_older_rosters": {
+    "rres_keep_where": 1568,
+    "rres_patch_alignment": 192,
+    "rres_edit_transplant": 96
+  },
+  "prior_or_current_fresh_exact_overlap": 0,
+  "prior_or_current_fresh_dhash_overlap": 0,
+  "new_timing_parents": 32,
+  "official_shard_and_photo_bytes_verified": false
+}

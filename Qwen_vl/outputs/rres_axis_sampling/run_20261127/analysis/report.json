@@ -1,0 +1,97 @@
+{
+  "freeze_sha256": "af1c1922a954b0d8041d7058f54ce5bc121debe5ec271c1512ccaee166acbef0",
+  "counts": {
+    "dev_qa": 256,
+    "diagnostic_qa": 86,
+    "gate": 20,
+    "historical_replay": 4,
+    "qa": 1024,
+    "timing": 128,
+    "warmup": 2
+  },
+  "attempts": {
+    "qualified": 1520
+  },
+  "quality": {
+    "dev": {
+      "n": 256,
+      "left_pct": 85.5078125,
+      "right_pct": 84.921875,
+      "delta_pp": 0.5859375,
+      "ci95_pp": [
+        -1.3671875,
+        2.578125
+      ],
+      "gain": 6,
+      "loss": 3,
+      "ties": 247
+    },
+    "test": {
+      "n": 512,
+      "left_pct": 81.40625,
+      "right_pct": 80.64453125,
+      "delta_pp": 0.76171875,
+      "ci95_pp": [
+        -1.015625,
+        2.5585937500000004
+      ],
+      "gain": 14,
+      "loss": 11,
+      "ties": 487
+    }
+  },
+  "diagnostic_quality": {
+    "axis_vertical": {
+      "n": 86,
+      "left_pct": 87.79069767441861,
+      "right_pct": 86.51162790697676,
+      "delta_pp": 1.2790697674418605,
+      "ci95_pp": [
+        -5.348837209302325,
+        7.790697674418605
+      ],
+      "gain": 6,
+      "loss": 4,
+      "ties": 76
+    }
+  },
+  "timing": {
+    "axis_horizontal": {
+      "n": 64,
+      "mean_ms": 846.8435395334382,
+      "p95_ms": 888.4927489794791,
+      "first_mean_ms": 282.01111443922855,
+      "mean_visual_tokens": 273.8125
+    },
+    "question_uniform118": {
+      "n": 64,
+      "mean_ms": 848.7866749055684,
+      "p95_ms": 893.6125610023737,
+      "first_mean_ms": 283.00308593316004,
+      "mean_visual_tokens": 274.09375
+    }
+  },
+  "latency_ratio": {
+    "ratio": 0.9977106905308729,
+    "ci95": [
+      0.9881033426143863,
+      1.0064372337694536
+    ]
+  },
+  "actions": {
+    "dev": {
+      "axis_x": 86,
+      "rres20": 115,
+      "uniform118": 55
+    },
+    "test": {
+      "rres20": 229,
+      "uniform118": 120,
+      "axis_x": 163
+    }
+  },
+  "qualified": false,
+  "empty": 0,
+  "truncated": 0,
+  "qa_competition": 0
+}

@@ -1,0 +1,45 @@
+{
+  "arm": "ordinary_ce",
+  "binding": {
+    "schedule_sha256": "80bfe6391dc4db10c71671339015fcae04379d85854758c44040569142a0516a",
+    "teacher_sha256": "1b9d614e4f8d417548db11686055863a24d81f2e564c07e1898e8b6eb6dacb54"
+  },
+  "checkpoint": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_effect_distill/run_20261127/training/ordinary_ce/projection_bf16.pt",
+  "checkpoint_sha256": "0a7f96f25e418e40b5af064b8ddc5f4948cb286f915e1a1c324221f45c9ca2c3",
+  "initial_projection_sha256": "63598dde472e99a50c61aa58272d364d2e32510b180c7fc4fa261be1d8a9cc66",
+  "final_projection_sha256": "ba76c87fb47fb1962a3a8e1b3b435233e7d6a7f97796a94a106dad3bb37f38cb",
+  "optimizer_updates": 748,
+  "exposures": {
+    "fit_natural": 512,
+    "fit_edit": 472
+  },
+  "auxiliary_mixed_forwards": 0,
+  "optimizer": {
+    "name": "AdamW",
+    "learning_rate": 1e-05,
+    "weight_decay": 0.0,
+    "clip_grad_norm": 1.0
+  },
+  "effect_weight": 0.0,
+  "teacher_temperature": 2.0,
+  "seed": 20261127,
+  "trained_module": {
+    "module": "model.visual.merger",
+    "class": "Qwen2_5_VLPatchMerger",
+    "parameters": 44574464,
+    "tensors": [
+      "model.visual.merger.ln_q.weight",
+      "model.visual.merger.mlp.0.weight",
+      "model.visual.merger.mlp.0.bias",
+      "model.visual.merger.mlp.2.weight",
+      "model.visual.merger.mlp.2.bias"
+    ],
+    "train_dtype": "float32",
+    "train_autocast": "bfloat16",
+    "deployment_dtype": "bfloat16"
+  },
+  "checkpoint_selection": "fixed_final_step",
+  "initial_dev_ce": 0.543926545648219,
+  "final_dev_ce": 0.3824939780564023,
+  "elapsed_seconds": 519.3501267172396
+}

@@ -1,0 +1,74 @@
+{
+  "selection_salt": "rres-row-transport-20261127",
+  "selected_counts": {
+    "dev": 256,
+    "test": 512
+  },
+  "gates_count": 4,
+  "timing_count": 32,
+  "development": "Hash subset of 256 already exposed effect-distillation test originals. Their model results and labels are excluded from this data build and development rule inputs.",
+  "before_selection": {
+    "parents": 11873,
+    "encoded": 49213,
+    "rgb": 47504,
+    "dhash_aspect": 25932
+  },
+  "after_selection": {
+    "parents": 12385,
+    "encoded": 49725,
+    "rgb": 48016,
+    "dhash_aspect": 26444
+  },
+  "historical_rosters": {
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_keep_where/run_20261127/data/manifest.json": {
+      "sha256": "d0715eadf4249fb2a86b3d6a7d51b2ea168e4498b61b9f1c50de0d00e0265a7a",
+      "parents": 1568
+    },
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_patch_alignment/run_20261127/data/manifest.json": {
+      "sha256": "3f5783f1f32fcdacb2b0823887d3ba168218c494e7b84438c283c74c239f500f",
+      "parents": 192
+    },
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_edit_transplant/run_20261127/data/manifest.json": {
+      "sha256": "97dbfdfb4d9d1a2184ec95b190c25c472e52f6739aca04f26f9e830fd00c95f7",
+      "parents": 96
+    }
+  },
+  "immediately_preceding_parents_excluded": 950,
+  "fresh_parent_ids_before_encoded_checks": 13446,
+  "excluded_fresh_candidates": {
+    "dhash": 1,
+    "invalid_source_frame": 4
+  },
+  "official_train_shards_sha256": {
+    "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00000-of-00020.parquet": "1e0af509ea969d78ad8f243e0205800d1a82b5094e1c8063848ada49b6679d89",
+    "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00001-of-00020.parquet": "7f7f03af1de34ceb5dbb0f2e668334d80394f18e69b640a6aabcacc1e8efb04c",
+    "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00002-of-00020.parquet": "bfd82e813030c0d61c914d0df32af27b912ea9dc38c26490683d5112f7597602",
+    "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00003-of-00020.parquet": "2cf946c469ef1a8fdd1256e2a5e110acfba6df5dd529968623ece718f034dbf1",
+    "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00004-of-00020.parquet": "7ebaa2900aeb0c549f80f9bf4ed68895792d11c81f61b3f9bf1a574ccb7d378f",
+    "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00005-of-00020.parquet": "1dcf27513da450293495e137c25c72a16009055f7ffb29d9f5bdd09a501f609f",
+    "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00006-of-00020.parquet": "3819b8f272d2db0fb36780dde6d57f4489de0e9a0931173c1ac7d6e51ef71515",
+    "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00007-of-00020.parquet": "819c7484f0a3b1ecd9fcc5163b604a9720cef48d57da3bf51ccf6861e9bc904c",
+    "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00008-of-00020.parquet": "c5fc1de9222af64c8d8eb6d5f7d46f679a7b7f2934a7a2e6e4229437dd45203b",
+    "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00009-of-00020.parquet": "bb4b0665dc364447c822ef0aeab785fe100523bccf9d0523a24bf1a9bb47d7e3",
+    "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00010-of-00020.parquet": "e5cd3d355e5bebd1c02877aafbea4bfb34c2adfcd8224081e5b247bf45934a69",
+    "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00011-of-00020.parquet": "94eaa504ffc8ffebd3bc24e31a8229520da73ad5adaaf6fc49e9fd281fb43861",
+    "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00012-of-00020.parquet": "63e6cea8cbf559086078ca865f9ef15893f03b3947023a1e6e29ba8007825b58",
+    "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00013-of-00020.parquet": "16f9ae30d34dd03ca4e9fb3a8da7fc4c379139a5113432701c2287d80e7c0b73",
+    "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00014-of-00020.parquet": "26e858103e8d51cdff3be4e39c22295171977c96913adc0f373db60009240ca0",
+    "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00015-of-00020.parquet": "2534cd86683415ee8b18fc06348d3a49fc740bfb41bfc4f58b0192510451a906",
+    "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00016-of-00020.parquet": "eccb42e3c6182719e4e47dd4c33f9dd13c88a77e72ec48e8fa79fa3885a0a413",
+    "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00017-of-00020.parquet": "3d1d3aad5e470b60af79a003f95f60e4dc87fa001f586234ab229106305e0c09",
+    "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00018-of-00020.parquet": "24e6f08c2705487b879e43408deb2ae4d6dbf53421c5aa37a2be9b5c388e3bf2",
+    "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00019-of-00020.parquet": "7a7355bcf5c30ce12f3dd494577bdc248ed86879aa3d06271ad3f6f781ea3b87"
+  },
+  "source_files_sha256": {
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_effect_distill/run_20261127/data/manifest.json": "73c8aae2dda55b737cf219377de780da380a5e3c98cc5e621acb67ee6097a6aa",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_effect_distill/run_20261127/freeze.json": "5ac186730d2e2fcd52856f91e5d48a46659214d1a475415de4057a77d0cef164",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_effect_distill/run_20261127/status.json": "78c2a9339db7d560bbe13d79381a5240a3f0e395d8de962dc99e67f59d0f3971"
+  },
+  "notes": [
+    "Fresh roster is one salted-hash released question per eligible salted-hash parent. Source paths, dimensions and shared native/+18 geometry use original raw bytes.",
+    "Raw bytes, RGB and dHash are checked against historical and within-role references. Similarity screening is approximate and base-model pretraining exposure is unknown.",
+    "The fresh official votes are fetched only after the roster is fixed. Development labels are intentionally absent."
+  ]
+}

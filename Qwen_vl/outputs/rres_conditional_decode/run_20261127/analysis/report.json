@@ -1,0 +1,52 @@
+{
+  "scope": "exposed_visited_prefix_token_diagnostic",
+  "n": 128,
+  "counts": {
+    "old_question_tie": 105,
+    "old_question_not_full_credit": 44,
+    "activated": 57,
+    "faithful_stock_replays": 55,
+    "changed_token_choices": 16,
+    "unique_literal_consensus_on_visited_prefix": 33,
+    "literal_gold_in_top_two": 25,
+    "literal_token_wins": 5,
+    "literal_token_losses": 1,
+    "literal_token_ties": 27,
+    "old_question_gain": 14,
+    "old_question_loss": 9
+  },
+  "one_vision_encode_each": 128,
+  "neutral_single_stage_ms": {
+    "n": 57,
+    "mean": 72.70400134617822,
+    "p95": 74.52485486865044
+  },
+  "mean_added_decoder_ms_pooled_proxy": 32.37600059946999,
+  "measurement_limit": "The neutral branch cost excludes the audit-only identity branch. No altered continuation was generated. Real deployed latency and QA are unmeasured.",
+  "freeze_sha256": "f016ff63f3f184e543bf8875f5f32b63f724514901a74fe1fdace05ee27b8e0e",
+  "qualified_raw_rows": 132,
+  "qualified_real_vision_calls": 132,
+  "raw_ledger_sha256": "6cf6052d43dee67f92c5e7917ff7cc86531c45b126499527e346be5d601af765",
+  "gpu_gate_receipt_sha256": "fc38fa1d8f7c70588a3c8b0e7dd4048708df337be545c92f1843f55ec15e4ee8",
+  "matches_pooled_literal_token_pp": 3.125,
+  "pooled_literal_token_ci95_pp": [
+    0.0,
+    7.03125
+  ],
+  "precision_checks": {
+    "n": 57,
+    "bitwise_identical_top_two": 50,
+    "max_top_two_replay_error": 0.25,
+    "decision_sign_changes_if_stock_replay_used": 0
+  },
+  "timing_proxy": {
+    "e2e_native_measured_ms_mean": 409.4298432319192,
+    "decoder_only_added_ms_mean": 32.37600059946999,
+    "e2e_plus_measured_single_neutral_branch_ratio_proxy": 1.0790758200328128,
+    "ratio_proxy_ci95": [
+      1.0639973911248304,
+      1.0941949616861046
+    ]
+  },
+  "qualifies_for_new_natural_qa_design": false
+}

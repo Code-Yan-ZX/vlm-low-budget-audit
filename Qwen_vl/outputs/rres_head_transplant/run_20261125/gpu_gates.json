@@ -1,0 +1,2215 @@
+[
+  {
+    "sample_id": "TextVQA_VAL_34766",
+    "prefix": [],
+    "native": {
+      "status": "complete",
+      "text": "rosedale",
+      "output_token_ids": [
+        3630,
+        291,
+        1574,
+        151645
+      ],
+      "generated_tokens": 4,
+      "raw_generated_ids": null,
+      "original_prompt_tokens": 274,
+      "kept_prompt_tokens": 274,
+      "input_ids_sha256": "53e5b1577aff0d42243fc88bf20e9b2a23d3aae52fa8e97fc8e0b1d44f6d0ef0",
+      "input_ids_shape": [
+        1,
+        274
+      ],
+      "image_grid_thw": [
+        [
+          1,
+          26,
+          36
+        ]
+      ],
+      "pixel_values_shape": [
+        936,
+        1176
+      ],
+      "source_image_size": [
+        1024,
+        768
+      ],
+      "source_image_mode": "RGB",
+      "resolution_reference": {
+        "ratio": 0.2,
+        "native_source_min_pixels": 1003520,
+        "native_source_max_pixels": 12845056,
+        "native_resized_height": 868,
+        "native_resized_width": 1176,
+        "native_visual_tokens_without_encoding": 1302,
+        "requested_k": 261,
+        "interpretation": "resolution reference; actual N subject to native grid rounding"
+      },
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/71e0903fa0fdd0de578cb23dfa92a7de3f6f75087abd33951234370d1232c40f.jpg",
+      "prompt": "what brand of matches are in the box?\nAnswer the question using a single word or phrase.",
+      "rendered_prompt": [
+        "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>what brand of matches are in the box?\nAnswer the question using a single word or phrase.<|im_end|>\n<|im_start|>assistant\n"
+      ],
+      "min_pixels": 204624,
+      "max_pixels": 204624,
+      "initial_visual_tokens": 234,
+      "actual_keep_tokens": 234,
+      "keep_indices": null,
+      "keep_indices_sha256": "73edb4b834a5c14bb187d50552147348d744fc74154ca8abbd993a5b71d2b258",
+      "hawk_enabled": true,
+      "keep_ratio": 1.0,
+      "pruning": {
+        "applied": false,
+        "original_total_tokens": 274,
+        "kept_total_tokens": 274,
+        "original_visual_tokens": 234,
+        "kept_visual_tokens": 234,
+        "removed_visual_tokens": 0,
+        "keep_ratio_requested": 1.0,
+        "keep_ratio_actual": 1.0,
+        "query_tokens": 0,
+        "score_normalization": null,
+        "score_l2_norm_min": null,
+        "score_l2_norm_mean": null,
+        "score_l2_norm_max": null
+      },
+      "seed": 20261118,
+      "effective_generation_config": {
+        "max_length": 20,
+        "max_new_tokens": 2048,
+        "min_length": 0,
+        "min_new_tokens": null,
+        "early_stopping": false,
+        "max_time": null,
+        "stop_strings": null,
+        "do_sample": true,
+        "num_beams": 1,
+        "num_beam_groups": 1,
+        "penalty_alpha": null,
+        "dola_layers": null,
+        "use_cache": true,
+        "cache_implementation": null,
+        "cache_config": null,
+        "return_legacy_cache": null,
+        "prefill_chunk_size": null,
+        "temperature": 0.01,
+        "top_k": 1,
+        "top_p": 0.001,
+        "min_p": null,
+        "typical_p": 1.0,
+        "epsilon_cutoff": 0.0,
+        "eta_cutoff": 0.0,
+        "diversity_penalty": 0.0,
+        "repetition_penalty": 1.0,
+        "encoder_repetition_penalty": 1.0,
+        "length_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "bad_words_ids": null,
+        "force_words_ids": null,
+        "renormalize_logits": false,
+        "constraints": null,
+        "forced_bos_token_id": null,
+        "forced_eos_token_id": null,
+        "remove_invalid_values": false,
+        "exponential_decay_length_penalty": null,
+        "suppress_tokens": null,
+        "begin_suppress_tokens": null,
+        "forced_decoder_ids": null,
+        "sequence_bias": null,
+        "token_healing": false,
+        "guidance_scale": null,
+        "low_memory": null,
+        "watermarking_config": null,
+        "num_return_sequences": 1,
+        "output_attentions": false,
+        "output_hidden_states": false,
+        "output_scores": false,
+        "output_logits": null,
+        "return_dict_in_generate": false,
+        "pad_token_id": 151643,
+        "bos_token_id": 151643,
+        "eos_token_id": [
+          151645,
+          151643
+        ],
+        "encoder_no_repeat_ngram_size": 0,
+        "decoder_start_token_id": null,
+        "is_assistant": false,
+        "num_assistant_tokens": 20,
+        "num_assistant_tokens_schedule": "constant",
+        "assistant_confidence_threshold": 0.4,
+        "prompt_lookup_num_tokens": null,
+        "max_matching_ngram_size": null,
+        "assistant_early_exit": null,
+        "assistant_lookbehind": 10,
+        "target_lookbehind": 10,
+        "disable_compile": false,
+        "generation_kwargs": {},
+        "_from_model_config": false,
+        "transformers_version": "4.52.0",
+        "attn_implementation": "sdpa"
+      },
+      "generation_kwargs": {
+        "top_p": 0.001,
+        "top_k": 1,
+        "temperature": 0.01,
+        "repetition_penalty": 1.0,
+        "max_new_tokens": 2048
+      },
+      "force_length": false,
+      "eos_token_ids": [
+        151645,
+        151643
+      ],
+      "stopped_on_eos": true,
+      "cap_reached": false,
+      "truncated": false,
+      "budget_interrupted": false,
+      "budget_stop_stage": null,
+      "deadline_exceeded_on_return": false,
+      "elapsed_seconds": 1.1714049149304628,
+      "elapsed_ms": 1171.4049149304628,
+      "first_logits_seconds": 0.9482866376638412,
+      "first_token_seconds": 1.0288193859159946,
+      "variant": "rres20",
+      "gate_mode": false,
+      "stage_milliseconds": {
+        "vision_encoder": 591.4562377929688,
+        "pruning_total": 9.943872451782227
+      },
+      "variant_diagnostics": {},
+      "instrumentation": {
+        "request_wall": "image open through synchronized generation and decoded text",
+        "stage_costs": "CUDA events; scorer/entropy/kernel/facility and vision; overlapping stages must not be summed blindly",
+        "first_logits": "wall to synchronized first lm_head output, before token sampling",
+        "first_token": "wall to synchronized first stopping-criterion call, after token sampling/concatenation",
+        "ordinary_runtime": "cache lengths/counters only; no per-token position tensor copies",
+        "gate_runtime": "full source IDs, mRoPE, cache slots, selected prefix and optional first logits"
+      },
+      "peak_allocated_bytes": 16756824064,
+      "peak_reserved_bytes": 17012097024,
+      "runtime": {
+        "prefill": {
+          "position_ids": null,
+          "cache_position": null,
+          "attention_mask_shape": [
+            1,
+            274
+          ],
+          "inputs_embeds_shape": [
+            1,
+            274,
+            3584
+          ],
+          "cache_length_before": 0
+        },
+        "prefill_cache_length": 274,
+        "cache_sequence_length": 277,
+        "cache_layers": 28,
+        "decode_forward_count": 3,
+        "decode_cache_lengths_consecutive": true,
+        "decode": [],
+        "rope_deltas": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "torch.int64",
+          "sha256": "93a0d18200d7a3f3bf94b63941ea14c594eba9e93ecebdd1fff920f1f9a0768c",
+          "values": [
+            [
+              -216
+            ]
+          ]
+        }
+      },
+      "runtime_integrity": {
+        "input_grid_matches_visual_N": true,
+        "actual_K_matches_ceil": true,
+        "kept_prompt_length_matches_N_K": true,
+        "raw_output_length_matches_slice": true,
+        "prefill_cache_matches_prompt": true,
+        "final_cache_matches_generation": true,
+        "decode_count_matches_generated": true,
+        "decode_cache_lengths_consecutive": true,
+        "fixed_length_matches_cap": true,
+        "natural_cap_respected": true,
+        "first_token_observed": true
+      },
+      "post_generation_audit_seconds": 0.005022842437028885,
+      "rgb_sha256": "a21e16e3ec8fe6f768bbf34cd87f50c0596f3022842c4ca3ab8f47be0fb65b1d",
+      "low_rgb_sha256": "a21e16e3ec8fe6f768bbf34cd87f50c0596f3022842c4ca3ab8f47be0fb65b1d",
+      "rgb_size": [
+        504,
+        364
+      ]
+    },
+    "teacher": {
+      "status": "complete",
+      "text": "rosebud",
+      "output_token_ids": [
+        24847,
+        69927,
+        151645
+      ],
+      "generated_tokens": 3,
+      "raw_generated_ids": null,
+      "original_prompt_tokens": 340,
+      "kept_prompt_tokens": 340,
+      "input_ids_sha256": "764654b9667548a6efa25c3c694680713e1058cfff2daac225b63f0d3fe555b4",
+      "input_ids_shape": [
+        1,
+        340
+      ],
+      "image_grid_thw": [
+        [
+          1,
+          30,
+          40
+        ]
+      ],
+      "pixel_values_shape": [
+        1200,
+        1176
+      ],
+      "source_image_size": [
+        1024,
+        768
+      ],
+      "source_image_mode": "RGB",
+      "resolution_reference": null,
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/71e0903fa0fdd0de578cb23dfa92a7de3f6f75087abd33951234370d1232c40f.jpg",
+      "prompt": "what brand of matches are in the box?\nAnswer the question using a single word or phrase.",
+      "rendered_prompt": [
+        "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>what brand of matches are in the box?\nAnswer the question using a single word or phrase.<|im_end|>\n<|im_start|>assistant\n"
+      ],
+      "min_pixels": 241472,
+      "max_pixels": 241472,
+      "initial_visual_tokens": 300,
+      "actual_keep_tokens": 300,
+      "keep_indices": null,
+      "keep_indices_sha256": "894f2a35f85b5c32ee16b8bbf8aa7736c0f880be11ce0fe8f603aaa8fd21dccd",
+      "hawk_enabled": true,
+      "keep_ratio": 1.0,
+      "pruning": {
+        "applied": false,
+        "original_total_tokens": 340,
+        "kept_total_tokens": 340,
+        "original_visual_tokens": 300,
+        "kept_visual_tokens": 300,
+        "removed_visual_tokens": 0,
+        "keep_ratio_requested": 1.0,
+        "keep_ratio_actual": 1.0,
+        "query_tokens": 0,
+        "score_normalization": null,
+        "score_l2_norm_min": null,
+        "score_l2_norm_mean": null,
+        "score_l2_norm_max": null
+      },
+      "seed": 20261118,
+      "effective_generation_config": {
+        "max_length": 20,
+        "max_new_tokens": 2048,
+        "min_length": 0,
+        "min_new_tokens": null,
+        "early_stopping": false,
+        "max_time": null,
+        "stop_strings": null,
+        "do_sample": true,
+        "num_beams": 1,
+        "num_beam_groups": 1,
+        "penalty_alpha": null,
+        "dola_layers": null,
+        "use_cache": true,
+        "cache_implementation": null,
+        "cache_config": null,
+        "return_legacy_cache": null,
+        "prefill_chunk_size": null,
+        "temperature": 0.01,
+        "top_k": 1,
+        "top_p": 0.001,
+        "min_p": null,
+        "typical_p": 1.0,
+        "epsilon_cutoff": 0.0,
+        "eta_cutoff": 0.0,
+        "diversity_penalty": 0.0,
+        "repetition_penalty": 1.0,
+        "encoder_repetition_penalty": 1.0,
+        "length_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "bad_words_ids": null,
+        "force_words_ids": null,
+        "renormalize_logits": false,
+        "constraints": null,
+        "forced_bos_token_id": null,
+        "forced_eos_token_id": null,
+        "remove_invalid_values": false,
+        "exponential_decay_length_penalty": null,
+        "suppress_tokens": null,
+        "begin_suppress_tokens": null,
+        "forced_decoder_ids": null,
+        "sequence_bias": null,
+        "token_healing": false,
+        "guidance_scale": null,
+        "low_memory": null,
+        "watermarking_config": null,
+        "num_return_sequences": 1,
+        "output_attentions": false,
+        "output_hidden_states": false,
+        "output_scores": false,
+        "output_logits": null,
+        "return_dict_in_generate": false,
+        "pad_token_id": 151643,
+        "bos_token_id": 151643,
+        "eos_token_id": [
+          151645,
+          151643
+        ],
+        "encoder_no_repeat_ngram_size": 0,
+        "decoder_start_token_id": null,
+        "is_assistant": false,
+        "num_assistant_tokens": 20,
+        "num_assistant_tokens_schedule": "constant",
+        "assistant_confidence_threshold": 0.4,
+        "prompt_lookup_num_tokens": null,
+        "max_matching_ngram_size": null,
+        "assistant_early_exit": null,
+        "assistant_lookbehind": 10,
+        "target_lookbehind": 10,
+        "disable_compile": false,
+        "generation_kwargs": {},
+        "_from_model_config": false,
+        "transformers_version": "4.52.0",
+        "attn_implementation": "sdpa"
+      },
+      "generation_kwargs": {
+        "top_p": 0.001,
+        "top_k": 1,
+        "temperature": 0.01,
+        "repetition_penalty": 1.0,
+        "max_new_tokens": 2048
+      },
+      "force_length": false,
+      "eos_token_ids": [
+        151645,
+        151643
+      ],
+      "stopped_on_eos": true,
+      "cap_reached": false,
+      "truncated": false,
+      "budget_interrupted": false,
+      "budget_stop_stage": null,
+      "deadline_exceeded_on_return": false,
+      "elapsed_seconds": 0.3804633915424347,
+      "elapsed_ms": 380.4633915424347,
+      "first_logits_seconds": 0.301312904804945,
+      "first_token_seconds": 0.3032615166157484,
+      "variant": "full",
+      "gate_mode": false,
+      "stage_milliseconds": {
+        "vision_encoder": 173.16146850585938,
+        "pruning_total": 0.3931199908256531
+      },
+      "variant_diagnostics": {},
+      "instrumentation": {
+        "request_wall": "image open through synchronized generation and decoded text",
+        "stage_costs": "CUDA events; scorer/entropy/kernel/facility and vision; overlapping stages must not be summed blindly",
+        "first_logits": "wall to synchronized first lm_head output, before token sampling",
+        "first_token": "wall to synchronized first stopping-criterion call, after token sampling/concatenation",
+        "ordinary_runtime": "cache lengths/counters only; no per-token position tensor copies",
+        "gate_runtime": "full source IDs, mRoPE, cache slots, selected prefix and optional first logits"
+      },
+      "peak_allocated_bytes": 16799983616,
+      "peak_reserved_bytes": 17142120448,
+      "runtime": {
+        "prefill": {
+          "position_ids": null,
+          "cache_position": null,
+          "attention_mask_shape": [
+            1,
+            340
+          ],
+          "inputs_embeds_shape": [
+            1,
+            340,
+            3584
+          ],
+          "cache_length_before": 0
+        },
+        "prefill_cache_length": 340,
+        "cache_sequence_length": 342,
+        "cache_layers": 28,
+        "decode_forward_count": 2,
+        "decode_cache_lengths_consecutive": true,
+        "decode": [],
+        "rope_deltas": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "torch.int64",
+          "sha256": "2e2a6247a269325c7f8a545ac50011fdffb5752820c5059993d2adc3a4db2fae",
+          "values": [
+            [
+              -280
+            ]
+          ]
+        }
+      },
+      "runtime_integrity": {
+        "input_grid_matches_visual_N": true,
+        "actual_K_matches_ceil": true,
+        "kept_prompt_length_matches_N_K": true,
+        "raw_output_length_matches_slice": true,
+        "prefill_cache_matches_prompt": true,
+        "final_cache_matches_generation": true,
+        "decode_count_matches_generated": true,
+        "decode_cache_lengths_consecutive": true,
+        "fixed_length_matches_cap": true,
+        "natural_cap_respected": true,
+        "first_token_observed": true
+      },
+      "post_generation_audit_seconds": 0.0007733572274446487,
+      "rgb_sha256": "eba540eb2c315440d0f8fd994ed11d286cf6ad6d8c118c09d0e5c7750b9a837d",
+      "low_rgb_sha256": "a21e16e3ec8fe6f768bbf34cd87f50c0596f3022842c4ca3ab8f47be0fb65b1d",
+      "rgb_size": [
+        560,
+        420
+      ]
+    },
+    "self": {
+      "status": "complete",
+      "text": "rosedale",
+      "output_token_ids": [
+        3630,
+        291,
+        1574,
+        151645
+      ],
+      "generated_tokens": 4,
+      "raw_generated_ids": null,
+      "original_prompt_tokens": 274,
+      "kept_prompt_tokens": 274,
+      "input_ids_sha256": "53e5b1577aff0d42243fc88bf20e9b2a23d3aae52fa8e97fc8e0b1d44f6d0ef0",
+      "input_ids_shape": [
+        1,
+        274
+      ],
+      "image_grid_thw": [
+        [
+          1,
+          26,
+          36
+        ]
+      ],
+      "pixel_values_shape": [
+        936,
+        1176
+      ],
+      "source_image_size": [
+        1024,
+        768
+      ],
+      "source_image_mode": "RGB",
+      "resolution_reference": {
+        "ratio": 0.2,
+        "native_source_min_pixels": 1003520,
+        "native_source_max_pixels": 12845056,
+        "native_resized_height": 868,
+        "native_resized_width": 1176,
+        "native_visual_tokens_without_encoding": 1302,
+        "requested_k": 261,
+        "interpretation": "resolution reference; actual N subject to native grid rounding"
+      },
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/71e0903fa0fdd0de578cb23dfa92a7de3f6f75087abd33951234370d1232c40f.jpg",
+      "prompt": "what brand of matches are in the box?\nAnswer the question using a single word or phrase.",
+      "rendered_prompt": [
+        "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>what brand of matches are in the box?\nAnswer the question using a single word or phrase.<|im_end|>\n<|im_start|>assistant\n"
+      ],
+      "min_pixels": 204624,
+      "max_pixels": 204624,
+      "initial_visual_tokens": 234,
+      "actual_keep_tokens": 234,
+      "keep_indices": null,
+      "keep_indices_sha256": "73edb4b834a5c14bb187d50552147348d744fc74154ca8abbd993a5b71d2b258",
+      "hawk_enabled": true,
+      "keep_ratio": 1.0,
+      "pruning": {
+        "applied": false,
+        "original_total_tokens": 274,
+        "kept_total_tokens": 274,
+        "original_visual_tokens": 234,
+        "kept_visual_tokens": 234,
+        "removed_visual_tokens": 0,
+        "keep_ratio_requested": 1.0,
+        "keep_ratio_actual": 1.0,
+        "query_tokens": 0,
+        "score_normalization": null,
+        "score_l2_norm_min": null,
+        "score_l2_norm_mean": null,
+        "score_l2_norm_max": null
+      },
+      "seed": 20261118,
+      "effective_generation_config": {
+        "max_length": 20,
+        "max_new_tokens": 2048,
+        "min_length": 0,
+        "min_new_tokens": null,
+        "early_stopping": false,
+        "max_time": null,
+        "stop_strings": null,
+        "do_sample": true,
+        "num_beams": 1,
+        "num_beam_groups": 1,
+        "penalty_alpha": null,
+        "dola_layers": null,
+        "use_cache": true,
+        "cache_implementation": null,
+        "cache_config": null,
+        "return_legacy_cache": null,
+        "prefill_chunk_size": null,
+        "temperature": 0.01,
+        "top_k": 1,
+        "top_p": 0.001,
+        "min_p": null,
+        "typical_p": 1.0,
+        "epsilon_cutoff": 0.0,
+        "eta_cutoff": 0.0,
+        "diversity_penalty": 0.0,
+        "repetition_penalty": 1.0,
+        "encoder_repetition_penalty": 1.0,
+        "length_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "bad_words_ids": null,
+        "force_words_ids": null,
+        "renormalize_logits": false,
+        "constraints": null,
+        "forced_bos_token_id": null,
+        "forced_eos_token_id": null,
+        "remove_invalid_values": false,
+        "exponential_decay_length_penalty": null,
+        "suppress_tokens": null,
+        "begin_suppress_tokens": null,
+        "forced_decoder_ids": null,
+        "sequence_bias": null,
+        "token_healing": false,
+        "guidance_scale": null,
+        "low_memory": null,
+        "watermarking_config": null,
+        "num_return_sequences": 1,
+        "output_attentions": false,
+        "output_hidden_states": false,
+        "output_scores": false,
+        "output_logits": null,
+        "return_dict_in_generate": false,
+        "pad_token_id": 151643,
+        "bos_token_id": 151643,
+        "eos_token_id": [
+          151645,
+          151643
+        ],
+        "encoder_no_repeat_ngram_size": 0,
+        "decoder_start_token_id": null,
+        "is_assistant": false,
+        "num_assistant_tokens": 20,
+        "num_assistant_tokens_schedule": "constant",
+        "assistant_confidence_threshold": 0.4,
+        "prompt_lookup_num_tokens": null,
+        "max_matching_ngram_size": null,
+        "assistant_early_exit": null,
+        "assistant_lookbehind": 10,
+        "target_lookbehind": 10,
+        "disable_compile": false,
+        "generation_kwargs": {},
+        "_from_model_config": false,
+        "transformers_version": "4.52.0",
+        "attn_implementation": "sdpa"
+      },
+      "generation_kwargs": {
+        "top_p": 0.001,
+        "top_k": 1,
+        "temperature": 0.01,
+        "repetition_penalty": 1.0,
+        "max_new_tokens": 2048
+      },
+      "force_length": false,
+      "eos_token_ids": [
+        151645,
+        151643
+      ],
+      "stopped_on_eos": true,
+      "cap_reached": false,
+      "truncated": false,
+      "budget_interrupted": false,
+      "budget_stop_stage": null,
+      "deadline_exceeded_on_return": false,
+      "elapsed_seconds": 0.378609374165535,
+      "elapsed_ms": 378.609374165535,
+      "first_logits_seconds": 0.2638530619442463,
+      "first_token_seconds": 0.26519104465842247,
+      "variant": "rres20",
+      "gate_mode": false,
+      "stage_milliseconds": {
+        "vision_encoder": 162.49063110351562,
+        "pruning_total": 0.4343999922275543
+      },
+      "variant_diagnostics": {},
+      "instrumentation": {
+        "request_wall": "image open through synchronized generation and decoded text",
+        "stage_costs": "CUDA events; scorer/entropy/kernel/facility and vision; overlapping stages must not be summed blindly",
+        "first_logits": "wall to synchronized first lm_head output, before token sampling",
+        "first_token": "wall to synchronized first stopping-criterion call, after token sampling/concatenation",
+        "ordinary_runtime": "cache lengths/counters only; no per-token position tensor copies",
+        "gate_runtime": "full source IDs, mRoPE, cache slots, selected prefix and optional first logits"
+      },
+      "peak_allocated_bytes": 16773214720,
+      "peak_reserved_bytes": 17142120448,
+      "runtime": {
+        "prefill": {
+          "position_ids": null,
+          "cache_position": null,
+          "attention_mask_shape": [
+            1,
+            274
+          ],
+          "inputs_embeds_shape": [
+            1,
+            274,
+            3584
+          ],
+          "cache_length_before": 0
+        },
+        "prefill_cache_length": 274,
+        "cache_sequence_length": 277,
+        "cache_layers": 28,
+        "decode_forward_count": 3,
+        "decode_cache_lengths_consecutive": true,
+        "decode": [],
+        "rope_deltas": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "torch.int64",
+          "sha256": "93a0d18200d7a3f3bf94b63941ea14c594eba9e93ecebdd1fff920f1f9a0768c",
+          "values": [
+            [
+              -216
+            ]
+          ]
+        }
+      },
+      "runtime_integrity": {
+        "input_grid_matches_visual_N": true,
+        "actual_K_matches_ceil": true,
+        "kept_prompt_length_matches_N_K": true,
+        "raw_output_length_matches_slice": true,
+        "prefill_cache_matches_prompt": true,
+        "final_cache_matches_generation": true,
+        "decode_count_matches_generated": true,
+        "decode_cache_lengths_consecutive": true,
+        "fixed_length_matches_cap": true,
+        "natural_cap_respected": true,
+        "first_token_observed": true
+      },
+      "post_generation_audit_seconds": 0.0007479749619960785,
+      "rgb_sha256": "a21e16e3ec8fe6f768bbf34cd87f50c0596f3022842c4ca3ab8f47be0fb65b1d",
+      "low_rgb_sha256": "a21e16e3ec8fe6f768bbf34cd87f50c0596f3022842c4ca3ab8f47be0fb65b1d",
+      "rgb_size": [
+        504,
+        364
+      ],
+      "patch": {
+        "source": "native",
+        "heads": [
+          [
+            14,
+            14
+          ]
+        ],
+        "query_forward_index": 0,
+        "applied": true,
+        "layers": {
+          "14": {
+            "projection_input_shape": [
+              1,
+              274,
+              3584
+            ],
+            "selected_shape": [
+              1,
+              128
+            ],
+            "source_sha256": "b4328e0d27a47c38adf57beaef6b22f2600fc091c5f7fffba36fd224e15704e7",
+            "actual_sha256": "b4328e0d27a47c38adf57beaef6b22f2600fc091c5f7fffba36fd224e15704e7",
+            "original_sha256": "b4328e0d27a47c38adf57beaef6b22f2600fc091c5f7fffba36fd224e15704e7",
+            "other_positions_and_heads_unchanged": true,
+            "original_matches_native_trace": true
+          }
+        },
+        "inherited_native": false,
+        "prediction": {
+          "native_logit": 18.625,
+          "teacher_logit": 17.625,
+          "margin": -1.0,
+          "winner_token": 3630
+        },
+        "branch_logits_equal_native": true,
+        "branch_logits_sha256": "53a6f562899238f7f7dac628211545419a9fc7f798e0c2702ecfaf0b88eb7b8b"
+      }
+    },
+    "patched": {
+      "status": "complete",
+      "text": "rosedale",
+      "output_token_ids": [
+        3630,
+        291,
+        1574,
+        151645
+      ],
+      "generated_tokens": 4,
+      "raw_generated_ids": null,
+      "original_prompt_tokens": 274,
+      "kept_prompt_tokens": 274,
+      "input_ids_sha256": "53e5b1577aff0d42243fc88bf20e9b2a23d3aae52fa8e97fc8e0b1d44f6d0ef0",
+      "input_ids_shape": [
+        1,
+        274
+      ],
+      "image_grid_thw": [
+        [
+          1,
+          26,
+          36
+        ]
+      ],
+      "pixel_values_shape": [
+        936,
+        1176
+      ],
+      "source_image_size": [
+        1024,
+        768
+      ],
+      "source_image_mode": "RGB",
+      "resolution_reference": {
+        "ratio": 0.2,
+        "native_source_min_pixels": 1003520,
+        "native_source_max_pixels": 12845056,
+        "native_resized_height": 868,
+        "native_resized_width": 1176,
+        "native_visual_tokens_without_encoding": 1302,
+        "requested_k": 261,
+        "interpretation": "resolution reference; actual N subject to native grid rounding"
+      },
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/71e0903fa0fdd0de578cb23dfa92a7de3f6f75087abd33951234370d1232c40f.jpg",
+      "prompt": "what brand of matches are in the box?\nAnswer the question using a single word or phrase.",
+      "rendered_prompt": [
+        "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>what brand of matches are in the box?\nAnswer the question using a single word or phrase.<|im_end|>\n<|im_start|>assistant\n"
+      ],
+      "min_pixels": 204624,
+      "max_pixels": 204624,
+      "initial_visual_tokens": 234,
+      "actual_keep_tokens": 234,
+      "keep_indices": null,
+      "keep_indices_sha256": "73edb4b834a5c14bb187d50552147348d744fc74154ca8abbd993a5b71d2b258",
+      "hawk_enabled": true,
+      "keep_ratio": 1.0,
+      "pruning": {
+        "applied": false,
+        "original_total_tokens": 274,
+        "kept_total_tokens": 274,
+        "original_visual_tokens": 234,
+        "kept_visual_tokens": 234,
+        "removed_visual_tokens": 0,
+        "keep_ratio_requested": 1.0,
+        "keep_ratio_actual": 1.0,
+        "query_tokens": 0,
+        "score_normalization": null,
+        "score_l2_norm_min": null,
+        "score_l2_norm_mean": null,
+        "score_l2_norm_max": null
+      },
+      "seed": 20261118,
+      "effective_generation_config": {
+        "max_length": 20,
+        "max_new_tokens": 2048,
+        "min_length": 0,
+        "min_new_tokens": null,
+        "early_stopping": false,
+        "max_time": null,
+        "stop_strings": null,
+        "do_sample": true,
+        "num_beams": 1,
+        "num_beam_groups": 1,
+        "penalty_alpha": null,
+        "dola_layers": null,
+        "use_cache": true,
+        "cache_implementation": null,
+        "cache_config": null,
+        "return_legacy_cache": null,
+        "prefill_chunk_size": null,
+        "temperature": 0.01,
+        "top_k": 1,
+        "top_p": 0.001,
+        "min_p": null,
+        "typical_p": 1.0,
+        "epsilon_cutoff": 0.0,
+        "eta_cutoff": 0.0,
+        "diversity_penalty": 0.0,
+        "repetition_penalty": 1.0,
+        "encoder_repetition_penalty": 1.0,
+        "length_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "bad_words_ids": null,
+        "force_words_ids": null,
+        "renormalize_logits": false,
+        "constraints": null,
+        "forced_bos_token_id": null,
+        "forced_eos_token_id": null,
+        "remove_invalid_values": false,
+        "exponential_decay_length_penalty": null,
+        "suppress_tokens": null,
+        "begin_suppress_tokens": null,
+        "forced_decoder_ids": null,
+        "sequence_bias": null,
+        "token_healing": false,
+        "guidance_scale": null,
+        "low_memory": null,
+        "watermarking_config": null,
+        "num_return_sequences": 1,
+        "output_attentions": false,
+        "output_hidden_states": false,
+        "output_scores": false,
+        "output_logits": null,
+        "return_dict_in_generate": false,
+        "pad_token_id": 151643,
+        "bos_token_id": 151643,
+        "eos_token_id": [
+          151645,
+          151643
+        ],
+        "encoder_no_repeat_ngram_size": 0,
+        "decoder_start_token_id": null,
+        "is_assistant": false,
+        "num_assistant_tokens": 20,
+        "num_assistant_tokens_schedule": "constant",
+        "assistant_confidence_threshold": 0.4,
+        "prompt_lookup_num_tokens": null,
+        "max_matching_ngram_size": null,
+        "assistant_early_exit": null,
+        "assistant_lookbehind": 10,
+        "target_lookbehind": 10,
+        "disable_compile": false,
+        "generation_kwargs": {},
+        "_from_model_config": false,
+        "transformers_version": "4.52.0",
+        "attn_implementation": "sdpa"
+      },
+      "generation_kwargs": {
+        "top_p": 0.001,
+        "top_k": 1,
+        "temperature": 0.01,
+        "repetition_penalty": 1.0,
+        "max_new_tokens": 2048
+      },
+      "force_length": false,
+      "eos_token_ids": [
+        151645,
+        151643
+      ],
+      "stopped_on_eos": true,
+      "cap_reached": false,
+      "truncated": false,
+      "budget_interrupted": false,
+      "budget_stop_stage": null,
+      "deadline_exceeded_on_return": false,
+      "elapsed_seconds": 0.3770633712410927,
+      "elapsed_ms": 377.0633712410927,
+      "first_logits_seconds": 0.2622719034552574,
+      "first_token_seconds": 0.26363781094551086,
+      "variant": "rres20",
+      "gate_mode": false,
+      "stage_milliseconds": {
+        "vision_encoder": 161.038330078125,
+        "pruning_total": 0.40057599544525146
+      },
+      "variant_diagnostics": {},
+      "instrumentation": {
+        "request_wall": "image open through synchronized generation and decoded text",
+        "stage_costs": "CUDA events; scorer/entropy/kernel/facility and vision; overlapping stages must not be summed blindly",
+        "first_logits": "wall to synchronized first lm_head output, before token sampling",
+        "first_token": "wall to synchronized first stopping-criterion call, after token sampling/concatenation",
+        "ordinary_runtime": "cache lengths/counters only; no per-token position tensor copies",
+        "gate_runtime": "full source IDs, mRoPE, cache slots, selected prefix and optional first logits"
+      },
+      "peak_allocated_bytes": 16773214720,
+      "peak_reserved_bytes": 17142120448,
+      "runtime": {
+        "prefill": {
+          "position_ids": null,
+          "cache_position": null,
+          "attention_mask_shape": [
+            1,
+            274
+          ],
+          "inputs_embeds_shape": [
+            1,
+            274,
+            3584
+          ],
+          "cache_length_before": 0
+        },
+        "prefill_cache_length": 274,
+        "cache_sequence_length": 277,
+        "cache_layers": 28,
+        "decode_forward_count": 3,
+        "decode_cache_lengths_consecutive": true,
+        "decode": [],
+        "rope_deltas": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "torch.int64",
+          "sha256": "93a0d18200d7a3f3bf94b63941ea14c594eba9e93ecebdd1fff920f1f9a0768c",
+          "values": [
+            [
+              -216
+            ]
+          ]
+        }
+      },
+      "runtime_integrity": {
+        "input_grid_matches_visual_N": true,
+        "actual_K_matches_ceil": true,
+        "kept_prompt_length_matches_N_K": true,
+        "raw_output_length_matches_slice": true,
+        "prefill_cache_matches_prompt": true,
+        "final_cache_matches_generation": true,
+        "decode_count_matches_generated": true,
+        "decode_cache_lengths_consecutive": true,
+        "fixed_length_matches_cap": true,
+        "natural_cap_respected": true,
+        "first_token_observed": true
+      },
+      "post_generation_audit_seconds": 0.0010376758873462677,
+      "rgb_sha256": "a21e16e3ec8fe6f768bbf34cd87f50c0596f3022842c4ca3ab8f47be0fb65b1d",
+      "low_rgb_sha256": "a21e16e3ec8fe6f768bbf34cd87f50c0596f3022842c4ca3ab8f47be0fb65b1d",
+      "rgb_size": [
+        504,
+        364
+      ],
+      "patch": {
+        "source": "teacher",
+        "heads": [
+          [
+            14,
+            14
+          ]
+        ],
+        "query_forward_index": 0,
+        "applied": true,
+        "layers": {
+          "14": {
+            "projection_input_shape": [
+              1,
+              274,
+              3584
+            ],
+            "selected_shape": [
+              1,
+              128
+            ],
+            "source_sha256": "9d15b93b7cfa9b86718191d1f3273757a4545caf08e6e36ad1b4b0ad3a6db88f",
+            "actual_sha256": "9d15b93b7cfa9b86718191d1f3273757a4545caf08e6e36ad1b4b0ad3a6db88f",
+            "original_sha256": "b4328e0d27a47c38adf57beaef6b22f2600fc091c5f7fffba36fd224e15704e7",
+            "other_positions_and_heads_unchanged": true,
+            "original_matches_native_trace": true
+          }
+        },
+        "inherited_native": false,
+        "prediction": {
+          "native_logit": 18.625,
+          "teacher_logit": 17.625,
+          "margin": -1.0,
+          "winner_token": 3630
+        },
+        "branch_logits_equal_native": false,
+        "branch_logits_sha256": "a28b9024ebbd88710049f5583753cf2186778bd8a407ace82d902191e4d55888"
+      }
+    },
+    "branch": {
+      "query_forward_index": 0,
+      "prefix_ids": [],
+      "native_token": 3630,
+      "teacher_token": 24847,
+      "native_token_is_eos": false,
+      "teacher_token_is_eos": false,
+      "native_cache_slot": 273,
+      "native_text_mrope": [
+        57,
+        57,
+        57
+      ],
+      "teacher_cache_slot": 339,
+      "teacher_text_mrope": [
+        59,
+        59,
+        59
+      ],
+      "stock_native_logits": {
+        "native_logit": 18.625,
+        "teacher_logit": 17.625,
+        "margin": -1.0,
+        "winner_token": 3630
+      }
+    },
+    "fixed_head_scan_audit": {
+      "coordinate": [
+        14,
+        14
+      ],
+      "exact_margin_gain": 0.0,
+      "packed_margin_gain": 0.0,
+      "layer": {
+        "packed_native": {
+          "native_logit": 18.625,
+          "teacher_logit": 17.625,
+          "margin": -1.0,
+          "winner_token": 3630
+        },
+        "scalar_native": {
+          "native_logit": 18.625,
+          "teacher_logit": 17.625,
+          "margin": -1.0,
+          "winner_token": 3630
+        },
+        "packed_vs_scalar_max_abs": 0.1025390625,
+        "packed_vs_stock_max_abs": 0.09375
+      }
+    },
+    "checks": {
+      "expected_prefix_position": true,
+      "self_generation_identity": true,
+      "self_logits_identity": true,
+      "patches_applied": true,
+      "same_native_instruction_and_input": true,
+      "different_visual_token_count": true
+    }
+  },
+  {
+    "sample_id": "TextVQA_VAL_38737",
+    "prefix": [
+      16,
+      24,
+      24
+    ],
+    "native": {
+      "status": "complete",
+      "text": "1997",
+      "output_token_ids": [
+        16,
+        24,
+        24,
+        22,
+        151645
+      ],
+      "generated_tokens": 5,
+      "raw_generated_ids": null,
+      "original_prompt_tokens": 285,
+      "kept_prompt_tokens": 285,
+      "input_ids_sha256": "f36b78065a8443a6bbb1835604f01cc622105e54e71005c583fb7fd4cc32abb4",
+      "input_ids_shape": [
+        1,
+        285
+      ],
+      "image_grid_thw": [
+        [
+          1,
+          38,
+          26
+        ]
+      ],
+      "pixel_values_shape": [
+        988,
+        1176
+      ],
+      "source_image_size": [
+        683,
+        1024
+      ],
+      "source_image_mode": "RGB",
+      "resolution_reference": {
+        "ratio": 0.2,
+        "native_source_min_pixels": 1003520,
+        "native_source_max_pixels": 12845056,
+        "native_resized_height": 1232,
+        "native_resized_width": 840,
+        "native_visual_tokens_without_encoding": 1320,
+        "requested_k": 264,
+        "interpretation": "resolution reference; actual N subject to native grid rounding"
+      },
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/57b37a6186607b69a07f681d9690fb88450c5f1980dae78a300f0c062b5da0ae.jpg",
+      "prompt": "what year was this bottle made?\nAnswer the question using a single word or phrase.",
+      "rendered_prompt": [
+        "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>what year was this bottle made?\nAnswer the question using a single word or phrase.<|im_end|>\n<|im_start|>assistant\n"
+      ],
+      "min_pixels": 206976,
+      "max_pixels": 206976,
+      "initial_visual_tokens": 247,
+      "actual_keep_tokens": 247,
+      "keep_indices": null,
+      "keep_indices_sha256": "fd7ebf5be0c2140e3bd6e92e5a52298261431843e736fe75a6f205bcf7be7001",
+      "hawk_enabled": true,
+      "keep_ratio": 1.0,
+      "pruning": {
+        "applied": false,
+        "original_total_tokens": 285,
+        "kept_total_tokens": 285,
+        "original_visual_tokens": 247,
+        "kept_visual_tokens": 247,
+        "removed_visual_tokens": 0,
+        "keep_ratio_requested": 1.0,
+        "keep_ratio_actual": 1.0,
+        "query_tokens": 0,
+        "score_normalization": null,
+        "score_l2_norm_min": null,
+        "score_l2_norm_mean": null,
+        "score_l2_norm_max": null
+      },
+      "seed": 20261118,
+      "effective_generation_config": {
+        "max_length": 20,
+        "max_new_tokens": 2048,
+        "min_length": 0,
+        "min_new_tokens": null,
+        "early_stopping": false,
+        "max_time": null,
+        "stop_strings": null,
+        "do_sample": true,
+        "num_beams": 1,
+        "num_beam_groups": 1,
+        "penalty_alpha": null,
+        "dola_layers": null,
+        "use_cache": true,
+        "cache_implementation": null,
+        "cache_config": null,
+        "return_legacy_cache": null,
+        "prefill_chunk_size": null,
+        "temperature": 0.01,
+        "top_k": 1,
+        "top_p": 0.001,
+        "min_p": null,
+        "typical_p": 1.0,
+        "epsilon_cutoff": 0.0,
+        "eta_cutoff": 0.0,
+        "diversity_penalty": 0.0,
+        "repetition_penalty": 1.0,
+        "encoder_repetition_penalty": 1.0,
+        "length_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "bad_words_ids": null,
+        "force_words_ids": null,
+        "renormalize_logits": false,
+        "constraints": null,
+        "forced_bos_token_id": null,
+        "forced_eos_token_id": null,
+        "remove_invalid_values": false,
+        "exponential_decay_length_penalty": null,
+        "suppress_tokens": null,
+        "begin_suppress_tokens": null,
+        "forced_decoder_ids": null,
+        "sequence_bias": null,
+        "token_healing": false,
+        "guidance_scale": null,
+        "low_memory": null,
+        "watermarking_config": null,
+        "num_return_sequences": 1,
+        "output_attentions": false,
+        "output_hidden_states": false,
+        "output_scores": false,
+        "output_logits": null,
+        "return_dict_in_generate": false,
+        "pad_token_id": 151643,
+        "bos_token_id": 151643,
+        "eos_token_id": [
+          151645,
+          151643
+        ],
+        "encoder_no_repeat_ngram_size": 0,
+        "decoder_start_token_id": null,
+        "is_assistant": false,
+        "num_assistant_tokens": 20,
+        "num_assistant_tokens_schedule": "constant",
+        "assistant_confidence_threshold": 0.4,
+        "prompt_lookup_num_tokens": null,
+        "max_matching_ngram_size": null,
+        "assistant_early_exit": null,
+        "assistant_lookbehind": 10,
+        "target_lookbehind": 10,
+        "disable_compile": false,
+        "generation_kwargs": {},
+        "_from_model_config": false,
+        "transformers_version": "4.52.0",
+        "attn_implementation": "sdpa"
+      },
+      "generation_kwargs": {
+        "top_p": 0.001,
+        "top_k": 1,
+        "temperature": 0.01,
+        "repetition_penalty": 1.0,
+        "max_new_tokens": 2048
+      },
+      "force_length": false,
+      "eos_token_ids": [
+        151645,
+        151643
+      ],
+      "stopped_on_eos": true,
+      "cap_reached": false,
+      "truncated": false,
+      "budget_interrupted": false,
+      "budget_stop_stage": null,
+      "deadline_exceeded_on_return": false,
+      "elapsed_seconds": 0.43659053184092045,
+      "elapsed_ms": 436.59053184092045,
+      "first_logits_seconds": 0.2832990512251854,
+      "first_token_seconds": 0.2847262844443321,
+      "variant": "rres20",
+      "gate_mode": false,
+      "stage_milliseconds": {
+        "vision_encoder": 149.21932983398438,
+        "pruning_total": 0.3981119990348816
+      },
+      "variant_diagnostics": {},
+      "instrumentation": {
+        "request_wall": "image open through synchronized generation and decoded text",
+        "stage_costs": "CUDA events; scorer/entropy/kernel/facility and vision; overlapping stages must not be summed blindly",
+        "first_logits": "wall to synchronized first lm_head output, before token sampling",
+        "first_token": "wall to synchronized first stopping-criterion call, after token sampling/concatenation",
+        "ordinary_runtime": "cache lengths/counters only; no per-token position tensor copies",
+        "gate_runtime": "full source IDs, mRoPE, cache slots, selected prefix and optional first logits"
+      },
+      "peak_allocated_bytes": 16777221120,
+      "peak_reserved_bytes": 17142120448,
+      "runtime": {
+        "prefill": {
+          "position_ids": null,
+          "cache_position": null,
+          "attention_mask_shape": [
+            1,
+            285
+          ],
+          "inputs_embeds_shape": [
+            1,
+            285,
+            3584
+          ],
+          "cache_length_before": 0
+        },
+        "prefill_cache_length": 285,
+        "cache_sequence_length": 289,
+        "cache_layers": 28,
+        "decode_forward_count": 4,
+        "decode_cache_lengths_consecutive": true,
+        "decode": [],
+        "rope_deltas": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "torch.int64",
+          "sha256": "1437d77ffc0020b1e300e9b815df3cc9b751af90881a7ad88a4729689c327dc4",
+          "values": [
+            [
+              -228
+            ]
+          ]
+        }
+      },
+      "runtime_integrity": {
+        "input_grid_matches_visual_N": true,
+        "actual_K_matches_ceil": true,
+        "kept_prompt_length_matches_N_K": true,
+        "raw_output_length_matches_slice": true,
+        "prefill_cache_matches_prompt": true,
+        "final_cache_matches_generation": true,
+        "decode_count_matches_generated": true,
+        "decode_cache_lengths_consecutive": true,
+        "fixed_length_matches_cap": true,
+        "natural_cap_respected": true,
+        "first_token_observed": true
+      },
+      "post_generation_audit_seconds": 0.0007315464317798615,
+      "rgb_sha256": "ad1bfa9e1ed12c0539910767ff3d2b26ca85666979ca43114d0171f7afb1f8f6",
+      "low_rgb_sha256": "ad1bfa9e1ed12c0539910767ff3d2b26ca85666979ca43114d0171f7afb1f8f6",
+      "rgb_size": [
+        364,
+        532
+      ]
+    },
+    "teacher": {
+      "status": "complete",
+      "text": "1998",
+      "output_token_ids": [
+        16,
+        24,
+        24,
+        23,
+        151645
+      ],
+      "generated_tokens": 5,
+      "raw_generated_ids": null,
+      "original_prompt_tokens": 332,
+      "kept_prompt_tokens": 332,
+      "input_ids_sha256": "31a9dbc4d71f0232976163912e7939ccf94c8b917ba88f94400fedb3fcde30c1",
+      "input_ids_shape": [
+        1,
+        332
+      ],
+      "image_grid_thw": [
+        [
+          1,
+          42,
+          28
+        ]
+      ],
+      "pixel_values_shape": [
+        1176,
+        1176
+      ],
+      "source_image_size": [
+        683,
+        1024
+      ],
+      "source_image_mode": "RGB",
+      "resolution_reference": null,
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/57b37a6186607b69a07f681d9690fb88450c5f1980dae78a300f0c062b5da0ae.jpg",
+      "prompt": "what year was this bottle made?\nAnswer the question using a single word or phrase.",
+      "rendered_prompt": [
+        "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>what year was this bottle made?\nAnswer the question using a single word or phrase.<|im_end|>\n<|im_start|>assistant\n"
+      ],
+      "min_pixels": 244608,
+      "max_pixels": 244608,
+      "initial_visual_tokens": 294,
+      "actual_keep_tokens": 294,
+      "keep_indices": null,
+      "keep_indices_sha256": "7cad0189adec7e234adda8f737ea4ad700a0248498b80931996422b5b045425e",
+      "hawk_enabled": true,
+      "keep_ratio": 1.0,
+      "pruning": {
+        "applied": false,
+        "original_total_tokens": 332,
+        "kept_total_tokens": 332,
+        "original_visual_tokens": 294,
+        "kept_visual_tokens": 294,
+        "removed_visual_tokens": 0,
+        "keep_ratio_requested": 1.0,
+        "keep_ratio_actual": 1.0,
+        "query_tokens": 0,
+        "score_normalization": null,
+        "score_l2_norm_min": null,
+        "score_l2_norm_mean": null,
+        "score_l2_norm_max": null
+      },
+      "seed": 20261118,
+      "effective_generation_config": {
+        "max_length": 20,
+        "max_new_tokens": 2048,
+        "min_length": 0,
+        "min_new_tokens": null,
+        "early_stopping": false,
+        "max_time": null,
+        "stop_strings": null,
+        "do_sample": true,
+        "num_beams": 1,
+        "num_beam_groups": 1,
+        "penalty_alpha": null,
+        "dola_layers": null,
+        "use_cache": true,
+        "cache_implementation": null,
+        "cache_config": null,
+        "return_legacy_cache": null,
+        "prefill_chunk_size": null,
+        "temperature": 0.01,
+        "top_k": 1,
+        "top_p": 0.001,
+        "min_p": null,
+        "typical_p": 1.0,
+        "epsilon_cutoff": 0.0,
+        "eta_cutoff": 0.0,
+        "diversity_penalty": 0.0,
+        "repetition_penalty": 1.0,
+        "encoder_repetition_penalty": 1.0,
+        "length_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "bad_words_ids": null,
+        "force_words_ids": null,
+        "renormalize_logits": false,
+        "constraints": null,
+        "forced_bos_token_id": null,
+        "forced_eos_token_id": null,
+        "remove_invalid_values": false,
+        "exponential_decay_length_penalty": null,
+        "suppress_tokens": null,
+        "begin_suppress_tokens": null,
+        "forced_decoder_ids": null,
+        "sequence_bias": null,
+        "token_healing": false,
+        "guidance_scale": null,
+        "low_memory": null,
+        "watermarking_config": null,
+        "num_return_sequences": 1,
+        "output_attentions": false,
+        "output_hidden_states": false,
+        "output_scores": false,
+        "output_logits": null,
+        "return_dict_in_generate": false,
+        "pad_token_id": 151643,
+        "bos_token_id": 151643,
+        "eos_token_id": [
+          151645,
+          151643
+        ],
+        "encoder_no_repeat_ngram_size": 0,
+        "decoder_start_token_id": null,
+        "is_assistant": false,
+        "num_assistant_tokens": 20,
+        "num_assistant_tokens_schedule": "constant",
+        "assistant_confidence_threshold": 0.4,
+        "prompt_lookup_num_tokens": null,
+        "max_matching_ngram_size": null,
+        "assistant_early_exit": null,
+        "assistant_lookbehind": 10,
+        "target_lookbehind": 10,
+        "disable_compile": false,
+        "generation_kwargs": {},
+        "_from_model_config": false,
+        "transformers_version": "4.52.0",
+        "attn_implementation": "sdpa"
+      },
+      "generation_kwargs": {
+        "top_p": 0.001,
+        "top_k": 1,
+        "temperature": 0.01,
+        "repetition_penalty": 1.0,
+        "max_new_tokens": 2048
+      },
+      "force_length": false,
+      "eos_token_ids": [
+        151645,
+        151643
+      ],
+      "stopped_on_eos": true,
+      "cap_reached": false,
+      "truncated": false,
+      "budget_interrupted": false,
+      "budget_stop_stage": null,
+      "deadline_exceeded_on_return": false,
+      "elapsed_seconds": 0.46694209426641464,
+      "elapsed_ms": 466.94209426641464,
+      "first_logits_seconds": 0.31194743141531944,
+      "first_token_seconds": 0.3135338742285967,
+      "variant": "full",
+      "gate_mode": false,
+      "stage_milliseconds": {
+        "vision_encoder": 199.4085693359375,
+        "pruning_total": 0.3019520044326782
+      },
+      "variant_diagnostics": {},
+      "instrumentation": {
+        "request_wall": "image open through synchronized generation and decoded text",
+        "stage_costs": "CUDA events; scorer/entropy/kernel/facility and vision; overlapping stages must not be summed blindly",
+        "first_logits": "wall to synchronized first lm_head output, before token sampling",
+        "first_token": "wall to synchronized first stopping-criterion call, after token sampling/concatenation",
+        "ordinary_runtime": "cache lengths/counters only; no per-token position tensor copies",
+        "gate_runtime": "full source IDs, mRoPE, cache slots, selected prefix and optional first logits"
+      },
+      "peak_allocated_bytes": 16815399424,
+      "peak_reserved_bytes": 17167286272,
+      "runtime": {
+        "prefill": {
+          "position_ids": null,
+          "cache_position": null,
+          "attention_mask_shape": [
+            1,
+            332
+          ],
+          "inputs_embeds_shape": [
+            1,
+            332,
+            3584
+          ],
+          "cache_length_before": 0
+        },
+        "prefill_cache_length": 332,
+        "cache_sequence_length": 336,
+        "cache_layers": 28,
+        "decode_forward_count": 4,
+        "decode_cache_lengths_consecutive": true,
+        "decode": [],
+        "rope_deltas": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "torch.int64",
+          "sha256": "3caf603719b36aaea9adab62517c5cbdeef8f1545edbf30d853481e8bf092e91",
+          "values": [
+            [
+              -273
+            ]
+          ]
+        }
+      },
+      "runtime_integrity": {
+        "input_grid_matches_visual_N": true,
+        "actual_K_matches_ceil": true,
+        "kept_prompt_length_matches_N_K": true,
+        "raw_output_length_matches_slice": true,
+        "prefill_cache_matches_prompt": true,
+        "final_cache_matches_generation": true,
+        "decode_count_matches_generated": true,
+        "decode_cache_lengths_consecutive": true,
+        "fixed_length_matches_cap": true,
+        "natural_cap_respected": true,
+        "first_token_observed": true
+      },
+      "post_generation_audit_seconds": 0.0007218942046165466,
+      "rgb_sha256": "9375210a3e02c1eb68c654271220872c91ffc4309ccab77fe137d789a581c7c1",
+      "low_rgb_sha256": "ad1bfa9e1ed12c0539910767ff3d2b26ca85666979ca43114d0171f7afb1f8f6",
+      "rgb_size": [
+        392,
+        588
+      ]
+    },
+    "self": {
+      "status": "complete",
+      "text": "1997",
+      "output_token_ids": [
+        16,
+        24,
+        24,
+        22,
+        151645
+      ],
+      "generated_tokens": 5,
+      "raw_generated_ids": null,
+      "original_prompt_tokens": 285,
+      "kept_prompt_tokens": 285,
+      "input_ids_sha256": "f36b78065a8443a6bbb1835604f01cc622105e54e71005c583fb7fd4cc32abb4",
+      "input_ids_shape": [
+        1,
+        285
+      ],
+      "image_grid_thw": [
+        [
+          1,
+          38,
+          26
+        ]
+      ],
+      "pixel_values_shape": [
+        988,
+        1176
+      ],
+      "source_image_size": [
+        683,
+        1024
+      ],
+      "source_image_mode": "RGB",
+      "resolution_reference": {
+        "ratio": 0.2,
+        "native_source_min_pixels": 1003520,
+        "native_source_max_pixels": 12845056,
+        "native_resized_height": 1232,
+        "native_resized_width": 840,
+        "native_visual_tokens_without_encoding": 1320,
+        "requested_k": 264,
+        "interpretation": "resolution reference; actual N subject to native grid rounding"
+      },
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/57b37a6186607b69a07f681d9690fb88450c5f1980dae78a300f0c062b5da0ae.jpg",
+      "prompt": "what year was this bottle made?\nAnswer the question using a single word or phrase.",
+      "rendered_prompt": [
+        "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>what year was this bottle made?\nAnswer the question using a single word or phrase.<|im_end|>\n<|im_start|>assistant\n"
+      ],
+      "min_pixels": 206976,
+      "max_pixels": 206976,
+      "initial_visual_tokens": 247,
+      "actual_keep_tokens": 247,
+      "keep_indices": null,
+      "keep_indices_sha256": "fd7ebf5be0c2140e3bd6e92e5a52298261431843e736fe75a6f205bcf7be7001",
+      "hawk_enabled": true,
+      "keep_ratio": 1.0,
+      "pruning": {
+        "applied": false,
+        "original_total_tokens": 285,
+        "kept_total_tokens": 285,
+        "original_visual_tokens": 247,
+        "kept_visual_tokens": 247,
+        "removed_visual_tokens": 0,
+        "keep_ratio_requested": 1.0,
+        "keep_ratio_actual": 1.0,
+        "query_tokens": 0,
+        "score_normalization": null,
+        "score_l2_norm_min": null,
+        "score_l2_norm_mean": null,
+        "score_l2_norm_max": null
+      },
+      "seed": 20261118,
+      "effective_generation_config": {
+        "max_length": 20,
+        "max_new_tokens": 2048,
+        "min_length": 0,
+        "min_new_tokens": null,
+        "early_stopping": false,
+        "max_time": null,
+        "stop_strings": null,
+        "do_sample": true,
+        "num_beams": 1,
+        "num_beam_groups": 1,
+        "penalty_alpha": null,
+        "dola_layers": null,
+        "use_cache": true,
+        "cache_implementation": null,
+        "cache_config": null,
+        "return_legacy_cache": null,
+        "prefill_chunk_size": null,
+        "temperature": 0.01,
+        "top_k": 1,
+        "top_p": 0.001,
+        "min_p": null,
+        "typical_p": 1.0,
+        "epsilon_cutoff": 0.0,
+        "eta_cutoff": 0.0,
+        "diversity_penalty": 0.0,
+        "repetition_penalty": 1.0,
+        "encoder_repetition_penalty": 1.0,
+        "length_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "bad_words_ids": null,
+        "force_words_ids": null,
+        "renormalize_logits": false,
+        "constraints": null,
+        "forced_bos_token_id": null,
+        "forced_eos_token_id": null,
+        "remove_invalid_values": false,
+        "exponential_decay_length_penalty": null,
+        "suppress_tokens": null,
+        "begin_suppress_tokens": null,
+        "forced_decoder_ids": null,
+        "sequence_bias": null,
+        "token_healing": false,
+        "guidance_scale": null,
+        "low_memory": null,
+        "watermarking_config": null,
+        "num_return_sequences": 1,
+        "output_attentions": false,
+        "output_hidden_states": false,
+        "output_scores": false,
+        "output_logits": null,
+        "return_dict_in_generate": false,
+        "pad_token_id": 151643,
+        "bos_token_id": 151643,
+        "eos_token_id": [
+          151645,
+          151643
+        ],
+        "encoder_no_repeat_ngram_size": 0,
+        "decoder_start_token_id": null,
+        "is_assistant": false,
+        "num_assistant_tokens": 20,
+        "num_assistant_tokens_schedule": "constant",
+        "assistant_confidence_threshold": 0.4,
+        "prompt_lookup_num_tokens": null,
+        "max_matching_ngram_size": null,
+        "assistant_early_exit": null,
+        "assistant_lookbehind": 10,
+        "target_lookbehind": 10,
+        "disable_compile": false,
+        "generation_kwargs": {},
+        "_from_model_config": false,
+        "transformers_version": "4.52.0",
+        "attn_implementation": "sdpa"
+      },
+      "generation_kwargs": {
+        "top_p": 0.001,
+        "top_k": 1,
+        "temperature": 0.01,
+        "repetition_penalty": 1.0,
+        "max_new_tokens": 2048
+      },
+      "force_length": false,
+      "eos_token_ids": [
+        151645,
+        151643
+      ],
+      "stopped_on_eos": true,
+      "cap_reached": false,
+      "truncated": false,
+      "budget_interrupted": false,
+      "budget_stop_stage": null,
+      "deadline_exceeded_on_return": false,
+      "elapsed_seconds": 0.4090965557843447,
+      "elapsed_ms": 409.0965557843447,
+      "first_logits_seconds": 0.2542154286056757,
+      "first_token_seconds": 0.2553594186902046,
+      "variant": "rres20",
+      "gate_mode": false,
+      "stage_milliseconds": {
+        "vision_encoder": 156.26751708984375,
+        "pruning_total": 0.3989439904689789
+      },
+      "variant_diagnostics": {},
+      "instrumentation": {
+        "request_wall": "image open through synchronized generation and decoded text",
+        "stage_costs": "CUDA events; scorer/entropy/kernel/facility and vision; overlapping stages must not be summed blindly",
+        "first_logits": "wall to synchronized first lm_head output, before token sampling",
+        "first_token": "wall to synchronized first stopping-criterion call, after token sampling/concatenation",
+        "ordinary_runtime": "cache lengths/counters only; no per-token position tensor copies",
+        "gate_runtime": "full source IDs, mRoPE, cache slots, selected prefix and optional first logits"
+      },
+      "peak_allocated_bytes": 16777202688,
+      "peak_reserved_bytes": 17167286272,
+      "runtime": {
+        "prefill": {
+          "position_ids": null,
+          "cache_position": null,
+          "attention_mask_shape": [
+            1,
+            285
+          ],
+          "inputs_embeds_shape": [
+            1,
+            285,
+            3584
+          ],
+          "cache_length_before": 0
+        },
+        "prefill_cache_length": 285,
+        "cache_sequence_length": 289,
+        "cache_layers": 28,
+        "decode_forward_count": 4,
+        "decode_cache_lengths_consecutive": true,
+        "decode": [],
+        "rope_deltas": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "torch.int64",
+          "sha256": "1437d77ffc0020b1e300e9b815df3cc9b751af90881a7ad88a4729689c327dc4",
+          "values": [
+            [
+              -228
+            ]
+          ]
+        }
+      },
+      "runtime_integrity": {
+        "input_grid_matches_visual_N": true,
+        "actual_K_matches_ceil": true,
+        "kept_prompt_length_matches_N_K": true,
+        "raw_output_length_matches_slice": true,
+        "prefill_cache_matches_prompt": true,
+        "final_cache_matches_generation": true,
+        "decode_count_matches_generated": true,
+        "decode_cache_lengths_consecutive": true,
+        "fixed_length_matches_cap": true,
+        "natural_cap_respected": true,
+        "first_token_observed": true
+      },
+      "post_generation_audit_seconds": 0.0007590800523757935,
+      "rgb_sha256": "ad1bfa9e1ed12c0539910767ff3d2b26ca85666979ca43114d0171f7afb1f8f6",
+      "low_rgb_sha256": "ad1bfa9e1ed12c0539910767ff3d2b26ca85666979ca43114d0171f7afb1f8f6",
+      "rgb_size": [
+        364,
+        532
+      ],
+      "patch": {
+        "source": "native",
+        "heads": [
+          [
+            14,
+            14
+          ]
+        ],
+        "query_forward_index": 3,
+        "applied": true,
+        "layers": {
+          "14": {
+            "projection_input_shape": [
+              1,
+              1,
+              3584
+            ],
+            "selected_shape": [
+              1,
+              128
+            ],
+            "source_sha256": "cdeb605bd06215b4142ecce7dbc0c569efbd1f07c7aac2b4acaea027ca267a8e",
+            "actual_sha256": "cdeb605bd06215b4142ecce7dbc0c569efbd1f07c7aac2b4acaea027ca267a8e",
+            "original_sha256": "cdeb605bd06215b4142ecce7dbc0c569efbd1f07c7aac2b4acaea027ca267a8e",
+            "other_positions_and_heads_unchanged": true,
+            "original_matches_native_trace": true
+          }
+        },
+        "inherited_native": false,
+        "prediction": {
+          "native_logit": 27.5,
+          "teacher_logit": 25.625,
+          "margin": -1.875,
+          "winner_token": 22
+        },
+        "branch_logits_equal_native": true,
+        "branch_logits_sha256": "9b6d58116320ea07813ba34ad2e8fa96934cb91cd3a36ef90c972bd94df762b5"
+      }
+    },
+    "patched": {
+      "status": "complete",
+      "text": "1997",
+      "output_token_ids": [
+        16,
+        24,
+        24,
+        22,
+        151645
+      ],
+      "generated_tokens": 5,
+      "raw_generated_ids": null,
+      "original_prompt_tokens": 285,
+      "kept_prompt_tokens": 285,
+      "input_ids_sha256": "f36b78065a8443a6bbb1835604f01cc622105e54e71005c583fb7fd4cc32abb4",
+      "input_ids_shape": [
+        1,
+        285
+      ],
+      "image_grid_thw": [
+        [
+          1,
+          38,
+          26
+        ]
+      ],
+      "pixel_values_shape": [
+        988,
+        1176
+      ],
+      "source_image_size": [
+        683,
+        1024
+      ],
+      "source_image_mode": "RGB",
+      "resolution_reference": {
+        "ratio": 0.2,
+        "native_source_min_pixels": 1003520,
+        "native_source_max_pixels": 12845056,
+        "native_resized_height": 1232,
+        "native_resized_width": 840,
+        "native_visual_tokens_without_encoding": 1320,
+        "requested_k": 264,
+        "interpretation": "resolution reference; actual N subject to native grid rounding"
+      },
+      "image_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/57b37a6186607b69a07f681d9690fb88450c5f1980dae78a300f0c062b5da0ae.jpg",
+      "prompt": "what year was this bottle made?\nAnswer the question using a single word or phrase.",
+      "rendered_prompt": [
+        "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>what year was this bottle made?\nAnswer the question using a single word or phrase.<|im_end|>\n<|im_start|>assistant\n"
+      ],
+      "min_pixels": 206976,
+      "max_pixels": 206976,
+      "initial_visual_tokens": 247,
+      "actual_keep_tokens": 247,
+      "keep_indices": null,
+      "keep_indices_sha256": "fd7ebf5be0c2140e3bd6e92e5a52298261431843e736fe75a6f205bcf7be7001",
+      "hawk_enabled": true,
+      "keep_ratio": 1.0,
+      "pruning": {
+        "applied": false,
+        "original_total_tokens": 285,
+        "kept_total_tokens": 285,
+        "original_visual_tokens": 247,
+        "kept_visual_tokens": 247,
+        "removed_visual_tokens": 0,
+        "keep_ratio_requested": 1.0,
+        "keep_ratio_actual": 1.0,
+        "query_tokens": 0,
+        "score_normalization": null,
+        "score_l2_norm_min": null,
+        "score_l2_norm_mean": null,
+        "score_l2_norm_max": null
+      },
+      "seed": 20261118,
+      "effective_generation_config": {
+        "max_length": 20,
+        "max_new_tokens": 2048,
+        "min_length": 0,
+        "min_new_tokens": null,
+        "early_stopping": false,
+        "max_time": null,
+        "stop_strings": null,
+        "do_sample": true,
+        "num_beams": 1,
+        "num_beam_groups": 1,
+        "penalty_alpha": null,
+        "dola_layers": null,
+        "use_cache": true,
+        "cache_implementation": null,
+        "cache_config": null,
+        "return_legacy_cache": null,
+        "prefill_chunk_size": null,
+        "temperature": 0.01,
+        "top_k": 1,
+        "top_p": 0.001,
+        "min_p": null,
+        "typical_p": 1.0,
+        "epsilon_cutoff": 0.0,
+        "eta_cutoff": 0.0,
+        "diversity_penalty": 0.0,
+        "repetition_penalty": 1.0,
+        "encoder_repetition_penalty": 1.0,
+        "length_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "bad_words_ids": null,
+        "force_words_ids": null,
+        "renormalize_logits": false,
+        "constraints": null,
+        "forced_bos_token_id": null,
+        "forced_eos_token_id": null,
+        "remove_invalid_values": false,
+        "exponential_decay_length_penalty": null,
+        "suppress_tokens": null,
+        "begin_suppress_tokens": null,
+        "forced_decoder_ids": null,
+        "sequence_bias": null,
+        "token_healing": false,
+        "guidance_scale": null,
+        "low_memory": null,
+        "watermarking_config": null,
+        "num_return_sequences": 1,
+        "output_attentions": false,
+        "output_hidden_states": false,
+        "output_scores": false,
+        "output_logits": null,
+        "return_dict_in_generate": false,
+        "pad_token_id": 151643,
+        "bos_token_id": 151643,
+        "eos_token_id": [
+          151645,
+          151643
+        ],
+        "encoder_no_repeat_ngram_size": 0,
+        "decoder_start_token_id": null,
+        "is_assistant": false,
+        "num_assistant_tokens": 20,
+        "num_assistant_tokens_schedule": "constant",
+        "assistant_confidence_threshold": 0.4,
+        "prompt_lookup_num_tokens": null,
+        "max_matching_ngram_size": null,
+        "assistant_early_exit": null,
+        "assistant_lookbehind": 10,
+        "target_lookbehind": 10,
+        "disable_compile": false,
+        "generation_kwargs": {},
+        "_from_model_config": false,
+        "transformers_version": "4.52.0",
+        "attn_implementation": "sdpa"
+      },
+      "generation_kwargs": {
+        "top_p": 0.001,
+        "top_k": 1,
+        "temperature": 0.01,
+        "repetition_penalty": 1.0,
+        "max_new_tokens": 2048
+      },
+      "force_length": false,
+      "eos_token_ids": [
+        151645,
+        151643
+      ],
+      "stopped_on_eos": true,
+      "cap_reached": false,
+      "truncated": false,
+      "budget_interrupted": false,
+      "budget_stop_stage": null,
+      "deadline_exceeded_on_return": false,
+      "elapsed_seconds": 0.4122749660164118,
+      "elapsed_ms": 412.2749660164118,
+      "first_logits_seconds": 0.2579678874462843,
+      "first_token_seconds": 0.25912619195878506,
+      "variant": "rres20",
+      "gate_mode": false,
+      "stage_milliseconds": {
+        "vision_encoder": 160.34713745117188,
+        "pruning_total": 0.3415040075778961
+      },
+      "variant_diagnostics": {},
+      "instrumentation": {
+        "request_wall": "image open through synchronized generation and decoded text",
+        "stage_costs": "CUDA events; scorer/entropy/kernel/facility and vision; overlapping stages must not be summed blindly",
+        "first_logits": "wall to synchronized first lm_head output, before token sampling",
+        "first_token": "wall to synchronized first stopping-criterion call, after token sampling/concatenation",
+        "ordinary_runtime": "cache lengths/counters only; no per-token position tensor copies",
+        "gate_runtime": "full source IDs, mRoPE, cache slots, selected prefix and optional first logits"
+      },
+      "peak_allocated_bytes": 16777202688,
+      "peak_reserved_bytes": 17167286272,
+      "runtime": {
+        "prefill": {
+          "position_ids": null,
+          "cache_position": null,
+          "attention_mask_shape": [
+            1,
+            285
+          ],
+          "inputs_embeds_shape": [
+            1,
+            285,
+            3584
+          ],
+          "cache_length_before": 0
+        },
+        "prefill_cache_length": 285,
+        "cache_sequence_length": 289,
+        "cache_layers": 28,
+        "decode_forward_count": 4,
+        "decode_cache_lengths_consecutive": true,
+        "decode": [],
+        "rope_deltas": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "torch.int64",
+          "sha256": "1437d77ffc0020b1e300e9b815df3cc9b751af90881a7ad88a4729689c327dc4",
+          "values": [
+            [
+              -228
+            ]
+          ]
+        }
+      },
+      "runtime_integrity": {
+        "input_grid_matches_visual_N": true,
+        "actual_K_matches_ceil": true,
+        "kept_prompt_length_matches_N_K": true,
+        "raw_output_length_matches_slice": true,
+        "prefill_cache_matches_prompt": true,
+        "final_cache_matches_generation": true,
+        "decode_count_matches_generated": true,
+        "decode_cache_lengths_consecutive": true,
+        "fixed_length_matches_cap": true,
+        "natural_cap_respected": true,
+        "first_token_observed": true
+      },
+      "post_generation_audit_seconds": 0.0008564535528421402,
+      "rgb_sha256": "ad1bfa9e1ed12c0539910767ff3d2b26ca85666979ca43114d0171f7afb1f8f6",
+      "low_rgb_sha256": "ad1bfa9e1ed12c0539910767ff3d2b26ca85666979ca43114d0171f7afb1f8f6",
+      "rgb_size": [
+        364,
+        532
+      ],
+      "patch": {
+        "source": "teacher",
+        "heads": [
+          [
+            14,
+            14
+          ]
+        ],
+        "query_forward_index": 3,
+        "applied": true,
+        "layers": {
+          "14": {
+            "projection_input_shape": [
+              1,
+              1,
+              3584
+            ],
+            "selected_shape": [
+              1,
+              128
+            ],
+            "source_sha256": "12e170fc2bb9540a0112d2c6586b495981745d446b9c6227efb32638fbcab925",
+            "actual_sha256": "12e170fc2bb9540a0112d2c6586b495981745d446b9c6227efb32638fbcab925",
+            "original_sha256": "cdeb605bd06215b4142ecce7dbc0c569efbd1f07c7aac2b4acaea027ca267a8e",
+            "other_positions_and_heads_unchanged": true,
+            "original_matches_native_trace": true
+          }
+        },
+        "inherited_native": false,
+        "prediction": {
+          "native_logit": 27.625,
+          "teacher_logit": 25.75,
+          "margin": -1.875,
+          "winner_token": 22
+        },
+        "branch_logits_equal_native": false,
+        "branch_logits_sha256": "f1f4e9c1dd2b920f21994d8f657ee45e34c9292b207a229599d53c1956691b0c"
+      }
+    },
+    "branch": {
+      "query_forward_index": 3,
+      "prefix_ids": [
+        16,
+        24,
+        24
+      ],
+      "native_token": 22,
+      "teacher_token": 23,
+      "native_token_is_eos": false,
+      "teacher_token_is_eos": false,
+      "native_cache_slot": 287,
+      "native_text_mrope": [
+        59,
+        59,
+        59
+      ],
+      "teacher_cache_slot": 334,
+      "teacher_text_mrope": [
+        61,
+        61,
+        61
+      ],
+      "stock_native_logits": {
+        "native_logit": 27.5,
+        "teacher_logit": 25.625,
+        "margin": -1.875,
+        "winner_token": 22
+      }
+    },
+    "fixed_head_scan_audit": {
+      "coordinate": [
+        14,
+        14
+      ],
+      "exact_margin_gain": 0.0,
+      "packed_margin_gain": 0.0,
+      "layer": {
+        "packed_native": {
+          "native_logit": 27.5,
+          "teacher_logit": 25.625,
+          "margin": -1.875,
+          "winner_token": 22
+        },
+        "scalar_native": {
+          "native_logit": 27.5,
+          "teacher_logit": 25.625,
+          "margin": -1.875,
+          "winner_token": 22
+        },
+        "packed_vs_scalar_max_abs": 0.125,
+        "packed_vs_stock_max_abs": 0.125
+      }
+    },
+    "checks": {
+      "expected_prefix_position": true,
+      "self_generation_identity": true,
+      "self_logits_identity": true,
+      "patches_applied": true,
+      "same_native_instruction_and_input": true,
+      "different_visual_token_count": true
+    }
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "stage": "complete",
+  "pid": 2970091,
+  "updated_unix": 1795161757.9507062,
+  "launch": {
+    "supervisor_pid": 2970091,
+    "stage": "complete",
+    "automatic_retry": false,
+    "prior_run": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_repair/run_20261119",
+    "launcher_source_sha256": "41edaf39b3c7a0d6e9b6161d8d90532879946697ab6462a785cd8db369771872",
+    "resource_policy": "Wait for prior completion, zero compute processes and >=38GiB free twice; never stop other jobs",
+    "queued_unix": 1795151912.9856708,
+    "queue_deadline_unix": 1795195112.9856708,
+    "freeze_sha256": "a71ba5e6296d3fc14708cb3c840be8f1a18f3114e3cf3d927d9c7c69ed59b6d3",
+    "worker_hard_seconds": 1200.0,
+    "prior_stage": "complete",
+    "prior_launch_sha256": "b6557381c4d049e067507f679c06d6dffd2d0e8cdf4f3742992f2b3e58a78f71",
+    "observation": {
+      "unix": 1795161552.7552667,
+      "compute": [],
+      "memory_free_bytes": 46506246144,
+      "memory_used_bytes": 1799553024,
+      "gpu_util_percent": 37,
+      "temperature_C": 49,
+      "power_mW": 85200
+    },
+    "stable_clear_observations": 2,
+    "worker_pid": 3207888,
+    "worker_process_group": 3207888,
+    "command": [
+      "/media/disk2/YZX/research/envs/hawk_cvpr2026/bin/python",
+      "-B",
+      "-u",
+      "-m",
+      "scripts.rres_crop_probe.worker",
+      "--run",
+      "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_crop_probe/run_20261120"
+    ],
+    "started_unix": 1795161552.772554,
+    "worker_hard_deadline_unix": 1795162752.772554,
+    "exit_code": 0,
+    "finished_unix": 1795161757.9484758,
+    "worker_status": {
+      "stage": "complete",
+      "pid": 3207888,
+      "updated_unix": 1795161755.9675124,
+      "count": {
+        "gate": 10,
+        "qa": 92,
+        "timing": 72,
+        "warmup": 4
+      },
+      "post_load_seconds": 124.33274620771408,
+      "exit_code": 0
+    }
+  }
+}

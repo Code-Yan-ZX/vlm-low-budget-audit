@@ -1,0 +1,24 @@
+{
+  "status": "verified",
+  "manifest_sha256": "138b9e09ecbdb3517e5c7993d0deaecb207c4c84bf47fa85ddfa179e7f844714",
+  "preparation_audit_sha256": "6c2b7580593e623f937023832c9224fe33e50987378b79ccc5e005a0c0c0bf3d",
+  "test_targets_sha256": "0db4f5a4955c1b9033da38906afd21f2f6e1335123e15755bf34a740c1fa6270",
+  "official_rows_verified": 2048,
+  "raw_stock_images_content_verified": 2048,
+  "both_stock_geometries_verified": 2048,
+  "ten_vote_annotations_content_verified": 2048,
+  "first_candidate_positions_replayed": 2084,
+  "rejected_candidates_reproduced": {
+    "invalid_source_frame": 30,
+    "dhash": 6
+  },
+  "overlap_with_known_parent_encoded_rgb_or_dhash": 0,
+  "gate_actions": {
+    "TextVQA_TRAIN_33079": "axis_horizontal",
+    "TextVQA_TRAIN_33464": "uniform118",
+    "TextVQA_TRAIN_28435": "rres20",
+    "TextVQA_TRAIN_5542": "rres20"
+  },
+  "disjoint_timing_ids": 64,
+  "scope": "Independent PyArrow row, PIL RGB and dimension hashing, exhaustive aspect-banded perceptual replay, and official-vote equality. Exposure limited to archived project/history inventory."
+}

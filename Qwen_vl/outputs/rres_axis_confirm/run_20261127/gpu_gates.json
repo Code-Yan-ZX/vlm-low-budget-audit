@@ -1,0 +1,43 @@
+{
+  "TextVQA_TRAIN_33079": {
+    "selected_action": "axis_x",
+    "checks": {
+      "frozen_action": true,
+      "baseline_matches_exact_stock_arm": true,
+      "candidate_matches_explicit_raster": true,
+      "one_vision_encode_and_one_image_slot": true,
+      "whole_image_horizontal_grid": true,
+      "matched_actual_token_budget": true
+    }
+  },
+  "TextVQA_TRAIN_33464": {
+    "selected_action": "uniform118",
+    "checks": {
+      "frozen_action": true,
+      "baseline_matches_exact_stock_arm": true,
+      "candidate_matches_explicit_raster": true,
+      "one_vision_encode_and_one_image_slot": true,
+      "candidate_fallback_exact": true
+    }
+  },
+  "TextVQA_TRAIN_28435": {
+    "selected_action": "rres20",
+    "checks": {
+      "frozen_action": true,
+      "baseline_matches_exact_stock_arm": true,
+      "candidate_matches_explicit_raster": true,
+      "one_vision_encode_and_one_image_slot": true,
+      "candidate_fallback_exact": true
+    }
+  },
+  "TextVQA_TRAIN_5542": {
+    "selected_action": "rres20",
+    "checks": {
+      "frozen_action": true,
+      "baseline_matches_exact_stock_arm": true,
+      "candidate_matches_explicit_raster": true,
+      "one_vision_encode_and_one_image_slot": true,
+      "candidate_fallback_exact": true
+    }
+  }
+}

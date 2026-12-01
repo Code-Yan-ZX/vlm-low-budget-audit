@@ -1,0 +1,110 @@
+{
+  "freeze_sha256": "fc15a2a49914823d1c87ff398877d5ca5a9ba381cf2b67e00d5d3bf190006bfd",
+  "counts": {
+    "dev_qa": 256,
+    "diagnostic_qa": 58,
+    "gate": 20,
+    "historical_replay": 4,
+    "qa": 1024,
+    "timing": 128,
+    "warmup": 2
+  },
+  "attempts": {
+    "qualified": 1492
+  },
+  "quality": {
+    "dev": {
+      "n": 256,
+      "left_pct": 81.953125,
+      "right_pct": 81.6796875,
+      "delta_pp": 0.2734375,
+      "ci95_pp": [
+        -0.9375,
+        1.6796875
+      ],
+      "gain": 2,
+      "loss": 2,
+      "ties": 252
+    },
+    "test": {
+      "n": 512,
+      "left_pct": 83.26171875,
+      "right_pct": 83.203125,
+      "delta_pp": 0.058593749999999986,
+      "ci95_pp": [
+        -0.8203125,
+        0.9570312500000001
+      ],
+      "gain": 3,
+      "loss": 3,
+      "ties": 506
+    }
+  },
+  "diagnostic_quality": {
+    "row_shifted": {
+      "n": 29,
+      "left_pct": 85.17241379310346,
+      "right_pct": 85.17241379310346,
+      "delta_pp": 0.0,
+      "ci95_pp": [
+        -10.344827586206897,
+        10.344827586206897
+      ],
+      "gain": 1,
+      "loss": 1,
+      "ties": 27
+    },
+    "row_low_pixels": {
+      "n": 29,
+      "left_pct": 85.17241379310346,
+      "right_pct": 85.17241379310346,
+      "delta_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "gain": 0,
+      "loss": 0,
+      "ties": 29
+    }
+  },
+  "timing": {
+    "row_transport": {
+      "n": 64,
+      "mean_ms": 846.6698684205767,
+      "p95_ms": 890.8870067447424,
+      "first_mean_ms": 282.24439985933714,
+      "mean_visual_tokens": 266.65625
+    },
+    "question_uniform118": {
+      "n": 64,
+      "mean_ms": 843.6697849538177,
+      "p95_ms": 896.0956248454748,
+      "first_mean_ms": 278.8824260351248,
+      "mean_visual_tokens": 270.1875
+    }
+  },
+  "latency_ratio": {
+    "ratio": 1.0035559925462108,
+    "ci95": [
+      0.9966395480961423,
+      1.0103614036114683
+    ]
+  },
+  "actions": {
+    "dev": {
+      "uniform118": 127,
+      "rres20": 100,
+      "row_native": 29
+    },
+    "test": {
+      "uniform118": 231,
+      "rres20": 229,
+      "row_native": 52
+    }
+  },
+  "qualified": false,
+  "empty": 0,
+  "truncated": 0,
+  "qa_competition": 0
+}

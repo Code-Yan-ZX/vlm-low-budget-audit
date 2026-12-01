@@ -1,0 +1,326 @@
+{
+  "schema": 1,
+  "status": "PASS_real_gates_and_partial_timing_readonly_snapshot",
+  "checked_unix": 1794992450.981868,
+  "snapshot_expected_main": 57855,
+  "snapshot_expected_timing": 1008,
+  "snapshot_qualified_counts": {
+    "gate": 47,
+    "timing": 176,
+    "warmup": 7
+  },
+  "snapshot_attempt_statuses": {
+    "qualified": 230,
+    "started": 1
+  },
+  "snapshot_total_attempts": 231,
+  "not_complete_benchmark_results": true,
+  "GATES_PASS": {
+    "calls": 47,
+    "checks": 18,
+    "max_native_N": 16170,
+    "max_native_id": "TextVQA_VAL_36283",
+    "unix": 1794992211.8208344,
+    "file_equals_durable_metadata": true
+  },
+  "gate_events": {
+    "reference_gate": 4,
+    "native_structure_gate": 10,
+    "variant_gate": 10,
+    "keep_all_gate": 4
+  },
+  "independent_first_logits_checks": {
+    "format": "torch ZIP raw tensor storage; pickletools inspection only,no unpickling or torch import",
+    "saved_tensors": 28,
+    "exact_finite_pairs": [
+      {
+        "id": "TextVQA_VAL_36283",
+        "arm": "full",
+        "first_logits_raw_storage_exact": true,
+        "finite": true,
+        "output_and_input_exact": true,
+        "storage_sha256": "53d21ff00d6d8564f19b8d0915ca144891484ee9f3d964509fedeee02231c5de",
+        "dtype": "bfloat16"
+      },
+      {
+        "id": "TextVQA_VAL_36283",
+        "arm": "hawk20",
+        "first_logits_raw_storage_exact": true,
+        "finite": true,
+        "output_and_input_exact": true,
+        "storage_sha256": "cd4f047fe28b630c96d2d15a64d1ab148977ba6e909c94ace009b69bac5b0213",
+        "dtype": "bfloat16"
+      },
+      {
+        "id": "TextVQA_VAL_36283",
+        "arm": "hawk_entropy20",
+        "first_logits_raw_storage_exact": true,
+        "finite": true,
+        "output_and_input_exact": true,
+        "storage_sha256": "e7e8863fb999ab73964ba1f1a3edec2c4f7bde8687e125805a26b4dd91d75362",
+        "dtype": "bfloat16"
+      },
+      {
+        "id": "TextVQA_VAL_36283",
+        "arm": "hawk_facility20",
+        "first_logits_raw_storage_exact": true,
+        "finite": true,
+        "output_and_input_exact": true,
+        "storage_sha256": "c0252c31865382cee9d632c95731732a42bd76e982a61770e08969e32519a997",
+        "dtype": "bfloat16"
+      },
+      {
+        "id": "TextVQA_VAL_36283",
+        "arm": "hawk_entropy_facility20",
+        "first_logits_raw_storage_exact": true,
+        "finite": true,
+        "output_and_input_exact": true,
+        "storage_sha256": "9660c4ca5e0874340a3f0a34164217c3e705eaf5809fac41871da181aad7d6ef",
+        "dtype": "bfloat16"
+      },
+      {
+        "id": "TextVQA_VAL_36283",
+        "arm": "eadp20",
+        "first_logits_raw_storage_exact": true,
+        "finite": true,
+        "output_and_input_exact": true,
+        "storage_sha256": "efdbac858be1d6d8af96fcf793d1089b0e5f412ef6b394b4fc0d63902d3731e9",
+        "dtype": "bfloat16"
+      },
+      {
+        "id": "TextVQA_VAL_36283",
+        "arm": "rres20",
+        "first_logits_raw_storage_exact": true,
+        "finite": true,
+        "output_and_input_exact": true,
+        "storage_sha256": "5e1a814c7dba0263871de0ffbba697c193e2e7fa2ad21979244454ffa76ab397",
+        "dtype": "bfloat16"
+      },
+      {
+        "id": "ChartQA_TEST_1674",
+        "arm": "full",
+        "first_logits_raw_storage_exact": true,
+        "finite": true,
+        "output_and_input_exact": true,
+        "storage_sha256": "33cb310955b1e9b01b4044bbbf5c31bdc98105f1c0a15dcaf48729607f6f4292",
+        "dtype": "bfloat16"
+      },
+      {
+        "id": "ChartQA_TEST_1674",
+        "arm": "hawk20",
+        "first_logits_raw_storage_exact": true,
+        "finite": true,
+        "output_and_input_exact": true,
+        "storage_sha256": "b6159aa4f93c68dcb01933a1daadceac020f46ccd98b80aebf387d5e8b8df556",
+        "dtype": "bfloat16"
+      },
+      {
+        "id": "ChartQA_TEST_1674",
+        "arm": "hawk_entropy20",
+        "first_logits_raw_storage_exact": true,
+        "finite": true,
+        "output_and_input_exact": true,
+        "storage_sha256": "573f29c474e317ee764cd2832eb61810336230d79f40bd6ba29bc2bb679a62d3",
+        "dtype": "bfloat16"
+      },
+      {
+        "id": "ChartQA_TEST_1674",
+        "arm": "hawk_facility20",
+        "first_logits_raw_storage_exact": true,
+        "finite": true,
+        "output_and_input_exact": true,
+        "storage_sha256": "62061689a1a0b306302caef076231f06ab76347750630d86bdee713966e01e77",
+        "dtype": "bfloat16"
+      },
+      {
+        "id": "ChartQA_TEST_1674",
+        "arm": "hawk_entropy_facility20",
+        "first_logits_raw_storage_exact": true,
+        "finite": true,
+        "output_and_input_exact": true,
+        "storage_sha256": "948b9bcae68e9a347245c39089a5d1d592f575a658405206227c2ed8f62cb7e5",
+        "dtype": "bfloat16"
+      },
+      {
+        "id": "ChartQA_TEST_1674",
+        "arm": "eadp20",
+        "first_logits_raw_storage_exact": true,
+        "finite": true,
+        "output_and_input_exact": true,
+        "storage_sha256": "d802cad5e251e5dfd98b8ac1f88195e755a67f1ec15595c89f1bbb6daf2c82a0",
+        "dtype": "bfloat16"
+      },
+      {
+        "id": "ChartQA_TEST_1674",
+        "arm": "rres20",
+        "first_logits_raw_storage_exact": true,
+        "finite": true,
+        "output_and_input_exact": true,
+        "storage_sha256": "68081aa649ca38a33ff59a12e9eb686c8993361de274d9605d4ee0fd00640e74",
+        "dtype": "bfloat16"
+      }
+    ]
+  },
+  "independent_structural_checks": [
+    {
+      "id": "ChartQA_TEST_1674",
+      "arm": "hawk20",
+      "gate_repeat": 17,
+      "prefix_mrope_and_cache": true
+    },
+    {
+      "id": "ChartQA_TEST_1674",
+      "arm": "hawk_entropy20",
+      "gate_repeat": 18,
+      "prefix_mrope_and_cache": true
+    },
+    {
+      "id": "ChartQA_TEST_1674",
+      "arm": "hawk_entropy20",
+      "gate_repeat": 19,
+      "prefix_mrope_and_cache": true
+    },
+    {
+      "id": "ChartQA_TEST_1674",
+      "arm": "hawk_facility20",
+      "gate_repeat": 20,
+      "prefix_mrope_and_cache": true
+    },
+    {
+      "id": "ChartQA_TEST_1674",
+      "arm": "hawk_facility20",
+      "gate_repeat": 21,
+      "prefix_mrope_and_cache": true
+    },
+    {
+      "id": "ChartQA_TEST_1674",
+      "arm": "hawk_entropy_facility20",
+      "gate_repeat": 22,
+      "prefix_mrope_and_cache": true
+    },
+    {
+      "id": "ChartQA_TEST_1674",
+      "arm": "hawk_entropy_facility20",
+      "gate_repeat": 23,
+      "prefix_mrope_and_cache": true
+    },
+    {
+      "id": "ChartQA_TEST_1674",
+      "arm": "eadp20",
+      "gate_repeat": 24,
+      "prefix_mrope_and_cache": true
+    },
+    {
+      "id": "ChartQA_TEST_1674",
+      "arm": "eadp20",
+      "gate_repeat": 25,
+      "prefix_mrope_and_cache": true
+    },
+    {
+      "id": "TextVQA_VAL_36283",
+      "arm": "hawk20",
+      "gate_repeat": 3,
+      "prefix_mrope_and_cache": true
+    },
+    {
+      "id": "TextVQA_VAL_36283",
+      "arm": "hawk_entropy20",
+      "gate_repeat": 4,
+      "prefix_mrope_and_cache": true
+    },
+    {
+      "id": "TextVQA_VAL_36283",
+      "arm": "hawk_entropy20",
+      "gate_repeat": 5,
+      "prefix_mrope_and_cache": true
+    },
+    {
+      "id": "TextVQA_VAL_36283",
+      "arm": "hawk_facility20",
+      "gate_repeat": 6,
+      "prefix_mrope_and_cache": true
+    },
+    {
+      "id": "TextVQA_VAL_36283",
+      "arm": "hawk_facility20",
+      "gate_repeat": 7,
+      "prefix_mrope_and_cache": true
+    },
+    {
+      "id": "TextVQA_VAL_36283",
+      "arm": "hawk_entropy_facility20",
+      "gate_repeat": 8,
+      "prefix_mrope_and_cache": true
+    },
+    {
+      "id": "TextVQA_VAL_36283",
+      "arm": "hawk_entropy_facility20",
+      "gate_repeat": 9,
+      "prefix_mrope_and_cache": true
+    },
+    {
+      "id": "TextVQA_VAL_36283",
+      "arm": "eadp20",
+      "gate_repeat": 10,
+      "prefix_mrope_and_cache": true
+    },
+    {
+      "id": "TextVQA_VAL_36283",
+      "arm": "eadp20",
+      "gate_repeat": 11,
+      "prefix_mrope_and_cache": true
+    }
+  ],
+  "keep_all_exact_variants": 4,
+  "fixed_output_gate_calls": 14,
+  "warmups": 7,
+  "partial_timing_performance_validation": {
+    "records_checked": 176,
+    "per_arm": {
+      "eadp20": 25,
+      "rres20": 25,
+      "full": 25,
+      "hawk20": 25,
+      "hawk_entropy20": 25,
+      "hawk_facility20": 25,
+      "hawk_entropy_facility20": 26
+    },
+    "arm_cap_counts": {
+      "eadp20/cap1": 13,
+      "rres20/cap1": 13,
+      "full/cap1": 13,
+      "hawk20/cap1": 13,
+      "hawk_entropy20/cap1": 13,
+      "hawk_facility20/cap1": 13,
+      "hawk_entropy_facility20/cap1": 13,
+      "eadp20/cap16": 12,
+      "rres20/cap16": 12,
+      "full/cap16": 12,
+      "hawk20/cap16": 12,
+      "hawk_entropy20/cap16": 12,
+      "hawk_facility20/cap16": 12,
+      "hawk_entropy_facility20/cap16": 13
+    },
+    "all_required_wall_first_logits_first_token_memory_stage_fields_present_finite": true,
+    "actual_N_K_grid_EOS_and_fixed_length_checks": true,
+    "all_qualified_timing_resource_sampling_flags_eligible": true,
+    "component_stages_not_added_to_wall": true
+  },
+  "ledger_checks": {
+    "qualified_record_payloads_equal_unique_qualified_attempt": 230,
+    "manifest_identity_matches": 230,
+    "duplicate_qualified_keys": 0,
+    "errors": 0
+  },
+  "actual_GPU_model_calls": 0,
+  "actual_GPU_control_actions": 0,
+  "torch_imported": false,
+  "frozen_inputs_modified": false,
+  "limitations": [
+    "This is one SQLite read-only transaction snapshot, not final57855 QA/1008 timing completion",
+    "Gate inputs and fixed cap1/cap16 probes do not establish full-benchmark quality",
+    "Timing eligibility is based on captured compute samples and cannot exclude between-sample or graphics activity",
+    "Fixed-length timing is distinct from natural-answer latency; component event intervals can overlap",
+    "Maximum native-geometry tie execution note remains in execution_notes_v1.json;35389 is a different source image retained for regular full QA"
+  ]
+}

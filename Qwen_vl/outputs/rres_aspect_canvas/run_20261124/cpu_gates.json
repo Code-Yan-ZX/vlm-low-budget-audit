@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "groups": {
+    "text_val": 1568,
+    "real": 32,
+    "text_train": 111
+  },
+  "orientation_counts": {
+    "text_val": {
+      "landscape": 1223,
+      "portrait": 345
+    },
+    "real": {
+      "portrait": 18,
+      "landscape": 14
+    },
+    "text_train": {
+      "landscape": 89,
+      "portrait": 22
+    }
+  },
+  "unique_parents_by_group": {
+    "text_val": 985,
+    "real": 32,
+    "text_train": 111
+  },
+  "train_official_overlap": {
+    "exact_bytes": 0,
+    "exact_pixels": 0
+  },
+  "full_domain_counts": {
+    "RealWorldQA": 765,
+    "ChartQA_TEST": 2500,
+    "TextVQA_VAL": 5000,
+    "TextVQA_TRAIN_prior_fresh": 384
+  },
+  "official_stock_scores_pct": {
+    "RealWorldQA": 64.83660130718954,
+    "ChartQA_TEST": 83.16,
+    "TextVQA_VAL": 77.26000000000039
+  },
+  "unique_source_images": 1128,
+  "actual_stock_rgb_witness_questions": 1600,
+  "timing_orientation_counts": {
+    "landscape": 12,
+    "portrait": 12
+  },
+  "previously_exposed_train": "Previously evaluated HAWK same-pixel fresh roster; native R-res QA is measured anew."
+}

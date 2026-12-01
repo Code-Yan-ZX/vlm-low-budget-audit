@@ -1,0 +1,511 @@
+{
+  "input_sha256": "53d137cecc5be745bea5ff9b86c3bf42cf2e8c15cb393cefacd3a6aedb1e4447",
+  "status": "descriptive",
+  "definition": "Strata are formed after scoring the clean outputs. These counts do not alter the all-family preregistered comparisons.",
+  "cohorts": {
+    "prior": {
+      "both_scales_clean_correct": {
+        "n": 38,
+        "strict_switches": {
+          "low_target": 31,
+          "high_target": 26,
+          "high_coarse": 11,
+          "high_offtarget": 0
+        },
+        "high_target_minus_high_coarse": {
+          "n": 38,
+          "left_pct": 68.42105263157895,
+          "right_pct": 28.947368421052634,
+          "delta_pp": 39.473684210526315,
+          "ci95_pp": [
+            23.684210526315788,
+            55.26315789473685
+          ],
+          "gain": 15,
+          "loss": 0,
+          "ties": 23
+        }
+      },
+      "high_only_clean_correct": {
+        "n": 4,
+        "strict_switches": {
+          "low_target": 0,
+          "high_target": 2,
+          "high_coarse": 0,
+          "high_offtarget": 0
+        },
+        "high_target_minus_high_coarse": {
+          "n": 4,
+          "left_pct": 50.0,
+          "right_pct": 0.0,
+          "delta_pp": 50.0,
+          "ci95_pp": [
+            0.0,
+            100.0
+          ],
+          "gain": 2,
+          "loss": 0,
+          "ties": 2
+        }
+      },
+      "low_only_clean_correct": {
+        "n": 1,
+        "strict_switches": {
+          "low_target": 0,
+          "high_target": 0,
+          "high_coarse": 0,
+          "high_offtarget": 0
+        },
+        "high_target_minus_high_coarse": {
+          "n": 1,
+          "left_pct": 0.0,
+          "right_pct": 0.0,
+          "delta_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "gain": 0,
+          "loss": 0,
+          "ties": 1
+        }
+      },
+      "neither_scale_clean_correct": {
+        "n": 5,
+        "strict_switches": {
+          "low_target": 0,
+          "high_target": 0,
+          "high_coarse": 0,
+          "high_offtarget": 0
+        },
+        "high_target_minus_high_coarse": {
+          "n": 5,
+          "left_pct": 0.0,
+          "right_pct": 0.0,
+          "delta_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "gain": 0,
+          "loss": 0,
+          "ties": 5
+        }
+      }
+    },
+    "fresh": {
+      "both_scales_clean_correct": {
+        "n": 34,
+        "strict_switches": {
+          "low_target": 26,
+          "high_target": 21,
+          "high_coarse": 10,
+          "high_offtarget": 0
+        },
+        "high_target_minus_high_coarse": {
+          "n": 34,
+          "left_pct": 61.76470588235294,
+          "right_pct": 29.411764705882355,
+          "delta_pp": 32.35294117647059,
+          "ci95_pp": [
+            17.647058823529413,
+            50.0
+          ],
+          "gain": 11,
+          "loss": 0,
+          "ties": 23
+        }
+      },
+      "high_only_clean_correct": {
+        "n": 6,
+        "strict_switches": {
+          "low_target": 0,
+          "high_target": 5,
+          "high_coarse": 0,
+          "high_offtarget": 0
+        },
+        "high_target_minus_high_coarse": {
+          "n": 6,
+          "left_pct": 83.33333333333334,
+          "right_pct": 0.0,
+          "delta_pp": 83.33333333333334,
+          "ci95_pp": [
+            50.0,
+            100.0
+          ],
+          "gain": 5,
+          "loss": 0,
+          "ties": 1
+        }
+      },
+      "low_only_clean_correct": {
+        "n": 0,
+        "strict_switches": {
+          "low_target": 0,
+          "high_target": 0,
+          "high_coarse": 0,
+          "high_offtarget": 0
+        }
+      },
+      "neither_scale_clean_correct": {
+        "n": 8,
+        "strict_switches": {
+          "low_target": 0,
+          "high_target": 0,
+          "high_coarse": 0,
+          "high_offtarget": 0
+        },
+        "high_target_minus_high_coarse": {
+          "n": 8,
+          "left_pct": 0.0,
+          "right_pct": 0.0,
+          "delta_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "gain": 0,
+          "loss": 0,
+          "ties": 8
+        }
+      }
+    }
+  },
+  "fresh_examples": [
+    {
+      "parent": "TextVQA:image:20ba1ea146df22e6",
+      "ids": [
+        "TextVQA_TRAIN_20970__a",
+        "TextVQA_TRAIN_20970__b"
+      ],
+      "target": [
+        "340",
+        "344"
+      ],
+      "predictions": {
+        "low_clean": [
+          "341",
+          "3"
+        ],
+        "high_clean": [
+          "340",
+          "344"
+        ],
+        "low_target": [
+          "3",
+          "341"
+        ],
+        "high_target": [
+          "344",
+          "340"
+        ],
+        "high_coarse": [
+          "340",
+          "344"
+        ],
+        "high_offtarget": [
+          "340",
+          "344"
+        ]
+      },
+      "clean": {
+        "low_clean": false,
+        "high_clean": true
+      },
+      "switched": {
+        "low_target": {
+          "a_to_b": false,
+          "b_to_a": false,
+          "both": false,
+          "strict": false
+        },
+        "high_target": {
+          "a_to_b": true,
+          "b_to_a": true,
+          "both": true,
+          "strict": true
+        },
+        "high_coarse": {
+          "a_to_b": false,
+          "b_to_a": false,
+          "both": false,
+          "strict": false
+        },
+        "high_offtarget": {
+          "a_to_b": false,
+          "b_to_a": false,
+          "both": false,
+          "strict": false
+        }
+      }
+    },
+    {
+      "parent": "TextVQA:image:6631ed5f1cd2d850",
+      "ids": [
+        "TextVQA_TRAIN_33231__a",
+        "TextVQA_TRAIN_33231__b"
+      ],
+      "target": [
+        "23",
+        "21"
+      ],
+      "predictions": {
+        "low_clean": [
+          "2",
+          "2"
+        ],
+        "high_clean": [
+          "23",
+          "21"
+        ],
+        "low_target": [
+          "2",
+          "2"
+        ],
+        "high_target": [
+          "21",
+          "23"
+        ],
+        "high_coarse": [
+          "23",
+          "21"
+        ],
+        "high_offtarget": [
+          "23",
+          "21"
+        ]
+      },
+      "clean": {
+        "low_clean": false,
+        "high_clean": true
+      },
+      "switched": {
+        "low_target": {
+          "a_to_b": false,
+          "b_to_a": false,
+          "both": false,
+          "strict": false
+        },
+        "high_target": {
+          "a_to_b": true,
+          "b_to_a": true,
+          "both": true,
+          "strict": true
+        },
+        "high_coarse": {
+          "a_to_b": false,
+          "b_to_a": false,
+          "both": false,
+          "strict": false
+        },
+        "high_offtarget": {
+          "a_to_b": false,
+          "b_to_a": false,
+          "both": false,
+          "strict": false
+        }
+      }
+    },
+    {
+      "parent": "TextVQA:image:6a78b3631e2f96ba",
+      "ids": [
+        "TextVQA_TRAIN_19673__a",
+        "TextVQA_TRAIN_19673__b"
+      ],
+      "target": [
+        "12",
+        "22"
+      ],
+      "predictions": {
+        "low_clean": [
+          "1",
+          "2"
+        ],
+        "high_clean": [
+          "12",
+          "22"
+        ],
+        "low_target": [
+          "1",
+          "12"
+        ],
+        "high_target": [
+          "22",
+          "12"
+        ],
+        "high_coarse": [
+          "12",
+          "22"
+        ],
+        "high_offtarget": [
+          "12",
+          "22"
+        ]
+      },
+      "clean": {
+        "low_clean": false,
+        "high_clean": true
+      },
+      "switched": {
+        "low_target": {
+          "a_to_b": false,
+          "b_to_a": true,
+          "both": false,
+          "strict": false
+        },
+        "high_target": {
+          "a_to_b": true,
+          "b_to_a": true,
+          "both": true,
+          "strict": true
+        },
+        "high_coarse": {
+          "a_to_b": false,
+          "b_to_a": false,
+          "both": false,
+          "strict": false
+        },
+        "high_offtarget": {
+          "a_to_b": false,
+          "b_to_a": false,
+          "both": false,
+          "strict": false
+        }
+      }
+    },
+    {
+      "parent": "TextVQA:image:9a8f76f1817e2011",
+      "ids": [
+        "TextVQA_TRAIN_18318__a",
+        "TextVQA_TRAIN_18318__b"
+      ],
+      "target": [
+        "30",
+        "38"
+      ],
+      "predictions": {
+        "low_clean": [
+          "30",
+          "30"
+        ],
+        "high_clean": [
+          "30",
+          "38"
+        ],
+        "low_target": [
+          "35",
+          "30"
+        ],
+        "high_target": [
+          "38",
+          "30"
+        ],
+        "high_coarse": [
+          "30",
+          "30"
+        ],
+        "high_offtarget": [
+          "30",
+          "38"
+        ]
+      },
+      "clean": {
+        "low_clean": false,
+        "high_clean": true
+      },
+      "switched": {
+        "low_target": {
+          "a_to_b": false,
+          "b_to_a": false,
+          "both": false,
+          "strict": false
+        },
+        "high_target": {
+          "a_to_b": true,
+          "b_to_a": true,
+          "both": true,
+          "strict": true
+        },
+        "high_coarse": {
+          "a_to_b": false,
+          "b_to_a": true,
+          "both": false,
+          "strict": false
+        },
+        "high_offtarget": {
+          "a_to_b": false,
+          "b_to_a": false,
+          "both": false,
+          "strict": false
+        }
+      }
+    },
+    {
+      "parent": "TextVQA:image:c74b9d5c32dc544f",
+      "ids": [
+        "TextVQA_TRAIN_23707__a",
+        "TextVQA_TRAIN_23707__b"
+      ],
+      "target": [
+        "8",
+        "6"
+      ],
+      "predictions": {
+        "low_clean": [
+          "8",
+          "1"
+        ],
+        "high_clean": [
+          "8",
+          "6"
+        ],
+        "low_target": [
+          "1",
+          "8"
+        ],
+        "high_target": [
+          "6",
+          "8"
+        ],
+        "high_coarse": [
+          "8",
+          "6"
+        ],
+        "high_offtarget": [
+          "8",
+          "6"
+        ]
+      },
+      "clean": {
+        "low_clean": false,
+        "high_clean": true
+      },
+      "switched": {
+        "low_target": {
+          "a_to_b": false,
+          "b_to_a": true,
+          "both": false,
+          "strict": false
+        },
+        "high_target": {
+          "a_to_b": true,
+          "b_to_a": true,
+          "both": true,
+          "strict": true
+        },
+        "high_coarse": {
+          "a_to_b": false,
+          "b_to_a": false,
+          "both": false,
+          "strict": false
+        },
+        "high_offtarget": {
+          "a_to_b": false,
+          "b_to_a": false,
+          "both": false,
+          "strict": false
+        }
+      }
+    }
+  ]
+}

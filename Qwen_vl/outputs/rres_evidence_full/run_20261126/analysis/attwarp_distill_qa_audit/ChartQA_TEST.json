@@ -1,0 +1,348 @@
+{
+  "status": "complete",
+  "mode": "ChartQA_TEST",
+  "expected_per_arm": 2500,
+  "raw_sha256": {
+    "attwarp_distill": "ed30798a432066287896e6ca952d2bb13c0a52a7861b4e92e720bede0cebf542",
+    "attwarp_teacher": "eecb10102b1e255ae6f951c9ac75e08fdc6e9118db5f5534dda7293019c730cb",
+    "rres20": "56dccc7e0e9db4887b5d3f65c2ffa477d75a0778ec5c3ffb505f9210df47afc8",
+    "question_uniform118": "d00522acc038a41b853547ae6c682784c46d0ca908652b93b807dbbbc5b3b5fe"
+  },
+  "provenance": {
+    "training_protocol_sha256": "96822586ff653eb61396d47614b9e668ee0b17527cf37dc1e045560d544f3439",
+    "training_source_sha256": "bf11c8e2b9bd03092921cc49381e49c4b96fb5043491ede20b1ba815c76bfbc5",
+    "clip_evidence": "One call site to features and one call to self.vision in the frozen source. Per-request extra_clip_forwards=1 is declared metadata; no separate CLIP forward-hook counter.",
+    "reader_evidence": "vision_calls counts actual stock Qwen visual-module forwards through a hook.",
+    "checkpoint_sha256": "6c5dbbf4fb48b535c54853fef014949e65bfe81305ae35578f18efb0b0868831",
+    "selected_epoch": 6,
+    "validation_loss": 0.17441053315997124,
+    "training_result_sha256": "dc4cc42431f498e9a41423dadcb7db905ec4e61a08a18165b6633a7deb30578c",
+    "history_sha256": "cf10ca8c635f84e8f72fc17a92885a349658b69465549f4bc20ec795ebe9e5d0"
+  },
+  "source_of_native": "Original HAWK raw QA journal; shared fresh R-res fixed-16 timing journal.",
+  "qa_ci": "5000 unadjusted 95% paired image-parent bootstrap resamples, questions weighted, seed 20261127",
+  "timing_ci": "10000 draws paired by image parent, two repetitions jointly carried, overall stratified by dataset, seed 20261127",
+  "groups": {
+    "ChartQA_TEST": {
+      "n": 2500,
+      "parents": 1509,
+      "arms": {
+        "attwarp_distill": {
+          "percent": 67.24,
+          "mean_final_K": 250.2904,
+          "empty": 0,
+          "truncated": 0,
+          "competed": 0,
+          "competition_unknown": 0,
+          "reader_vision_calls": 2500,
+          "declared_external_clip_forwards": 2500
+        },
+        "attwarp_teacher": {
+          "percent": 71.12,
+          "mean_final_K": 250.2904,
+          "empty": 0,
+          "truncated": 0,
+          "competed": 0,
+          "competition_unknown": 0,
+          "reader_vision_calls": 5000,
+          "mean_draft_tokens": 19.6768
+        },
+        "rres20": {
+          "percent": 83.16,
+          "mean_final_K": 250.2904,
+          "empty": 0,
+          "truncated": 0,
+          "competed": 0,
+          "competition_unknown": 2500
+        },
+        "question_uniform118": {
+          "percent": 83.28,
+          "mean_final_K": 256.4668,
+          "empty": 0,
+          "truncated": 0,
+          "competed": 0,
+          "competition_unknown": 0
+        }
+      },
+      "student_minus": {
+        "attwarp_teacher": {
+          "delta_pp": -3.88,
+          "parent_ci95_pp": [
+            -5.674058238318802,
+            -2.0096217654113517
+          ],
+          "improved": 205,
+          "degraded": 302,
+          "zero_to_one": 205,
+          "one_to_zero": 302,
+          "different_ids": 1168
+        },
+        "rres20": {
+          "delta_pp": -15.920000000000002,
+          "parent_ci95_pp": [
+            -17.78051941643856,
+            -14.110186286167261
+          ],
+          "improved": 69,
+          "degraded": 467,
+          "zero_to_one": 69,
+          "one_to_zero": 467,
+          "different_ids": 1060
+        },
+        "question_uniform118": {
+          "delta_pp": -16.04,
+          "parent_ci95_pp": [
+            -17.88715486194478,
+            -14.251458822435264
+          ],
+          "improved": 71,
+          "degraded": 472,
+          "zero_to_one": 71,
+          "one_to_zero": 472,
+          "different_ids": 1062
+        }
+      }
+    },
+    "test_human": {
+      "n": 1250,
+      "parents": 625,
+      "arms": {
+        "attwarp_distill": {
+          "percent": 61.12,
+          "mean_final_K": 252.6576,
+          "empty": 0,
+          "truncated": 0,
+          "competed": 0,
+          "competition_unknown": 0,
+          "reader_vision_calls": 1250,
+          "declared_external_clip_forwards": 1250
+        },
+        "attwarp_teacher": {
+          "percent": 64.4,
+          "mean_final_K": 252.6576,
+          "empty": 0,
+          "truncated": 0,
+          "competed": 0,
+          "competition_unknown": 0,
+          "reader_vision_calls": 2500,
+          "mean_draft_tokens": 19.4696
+        },
+        "rres20": {
+          "percent": 74.48,
+          "mean_final_K": 252.6576,
+          "empty": 0,
+          "truncated": 0,
+          "competed": 0,
+          "competition_unknown": 1250
+        },
+        "question_uniform118": {
+          "percent": 74.8,
+          "mean_final_K": 258.1664,
+          "empty": 0,
+          "truncated": 0,
+          "competed": 0,
+          "competition_unknown": 0
+        }
+      },
+      "student_minus": {
+        "attwarp_teacher": {
+          "delta_pp": -3.2800000000000002,
+          "parent_ci95_pp": [
+            -5.6000000000000005,
+            -0.96
+          ],
+          "improved": 88,
+          "degraded": 129,
+          "zero_to_one": 88,
+          "one_to_zero": 129,
+          "different_ids": 516
+        },
+        "rres20": {
+          "delta_pp": -13.36,
+          "parent_ci95_pp": [
+            -16.0,
+            -10.72
+          ],
+          "improved": 55,
+          "degraded": 222,
+          "zero_to_one": 55,
+          "one_to_zero": 222,
+          "different_ids": 520
+        },
+        "question_uniform118": {
+          "delta_pp": -13.68,
+          "parent_ci95_pp": [
+            -16.400000000000002,
+            -11.04
+          ],
+          "improved": 54,
+          "degraded": 225,
+          "zero_to_one": 54,
+          "one_to_zero": 225,
+          "different_ids": 521
+        }
+      }
+    },
+    "test_human_color": {
+      "n": 232,
+      "parents": 194,
+      "arms": {
+        "attwarp_distill": {
+          "percent": 57.758620689655174,
+          "mean_final_K": 255.41810344827587,
+          "empty": 0,
+          "truncated": 0,
+          "competed": 0,
+          "competition_unknown": 0,
+          "reader_vision_calls": 232,
+          "declared_external_clip_forwards": 232
+        },
+        "attwarp_teacher": {
+          "percent": 62.93103448275862,
+          "mean_final_K": 255.41810344827587,
+          "empty": 0,
+          "truncated": 0,
+          "competed": 0,
+          "competition_unknown": 0,
+          "reader_vision_calls": 464,
+          "mean_draft_tokens": 18.370689655172413
+        },
+        "rres20": {
+          "percent": 72.41379310344827,
+          "mean_final_K": 255.41810344827587,
+          "empty": 0,
+          "truncated": 0,
+          "competed": 0,
+          "competition_unknown": 232
+        },
+        "question_uniform118": {
+          "percent": 72.41379310344827,
+          "mean_final_K": 256.69827586206895,
+          "empty": 0,
+          "truncated": 0,
+          "competed": 0,
+          "competition_unknown": 0
+        }
+      },
+      "student_minus": {
+        "attwarp_teacher": {
+          "delta_pp": -5.172413793103448,
+          "parent_ci95_pp": [
+            -10.288374927144599,
+            -0.41662344398340306
+          ],
+          "improved": 14,
+          "degraded": 26,
+          "zero_to_one": 14,
+          "one_to_zero": 26,
+          "different_ids": 86
+        },
+        "rres20": {
+          "delta_pp": -14.655172413793101,
+          "parent_ci95_pp": [
+            -20.889679218967924,
+            -8.51063829787234
+          ],
+          "improved": 11,
+          "degraded": 45,
+          "zero_to_one": 11,
+          "one_to_zero": 45,
+          "different_ids": 93
+        },
+        "question_uniform118": {
+          "delta_pp": -14.655172413793101,
+          "parent_ci95_pp": [
+            -20.869565217391305,
+            -8.641443167305244
+          ],
+          "improved": 10,
+          "degraded": 44,
+          "zero_to_one": 10,
+          "one_to_zero": 44,
+          "different_ids": 91
+        }
+      }
+    },
+    "test_augmented": {
+      "n": 1250,
+      "parents": 987,
+      "arms": {
+        "attwarp_distill": {
+          "percent": 73.36,
+          "mean_final_K": 247.9232,
+          "empty": 0,
+          "truncated": 0,
+          "competed": 0,
+          "competition_unknown": 0,
+          "reader_vision_calls": 1250,
+          "declared_external_clip_forwards": 1250
+        },
+        "attwarp_teacher": {
+          "percent": 77.84,
+          "mean_final_K": 247.9232,
+          "empty": 0,
+          "truncated": 0,
+          "competed": 0,
+          "competition_unknown": 0,
+          "reader_vision_calls": 2500,
+          "mean_draft_tokens": 19.884
+        },
+        "rres20": {
+          "percent": 91.84,
+          "mean_final_K": 247.9232,
+          "empty": 0,
+          "truncated": 0,
+          "competed": 0,
+          "competition_unknown": 1250
+        },
+        "question_uniform118": {
+          "percent": 91.75999999999999,
+          "mean_final_K": 254.7672,
+          "empty": 0,
+          "truncated": 0,
+          "competed": 0,
+          "competition_unknown": 0
+        }
+      },
+      "student_minus": {
+        "attwarp_teacher": {
+          "delta_pp": -4.4799999999999995,
+          "parent_ci95_pp": [
+            -7.183223797993773,
+            -1.7086904719789358
+          ],
+          "improved": 117,
+          "degraded": 173,
+          "zero_to_one": 117,
+          "one_to_zero": 173,
+          "different_ids": 652
+        },
+        "rres20": {
+          "delta_pp": -18.48,
+          "parent_ci95_pp": [
+            -20.867104333868376,
+            -16.160767842493847
+          ],
+          "improved": 14,
+          "degraded": 245,
+          "zero_to_one": 14,
+          "one_to_zero": 245,
+          "different_ids": 540
+        },
+        "question_uniform118": {
+          "delta_pp": -18.4,
+          "parent_ci95_pp": [
+            -20.771093931135663,
+            -16.07424128779137
+          ],
+          "improved": 17,
+          "degraded": 247,
+          "zero_to_one": 17,
+          "one_to_zero": 247,
+          "different_ids": 541
+        }
+      }
+    }
+  },
+  "independent_auditor_sha256": "36d0c58f5168c088b5177a2cae8d33125ec415598264b6a18b11af9d12c32614"
+}

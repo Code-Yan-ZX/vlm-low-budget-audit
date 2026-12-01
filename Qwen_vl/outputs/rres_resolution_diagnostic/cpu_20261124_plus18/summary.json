@@ -1,0 +1,123 @@
+{
+  "n": 5000,
+  "parents": 3166,
+  "source": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_shallow_dense/run_20261124",
+  "delta_sums": {
+    "up": 295.49999999999983,
+    "down": -204.09999999999994,
+    "flat": 3.3306690738754696e-16
+  },
+  "requested_area_fraction": 1.18,
+  "actual_k_ratio_median": 1.192156862745098,
+  "counts": {
+    "all": {
+      "n": 5000,
+      "OCR_empty": 115,
+      "stock_prediction_is_one_published_OCR_token": 1634,
+      "C_prediction_is_one_published_OCR_token": 1636,
+      "both_in_OCR": 1529,
+      "neither_in_OCR": 3258,
+      "answers_identical_after_removing_spacing_punctuation_and_lowercasing": 4000,
+      "source_area_at_most_C_area": 0,
+      "source_area_at_most_A_area": 0,
+      "same_output_token_ids": 3591,
+      "source_annotation_size_matches_saved_source": 5000,
+      "votes_unanimous_under_lexical_normalization": 1165,
+      "A_C_grid_equal": 0,
+      "A_C_K_equal": 0
+    },
+    "flat": {
+      "n": 4367,
+      "OCR_empty": 97,
+      "stock_prediction_is_one_published_OCR_token": 1536,
+      "C_prediction_is_one_published_OCR_token": 1524,
+      "both_in_OCR": 1510,
+      "neither_in_OCR": 2816,
+      "answers_identical_after_removing_spacing_punctuation_and_lowercasing": 3976,
+      "source_area_at_most_C_area": 0,
+      "source_area_at_most_A_area": 0,
+      "same_output_token_ids": 3591,
+      "source_annotation_size_matches_saved_source": 4367,
+      "votes_unanimous_under_lexical_normalization": 1080,
+      "A_C_grid_equal": 0,
+      "A_C_K_equal": 0
+    },
+    "down": {
+      "n": 265,
+      "OCR_empty": 10,
+      "stock_prediction_is_one_published_OCR_token": 66,
+      "C_prediction_is_one_published_OCR_token": 35,
+      "both_in_OCR": 13,
+      "neither_in_OCR": 177,
+      "answers_identical_after_removing_spacing_punctuation_and_lowercasing": 9,
+      "source_area_at_most_C_area": 0,
+      "source_area_at_most_A_area": 0,
+      "same_output_token_ids": 0,
+      "source_annotation_size_matches_saved_source": 265,
+      "votes_unanimous_under_lexical_normalization": 36,
+      "A_C_grid_equal": 0,
+      "A_C_K_equal": 0
+    },
+    "up": {
+      "n": 368,
+      "OCR_empty": 8,
+      "stock_prediction_is_one_published_OCR_token": 32,
+      "C_prediction_is_one_published_OCR_token": 77,
+      "both_in_OCR": 6,
+      "neither_in_OCR": 265,
+      "answers_identical_after_removing_spacing_punctuation_and_lowercasing": 15,
+      "source_area_at_most_C_area": 0,
+      "source_area_at_most_A_area": 0,
+      "same_output_token_ids": 0,
+      "source_annotation_size_matches_saved_source": 368,
+      "votes_unanimous_under_lexical_normalization": 49,
+      "A_C_grid_equal": 0,
+      "A_C_K_equal": 0
+    },
+    "strict_up": {
+      "n": 210,
+      "OCR_empty": 3,
+      "stock_prediction_is_one_published_OCR_token": 12,
+      "C_prediction_is_one_published_OCR_token": 54,
+      "both_in_OCR": 2,
+      "neither_in_OCR": 146,
+      "answers_identical_after_removing_spacing_punctuation_and_lowercasing": 2,
+      "source_area_at_most_C_area": 0,
+      "source_area_at_most_A_area": 0,
+      "same_output_token_ids": 0,
+      "source_annotation_size_matches_saved_source": 210,
+      "votes_unanimous_under_lexical_normalization": 48,
+      "A_C_grid_equal": 0,
+      "A_C_K_equal": 0
+    },
+    "strict_down": {
+      "n": 141,
+      "OCR_empty": 4,
+      "stock_prediction_is_one_published_OCR_token": 31,
+      "C_prediction_is_one_published_OCR_token": 15,
+      "both_in_OCR": 5,
+      "neither_in_OCR": 100,
+      "answers_identical_after_removing_spacing_punctuation_and_lowercasing": 6,
+      "source_area_at_most_C_area": 0,
+      "source_area_at_most_A_area": 0,
+      "same_output_token_ids": 0,
+      "source_annotation_size_matches_saved_source": 141,
+      "votes_unanimous_under_lexical_normalization": 36,
+      "A_C_grid_equal": 0,
+      "A_C_K_equal": 0
+    }
+  },
+  "same_grid_tests": {
+    "uniform106/same_as_C": 0,
+    "uniform106/mismatch_if_same": 0,
+    "uniform112/same_as_C": 1874,
+    "uniform112/mismatch_if_same": 0
+  },
+  "ocr_note": "Released OCR tokens are strings only, with no boxes in these parquet files. Exact one-token matches use NFKC casefold plus alphanumeric/underscore runs joined by spaces. Neither presence nor absence measures recoverability; no model gets OCR.",
+  "source_files": {
+    "scores.jsonl": "e9e2201496f57198a5204d4177465c920b259652c4aea8fbdd441bf5ff434c94",
+    "manifest.json": "00eb10051d3e486f94ebd1c83cdf94e83487cd876ab3d53f34c9a657a6704076",
+    "targets_private.json": "6ade5c74737bfbea8e330d220d61f56a13d061bc10f20fdeccc1e15f4606a858",
+    "source_sizes.json": "8a154198c749c6f70fa35af3d4b9291b784d03616ec7bb128c5ef0f9c7896e49"
+  }
+}

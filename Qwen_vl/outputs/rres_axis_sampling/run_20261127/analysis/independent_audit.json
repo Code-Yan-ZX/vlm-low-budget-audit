@@ -1,0 +1,195 @@
+{
+  "status": "verified",
+  "freeze_sha256": "af1c1922a954b0d8041d7058f54ce5bc121debe5ec271c1512ccaee166acbef0",
+  "frozen_files_verified": 1306,
+  "audit_source_sha256": "c08e21c2045106fbb89f8c0dc2d3bbfa248c79f4e57cd317ebadd56db45f8f80",
+  "source_provenance": {
+    "manifest_sha256": "d3af7575ae79e817f2c695843a00f0d6f7d9cb89666bfd57ad2ed0a3f97ee8a2",
+    "initial_independent_data_sha256": "c3886a1dcf8dd4d3e6cc74b5255f9eca5e51220970a2aeea0f3757c7727dba2c",
+    "official_parquet_and_photo_bytes_verified": true,
+    "exact_prior_baseline_raw_shapes": 256,
+    "pre_export_axis_rule_sha256": "dabbeece5411769b3bcfb8f8528a0128bbca632fd659b65a83bbf259bb6c0a41"
+  },
+  "gate_receipts": {
+    "passed": true,
+    "ids": [
+      "TextVQA_TRAIN_23341",
+      "TextVQA_TRAIN_21613",
+      "TextVQA_TRAIN_28455",
+      "TextVQA_TRAIN_10690"
+    ],
+    "active_gate": "TextVQA_TRAIN_23341"
+  },
+  "physical_geometry": {
+    "source_only_dev": {
+      "dev_count": 256,
+      "actions": {
+        "axis_x": 86,
+        "rres20": 115,
+        "uniform118": 55
+      },
+      "active_gate": "TextVQA_TRAIN_23341",
+      "reasons": {
+        "matched_whole_image_axes": 86,
+        "question_rule_native": 115,
+        "no_near_matched_token_grid": 54,
+        "no_separate_axis_gain": 1
+      },
+      "medians_active": {
+        "max_token_gap_ratio": 0.023333333333333334,
+        "horizontal_nominal_x_gain": 0.1333333333333333,
+        "horizontal_nominal_y_change": -0.11111111111111116,
+        "vertical_nominal_y_gain": 0.1333333333333333,
+        "vertical_nominal_x_change": -0.09999999999999998,
+        "horizontal_source_capped_x_gain": 0.1333333333333333,
+        "vertical_source_capped_y_gain": 0.1333333333333333
+      }
+    },
+    "source_only_test": {
+      "test_count": 512,
+      "actions": {
+        "rres20": 229,
+        "uniform118": 120,
+        "axis_x": 163
+      },
+      "active_gate": "TextVQA_TRAIN_25969",
+      "reasons": {
+        "question_rule_native": 229,
+        "no_near_matched_token_grid": 120,
+        "matched_whole_image_axes": 163
+      },
+      "medians_active": {
+        "max_token_gap_ratio": 0.023333333333333334,
+        "horizontal_nominal_x_gain": 0.1333333333333333,
+        "horizontal_nominal_y_change": -0.11111111111111116,
+        "vertical_nominal_y_gain": 0.1333333333333333,
+        "vertical_nominal_x_change": -0.09999999999999998,
+        "horizontal_source_capped_x_gain": 0.1333333333333333,
+        "vertical_source_capped_y_gain": 0.1333333333333333
+      }
+    },
+    "all_raw_request_payload_sha256": "938170c8e2e3fc6877f1710cce3d680db04e11286612c028e04fda14039f0d42",
+    "verified_direct_bicubic_complete_source_rgb": 1520,
+    "actual_instrumented_one_image_and_vision_encode": 1520
+  },
+  "results": {
+    "freeze_sha256": "af1c1922a954b0d8041d7058f54ce5bc121debe5ec271c1512ccaee166acbef0",
+    "counts": {
+      "gate": 20,
+      "historical_replay": 4,
+      "dev_qa": 256,
+      "diagnostic_qa": 86,
+      "warmup": 2,
+      "timing": 128,
+      "qa": 1024
+    },
+    "attempts": {
+      "qualified": 1520
+    },
+    "quality": {
+      "dev": {
+        "n": 256,
+        "left_pct": 85.5078125,
+        "right_pct": 84.921875,
+        "delta_pp": 0.5859375,
+        "ci95_pp": [
+          -1.3671875,
+          2.578125
+        ],
+        "gain": 6,
+        "loss": 3,
+        "ties": 247
+      },
+      "test": {
+        "n": 512,
+        "left_pct": 81.40625,
+        "right_pct": 80.64453125,
+        "delta_pp": 0.76171875,
+        "ci95_pp": [
+          -1.015625,
+          2.5585937500000004
+        ],
+        "gain": 14,
+        "loss": 11,
+        "ties": 487
+      }
+    },
+    "diagnostic_quality": {
+      "axis_vertical": {
+        "n": 86,
+        "left_pct": 87.79069767441861,
+        "right_pct": 86.51162790697676,
+        "delta_pp": 1.2790697674418605,
+        "ci95_pp": [
+          -5.348837209302325,
+          7.790697674418605
+        ],
+        "gain": 6,
+        "loss": 4,
+        "ties": 76
+      }
+    },
+    "timing": {
+      "question_uniform118": {
+        "n": 64,
+        "mean_ms": 848.7866749055684,
+        "p95_ms": 893.6125610023737,
+        "first_mean_ms": 283.00308593316004,
+        "mean_visual_tokens": 274.09375
+      },
+      "axis_horizontal": {
+        "n": 64,
+        "mean_ms": 846.8435395334382,
+        "p95_ms": 888.4927489794791,
+        "first_mean_ms": 282.01111443922855,
+        "mean_visual_tokens": 273.8125
+      }
+    },
+    "latency_ratio": {
+      "ratio": 0.9977106905308729,
+      "ci95": [
+        0.9881033426143863,
+        1.0064372337694536
+      ]
+    },
+    "actions": {
+      "dev": {
+        "axis_x": 86,
+        "rres20": 115,
+        "uniform118": 55
+      },
+      "test": {
+        "rres20": 229,
+        "uniform118": 120,
+        "axis_x": 163
+      }
+    },
+    "qualified": false,
+    "empty": 0,
+    "truncated": 0,
+    "qa_competition": 0,
+    "exact_fallback_arithmetic_and_tokens": {
+      "dev": 170,
+      "test": 349,
+      "timing": 44
+    },
+    "measured_frontend": {
+      "question_uniform118": {
+        "actual_frontend_mean_ms": 0.03082657349295914,
+        "condition_counts": {
+          "uniform118": 34,
+          "rres20": 30
+        }
+      },
+      "axis_horizontal": {
+        "actual_frontend_mean_ms": 5.851841298863292,
+        "condition_counts": {
+          "uniform118": 14,
+          "rres20": 30,
+          "axis_x": 20
+        }
+      }
+    }
+  },
+  "comparison_limit": "Changing grid orientation also changes aspect and multimodal positions. The vertical control holds the source and nearby token budget."
+}

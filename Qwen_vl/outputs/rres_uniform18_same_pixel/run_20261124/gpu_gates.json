@@ -1,0 +1,42 @@
+[
+  {
+    "id": "TextVQA_VAL_35389",
+    "checks": {
+      "A_bicubic_and_nearest_use_stock_RGB": true,
+      "BCN_same_positions_and_prefill": true,
+      "finite_first_logits": true,
+      "A_historical_answers": true,
+      "C_historical_answers": true
+    }
+  },
+  {
+    "id": "TextVQA_VAL_36331",
+    "checks": {
+      "A_bicubic_and_nearest_use_stock_RGB": true,
+      "BCN_same_positions_and_prefill": true,
+      "finite_first_logits": true,
+      "A_historical_answers": true,
+      "C_historical_answers": true
+    }
+  },
+  {
+    "id": "TextVQA_VAL_35904",
+    "checks": {
+      "A_bicubic_and_nearest_use_stock_RGB": true,
+      "BCN_same_positions_and_prefill": true,
+      "finite_first_logits": true,
+      "A_historical_answers": true,
+      "C_historical_answers": true
+    }
+  },
+  {
+    "id": "TextVQA_VAL_37528",
+    "checks": {
+      "A_bicubic_and_nearest_use_stock_RGB": true,
+      "BCN_same_positions_and_prefill": true,
+      "finite_first_logits": true,
+      "A_historical_answers": true,
+      "C_historical_answers": true
+    }
+  }
+]

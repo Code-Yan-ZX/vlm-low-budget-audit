@@ -1,0 +1,138 @@
+{
+  "TextVQA_TRAIN_15294__a": {
+    "checks": {
+      "native_roundtrip": true,
+      "train_rgb_and_input_match_deploy": true,
+      "ordinary_ce_native_interface": true,
+      "ordinary_ce_actually_changes_embeddings": true,
+      "counterfactual_margin_native_interface": true,
+      "counterfactual_margin_actually_changes_embeddings": true
+    },
+    "offline_training": {
+      "input": {
+        "view": "native",
+        "low_size": [
+          364,
+          532
+        ],
+        "delivered_size": [
+          364,
+          532
+        ],
+        "low_rgb_sha256": "5cffe6cbdae0a9cb692ded84a6bf8800417408fcd904d577ac2a148a718bf831",
+        "delivered_rgb_sha256": "5cffe6cbdae0a9cb692ded84a6bf8800417408fcd904d577ac2a148a718bf831",
+        "pixel_ancestry": "stock_rres20_rgb",
+        "grid": [
+          [
+            1,
+            38,
+            26
+          ]
+        ],
+        "input_ids_sha256": "90b10f836bc12600eaf95cd009c5a981d9e9e0c549577ff4df8313b734d7ddde"
+      },
+      "contrast": {
+        "index": 3,
+        "gold": 19,
+        "foil": 17,
+        "shared_answer_prefix_ids": [
+          17,
+          15,
+          16
+        ]
+      },
+      "stock_ce": 0.0018041845178231597,
+      "computed_ce": 0.0018041845178231597,
+      "training_ce": 0.0018041845178231597,
+      "hinge": 0.0,
+      "gap": 11.0,
+      "gap_gradient_norm": 25.550504684448242,
+      "trained_loss_gradient_norm": 0.0489141047000885,
+      "checks": {
+        "native_ce_matches_stock": true,
+        "gold_foil_gap_has_gradient": true,
+        "total_loss_has_gradient": true,
+        "no_optimizer_update_roundtrip": true
+      }
+    }
+  },
+  "TextVQA_TRAIN_15294__b": {
+    "checks": {
+      "native_roundtrip": true,
+      "train_rgb_and_input_match_deploy": true,
+      "ordinary_ce_native_interface": true,
+      "ordinary_ce_actually_changes_embeddings": true,
+      "counterfactual_margin_native_interface": true,
+      "counterfactual_margin_actually_changes_embeddings": true
+    },
+    "offline_training": {
+      "input": {
+        "view": "native",
+        "low_size": [
+          364,
+          532
+        ],
+        "delivered_size": [
+          364,
+          532
+        ],
+        "low_rgb_sha256": "e1a01aa66ef4c399f70a86ab53bc43782841c58cebf48c7a81a6a9f192b199b9",
+        "delivered_rgb_sha256": "e1a01aa66ef4c399f70a86ab53bc43782841c58cebf48c7a81a6a9f192b199b9",
+        "pixel_ancestry": "stock_rres20_rgb",
+        "grid": [
+          [
+            1,
+            38,
+            26
+          ]
+        ],
+        "input_ids_sha256": "90b10f836bc12600eaf95cd009c5a981d9e9e0c549577ff4df8313b734d7ddde"
+      },
+      "contrast": {
+        "index": 3,
+        "gold": 17,
+        "foil": 19,
+        "shared_answer_prefix_ids": [
+          17,
+          15,
+          16
+        ]
+      },
+      "stock_ce": 0.0012477547861635685,
+      "computed_ce": 0.0012477549025788903,
+      "training_ce": 0.0012477549025788903,
+      "hinge": 0.0,
+      "gap": 11.25,
+      "gap_gradient_norm": 12.766891479492188,
+      "trained_loss_gradient_norm": 0.03478579595685005,
+      "checks": {
+        "native_ce_matches_stock": true,
+        "gold_foil_gap_has_gradient": true,
+        "total_loss_has_gradient": true,
+        "no_optimizer_update_roundtrip": true
+      }
+    }
+  },
+  "TextVQA_TRAIN_29007": {
+    "checks": {
+      "native_roundtrip": true,
+      "question_rule_exact": true,
+      "ordinary_ce_native_interface": true,
+      "ordinary_ce_actually_changes_embeddings": true,
+      "counterfactual_margin_native_interface": true,
+      "counterfactual_margin_actually_changes_embeddings": true
+    },
+    "offline_training": null
+  },
+  "TextVQA_TRAIN_14475": {
+    "checks": {
+      "native_roundtrip": true,
+      "question_rule_exact": true,
+      "ordinary_ce_native_interface": true,
+      "ordinary_ce_actually_changes_embeddings": true,
+      "counterfactual_margin_native_interface": true,
+      "counterfactual_margin_actually_changes_embeddings": true
+    },
+    "offline_training": null
+  }
+}

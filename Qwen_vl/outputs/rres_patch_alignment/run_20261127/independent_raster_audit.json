@@ -1,0 +1,29 @@
+{
+  "status": "verified",
+  "raster_ancestry": {
+    "decoded_rasters": 1664,
+    "distinct_rgb_sha256": 1664,
+    "source_photos_verified": 192,
+    "edited_families": 128,
+    "natural_families": 64,
+    "strata": {
+      "edited_field": {
+        "y/-1": 32,
+        "y/1": 32,
+        "x/1": 32,
+        "x/-1": 32
+      },
+      "natural": {
+        "y/-1": 16,
+        "y/1": 16,
+        "x/1": 16,
+        "x/-1": 16
+      }
+    },
+    "edited_changed_rgb_pixels": {
+      "min": 14,
+      "max": 82,
+      "median": 66.0
+    }
+  }
+}

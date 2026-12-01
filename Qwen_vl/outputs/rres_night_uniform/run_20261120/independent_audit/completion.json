@@ -1,0 +1,44 @@
+{
+  "complete": true,
+  "observed_unix": 1795191654.3570192,
+  "freeze_sha256": "0ff7d2d22e9807a2f738ddabd2828ae997059112d871e7607aa5ac9d6b62a51b",
+  "request_db_sha256": "c9399451d4b9f28d9d2f210f6d576f8d0d0bdd593e0035f328757bc1d1676b49",
+  "raw_counts": {
+    "gate": 15,
+    "warmup": 3,
+    "timing": 648,
+    "qa": 16530
+  },
+  "attempts": {
+    "qualified": 17196
+  },
+  "events": 0,
+  "score_disagreements": 0,
+  "timing_disagreements": 0,
+  "quality_diagnostics": {
+    "blank": 0,
+    "truncated": 0,
+    "foreign_compute_observations": 0
+  },
+  "same_grid_identity": {
+    "RealWorldQA/uniform106": {
+      "equal_grid": 5,
+      "output_ids_different": 0,
+      "input_ids_different": 0,
+      "score_different": 0
+    },
+    "ChartQA_TEST/uniform106": {
+      "equal_grid": 1875,
+      "output_ids_different": 0,
+      "input_ids_different": 0,
+      "score_different": 0
+    },
+    "TextVQA_VAL/uniform106": {
+      "equal_grid": 358,
+      "output_ids_different": 0,
+      "input_ids_different": 0,
+      "score_different": 0
+    }
+  },
+  "report_sha256": "646d0242875ed421f3bae21f72adb92d62cb7b98a3259f7e3964b2d7cae5823a"
+}

@@ -1,0 +1,79 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "id": "TextVQA_VAL_36674",
+      "checks": {
+        "matched_grid_input_and_K": true,
+        "identical_uniform_mask": true,
+        "identical_rasters_within_source": true,
+        "same_pixels_as_106": true,
+        "mrope_positions_prefix_and_cache": true,
+        "first_logits_finite": true,
+        "encoder_input_identical_within_same_source": true,
+        "hawk_hd_matches_cpu_input": true,
+        "hawk_up_matches_cpu_input": true,
+        "uniform_hd_matches_cpu_input": true,
+        "uniform_up_matches_cpu_input": true,
+        "rres106_matches_cpu_input": true,
+        "hawk_hd_historical_identity": true,
+        "rres106_historical_identity": true
+      }
+    },
+    {
+      "id": "TextVQA_VAL_36760",
+      "checks": {
+        "matched_grid_input_and_K": true,
+        "identical_uniform_mask": true,
+        "identical_rasters_within_source": true,
+        "same_pixels_as_106": true,
+        "mrope_positions_prefix_and_cache": true,
+        "first_logits_finite": true,
+        "encoder_input_identical_within_same_source": true,
+        "hawk_hd_matches_cpu_input": true,
+        "hawk_up_matches_cpu_input": true,
+        "uniform_hd_matches_cpu_input": true,
+        "uniform_up_matches_cpu_input": true,
+        "rres106_matches_cpu_input": true,
+        "hawk_hd_historical_identity": true,
+        "rres106_historical_identity": true
+      }
+    },
+    {
+      "id": "TextVQA_VAL_36015",
+      "checks": {
+        "matched_grid_input_and_K": true,
+        "identical_uniform_mask": true,
+        "identical_rasters_within_source": true,
+        "same_pixels_as_106": true,
+        "mrope_positions_prefix_and_cache": true,
+        "first_logits_finite": true,
+        "encoder_input_identical_within_same_source": true,
+        "hawk_hd_matches_cpu_input": true,
+        "hawk_up_matches_cpu_input": true,
+        "uniform_hd_matches_cpu_input": true,
+        "uniform_up_matches_cpu_input": true,
+        "rres106_matches_cpu_input": true,
+        "hawk_hd_historical_identity": true,
+        "rres106_historical_identity": true
+      }
+    },
+    {
+      "id": "TextVQA_TRAIN_6556",
+      "checks": {
+        "matched_grid_input_and_K": true,
+        "identical_uniform_mask": true,
+        "identical_rasters_within_source": true,
+        "same_pixels_as_106": true,
+        "mrope_positions_prefix_and_cache": true,
+        "first_logits_finite": true,
+        "encoder_input_identical_within_same_source": true,
+        "hawk_hd_matches_cpu_input": true,
+        "hawk_up_matches_cpu_input": true,
+        "uniform_hd_matches_cpu_input": true,
+        "uniform_up_matches_cpu_input": true,
+        "rres106_matches_cpu_input": true
+      }
+    }
+  ]
+}

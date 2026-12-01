@@ -1,0 +1,10 @@
+{
+  "protocol_sha256": "96822586ff653eb61396d47614b9e668ee0b17527cf37dc1e045560d544f3439",
+  "checkpoint_sha256": "6c5dbbf4fb48b535c54853fef014949e65bfe81305ae35578f18efb0b0868831",
+  "selected_epoch": 6,
+  "epochs": 20,
+  "fit_parents": 512,
+  "val_parents": 64,
+  "updates": 640,
+  "selected_val_loss": 0.17441053315997124
+}

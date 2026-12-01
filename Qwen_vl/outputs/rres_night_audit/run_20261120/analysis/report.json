@@ -1,0 +1,2202 @@
+{
+  "denominator": 640,
+  "changed": 66,
+  "unchanged_controls": 16,
+  "reviewed": 82,
+  "reviewed_changed": 66,
+  "review_with_flagged_prior_exposure": 33,
+  "visibility_counts": {
+    "readable": 135,
+    "unresolved": 10,
+    "partial": 19
+  },
+  "groups": {
+    "readable_field_wrong_answer": {
+      "count": 11,
+      "up": 9,
+      "down": 2,
+      "gain_mass": 8.600000000000001,
+      "harm_mass": 2.0,
+      "gain_mass_without_flagged_exposure": 3.5999999999999996,
+      "potential_gain_pp_among_observed_flips": 1.3437500000000002,
+      "observed_harm_pp": 0.3125,
+      "gain_pp_without_flagged_exposure": 0.5625
+    },
+    "format_or_alias": {
+      "count": 8,
+      "up": 3,
+      "down": 5,
+      "gain_mass": 0.9,
+      "harm_mass": 3.8,
+      "gain_mass_without_flagged_exposure": 0.5,
+      "potential_gain_pp_among_observed_flips": 0.140625,
+      "observed_harm_pp": 0.59375,
+      "gain_pp_without_flagged_exposure": 0.078125
+    },
+    "other": {
+      "count": 8,
+      "up": 4,
+      "down": 2,
+      "gain_mass": 2.7,
+      "harm_mass": 2.0,
+      "gain_mass_without_flagged_exposure": 1.6,
+      "potential_gain_pp_among_observed_flips": 0.421875,
+      "observed_harm_pp": 0.3125,
+      "gain_pp_without_flagged_exposure": 0.25
+    },
+    "ambiguous": {
+      "count": 14,
+      "up": 6,
+      "down": 6,
+      "gain_mass": 4.6,
+      "harm_mass": 5.8,
+      "gain_mass_without_flagged_exposure": 2.7,
+      "potential_gain_pp_among_observed_flips": 0.71875,
+      "observed_harm_pp": 0.9062499999999999,
+      "gain_pp_without_flagged_exposure": 0.421875
+    },
+    "literal_transcription_error": {
+      "count": 16,
+      "up": 12,
+      "down": 4,
+      "gain_mass": 11.3,
+      "harm_mass": 3.5,
+      "gain_mass_without_flagged_exposure": 5.3,
+      "potential_gain_pp_among_observed_flips": 1.7656250000000002,
+      "observed_harm_pp": 0.546875,
+      "gain_pp_without_flagged_exposure": 0.828125
+    },
+    "unresolved": {
+      "count": 9,
+      "up": 5,
+      "down": 4,
+      "gain_mass": 3.6,
+      "harm_mass": 3.3,
+      "gain_mass_without_flagged_exposure": 1.3,
+      "potential_gain_pp_among_observed_flips": 0.5625,
+      "observed_harm_pp": 0.5156249999999999,
+      "gain_pp_without_flagged_exposure": 0.203125
+    },
+    "competing_field": {
+      "count": 2,
+      "up": 0,
+      "down": 2,
+      "gain_mass": 0.0,
+      "harm_mass": 0.9999999999999999,
+      "gain_mass_without_flagged_exposure": 0.0,
+      "potential_gain_pp_among_observed_flips": 0.0,
+      "observed_harm_pp": 0.15625,
+      "gain_pp_without_flagged_exposure": 0.0
+    },
+    "score_unchanged": {
+      "count": 12,
+      "up": 0,
+      "down": 0,
+      "gain_mass": 0.0,
+      "harm_mass": 0.0,
+      "gain_mass_without_flagged_exposure": 0.0,
+      "potential_gain_pp_among_observed_flips": 0.0,
+      "observed_harm_pp": 0.0,
+      "gain_pp_without_flagged_exposure": 0.0
+    },
+    "apparent_legibility_limit": {
+      "count": 1,
+      "up": 1,
+      "down": 0,
+      "gain_mass": 0.3,
+      "harm_mass": 0.0,
+      "gain_mass_without_flagged_exposure": 0.0,
+      "potential_gain_pp_among_observed_flips": 0.046875,
+      "observed_harm_pp": 0.0,
+      "gain_pp_without_flagged_exposure": 0.0
+    },
+    "annotation_or_referent_mismatch": {
+      "count": 1,
+      "up": 1,
+      "down": 0,
+      "gain_mass": 0.6,
+      "harm_mass": 0.0,
+      "gain_mass_without_flagged_exposure": 0.0,
+      "potential_gain_pp_among_observed_flips": 0.09375,
+      "observed_harm_pp": 0.0,
+      "gain_pp_without_flagged_exposure": 0.0
+    }
+  },
+  "cases": [
+    {
+      "case_id": "V001",
+      "item_id": "TextVQA_TRAIN_19789",
+      "delta": 0.8999999999999998,
+      "category": "readable_field_wrong_answer",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V001",
+        "kind": "field",
+        "target": "Letters along fascia on far central stand",
+        "A": {
+          "visibility": "readable",
+          "text": "Family Stand"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "Family Stand"
+        },
+        "distractors": [
+          "Rangers F.C."
+        ],
+        "prior_exposure": false
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V002",
+      "item_id": "TextVQA_TRAIN_14756",
+      "delta": -0.4,
+      "category": "format_or_alias",
+      "automatic_category": "format_or_alias",
+      "observation": {
+        "case_id": "V002",
+        "kind": "field",
+        "target": "Vertical word across box slit and repeated on clear bottle",
+        "A": {
+          "visibility": "readable",
+          "text": "Samurai"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "Samurai"
+        },
+        "distractors": [
+          "Vodka"
+        ],
+        "prior_exposure": false
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V003",
+      "item_id": "TextVQA_TRAIN_15068",
+      "delta": 1.0,
+      "category": "readable_field_wrong_answer",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V003",
+        "kind": "field",
+        "target": "Second property card from the left in middle row, area on first descriptor line",
+        "A": {
+          "visibility": "readable",
+          "text": "49.5"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "49.5"
+        },
+        "distractors": [
+          "31.0",
+          "126.5",
+          "61.0"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V004",
+      "item_id": "TextVQA_TRAIN_14801",
+      "delta": 0.6,
+      "category": "other",
+      "automatic_category": "other",
+      "observation": {
+        "case_id": "V004",
+        "kind": "other",
+        "target": "Circular red b logo on headphones at lower left",
+        "A": {
+          "visibility": "unresolved",
+          "text": ""
+        },
+        "B": {
+          "visibility": "unresolved",
+          "text": ""
+        },
+        "distractors": [],
+        "prior_exposure": false
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V005",
+      "item_id": "TextVQA_TRAIN_12781",
+      "delta": 1.0,
+      "category": "ambiguous",
+      "automatic_category": "ambiguous",
+      "observation": {
+        "case_id": "V005",
+        "kind": "ambiguous",
+        "target": "Adjacent word on right phone label; wording says proceeds and visible word is to the left",
+        "A": {
+          "visibility": "readable",
+          "text": "Llamada"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "Llamada"
+        },
+        "distractors": [
+          "LG"
+        ],
+        "prior_exposure": false
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V006",
+      "item_id": "TextVQA_TRAIN_18554",
+      "delta": -0.6,
+      "category": "literal_transcription_error",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V006",
+        "kind": "field",
+        "target": "Left and right orange team names at top of scoreboard",
+        "A": {
+          "visibility": "readable",
+          "text": "Radford UNC"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "Radford UNC"
+        },
+        "distractors": [],
+        "prior_exposure": false
+      },
+      "adjudication": {
+        "category": "literal_transcription_error",
+        "evidence": "Radford is legible in both views and RAFORD misses the d while retaining the team pairing."
+      }
+    },
+    {
+      "case_id": "V007",
+      "item_id": "TextVQA_TRAIN_4927",
+      "delta": -1.0,
+      "category": "other",
+      "automatic_category": "other",
+      "observation": {
+        "case_id": "V007",
+        "kind": "other",
+        "target": "Count red variants across type specimen, small red type elsewhere, count not direct field",
+        "A": {
+          "visibility": "unresolved",
+          "text": ""
+        },
+        "B": {
+          "visibility": "unresolved",
+          "text": ""
+        },
+        "distractors": [],
+        "prior_exposure": false
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V008",
+      "item_id": "TextVQA_TRAIN_4679",
+      "delta": 1.0,
+      "category": "literal_transcription_error",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V008",
+        "kind": "field",
+        "target": "Male given name in author credits near bottom of the two covers",
+        "A": {
+          "visibility": "readable",
+          "text": "John Chapman"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "John Chapman"
+        },
+        "distractors": [
+          "Monica Chapman"
+        ],
+        "prior_exposure": false
+      },
+      "adjudication": {
+        "category": "literal_transcription_error",
+        "evidence": "The cover credit reads John Chapman in both views. The baseline retains surname and corrupts given name."
+      }
+    },
+    {
+      "case_id": "V009",
+      "item_id": "TextVQA_TRAIN_10238",
+      "delta": 0.4,
+      "category": "format_or_alias",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V009",
+        "kind": "field",
+        "target": "Blue label for foreground electronic board",
+        "A": {
+          "visibility": "readable",
+          "text": "USB 3.0 Dock"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "USB 3.0 Dock"
+        },
+        "distractors": [
+          "VIA VE-900 Mini-ITX"
+        ],
+        "prior_exposure": false
+      },
+      "adjudication": {
+        "category": "format_or_alias",
+        "evidence": "Both inputs show USB 3.0 Dock. Both answers identify generation 3.0, and the higher one adds the product form. Both full answers occur in the released ten votes."
+      }
+    },
+    {
+      "case_id": "V010",
+      "item_id": "TextVQA_TRAIN_6097",
+      "delta": -0.7,
+      "category": "format_or_alias",
+      "automatic_category": "format_or_alias",
+      "observation": {
+        "case_id": "V010",
+        "kind": "field",
+        "target": "Manufacturer line in yellow low on beer bottle, corroborated by its top imprint",
+        "A": {
+          "visibility": "readable",
+          "text": "Russell Brewing Company"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "Russell Brewing Company"
+        },
+        "distractors": [],
+        "prior_exposure": false
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V011",
+      "item_id": "TextVQA_TRAIN_33599",
+      "delta": 1.0,
+      "category": "literal_transcription_error",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V011",
+        "kind": "field",
+        "target": "Handwritten white chalk-style word in lower left black photo",
+        "A": {
+          "visibility": "readable",
+          "text": "GOAST"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "GOAST"
+        },
+        "distractors": [
+          "OPUS DEI"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": {
+        "category": "literal_transcription_error",
+        "evidence": "The handwritten GOAST is visible and shorter GOAS drops the final letter. This was previously exposed."
+      }
+    },
+    {
+      "case_id": "V012",
+      "item_id": "TextVQA_TRAIN_21359",
+      "delta": -1.0,
+      "category": "literal_transcription_error",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V012",
+        "kind": "field",
+        "target": "Light digits on back of red top of boy at computer",
+        "A": {
+          "visibility": "readable",
+          "text": "23"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "23"
+        },
+        "distractors": [],
+        "prior_exposure": false
+      },
+      "adjudication": {
+        "category": "literal_transcription_error",
+        "evidence": "Both grids display 23 on the visible jersey and enlarged prediction differs at one digit."
+      }
+    },
+    {
+      "case_id": "V013",
+      "item_id": "TextVQA_TRAIN_21187",
+      "delta": 1.0,
+      "category": "literal_transcription_error",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V013",
+        "kind": "field",
+        "target": "Name over large 3 on back of left blue jersey",
+        "A": {
+          "visibility": "readable",
+          "text": "Satin"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "Satin"
+        },
+        "distractors": [
+          "Mets"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": {
+        "category": "literal_transcription_error",
+        "evidence": "Both stock grids display SATIN; SATKIN adds one letter. Previously exposed."
+      }
+    },
+    {
+      "case_id": "V014",
+      "item_id": "TextVQA_TRAIN_34184",
+      "delta": -1.0,
+      "category": "unresolved",
+      "automatic_category": "unresolved",
+      "observation": {
+        "case_id": "V014",
+        "kind": "field",
+        "target": "Name on small Meebo business card near orange fabric at bottom left",
+        "A": {
+          "visibility": "partial",
+          "text": "Chris"
+        },
+        "B": {
+          "visibility": "partial",
+          "text": "Chris"
+        },
+        "distractors": [],
+        "prior_exposure": true
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V015",
+      "item_id": "TextVQA_TRAIN_17946",
+      "delta": 0.6,
+      "category": "ambiguous",
+      "automatic_category": "ambiguous",
+      "observation": {
+        "case_id": "V015",
+        "kind": "ambiguous",
+        "target": "Question could mean key legends or CHERRY brand over cable",
+        "A": {
+          "visibility": "readable",
+          "text": "Cherry"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "Cherry"
+        },
+        "distractors": [],
+        "prior_exposure": true
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V016",
+      "item_id": "TextVQA_TRAIN_25670",
+      "delta": -0.4,
+      "category": "competing_field",
+      "automatic_category": "competing_field",
+      "observation": {
+        "case_id": "V016",
+        "kind": "field",
+        "target": "Blue call tile with white handset icon on upper-left of phone screen",
+        "A": {
+          "visibility": "readable",
+          "text": "1"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "1"
+        },
+        "distractors": [
+          "3",
+          "8"
+        ],
+        "prior_exposure": false
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V017",
+      "item_id": "TextVQA_TRAIN_2192",
+      "delta": 1.0,
+      "category": "readable_field_wrong_answer",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V017",
+        "kind": "field",
+        "target": "Green publisher logo low on white Sonatine DVD spine",
+        "A": {
+          "visibility": "readable",
+          "text": "Tokyo Bullet"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "Tokyo Bullet"
+        },
+        "distractors": [
+          "Artificial Eye"
+        ],
+        "prior_exposure": false
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V018",
+      "item_id": "TextVQA_TRAIN_29865",
+      "delta": 0.0,
+      "category": "score_unchanged",
+      "automatic_category": "score_unchanged",
+      "observation": {
+        "case_id": "V018",
+        "kind": "field",
+        "target": "Digits on yellow truck banner immediately right of phone icon, following edge is occluded",
+        "A": {
+          "visibility": "readable",
+          "text": "14"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "14"
+        },
+        "distractors": [],
+        "prior_exposure": false
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V019",
+      "item_id": "TextVQA_TRAIN_3988",
+      "delta": 1.0,
+      "category": "readable_field_wrong_answer",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V019",
+        "kind": "field",
+        "target": "Ribbon on coat of arms on green cover",
+        "A": {
+          "visibility": "readable",
+          "text": "Maldon Grammar School"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "Maldon Grammar School"
+        },
+        "distractors": [],
+        "prior_exposure": false
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V020",
+      "item_id": "TextVQA_TRAIN_8681",
+      "delta": 0.1000000000000002,
+      "category": "other",
+      "automatic_category": "other",
+      "observation": {
+        "case_id": "V020",
+        "kind": "other",
+        "target": "Visible LO0PHOLE title and publication marks do not directly identify creator of the picture",
+        "A": {
+          "visibility": "unresolved",
+          "text": ""
+        },
+        "B": {
+          "visibility": "unresolved",
+          "text": ""
+        },
+        "distractors": [],
+        "prior_exposure": true
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V021",
+      "item_id": "TextVQA_TRAIN_28330",
+      "delta": -1.0,
+      "category": "format_or_alias",
+      "automatic_category": "format_or_alias",
+      "observation": {
+        "case_id": "V021",
+        "kind": "field",
+        "target": "Small upper-left address label above large temporary plate ID",
+        "A": {
+          "visibility": "readable",
+          "text": "E-Z Rent a Car"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "E-Z Rent a Car"
+        },
+        "distractors": [
+          "FLORIDA",
+          "BAE4975"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V022",
+      "item_id": "TextVQA_TRAIN_11957",
+      "delta": 0.3,
+      "category": "unresolved",
+      "automatic_category": "unresolved",
+      "observation": {
+        "case_id": "V022",
+        "kind": "field",
+        "target": "Right overhead white cabinet sign with red PLEASE",
+        "A": {
+          "visibility": "readable",
+          "text": "Clean up after yourselves and put everything away"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "Clean up after yourselves and put everything away"
+        },
+        "distractors": [],
+        "prior_exposure": false
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V023",
+      "item_id": "TextVQA_TRAIN_29922",
+      "delta": 0.0,
+      "category": "ambiguous",
+      "automatic_category": "ambiguous",
+      "observation": {
+        "case_id": "V023",
+        "kind": "ambiguous",
+        "target": "Two airport identifiers visible in single route on left watch, question singular",
+        "A": {
+          "visibility": "readable",
+          "text": "SFO JFK"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "SFO JFK"
+        },
+        "distractors": [],
+        "prior_exposure": false
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V024",
+      "item_id": "TextVQA_TRAIN_15296",
+      "delta": 0.0,
+      "category": "score_unchanged",
+      "automatic_category": "score_unchanged",
+      "observation": {
+        "case_id": "V024",
+        "kind": "field",
+        "target": "White initials centered in red star on middle poster",
+        "A": {
+          "visibility": "readable",
+          "text": "EZLN"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "EZLN"
+        },
+        "distractors": [],
+        "prior_exposure": true
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V025",
+      "item_id": "TextVQA_TRAIN_32914",
+      "delta": 0.0,
+      "category": "ambiguous",
+      "automatic_category": "ambiguous",
+      "observation": {
+        "case_id": "V025",
+        "kind": "ambiguous",
+        "target": "Many different valid subsets of key labels; no row or location specified",
+        "A": {
+          "visibility": "unresolved",
+          "text": ""
+        },
+        "B": {
+          "visibility": "unresolved",
+          "text": ""
+        },
+        "distractors": [],
+        "prior_exposure": false
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V026",
+      "item_id": "TextVQA_TRAIN_19058",
+      "delta": 1.0,
+      "category": "readable_field_wrong_answer",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V026",
+        "kind": "field",
+        "target": "Likely prominent bright blue foreground box near right-hand turntable",
+        "A": {
+          "visibility": "readable",
+          "text": "Playmobil"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "Playmobil"
+        },
+        "distractors": [],
+        "prior_exposure": true
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V027",
+      "item_id": "TextVQA_TRAIN_10991",
+      "delta": -1.0,
+      "category": "ambiguous",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V027",
+        "kind": "field",
+        "target": "Brand text immediately above middle LCD of left device",
+        "A": {
+          "visibility": "readable",
+          "text": "reina"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "reina"
+        },
+        "distractors": [
+          "RESET",
+          "ST/SP"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": {
+        "category": "ambiguous",
+        "evidence": "Reina is centered on the LCD surround, which is distinct from a button. Other released answers describe the LCD or RESET."
+      }
+    },
+    {
+      "case_id": "V028",
+      "item_id": "TextVQA_TRAIN_25357",
+      "delta": 1.0,
+      "category": "literal_transcription_error",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V028",
+        "kind": "field",
+        "target": "Script immediately following EAT AT on front hood of yellow car",
+        "A": {
+          "visibility": "readable",
+          "text": "Joe's"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "Joe's"
+        },
+        "distractors": [
+          "FORTES"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": {
+        "category": "literal_transcription_error",
+        "evidence": "Both grids display Joe's after EAT AT. Joel is consistent with confusion of the last handwritten shape. Previously exposed."
+      }
+    },
+    {
+      "case_id": "V029",
+      "item_id": "TextVQA_TRAIN_26040",
+      "delta": 1.0,
+      "category": "unresolved",
+      "automatic_category": "unresolved",
+      "observation": {
+        "case_id": "V029",
+        "kind": "field",
+        "target": "Black narrow vertical sticker beside top-left monitor corner",
+        "A": {
+          "visibility": "partial",
+          "text": "shuvel"
+        },
+        "B": {
+          "visibility": "partial",
+          "text": "shuvel"
+        },
+        "distractors": [],
+        "prior_exposure": false
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V030",
+      "item_id": "TextVQA_TRAIN_11054",
+      "delta": 1.0,
+      "category": "literal_transcription_error",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V030",
+        "kind": "field",
+        "target": "Large LCD digits and unit at center of scale",
+        "A": {
+          "visibility": "readable",
+          "text": "169 g"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "169 g"
+        },
+        "distractors": [],
+        "prior_exposure": false
+      },
+      "adjudication": {
+        "category": "literal_transcription_error",
+        "evidence": "The scale reads 169 g, without a decimal separator. 16.9 g changes the quantity by a factor of ten."
+      }
+    },
+    {
+      "case_id": "V031",
+      "item_id": "TextVQA_TRAIN_23469",
+      "delta": -0.9,
+      "category": "ambiguous",
+      "automatic_category": "ambiguous",
+      "observation": {
+        "case_id": "V031",
+        "kind": "ambiguous",
+        "target": "Multiple sponsors on ad boards and jersey, wording asks kind",
+        "A": {
+          "visibility": "readable",
+          "text": "Ormsson"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "Ormsson"
+        },
+        "distractors": [
+          "Domino's",
+          "Blue"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V032",
+      "item_id": "TextVQA_TRAIN_6620",
+      "delta": -0.5999999999999999,
+      "category": "competing_field",
+      "automatic_category": "competing_field",
+      "observation": {
+        "case_id": "V032",
+        "kind": "field",
+        "target": "Brand line at top of blue rectangular bottle label, interpreting band as brand",
+        "A": {
+          "visibility": "readable",
+          "text": "T.N. Dickinson's"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "T.N. Dickinson's"
+        },
+        "distractors": [
+          "Witch hazel"
+        ],
+        "prior_exposure": false
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V033",
+      "item_id": "TextVQA_TRAIN_23154",
+      "delta": -1.0,
+      "category": "literal_transcription_error",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V033",
+        "kind": "field",
+        "target": "White jersey with gold digits on closest player at far left",
+        "A": {
+          "visibility": "readable",
+          "text": "15"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "15"
+        },
+        "distractors": [
+          "8"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": {
+        "category": "literal_transcription_error",
+        "evidence": "Both grids show 15 on the left player and not 16. Previously exposed."
+      }
+    },
+    {
+      "case_id": "V034",
+      "item_id": "TextVQA_TRAIN_7986",
+      "delta": -0.9,
+      "category": "ambiguous",
+      "automatic_category": "ambiguous",
+      "observation": {
+        "case_id": "V034",
+        "kind": "ambiguous",
+        "target": "Street shows several buildings and signs without named or pointed target",
+        "A": {
+          "visibility": "readable",
+          "text": "Tai Ping Co"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "Tai Ping Co"
+        },
+        "distractors": [
+          "KIMONOS",
+          "NOODLES"
+        ],
+        "prior_exposure": false
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V035",
+      "item_id": "TextVQA_TRAIN_29709",
+      "delta": 0.0,
+      "category": "score_unchanged",
+      "automatic_category": "score_unchanged",
+      "observation": {
+        "case_id": "V035",
+        "kind": "field",
+        "target": "Light character overlay on vertical blue strip in SIWI logotype",
+        "A": {
+          "visibility": "readable",
+          "text": "W"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "W"
+        },
+        "distractors": [],
+        "prior_exposure": false
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V036",
+      "item_id": "TextVQA_TRAIN_9064",
+      "delta": 1.0,
+      "category": "literal_transcription_error",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V036",
+        "kind": "field",
+        "target": "Date at right of coin portrait, wording says word",
+        "A": {
+          "visibility": "readable",
+          "text": "2012"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "2012"
+        },
+        "distractors": [
+          "LIBERTY"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": {
+        "category": "literal_transcription_error",
+        "evidence": "Both grids show 2012 to right of Lincoln. Previously exposed."
+      }
+    },
+    {
+      "case_id": "V037",
+      "item_id": "TextVQA_TRAIN_20132",
+      "delta": 1.0,
+      "category": "literal_transcription_error",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V037",
+        "kind": "field",
+        "target": "Red player standing next to black referee at left, white back digits",
+        "A": {
+          "visibility": "readable",
+          "text": "27"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "27"
+        },
+        "distractors": [
+          "18"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": {
+        "category": "literal_transcription_error",
+        "evidence": "Both views retain the 27 on the red jersey next to the referee. Previously exposed."
+      }
+    },
+    {
+      "case_id": "V038",
+      "item_id": "TextVQA_TRAIN_7129",
+      "delta": 0.0,
+      "category": "score_unchanged",
+      "automatic_category": "score_unchanged",
+      "observation": {
+        "case_id": "V038",
+        "kind": "field",
+        "target": "Small 1 L at start of rotated white bottle label",
+        "A": {
+          "visibility": "readable",
+          "text": "1 L"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "1 L"
+        },
+        "distractors": [],
+        "prior_exposure": false
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V039",
+      "item_id": "TextVQA_TRAIN_13272",
+      "delta": 0.0,
+      "category": "score_unchanged",
+      "automatic_category": "score_unchanged",
+      "observation": {
+        "case_id": "V039",
+        "kind": "field",
+        "target": "Dark brand word on white rear face of held phone",
+        "A": {
+          "visibility": "readable",
+          "text": "Samsung"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "Samsung"
+        },
+        "distractors": [],
+        "prior_exposure": false
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V040",
+      "item_id": "TextVQA_TRAIN_3934",
+      "delta": -1.0,
+      "category": "ambiguous",
+      "automatic_category": "ambiguous",
+      "observation": {
+        "case_id": "V040",
+        "kind": "ambiguous",
+        "target": "Several labels and a handwritten code on foremost box, no text type specified",
+        "A": {
+          "visibility": "readable",
+          "text": "Documents Enclosed"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "Documents Enclosed"
+        },
+        "distractors": [],
+        "prior_exposure": false
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V041",
+      "item_id": "TextVQA_TRAIN_10525",
+      "delta": 1.0,
+      "category": "ambiguous",
+      "automatic_category": "ambiguous",
+      "observation": {
+        "case_id": "V041",
+        "kind": "ambiguous",
+        "target": "Two left price signs, furthest partly blocked by man and closest clearly 88 cents",
+        "A": {
+          "visibility": "readable",
+          "text": "88 cents"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "88 cents"
+        },
+        "distractors": [
+          "37 cents"
+        ],
+        "prior_exposure": false
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V042",
+      "item_id": "TextVQA_TRAIN_24589",
+      "delta": 0.0,
+      "category": "score_unchanged",
+      "automatic_category": "score_unchanged",
+      "observation": {
+        "case_id": "V042",
+        "kind": "field",
+        "target": "White lettering on red octagonal traffic sign at left",
+        "A": {
+          "visibility": "readable",
+          "text": "ARRÊT"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "ARRÊT"
+        },
+        "distractors": [],
+        "prior_exposure": false
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V043",
+      "item_id": "TextVQA_TRAIN_6803",
+      "delta": -0.7,
+      "category": "format_or_alias",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V043",
+        "kind": "field",
+        "target": "Frontmost beer bottle's large IPA label; ALL DAY IPA",
+        "A": {
+          "visibility": "readable",
+          "text": "ALL DAY IPA"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "ALL DAY IPA"
+        },
+        "distractors": [
+          "Founders",
+          "Dead Pony Pale Ale",
+          "DayTime Ale"
+        ]
+      },
+      "adjudication": {
+        "category": "format_or_alias",
+        "evidence": "Founders All Day IPA and All Day IPA refer to the same product; the answers differ by the maker prefix."
+      }
+    },
+    {
+      "case_id": "V044",
+      "item_id": "TextVQA_TRAIN_11051",
+      "delta": -1.0,
+      "category": "readable_field_wrong_answer",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V044",
+        "kind": "field",
+        "target": "Large red characters actually displayed on the clock; AM/PM",
+        "A": {
+          "visibility": "readable",
+          "text": "AM/PM"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "AM/PM"
+        },
+        "distractors": [],
+        "prior_exposure": true
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V045",
+      "item_id": "TextVQA_TRAIN_10296",
+      "delta": -1.0,
+      "category": "ambiguous",
+      "automatic_category": "ambiguous",
+      "observation": {
+        "case_id": "V045",
+        "kind": "ambiguous",
+        "target": "Program/application identity is underspecified: the browser shows a KohaCon14 conference page.",
+        "A": {
+          "visibility": "readable",
+          "text": "kohacon14"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "kohacon14"
+        },
+        "distractors": [
+          "KOHA open-source library system",
+          "web browser"
+        ]
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V046",
+      "item_id": "TextVQA_TRAIN_13048",
+      "delta": 0.3,
+      "category": "apparent_legibility_limit",
+      "automatic_category": "apparent_legibility_limit",
+      "observation": {
+        "case_id": "V046",
+        "kind": "field",
+        "target": "Time at bottom of Nokia display; 12:08 pm",
+        "A": {
+          "visibility": "readable",
+          "text": "12:08 pm"
+        },
+        "B": {
+          "visibility": "partial",
+          "text": "12:0? pm"
+        },
+        "distractors": [
+          "Wed 22/06/2011 date above"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V047",
+      "item_id": "TextVQA_TRAIN_10535",
+      "delta": -1.0,
+      "category": "readable_field_wrong_answer",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V047",
+        "kind": "field",
+        "target": "Franchise printed on bottom shelf's boxes; STAR WARS",
+        "A": {
+          "visibility": "readable",
+          "text": "STAR WARS"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "STAR WARS"
+        },
+        "distractors": [
+          "FUTURAMA on main shelf"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V048",
+      "item_id": "TextVQA_TRAIN_23130",
+      "delta": 0.0,
+      "category": "score_unchanged",
+      "automatic_category": "score_unchanged",
+      "observation": {
+        "case_id": "V048",
+        "kind": "field",
+        "target": "Cyan photo date stamp at lower left; 07/06/2007",
+        "A": {
+          "visibility": "readable",
+          "text": "07/06/2007"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "07/06/2007"
+        },
+        "distractors": []
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V049",
+      "item_id": "TextVQA_TRAIN_15143",
+      "delta": 0.3,
+      "category": "literal_transcription_error",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V049",
+        "kind": "field",
+        "target": "Small red lines beneath the cigar box illustration (No. 4 Ins.; No. 6 Outs.)",
+        "A": {
+          "visibility": "readable",
+          "text": "4 Ins., 6 Outs."
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "4 Ins., 6 Outs."
+        },
+        "distractors": [
+          "2 cts. net price"
+        ]
+      },
+      "adjudication": {
+        "category": "literal_transcription_error",
+        "evidence": "Both panels have the same printed 4 ins and 6 outs. Stock confuses 6 with 8."
+      }
+    },
+    {
+      "case_id": "V050",
+      "item_id": "TextVQA_TRAIN_19018",
+      "delta": -1.0,
+      "category": "unresolved",
+      "automatic_category": "unresolved",
+      "observation": {
+        "case_id": "V050",
+        "kind": "field",
+        "target": "Day-of-week readout below the large clock time; SUN",
+        "A": {
+          "visibility": "readable",
+          "text": "SUN"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "SUN"
+        },
+        "distractors": [
+          "9-6 numerical date",
+          "5:43 time"
+        ]
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V051",
+      "item_id": "TextVQA_TRAIN_23333",
+      "delta": 0.6,
+      "category": "annotation_or_referent_mismatch",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V051",
+        "kind": "field",
+        "target": "Stylized garment manufacturer's marking on the upper right in the image; Spiuk",
+        "A": {
+          "visibility": "readable",
+          "text": "Spiuk"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "Spiuk"
+        },
+        "distractors": [
+          "et / Edinburgh Triathletes club badge",
+          "2XU on waistband",
+          "278 race bib"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": {
+        "category": "annotation_or_referent_mismatch",
+        "evidence": "Both views clearly carry Spiuk as the brand and et on a separate patch. Uniform improves metric by reading et, rather than identifying Spiuk."
+      }
+    },
+    {
+      "case_id": "V052",
+      "item_id": "TextVQA_TRAIN_11380",
+      "delta": 0.3,
+      "category": "ambiguous",
+      "automatic_category": "ambiguous",
+      "observation": {
+        "case_id": "V052",
+        "kind": "ambiguous",
+        "target": "Multiple red text regions and no specified region; likely red Gothic brewery/product words on yellow label.",
+        "A": {
+          "visibility": "partial",
+          "text": "... Gose"
+        },
+        "B": {
+          "visibility": "partial",
+          "text": "... Gose"
+        },
+        "distractors": [
+          "Other red lettering on the awning",
+          "Original printed in black above the red words"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V053",
+      "item_id": "TextVQA_TRAIN_811",
+      "delta": 0.0,
+      "category": "other",
+      "automatic_category": "other",
+      "observation": {
+        "case_id": "V053",
+        "kind": "other",
+        "target": "Binary plane identity question; prominent AMERICAN livery is evidence.",
+        "A": {
+          "visibility": "readable",
+          "text": "AMERICAN"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "AMERICAN"
+        },
+        "distractors": []
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V054",
+      "item_id": "TextVQA_TRAIN_22719",
+      "delta": 1.0,
+      "category": "other",
+      "automatic_category": "other",
+      "observation": {
+        "case_id": "V054",
+        "kind": "other",
+        "target": "Puzzle theme inferred from artwork/title; the box is labelled FARM FRIENDS.",
+        "A": {
+          "visibility": "readable",
+          "text": "FARM FRIENDS"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "FARM FRIENDS"
+        },
+        "distractors": [
+          "Rubbermaid logo below"
+        ]
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V055",
+      "item_id": "TextVQA_TRAIN_25291",
+      "delta": 0.7,
+      "category": "readable_field_wrong_answer",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V055",
+        "kind": "field",
+        "target": "Parking row marker on the column immediately behind foreground car; 4K",
+        "A": {
+          "visibility": "readable",
+          "text": "4K"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "4K"
+        },
+        "distractors": []
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V056",
+      "item_id": "TextVQA_TRAIN_19247",
+      "delta": 0.7,
+      "category": "ambiguous",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V056",
+        "kind": "field",
+        "target": "Prominent white two-letter fragment on a dark bottle on the second shelf from top; PA",
+        "A": {
+          "visibility": "readable",
+          "text": "PA"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "PA"
+        },
+        "distractors": [
+          "IPA label a shelf lower",
+          "STONE on the same shelf"
+        ]
+      },
+      "adjudication": {
+        "category": "ambiguous",
+        "evidence": "IPA and PA can refer to the same beer label; the question specifies two visible letters while a complete acronym is also a released answer."
+      }
+    },
+    {
+      "case_id": "V057",
+      "item_id": "TextVQA_TRAIN_33420",
+      "delta": 0.09999999999999998,
+      "category": "format_or_alias",
+      "automatic_category": "format_or_alias",
+      "observation": {
+        "case_id": "V057",
+        "kind": "field",
+        "target": "Tiny price in upper right of front book cover; $1.75",
+        "A": {
+          "visibility": "readable",
+          "text": "$1.75"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "$1.75"
+        },
+        "distractors": [
+          "1984 is the title",
+          "451-CE1218 printer/catalogue code"
+        ]
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V058",
+      "item_id": "TextVQA_TRAIN_28873",
+      "delta": 0.0,
+      "category": "score_unchanged",
+      "automatic_category": "score_unchanged",
+      "observation": {
+        "case_id": "V058",
+        "kind": "field",
+        "target": "Bottom line of the large central white dumpster inscription; CENTER",
+        "A": {
+          "visibility": "readable",
+          "text": "CENTER"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "CENTER"
+        },
+        "distractors": [
+          "Tiny unrelated lists to the right",
+          "Message on separate orange sign"
+        ]
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V059",
+      "item_id": "TextVQA_TRAIN_9360",
+      "delta": -1.0,
+      "category": "other",
+      "automatic_category": "other",
+      "observation": {
+        "case_id": "V059",
+        "kind": "other",
+        "target": "Topic of the booklet lying flat; its title reads MAKING OF FALLOUT 3.",
+        "A": {
+          "visibility": "readable",
+          "text": "MAKING OF FALLOUT 3"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "MAKING OF FALLOUT 3"
+        },
+        "distractors": [
+          "The Art of Fallout 3 on upright book",
+          "Fallout 3 on game case"
+        ]
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V060",
+      "item_id": "TextVQA_TRAIN_12895",
+      "delta": 1.0,
+      "category": "readable_field_wrong_answer",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V060",
+        "kind": "field",
+        "target": "Tiny lower-case letters on button 2 of the right phone keypad; abc",
+        "A": {
+          "visibility": "readable",
+          "text": "abc"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "abc"
+        },
+        "distractors": [
+          "def adjacent on button 3"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V061",
+      "item_id": "TextVQA_TRAIN_6942",
+      "delta": -1.0,
+      "category": "format_or_alias",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V061",
+        "kind": "field",
+        "target": "Drink type in small type on the far-left bottle label; CHAMPAGNE",
+        "A": {
+          "visibility": "readable",
+          "text": "CHAMPAGNE"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "CHAMPAGNE"
+        },
+        "distractors": [
+          "Moët & Chandon brand of the correct bottle",
+          "Other bottle brands to the right"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": {
+        "category": "format_or_alias",
+        "evidence": "The intended type is Champagne and the alternative Moët Impérial supplies a brand/name from the same object. This is a field level difference rather than failure to see the letters."
+      }
+    },
+    {
+      "case_id": "V062",
+      "item_id": "TextVQA_TRAIN_26065",
+      "delta": 0.0,
+      "category": "score_unchanged",
+      "automatic_category": "score_unchanged",
+      "observation": {
+        "case_id": "V062",
+        "kind": "field",
+        "target": "Large golden background-screen message; ANA Happy Holidays",
+        "A": {
+          "visibility": "readable",
+          "text": "ANA Happy Holidays"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "ANA Happy Holidays"
+        },
+        "distractors": [
+          "ANA aircraft logo and fine print"
+        ]
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V063",
+      "item_id": "TextVQA_TRAIN_23266",
+      "delta": 0.3,
+      "category": "unresolved",
+      "automatic_category": "unresolved",
+      "observation": {
+        "case_id": "V063",
+        "kind": "field",
+        "target": "Small maker's monogram and wordmark above the large initials; BURRDA SPORT",
+        "A": {
+          "visibility": "partial",
+          "text": "…RDA SPORT"
+        },
+        "B": {
+          "visibility": "partial",
+          "text": "…RDA SPORT"
+        },
+        "distractors": [
+          "L.A initials",
+          "AL SADD text"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V064",
+      "item_id": "TextVQA_TRAIN_18657",
+      "delta": 1.0,
+      "category": "ambiguous",
+      "automatic_category": "ambiguous",
+      "observation": {
+        "case_id": "V064",
+        "kind": "ambiguous",
+        "target": "Upper right rack; Coca-Cola logos identify the drink, but question could ask brand or generic soda type.",
+        "A": {
+          "visibility": "readable",
+          "text": "Coca-Cola"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "Coca-Cola"
+        },
+        "distractors": [
+          "Orange and other drinks elsewhere"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V065",
+      "item_id": "TextVQA_TRAIN_29064",
+      "delta": 1.0,
+      "category": "literal_transcription_error",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V065",
+        "kind": "field",
+        "target": "Topmost Roman numeral on the left side of the sundial panel; VI",
+        "A": {
+          "visibility": "readable",
+          "text": "VI"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "VI"
+        },
+        "distractors": [
+          "VII immediately beneath",
+          "other clock numerals"
+        ]
+      },
+      "adjudication": {
+        "category": "literal_transcription_error",
+        "evidence": "Both copies show VI; the lower-scoring answer adds a stroke and produces VII."
+      }
+    },
+    {
+      "case_id": "V066",
+      "item_id": "TextVQA_TRAIN_20942",
+      "delta": 0.0,
+      "category": "other",
+      "automatic_category": "other",
+      "observation": {
+        "case_id": "V066",
+        "kind": "other",
+        "target": "Apparel maker inferred from little black Adidas three-stripe symbol above GIANTS; text very small.",
+        "A": {
+          "visibility": "partial",
+          "text": "Adidas symbol, wordmark unclear"
+        },
+        "B": {
+          "visibility": "partial",
+          "text": "Adidas symbol, wordmark unclear"
+        },
+        "distractors": [
+          "GIANTS team name",
+          "YOMI… sleeve text"
+        ]
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V067",
+      "item_id": "TextVQA_TRAIN_24990",
+      "delta": 0.0,
+      "category": "score_unchanged",
+      "automatic_category": "score_unchanged",
+      "observation": {
+        "case_id": "V067",
+        "kind": "field",
+        "target": "First word on the three stacked matching posters, probably YOZAN in pale type.",
+        "A": {
+          "visibility": "partial",
+          "text": "YOZA?"
+        },
+        "B": {
+          "visibility": "partial",
+          "text": "YOZA?"
+        },
+        "distractors": [
+          "KOMATSUYA storefront above",
+          "WOMAN below the requested word"
+        ]
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V068",
+      "item_id": "TextVQA_TRAIN_27490",
+      "delta": -0.9,
+      "category": "literal_transcription_error",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V068",
+        "kind": "field",
+        "target": "Yellow coffee-shop sign directly below blue Ultramar sign; ROBIN'S",
+        "A": {
+          "visibility": "readable",
+          "text": "ROBIN'S"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "ROBIN'S"
+        },
+        "distractors": [
+          "Ultramar gas station",
+          "smaller red logo line"
+        ]
+      },
+      "adjudication": {
+        "category": "literal_transcription_error",
+        "evidence": "The sign reads Robin’s in both views. The alternative uses a different spelling of the same sounding name."
+      }
+    },
+    {
+      "case_id": "V069",
+      "item_id": "TextVQA_TRAIN_16330",
+      "delta": 1.0,
+      "category": "readable_field_wrong_answer",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V069",
+        "kind": "field",
+        "target": "Rank and suit markings in lower-left corner; A with a heart shape",
+        "A": {
+          "visibility": "readable",
+          "text": "A ♥"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "A ♥"
+        },
+        "distractors": [
+          "Large unrelated typography"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V070",
+      "item_id": "TextVQA_TRAIN_6022",
+      "delta": 1.0,
+      "category": "unresolved",
+      "automatic_category": "unresolved",
+      "observation": {
+        "case_id": "V070",
+        "kind": "field",
+        "target": "Product description on the foreground bottle's white oval: Aged American Balsamic under Emilia.",
+        "A": {
+          "visibility": "partial",
+          "text": "Emilia; Aged American Bal…"
+        },
+        "B": {
+          "visibility": "partial",
+          "text": "Emilia; Aged American Bal…"
+        },
+        "distractors": [
+          "Emilia is the larger brand name",
+          "Rear bottle labels"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V071",
+      "item_id": "TextVQA_TRAIN_33171",
+      "delta": 1.0,
+      "category": "literal_transcription_error",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V071",
+        "kind": "field",
+        "target": "Large red M in the center of the basketball graphic on the shirt.",
+        "A": {
+          "visibility": "readable",
+          "text": "M"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "M"
+        },
+        "distractors": [
+          "MARYLAND below the logo"
+        ]
+      },
+      "adjudication": {
+        "category": "literal_transcription_error",
+        "evidence": "Both views visibly retain the red M. W is an orientation-like glyph confusion."
+      }
+    },
+    {
+      "case_id": "V072",
+      "item_id": "TextVQA_TRAIN_34119",
+      "delta": 1.0,
+      "category": "literal_transcription_error",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V072",
+        "kind": "field",
+        "target": "Most conspicuous red-jersey back number, lower left; 18.",
+        "A": {
+          "visibility": "readable",
+          "text": "18"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "18"
+        },
+        "distractors": [
+          "Multiple red players with less clearly visible shirt numbers"
+        ]
+      },
+      "adjudication": {
+        "category": "literal_transcription_error",
+        "evidence": "Both views retain the visible 18 on the indicated red jersey; the lower-scoring answer changes the last digit."
+      }
+    },
+    {
+      "case_id": "V073",
+      "item_id": "TextVQA_TRAIN_10837",
+      "delta": 0.0,
+      "category": "score_unchanged",
+      "automatic_category": "score_unchanged",
+      "observation": {
+        "case_id": "V073",
+        "kind": "field",
+        "target": "Department name in the overhead store sign; Pharmacy.",
+        "A": {
+          "visibility": "readable",
+          "text": "Pharmacy"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "Pharmacy"
+        },
+        "distractors": [
+          "Wal-Mart brand",
+          "Consultation and Pick Up sub-signs"
+        ]
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V074",
+      "item_id": "TextVQA_TRAIN_8187",
+      "delta": 1.0,
+      "category": "readable_field_wrong_answer",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V074",
+        "kind": "field",
+        "target": "Lower line of central blue plaque; LOTTERY FUNDED.",
+        "A": {
+          "visibility": "readable",
+          "text": "LOTTERY FUNDED"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "LOTTERY FUNDED"
+        },
+        "distractors": [
+          "Small Heritage Lottery Fund mark above",
+          "Similar sign at left"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V075",
+      "item_id": "TextVQA_TRAIN_33119",
+      "delta": -1.0,
+      "category": "unresolved",
+      "automatic_category": "unresolved",
+      "observation": {
+        "case_id": "V075",
+        "kind": "field",
+        "target": "Website text on the white tote bag; first glyph at folded left edge is obscured.",
+        "A": {
+          "visibility": "partial",
+          "text": "…OPSHOP.COM"
+        },
+        "B": {
+          "visibility": "partial",
+          "text": "…OPSHOP.COM"
+        },
+        "distractors": [
+          "Large SHOPPER print below URL"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V076",
+      "item_id": "TextVQA_TRAIN_11385",
+      "delta": 0.0,
+      "category": "score_unchanged",
+      "automatic_category": "score_unchanged",
+      "observation": {
+        "case_id": "V076",
+        "kind": "field",
+        "target": "Variation printed in yellow on the second Monster can from left; RIPPER.",
+        "A": {
+          "visibility": "readable",
+          "text": "RIPPER"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "RIPPER"
+        },
+        "distractors": [
+          "KHAOS on adjacent orange can",
+          "Lo-Carb and Mixxd are other variants"
+        ]
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V077",
+      "item_id": "TextVQA_TRAIN_10475",
+      "delta": -1.0,
+      "category": "ambiguous",
+      "automatic_category": "ambiguous",
+      "observation": {
+        "case_id": "V077",
+        "kind": "ambiguous",
+        "target": "Far-right fixture includes more than one word/mark (HoverCopter and Hamleys), and overhead displays also extend right.",
+        "A": {
+          "visibility": "partial",
+          "text": "HoverCopter; Hamleys mark"
+        },
+        "B": {
+          "visibility": "partial",
+          "text": "HoverCopter; Hamleys mark"
+        },
+        "distractors": [
+          "TAX FREE overhead",
+          "Other Hamleys signs"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V078",
+      "item_id": "TextVQA_TRAIN_28877",
+      "delta": 1.0,
+      "category": "other",
+      "automatic_category": "other",
+      "observation": {
+        "case_id": "V078",
+        "kind": "other",
+        "target": "Question asks what is prohibited; the near red sign says DO NOT ENTER.",
+        "A": {
+          "visibility": "readable",
+          "text": "DO NOT ENTER"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "DO NOT ENTER"
+        },
+        "distractors": [
+          "University Ave sign",
+          "Traffic lights"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V079",
+      "item_id": "TextVQA_TRAIN_28595",
+      "delta": 1.0,
+      "category": "literal_transcription_error",
+      "automatic_category": "readable_field_wrong_answer",
+      "observation": {
+        "case_id": "V079",
+        "kind": "field",
+        "target": "Black lettering on cream/orange buoy at right; first visible letter S.",
+        "A": {
+          "visibility": "readable",
+          "text": "S"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "S"
+        },
+        "distractors": [
+          "Following M-like mark",
+          "Small buoy by the boat"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": {
+        "category": "literal_transcription_error",
+        "evidence": "Both views retain the first S on the grounded buoy. The lower-scoring output changes the letter."
+      }
+    },
+    {
+      "case_id": "V080",
+      "item_id": "TextVQA_TRAIN_7292",
+      "delta": -0.3,
+      "category": "unresolved",
+      "automatic_category": "unresolved",
+      "observation": {
+        "case_id": "V080",
+        "kind": "field",
+        "target": "Liquor type printed at lower edge of High Commissioner bottle label; OLD SCOTCH WHISKY.",
+        "A": {
+          "visibility": "readable",
+          "text": "OLD SCOTCH WHISKY"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "OLD SCOTCH WHISKY"
+        },
+        "distractors": [
+          "HIGH COMMISSIONER brand",
+          "1856 date on same label"
+        ]
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V081",
+      "item_id": "TextVQA_TRAIN_29723",
+      "delta": 0.4,
+      "category": "format_or_alias",
+      "automatic_category": "format_or_alias",
+      "observation": {
+        "case_id": "V081",
+        "kind": "field",
+        "target": "Printed identifier on central yellow bin; R 35 002397.",
+        "A": {
+          "visibility": "readable",
+          "text": "R 35 002397"
+        },
+        "B": {
+          "visibility": "readable",
+          "text": "R 35 002397"
+        },
+        "distractors": [
+          "Numbers on adjacent green and blue bins"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": null
+    },
+    {
+      "case_id": "V082",
+      "item_id": "TextVQA_TRAIN_12450",
+      "delta": 1.0,
+      "category": "unresolved",
+      "automatic_category": "unresolved",
+      "observation": {
+        "case_id": "V082",
+        "kind": "field",
+        "target": "Actual mark on the right-hand blender's mirrored base. Its brand is not confidently readable even in the displayed original.",
+        "A": {
+          "visibility": "unresolved",
+          "text": ""
+        },
+        "B": {
+          "visibility": "unresolved",
+          "text": ""
+        },
+        "distractors": [
+          "Cuisinart Juice Extractor booklet at bottom left belongs to a different appliance pictured on its cover",
+          "Second appliance in rear"
+        ],
+        "prior_exposure": true
+      },
+      "adjudication": null
+    }
+  ]
+}

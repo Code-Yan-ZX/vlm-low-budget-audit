@@ -1,0 +1,511 @@
+{
+  "manifest_sha256": "d0715eadf4249fb2a86b3d6a7d51b2ea168e4498b61b9f1c50de0d00e0265a7a",
+  "script_sha256": "f303747872d9f250f6bfa570fa71ece1b9b083c7f8edcd04cbeb051625e9d2b9",
+  "protocol_sha256": "224e1ea40e983468087635ce6849c55ffebcac19518e8add8ea8323b5442c54f",
+  "dependencies": [
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--openai--clip-vit-large-patch14-336/snapshots/ce19dc912ca5cd21c8a653c79e251e808ccabcd1/config.json",
+      "sha256": "51b1c14aabcdf639c4a0370eeda1010b773bbe1df78319c7d0f5882c22ac0ac0"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--openai--clip-vit-large-patch14-336/snapshots/ce19dc912ca5cd21c8a653c79e251e808ccabcd1/tokenizer.json",
+      "sha256": "b556ac8c99757ffb677208af34bc8c6721572114111a6e0aaf5fa69ff0b8d842"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--openai--clip-vit-large-patch14-336/snapshots/ce19dc912ca5cd21c8a653c79e251e808ccabcd1/tokenizer_config.json",
+      "sha256": "83cef1a5979147985887a84eda9cb13bae5f3f5413c74c92360f310a35361755"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--openai--clip-vit-large-patch14-336/snapshots/ce19dc912ca5cd21c8a653c79e251e808ccabcd1/special_tokens_map.json",
+      "sha256": "f8c0d6c39aee3f8431078ef6646567b0aba7f2246e9c54b8b99d55c22b707cbf"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--openai--clip-vit-large-patch14-336/snapshots/ce19dc912ca5cd21c8a653c79e251e808ccabcd1/vocab.json",
+      "sha256": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--openai--clip-vit-large-patch14-336/snapshots/ce19dc912ca5cd21c8a653c79e251e808ccabcd1/merges.txt",
+      "sha256": "f526393189112391ce6f9795d4695f704121ce452c3aad1f5335cc41337eba85"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--openai--clip-vit-large-patch14-336/snapshots/55ac000197133e202aa4e8bafcd01bf5a7da6e49/model.safetensors",
+      "sha256": "f51cb7b04a2afb04828b1b8e0edc34bbf082080d098b9874f5756e7b7ba8c807"
+    }
+  ],
+  "model_load_s": 0.42003067024052143,
+  "cpu_threads": 2,
+  "torch_version": "2.5.1+cu124",
+  "n_timed": 6,
+  "timed_median_ms": 1194.1694607958198,
+  "timed_range_ms": [
+    1122.380904853344,
+    1272.8565502911806
+  ],
+  "question_swap_changes_top": 5,
+  "rows": [
+    {
+      "id": "TextVQA_TRAIN_30584",
+      "warmup": true,
+      "elapsed_ms": 1370.0664788484573,
+      "same_question_scores": [
+        0.19856640696525574,
+        0.17588014900684357,
+        0.1593564748764038,
+        0.20117047429084778,
+        0.1776447892189026
+      ],
+      "permuted_question_scores": [
+        0.1724202036857605,
+        0.15021976828575134,
+        0.15908457338809967,
+        0.16890451312065125,
+        0.17161501944065094
+      ],
+      "same_top": 3,
+      "permuted_top": 0,
+      "boxes": [
+        [
+          121,
+          87,
+          383,
+          277
+        ],
+        [
+          0,
+          0,
+          262,
+          189
+        ],
+        [
+          242,
+          0,
+          504,
+          189
+        ],
+        [
+          0,
+          175,
+          262,
+          364
+        ],
+        [
+          242,
+          175,
+          504,
+          364
+        ]
+      ],
+      "grid": [
+        1,
+        26,
+        36
+      ]
+    },
+    {
+      "id": "TextVQA_TRAIN_9650",
+      "warmup": true,
+      "elapsed_ms": 1220.0725208967924,
+      "same_question_scores": [
+        0.1401771903038025,
+        0.13913050293922424,
+        0.15819700062274933,
+        0.15356595814228058,
+        0.1525898426771164
+      ],
+      "permuted_question_scores": [
+        0.14119817316532135,
+        0.13668076694011688,
+        0.14467079937458038,
+        0.15151609480381012,
+        0.15955452620983124
+      ],
+      "same_top": 2,
+      "permuted_top": 4,
+      "boxes": [
+        [
+          121,
+          87,
+          383,
+          277
+        ],
+        [
+          0,
+          0,
+          262,
+          189
+        ],
+        [
+          242,
+          0,
+          504,
+          189
+        ],
+        [
+          0,
+          175,
+          262,
+          364
+        ],
+        [
+          242,
+          175,
+          504,
+          364
+        ]
+      ],
+      "grid": [
+        1,
+        26,
+        36
+      ]
+    },
+    {
+      "id": "TextVQA_TRAIN_17474",
+      "warmup": false,
+      "elapsed_ms": 1180.0234597176313,
+      "same_question_scores": [
+        0.14426709711551666,
+        0.15881727635860443,
+        0.16080546379089355,
+        0.15713803470134735,
+        0.15066269040107727
+      ],
+      "permuted_question_scores": [
+        0.13836196064949036,
+        0.16769833862781525,
+        0.16784346103668213,
+        0.1622481495141983,
+        0.16342732310295105
+      ],
+      "same_top": 2,
+      "permuted_top": 2,
+      "boxes": [
+        [
+          108,
+          108,
+          340,
+          340
+        ],
+        [
+          0,
+          0,
+          233,
+          233
+        ],
+        [
+          215,
+          0,
+          448,
+          233
+        ],
+        [
+          0,
+          215,
+          233,
+          448
+        ],
+        [
+          215,
+          215,
+          448,
+          448
+        ]
+      ],
+      "grid": [
+        1,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "TextVQA_TRAIN_14275",
+      "warmup": false,
+      "elapsed_ms": 1194.9367988854647,
+      "same_question_scores": [
+        0.1680716723203659,
+        0.18486934900283813,
+        0.184672012925148,
+        0.16217714548110962,
+        0.14785370230674744
+      ],
+      "permuted_question_scores": [
+        0.18220330774784088,
+        0.18802519142627716,
+        0.1828889399766922,
+        0.18474091589450836,
+        0.17595435678958893
+      ],
+      "same_top": 1,
+      "permuted_top": 1,
+      "boxes": [
+        [
+          121,
+          87,
+          383,
+          277
+        ],
+        [
+          0,
+          0,
+          262,
+          189
+        ],
+        [
+          242,
+          0,
+          504,
+          189
+        ],
+        [
+          0,
+          175,
+          262,
+          364
+        ],
+        [
+          242,
+          175,
+          504,
+          364
+        ]
+      ],
+      "grid": [
+        1,
+        26,
+        36
+      ]
+    },
+    {
+      "id": "TextVQA_TRAIN_23653",
+      "warmup": false,
+      "elapsed_ms": 1272.8565502911806,
+      "same_question_scores": [
+        0.17893244326114655,
+        0.16762056946754456,
+        0.17144295573234558,
+        0.18515394628047943,
+        0.17445385456085205
+      ],
+      "permuted_question_scores": [
+        0.13165394961833954,
+        0.10545019805431366,
+        0.10898788273334503,
+        0.11661184579133987,
+        0.10525622218847275
+      ],
+      "same_top": 3,
+      "permuted_top": 0,
+      "boxes": [
+        [
+          87,
+          121,
+          277,
+          383
+        ],
+        [
+          0,
+          0,
+          189,
+          262
+        ],
+        [
+          175,
+          0,
+          364,
+          262
+        ],
+        [
+          0,
+          242,
+          189,
+          504
+        ],
+        [
+          175,
+          242,
+          364,
+          504
+        ]
+      ],
+      "grid": [
+        1,
+        36,
+        26
+      ]
+    },
+    {
+      "id": "TextVQA_TRAIN_20544",
+      "warmup": false,
+      "elapsed_ms": 1235.4662455618382,
+      "same_question_scores": [
+        0.13485920429229736,
+        0.12042669206857681,
+        0.13219070434570312,
+        0.13537389039993286,
+        0.13943037390708923
+      ],
+      "permuted_question_scores": [
+        0.15918248891830444,
+        0.13575196266174316,
+        0.14686088263988495,
+        0.15424345433712006,
+        0.15469811856746674
+      ],
+      "same_top": 4,
+      "permuted_top": 0,
+      "boxes": [
+        [
+          128,
+          87,
+          404,
+          277
+        ],
+        [
+          0,
+          0,
+          277,
+          189
+        ],
+        [
+          255,
+          0,
+          532,
+          189
+        ],
+        [
+          0,
+          175,
+          277,
+          364
+        ],
+        [
+          255,
+          175,
+          532,
+          364
+        ]
+      ],
+      "grid": [
+        1,
+        26,
+        38
+      ]
+    },
+    {
+      "id": "TextVQA_TRAIN_10006",
+      "warmup": false,
+      "elapsed_ms": 1122.380904853344,
+      "same_question_scores": [
+        0.15856879949569702,
+        0.16070127487182617,
+        0.13750579953193665,
+        0.13836424052715302,
+        0.12405172735452652
+      ],
+      "permuted_question_scores": [
+        0.15397682785987854,
+        0.14386248588562012,
+        0.1317354291677475,
+        0.14225225150585175,
+        0.13095636665821075
+      ],
+      "same_top": 1,
+      "permuted_top": 0,
+      "boxes": [
+        [
+          128,
+          87,
+          404,
+          277
+        ],
+        [
+          0,
+          0,
+          277,
+          189
+        ],
+        [
+          255,
+          0,
+          532,
+          189
+        ],
+        [
+          0,
+          175,
+          277,
+          364
+        ],
+        [
+          255,
+          175,
+          532,
+          364
+        ]
+      ],
+      "grid": [
+        1,
+        26,
+        38
+      ]
+    },
+    {
+      "id": "TextVQA_TRAIN_22683",
+      "warmup": false,
+      "elapsed_ms": 1193.4021227061749,
+      "same_question_scores": [
+        0.1357850879430771,
+        0.1420336365699768,
+        0.15525470674037933,
+        0.1426781415939331,
+        0.1420855075120926
+      ],
+      "permuted_question_scores": [
+        0.14700861275196075,
+        0.15856939554214478,
+        0.1595693826675415,
+        0.14134205877780914,
+        0.15311262011528015
+      ],
+      "same_top": 2,
+      "permuted_top": 2,
+      "boxes": [
+        [
+          128,
+          87,
+          404,
+          277
+        ],
+        [
+          0,
+          0,
+          277,
+          189
+        ],
+        [
+          255,
+          0,
+          532,
+          189
+        ],
+        [
+          0,
+          175,
+          277,
+          364
+        ],
+        [
+          255,
+          175,
+          532,
+          364
+        ]
+      ],
+      "grid": [
+        1,
+        26,
+        38
+      ]
+    }
+  ]
+}

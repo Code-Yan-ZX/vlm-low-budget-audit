@@ -1,0 +1,95 @@
+{
+  "scope": "Post-hoc maximum among nine measured 17/81-budget actions; exposed official evaluation questions held out from the local training roster.",
+  "counts": {
+    "questions": 128,
+    "new_generations": 1152
+  },
+  "interval": "5,000 paired parent bootstrap replicates, unadjusted 95% intervals",
+  "panel_sha256": "3e7a24907d143c5893b427c05ea499f13d58c666942b1fc6a4647de528643930",
+  "groups": {
+    "TextVQA_VAL": {
+      "n": 64,
+      "parents": 64,
+      "all_nine_tied": 29,
+      "informative": 35,
+      "selected_among_winners_on_informative": 15,
+      "mean_score_percent": {
+        "oracle": 90.15625,
+        "selector": 68.125,
+        "fixed": 67.8125,
+        "matched_downsample": 64.37499999999999
+      },
+      "oracle_minus": {
+        "selector": {
+          "delta_pp": 22.03125,
+          "ci_pp": [
+            13.281249999999996,
+            31.875000000000004
+          ],
+          "improved": 20,
+          "degraded": 0
+        },
+        "fixed": {
+          "delta_pp": 22.34375,
+          "ci_pp": [
+            13.437499999999996,
+            32.03515624999994
+          ],
+          "improved": 20,
+          "degraded": 0
+        },
+        "matched_downsample": {
+          "delta_pp": 25.78125,
+          "ci_pp": [
+            15.15234375,
+            36.71875
+          ],
+          "improved": 26,
+          "degraded": 1
+        }
+      }
+    },
+    "ChartQA_TEST": {
+      "n": 64,
+      "parents": 64,
+      "all_nine_tied": 17,
+      "informative": 47,
+      "selected_among_winners_on_informative": 21,
+      "mean_score_percent": {
+        "oracle": 90.625,
+        "selector": 50.0,
+        "fixed": 43.75,
+        "matched_downsample": 62.5
+      },
+      "oracle_minus": {
+        "selector": {
+          "delta_pp": 40.625,
+          "ci_pp": [
+            28.125,
+            53.125
+          ],
+          "improved": 26,
+          "degraded": 0
+        },
+        "fixed": {
+          "delta_pp": 46.875,
+          "ci_pp": [
+            34.375,
+            59.375
+          ],
+          "improved": 30,
+          "degraded": 0
+        },
+        "matched_downsample": {
+          "delta_pp": 28.125,
+          "ci_pp": [
+            17.1875,
+            39.0625
+          ],
+          "improved": 18,
+          "degraded": 0
+        }
+      }
+    }
+  }
+}

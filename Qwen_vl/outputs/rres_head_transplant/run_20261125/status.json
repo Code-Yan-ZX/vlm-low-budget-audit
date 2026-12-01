@@ -1,0 +1,18 @@
+{
+  "stage": "complete",
+  "pid": 1558864,
+  "updated_unix": 1795619826.9334023,
+  "count": {
+    "gate_parents": 2,
+    "discovery_scans": 24,
+    "rosebud_calls": 8,
+    "qa_rows": 5408,
+    "physical_qa_generations": 2624,
+    "discovery_pairs": 36,
+    "divergent_qa_pairs": 212,
+    "confirmation_pairs": 640
+  },
+  "decision": "STOP",
+  "post_load_seconds": 1094.620933625847,
+  "exit_code": 0
+}

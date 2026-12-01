@@ -1,0 +1,119 @@
+{
+  "inventory": {
+    "edited_field": {
+      "questions": 641,
+      "parents": 613
+    },
+    "natural": {
+      "questions": 2353,
+      "parents": 2192
+    }
+  },
+  "rejected": {
+    "edited_field": {
+      "could_not_render_supported_pair": 149,
+      "target_guard_band": 70,
+      "ink_geometry_or_112_window": 29,
+      "reused_parent": 4,
+      "source_frame": 1
+    },
+    "natural": {
+      "target_guard_band": 240,
+      "ink_geometry_or_112_window": 968,
+      "reused_parent": 85,
+      "source_frame": 11,
+      "perceptual_near": 1
+    }
+  },
+  "candidate_assignments_rejected_by_112_guard": {
+    "edited_field": {
+      "x/1": 235,
+      "y/-1": 241,
+      "x/-1": 249,
+      "y/1": 236
+    },
+    "natural": {
+      "y/1": 9,
+      "x/-1": 16,
+      "x/1": 24,
+      "y/-1": 9
+    }
+  },
+  "source": {
+    "train_shards_sha256": {
+      "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00000-of-00020.parquet": "1e0af509ea969d78ad8f243e0205800d1a82b5094e1c8063848ada49b6679d89",
+      "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00001-of-00020.parquet": "7f7f03af1de34ceb5dbb0f2e668334d80394f18e69b640a6aabcacc1e8efb04c",
+      "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00002-of-00020.parquet": "bfd82e813030c0d61c914d0df32af27b912ea9dc38c26490683d5112f7597602",
+      "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00003-of-00020.parquet": "2cf946c469ef1a8fdd1256e2a5e110acfba6df5dd529968623ece718f034dbf1",
+      "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00004-of-00020.parquet": "7ebaa2900aeb0c549f80f9bf4ed68895792d11c81f61b3f9bf1a574ccb7d378f",
+      "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00005-of-00020.parquet": "1dcf27513da450293495e137c25c72a16009055f7ffb29d9f5bdd09a501f609f",
+      "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00006-of-00020.parquet": "3819b8f272d2db0fb36780dde6d57f4489de0e9a0931173c1ac7d6e51ef71515",
+      "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00007-of-00020.parquet": "819c7484f0a3b1ecd9fcc5163b604a9720cef48d57da3bf51ccf6861e9bc904c",
+      "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00008-of-00020.parquet": "c5fc1de9222af64c8d8eb6d5f7d46f679a7b7f2934a7a2e6e4229437dd45203b",
+      "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00009-of-00020.parquet": "bb4b0665dc364447c822ef0aeab785fe100523bccf9d0523a24bf1a9bb47d7e3",
+      "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00010-of-00020.parquet": "e5cd3d355e5bebd1c02877aafbea4bfb34c2adfcd8224081e5b247bf45934a69",
+      "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00011-of-00020.parquet": "94eaa504ffc8ffebd3bc24e31a8229520da73ad5adaaf6fc49e9fd281fb43861",
+      "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00012-of-00020.parquet": "63e6cea8cbf559086078ca865f9ef15893f03b3947023a1e6e29ba8007825b58",
+      "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00013-of-00020.parquet": "16f9ae30d34dd03ca4e9fb3a8da7fc4c379139a5113432701c2287d80e7c0b73",
+      "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00014-of-00020.parquet": "26e858103e8d51cdff3be4e39c22295171977c96913adc0f373db60009240ca0",
+      "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00015-of-00020.parquet": "2534cd86683415ee8b18fc06348d3a49fc740bfb41bfc4f58b0192510451a906",
+      "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00016-of-00020.parquet": "eccb42e3c6182719e4e47dd4c33f9dd13c88a77e72ec48e8fa79fa3885a0a413",
+      "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00017-of-00020.parquet": "3d1d3aad5e470b60af79a003f95f60e4dc87fa001f586234ab229106305e0c09",
+      "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00018-of-00020.parquet": "24e6f08c2705487b879e43408deb2ae4d6dbf53421c5aa37a2be9b5c388e3bf2",
+      "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00019-of-00020.parquet": "7a7355bcf5c30ce12f3dd494577bdc248ed86879aa3d06271ad3f6f781ea3b87"
+    },
+    "TextOCR": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/data/source_cache/TextOCR_0.1_train.json",
+    "TextOCR_sha256": "5bac8303c5999a3ddf630efde8ac9743b4461be6022b193a1075df90fbd2ce0c",
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf",
+    "font_sha256": "8c8b4894c328236143c9f57f690e2199482e0a4bed2567747e99ffbbf84ca3af",
+    "history": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_patch_alignment/run_20261127/data/exposure.json",
+    "history_sha256": "5257afbc2198d71fda162b6d3712adc5ca932cfe866cb8b31e14585324ff5dec"
+  },
+  "guard_px": 28,
+  "field_context_halo_px": 3,
+  "window_px": 112,
+  "edited_field_types": {
+    "numeric": 125,
+    "alphanumeric": 3
+  },
+  "render_recipe": {
+    "source_box_height_limits_px": [
+      7,
+      32
+    ],
+    "source_average_character_slot_width_limits_px": [
+      5,
+      25
+    ],
+    "max_rendered_glyph_height_px": 11,
+    "minimum_source_contrast": 20,
+    "minimum_changed_rgbs": 12
+  },
+  "arms": [
+    "center_a",
+    "patch_14",
+    "center_b",
+    "merge_28",
+    "upsample"
+  ],
+  "natural_arms": [
+    "center_a",
+    "patch_14",
+    "center_b",
+    "merge_28",
+    "upsample",
+    "stock_native"
+  ],
+  "base_shift_offsets_px_times_sign": {
+    "center_a": -7,
+    "patch_14": 0,
+    "center_b": 7,
+    "merge_28": 14
+  },
+  "notes": [
+    "The original real TextVQA TRAIN question and original JPEG are preserved. The untouched original stock-native bicubic thumbnail has a constant RGB replacement guard around the outer 28 px; all four low conditions are exact integer moves of a common guarded raster, with no nonconstant wrap and no interpolation until the positive upsample.",
+    "Both edited versions share the same inpainted field background and fixed character placements. The original answer and the edited answer differ in exactly one digit. The two low rasters differ only in that character cell; visible foreground masks and the union of actual changed pixels are audited. The original photo is an unscored witness.",
+    "Both patch-border actions straddle one 14px seam along the intervention axis; only merge_28 additionally straddles a 28px merge seam. The two centered actions are seven pixels on each side of patch_14 with equal K. All four contexts stay in one unchanged 112px window. Absolute position and other image content move with the raster.",
+    "Natural support uses a human TextOCR word box proxy instead of exact ink. Candidates are enriched for high-consensus literal OCR answers and geometry, separate from the edited pair panel. No scoring or inference was used during panel selection. Project overlap applies to resolvable data and near-duplicate heuristic only; model pretraining exposure is unknown."
+  ]
+}

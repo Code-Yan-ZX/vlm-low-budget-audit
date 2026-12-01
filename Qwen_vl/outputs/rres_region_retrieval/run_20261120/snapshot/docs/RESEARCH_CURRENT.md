@@ -1,0 +1,92 @@
+# 当前研究状态与接手入口
+
+更新：2026-11-20。此文件是可更新的接手入口，不是实验协议或新结果。每次接手先核对Git、最新产物和用户消息；科学事实以所链接的原始记录与独立审查为准。
+
+## 现在的状态
+
+- **11月20日 R-res 场景分析与局部像素验证。** [三域逐题结论和证据索引](rres_scene_analysis_20261120.md)记录 Chart 颜色/系列优势、Text 局部精确读字损失及 RealWorldQA 双向得失。用户已授权[同框裁剪像素对照](rres_crop_probe_20261120.md)，23题、四条件、92自然QA和72固定16计时。23图真实处理器 CPU 资格检查通过，冻结 SHA `a71ba5e6296d3fc14708cb3c840be8f1a18f3114e3cf3d927d9c7c69ed59b6d3`。北京时间13:18 supervisor 2970091 已进入 `waiting_prior_run`，待前序全量结束及GPU空闲后自动执行，真实GPU门禁和结果待跑。先查[全量修复实时进度](../Qwen_vl/outputs/rres_repair/run_20261119/status.json)及[新验证实际状态](../Qwen_vl/outputs/rres_crop_probe/run_20261120/status.json)。完成报告位于新run的 `analysis/report.md`。此条授权覆盖本协议，早期暂停或等待记录属于历史。
+- **11月20日HAWK七条件三个完整benchmark已完成并独立复核。** 北京时间09:30:31，47门禁、57855/57855自然QA、1008/1008正式计时、7暖机齐全，worker/supervisor正常退出；[完整结果与边界](hawk_full_results_20261120.md)。只读原始DB重新评分57855条，与主分析逐题/21组汇总0差异；父图配对区间另版保存。Full/HAWK/R-res的Text为85.336/83.200/77.260，Chart86.760/77.160/83.160，Real68.889/65.229/64.837%。固定16的HAWK/R-res为1.99/1.99/2.24倍，HAWK相对Full仅约1.14–1.15倍。R-res在Chart有+6.00pp实测优势，主要来自human；Text损失5.94pp，Real净差3题且区间不支持已证明非劣。熵移植已包含低熵文本过滤与负熵加权，三域无稳定收益；facility/组合在Text及Chart下降并增开销，最大图选择约51.5秒。仅否定当前固定移植，不否定原EADP内部贡献，不称全部剪枝方法均弱于缩图。此前停止/恢复和partial状态保留在下文，由本条完成记录覆盖。
+- **R-res修复任务已在HAWK结束后自动接上，仍在训练，不是已完成新结果。** supervisor1606905、worker2622770，冻结snapshot/协议未变；20真实GPU门禁（含16条零身份、最大原生N16170及原生CE身份）全部通过。11月20日10:34核验QK targeted、QK random、HF三臂各1536更新完成，LF在训练，尚无主QA/正式计时；前三最佳TRAIN-val CE为0.227841/0.249316/0.370673，共同初始0.371261，不能当benchmark增益。四臂训练完成后按授权自动进入五臂41325主QA/720计时，不加候选、不重启旧队列。实时以[status](../Qwen_vl/outputs/rres_repair/run_20261119/status.json)为准。另发现新run CPU report的旧DB后缀引用错误，冻结源保留，独立CPU版修复；不影响训练/推理/五臂自身评分，不需要重跑GPU。下文11月19日“尚未开始/等待GPU”为历史启动记录。
+- **11月19日用户新增授权：R-res 两条修复思路必要训练后直接全量评测。** 用户明确要求“可以实验去尝试一下，直接跑全量的数据集吧”，覆盖[新协议](rres_repair_prereg_20261119.md)内的 QK 读出适配与编码前高频残差，以及各自随机头/低频匹配对照。新目录 `Qwen_vl/outputs/rres_repair/run_20261119/`，独立源码 `Qwen_vl/scripts/rres_repair/`，不恢复旧队列。官方 TRAIN fit512/val64（Text/Chart各半）、32校准题明确复用fit；与8265题评测5437父图及保留240图的原文件/RGB排重通过。四训练臂各1536更新，单seed探索；五臂共41325主QA、720独立计时，全部按固定配置进入全量，不以小面板准确率筛选。CPU模块/真实tiny Qwen CE与反传/恢复/评分审查完成，7B真实GPU门禁与训练尚未开始；新CPU资源队列将在原HAWK任务释放GPU后执行，实际状态以新run `launch.json/status.json` 为准。原HAWK全量授权继续有效，旧源/输出及handoff字节不改。新授权取代此前讨论阶段“不新增训练/GPU”的范围边界，仅限本协议。
+- **R-res修复新队列已真实启动并核验等待状态。** supervisor `1606905` 从新run的可执行snapshot启动，`launch.json/status.json` 为 `waiting_gpu`，NVML观察到原HAWK worker `1124253` 持续占用GPU；没有提前加载新模型或训练。冻结6182项，SHA `0ae82c49d54f49712866930b2287cffd2e94098c45a86013ca94d5d23925f2e7`；51项CPU检查通过（运行环境33项、数据/统计环境18项），初次测试路径/fixture错误及修正均保留。GPU空闲后自动门禁→校准→6144更新→41325主QA/720计时→分析；当前不能称训练或全量已完成。查看[新状态](../Qwen_vl/outputs/rres_repair/run_20261119/status.json)和[启动合同](../Qwen_vl/outputs/rres_repair/run_20261119/launch.json)。原HAWK启动核验时QA23074/57855，仍自行继续。
+- **11月19日核实：全量尚未完成，v1已于11月18日20:39停止。** 原始`status.json`为`UnicodeDecodeError`：资源管理器读取`ollama stop qwen3:32b`的UTF-8 stderr时以ASCII解码，发生于下一条QA的`begin`之前，属于外围执行故障，不是生成算法失败。已保存47门禁、7暖机、1008/1008正式计时、7099/57855自然QA；RealWorldQA七臂各765完整，Chart六臂各249／facility250，Text尚未开始。v1全部源／输出／freeze／失败保留。用户现要求列数与简单分析，先汇总完整RealWorld域及独立计时，不把Chart前缀当全量。原全量授权仍有效，已于11月19日16:16真实恢复QA：仅启动环境`PYTHONUTF8=1`（及stdio UTF-8），生产源码／算法／输入0改动，CPU原helper真实Unicode pipe复现与修复通过。独立执行合同`execution_freeze_v2.json`（SHA `d2fd4f70d5519b67cedeff6d20e8d34d93c7aabee8a08960ef9b60716cab385b`）及v1失败快照保留；supervisor1124238／worker1124253、launch-index2。已观测QA7109并继续Chart，47门禁／7暖机／1008计时未重跑，72小时首post-load deadline（11月21日16:42）及62000 attempt上限不重置，无训练、调参、新条件或旧队列。实际恢复状态以run最新launch/status为准。完整Real域独立评分及1008计时复算见[CPU补充汇总](../Qwen_vl/outputs/hawk_full/run_20261118/cpu_complete_domain_summary_20261119T081149_388985Z/summary.md)：Full68.89／HAWK65.23／熵64.97／facility65.36／组合64.44／EADP61.31／Rres64.84%；facility对HAWK净增1题且增开销，未形成方法增益资格。
+- **最新用户授权：11月18日三个完整benchmark已于16:40启动，47项真实GPU门禁全过，正式计时／全量pipeline运行中。** 用户要求“直接跑几个数据集的全量，实验包括复现HAWK，都记录性能参数”，取代此前小面板的数量／时间限制，限于[固定全量协议](hawk_full_prereg_20261118.md)。新run `Qwen_vl/outputs/hawk_full/run_20261118/`，Text5000／Chart2500／Real765，共8265题×7条件＝57855自然QA，另1008固定计时、7暖机及最多64门禁；无训练、旧队列或参数扫掠。条件为Full、官方HAWK20、熵／facility两个独立替换及其组合、原EADP同底座参考、Rres20。数据原生几何／原图／官方标签与评分兼容已CPU核对，5437父图与保留240交集0；当前发布版原HAWK和新组合分别判断。5565项依赖已冻结（SHA `ed26b75bd3aa06cb0741f69eb70eae391825444832ae2c54aa186f72d3f7d828`）；supervisor3283175／worker3283188，最大N16170及另一图表上的47项真实门禁全部通过，Full／HAWK新旧wrapper首logits及生成逐位身份、变体选集／输出重复一致、原mRoPE／压缩prefix／cache／decode、全K身份、固定1／16长度均过，7条件已暖机；16:57进入1008条正式计时，后续按Real→Chart→Text自动跑57855自然QA。当前尚无全量质量结果；以实时计数判断进度，不提前称已完成全量复现或有组合增益。实时状态以该run的`status.json`、`launch_latest.json`及逐条SQLite为准；结束后自动分析并退出，不排下一GPU阶段。历史小面板事实与失败不变。
+- **11月18日CVPR2026有界复现完成，无GPU／训练队列。** [结果与边界](cvpr2026_reproduction_results_20261118.md)、[协议](cvpr2026_reproduction_prereg_20261118.md)，新run `Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/`。HAWK当前官方发布版29项CPU测试、14真实门禁通过，完成96题三臂288主QA、216独立计时、3暖机，共521次，post-load718.211／3600秒，15:34:04完成、exit0。主分析0异常，独立评分／计时／178冻结项一致。三域Full／HAWK20／缩图质量：Text94.06／90.94／81.56，Chart84.38／87.50／93.75，Real68.75／68.75／53.12；均公开已暴露32题，不是完整benchmark或新确认。Ollama自动重载竞争后按用户明确授权卸载，原216不可作clean三重复；事前选定repeat2的72条仅具单重复、资源采样资格，固定16请求Text2123／1878／845ms、Chart1983／1729／815、Real2401／2134／927。4题AI原图核对确认双向目标／文字错误和1例百分数表示歧义，不改指标。保留HAWK强参考，未形成新方法或自动下一计算。Hi-Lo作者FA2唯一构建达900秒止损，0新GPU调用，属于环境资格未过而非方法否定。
+- **11月17日两篇有界复现已完成，无GPU／训练队列。** [结果与停止判断](official_reproduction_results_20261117.md)：288题×10条件，2880主QA、720独立计时；最终analysis_v4 complete，独立重算全部评分／计时一致，源码／输入／预算审查0异常。Q-Zoom保留为强参考：Doc97.94，固定16token1097ms，对高预算4B底座96.96／1524ms；小面板与命名粒度不支持可靠非劣或纯ROI因果结论。Hi-Lo最小因果修复eager适配keep10%／20%三域大降、无竞争力成本，接口门禁通过但论文表现未闭环；eager与作者FA2的fusion mask语义未证等价，登记未解决复现差异，不否定原方法。两篇post-load968.61／2418.77秒，各低于7200；最后GPU于北京时间16:52:20正常退出并释放。停止当前Hi-Lo工作点扩跑，不新增方法、训练、旧队列或尺度探针。协议及失败均保存于新run `Qwen_vl/outputs/official_reproduction/run_20261117/`。
+- **此前11月17日CPU复审，执行前状态现由上条完成记录覆盖。** 独立CPU重核160条评分、96新QA／120计时／8身份生成及源输入冻结，原尺度结果一致。新查Reading Right, Answering Wrong、Res-Bench及LookZoom v2直接覆盖尺度不稳、可读却答错和跨分辨率定位蒸馏；尺度交叉接口降为机制备选，不自动续GPU。固定Q-Zoom与Hi-Lo两份官方源码：Q-Zoom已核公开最终checkpoint版本，尚未下载权重或集成；Hi-Lo官方5项轻量CPU测试通过，但剪枝分支的未定义变量已CPU复现，属于实现门禁未过。没有完成新的官方质量／成本复现，没有GPU／训练队列。旧PACE实际4765条生成后聚合失败，不能称0QA或自动重跑。见[复审判断与继续停止条件](research_reassessment_20261117.md)。本条覆盖下文11月16日的下一步优先级，不改其已完成事实。
+- **最新低清像素／尺度鉴别已完成，当前无GPU队列、无训练。** 北京时间21:57:46完成96新QA、120固定计时和8次身份生成，post-load155.41秒、exit0；32题CPU真实输入、86项冻结检查通过。相同512像素放大后，按TextVQA指标修复损失层7/8、保全both1层8/8，但反向层7/8降至零分；指标含别名／命名粒度误差，不能全部称真实视觉损伤。成本接近full：首logits455ms，对R-res160ms；固定16token1090对790ms。定位提示仅修复1/8，中性0/8。保留“同低清信息的尺度／表征依赖”这一窄问题资格，不把放大当方法，不立即训练。下一步建议仅两项交叉接口鉴别，尚未加入GPU队列，见[结果、反方与下一笔计算](pixel_readout_probe_results_20261116.md)。P1当前3文档面板停止扩跑。
+- **此前多页追加GPU已完成并退出。** 同3文档全部剩余17题已于北京时间21:08:36完成68新主QA、68固定计时及33次控制生成，post-load290.13秒、exit0。运行时A40采样该进程最高29914MiB、GPU利用率达到100%；任务退出后释放显存。4条旧题stock完整生成及6对新题短身份门禁均通过。CPU汇总也已完成。自动分析器原先误写旧stock目标文档导致partial，已另版严格按冻结target修正至analysis_v3 complete，原分析源/结果保留、质量成本数值不变；独立复核115项源码/输入SHA、68/68/33及全部门禁通过。见[追加协议](prefix_lifecycle_append_prereg.md)，实际完成记录在supplement_v1/execution_v2/status和coordination。
+- **本轮有界资格实验已完成并收束。** 用户在文献调研后授权记录计划并安排实验；已完成3文档6题、24主QA、24固定长度计时、10次负控/身份调用。门禁通过，v2正常退出，累计post-load保守记账381.50秒。当前不自动安排下一GPU、训练或扩样。见[结果与停止判断](prefix_lifecycle_results_20261116.md)、[研究决策](research_decision_20261116.md)及[冻结协议](prefix_lifecycle_prereg.md)。
+- 目标仍是有实质方法贡献、可靠质量—实际成本优势的视觉token压缩/高效推理方法。目前**没有达到这个目标的方法**。
+- 不要求继承EADP、学生、R-res、固定K256或A+B。已有组件是参考和工具；已知组件不自动否定完整方法的贡献，拼接组件也不自动构成创新。
+- 原20冻结队列全部完成。经过查新，E09/E13降为已有参考，E19为workload参考、E20为因果诊断；不能称20个原创方法。R21/S1作为另编号的合理假设实际做过阶段性实验，负结果不撤销假设资格。
+- **最新后续范围**：第三轮114次＋题序27次＝141次新自然生成；136次优化更新、65次单独CE评估调用。它们不是全项目累计，也不是独立图片数或独立确认样本数。
+- 保留的240确认父图未进入本次research20后续QA/训练；只做已登记身份核对。现有探索图可以继续分析，不能再称独立确认。`context_doc_4782`已在载体测试中接受答案训练，即使出现在旧dev也不是项目级从未训练图。
+- 研究执行分支为`codex/research20-open-space`。最近一次GPU诊断使用commit `7f413ce8`；文档整理后HEAD会更新，不能把该commit当当前HEAD。重用本地合适分支，不自动清理其他人的改动。
+
+## 已经得到什么，以及结论到哪里为止
+
+|已有证据|可以用于什么判断|不能据此说什么|
+|---|---|---|
+|若干原型的selector/额外编码开销抵消prefill节省；直接降低分辨率是强参考|新方法必须计全部额外开销，并与相近实际成本的简单工作点比|所有选择方法都不可能快；本机适配就是官方SOTA复现|
+|E03胜弱复制mean，后续却未胜简单空间细分|停止当前rank-one构造扩大；以后先设强简单对照|所有多代表/矩方法无效|
+|R21固定边际的联合采样，在真实固定状态输出上无稳定收益|停止该planner机制阶段；保留实现/负结果|已跑216＋36下游QA或252正式timing——这些未执行|
+|S1共享gate完成36层九对照、128更新、82真实QA；当前初始化和自由生成均无优势|停止当前版本扩训。阳性对照本身退化，保留优化/过拟合解释|CE能降就说明训练/泛化对照已可靠；所有训练式gate压缩都无效|
+|B像素交换门禁24QA：图表有错，但感知/legend/跨cell解释未排除，Doc简单mean已正确|不投入当前局部关系码训练|已经定位关系机制、已实现新关系方法|
+|三页循环题序27QA：full100%，reselect90.109%，固定原索引92.877%；固定索引仍会随题序恢复某题，重选又有修复与破坏|存在选择与读取状态的交互线索；纯题目难度、纯slot或纯selector解释都不足|三页能代表总体；已经证明一个新的读出机制或新方法|
+|题序实验648份probe实际是模板尾部/assistant标记，未直接取题目文字|先比较合理的简单观测设置，避免只胜某个弱配置|模板隐藏态没有问题信息，或一定是bug；换probe位置即创新|
+
+**可复用的成果**是原生Qwen3-VL多流/位置/缓存接口、逐条生成与成本记录、现有学生/简单参考、正常sequence-CE载体和上述停止证据。它们降低以后实验成本，但不计作论文方法进展。实现/审计数量不能替代清楚问题与可重复优势。
+
+## 本轮已完成的有界研究判断
+
+**此节记录此前已完成的小面板结论。最新全量授权与实时状态见顶部，不从本节的“无队列”恢复旧边界。**
+
+**最新决策：11月18日HAWK当前官方发布版有界复现完成，暂不立项新方法。** [本轮结果](cvpr2026_reproduction_results_20261118.md)支持按任务保留高清后剪枝与直接缩图两个强参考，不把token减量视为等比例端到端提速。HAWK离线head估计与组件因果贡献未重做，当前作者release也不等同原CVPR执行树。Hi-Lo作者FA2构建止损，先前eager未解差异仍未被闭环或证伪。无GPU／训练队列。此前[Q-Zoom／Hi-Lo面板](official_reproduction_results_20261117.md)及P1多页面板均不扩跑；尺度／表征依赖仍仅是备选，未因复现完成获得新计算资格。原证据见[尺度鉴别结果](pixel_readout_probe_results_20261116.md)、[研究决策](research_decision_20261116.md)和[11月17日复审](research_reassessment_20261117.md)。宽泛风险路由不立项。
+
+用户恢复后已按以下顺序执行；这是已完成安排，不是待启动队列：
+
+1. **零GPU资格核算。** 固定公开多页数据版本，统计完整文档的原生视觉token数，核对prefix复用、低比特缓存、总状态与实际成本。单页1024token的BF16视觉KV约144MiB，不自动构成瓶颈；高分辨率多页亦不能从此反例排除。
+2. **准备有界强参考面板。** 本地可复用官方Git字节相同的PDF；官方Git1082题版本与HF1091题版本不混用。144dpi完整文档、原生动态分辨率、20000视觉token保守上限当前留下3文档，每文档按无gold的hash规则固定2题。保留135文档名册中134份可核PDF的长度分布、1份缺失与排除，不能把短文档段代表所有长PDF。
+3. **CPU及独立审查通过后推理。** 四参考为完整BF16共享prefix、真实packed4bit共享prefix、R-res共享prefix、四流2乘2空间mean共享prefix。所有参考给予相同分支复用机会，完整文档一起因果prefill；不把逐页独立KV拼接冒充原生。实际K按各臂报告，不固定K256。量化强参考不能用fakequant替代。
+4. **本轮上限。** 3文档乘2问乘4臂，24条主自然QA，另有明确上限的集成门禁与固定长度计时；post-load累计3600秒。训练不启动。源码、导航和数据执行前复制冻结至新run；逐条结果与失败保留。
+5. **结果只决定是否还有值得的方法问题。** 官方完整评分需要GPT抽取，本轮不调用外部judge；保存原回答，字面raw metric作proxy，另做盲化人工核对。3文档不支持总体显著性或1pp非劣结论。若强参考足够、source bank与重算抵消收益、full质量不足或集成不可靠，停止本场景，不自动开候选池。
+
+新run为`Qwen_vl/outputs/prefix_lifecycle/run_20261116/`。v1在默认nvcc10.1编译门禁处停止，0QA、失败保留。v2只换已有CUDA12.6隔离环境，科学run/core与数值门禁不变，真实CUDA及两题原生身份门禁通过；2026年11月16日20:47:17完成，exit0。24主QA、24计时、10负控/身份生成无缺失或重复，11项native和8项analysis CPU测试通过。v2 post-load341.50秒（含JIT205.56秒），v1保守记40秒，累计381.50秒。
+
+**根据新证据收束当前面板，不自动续GPU。** 完整共享prefix已经可复用；q4将KV tensor驻留降低71.9%，但本机反量化后端并非融合attention，不能将其慢外推为机制无效。R-res冷构建均值2.29秒，mean4.79秒，warm成本接近；full在两条跨页题拒答、数值题答错。独立AI盲化参考核对为full 2正确/3错/1歧义、q4同、R-res3正确/3错、mean0正确/3错/3歧义；不是人工或官方成绩，人工核对和GPT抽取未做。独立反方同意不立刻追加GPU。此3/134短token尾部面板既不能支撑方法立项，也不能否决全部长文档机会。后续先核full失败与歧义的图像/标注及真实压力；不能换题后冒充独立确认。
+
+**旧36次probe校准降为可评估选项，不属于本轮队列。** 新runner仍未实现、未执行，旧27条诊断已经完成，不再重跑。query-intent steering没有已成立的方法或授权队列，不能从对话提议恢复为主线。
+
+## 原始证据索引：按问题查，不从所有日志重新探索
+
+|用途|入口|
+|---|---|
+|三个完整benchmark的HAWK七条件质量/时延、R-res任务取舍、熵过滤与facility尾部|[11月20日全量结果](hawk_full_results_20261120.md)、[协议](hawk_full_prereg_20261118.md)、[原始run](../Qwen_vl/outputs/hawk_full/run_20261118/)|
+|正在运行的R-res必要训练与五臂全量任务|[修复协议](rres_repair_prereg_20261119.md)、[实时状态](../Qwen_vl/outputs/rres_repair/run_20261119/status.json)|
+|CVPR2026 HAWK发布版有界复现／Hi-Lo作者FA2环境止损、资源竞争及原图核对|[11月18日结果](cvpr2026_reproduction_results_20261118.md)、[协议](cvpr2026_reproduction_prereg_20261118.md)、[原始run](../Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/)|
+|Q-Zoom／Hi-Lo官方有界复现、实现边界、质量成本与停止|[11月17日结果](official_reproduction_results_20261117.md)、[协议](official_reproduction_prereg_20261117.md)、[原始run](../Qwen_vl/outputs/official_reproduction/run_20261117/)|
+|原20完整卡片/对照/成本与停止条件|[冻结起点](research20_protocol.md)、[独立审查](research20_independent_review.md)|
+|原20全部成绩、所有seed/逐样本损益和资源|[首轮结果](research20_round1_results_20261116.md)|
+|E03/E15/E17/E20和R21后续|[后续结果](research20_followup_results_20261116.md)|
+|投影次序、因果支持、原生QKV、成本探针|[第二轮](research20_round2_diagnostics_20261116.md)|
+|训练载体、B门禁、共享gate全层/CE/QA|[第三轮](research20_round3_results_20261116.md)|
+|27题序诊断与逐题轨迹|[题序报告](research20_bundle_order_diagnostic_20261116.md)|
+|R21/S1资格与未执行阶段|[角色补充](../Qwen_vl/outputs/research20/run_20261116/audits/role_qualification_overlay_v1/review.md)|
+|逐条原始记录/冻结/失败/成本|[research20 run](../Qwen_vl/outputs/research20/run_20261116/)|
+|更早30方向、上下文替代、学生迁移等|[历史handoff](project_handoff.md)及其各阶段完成报告；旧“下一步”不是现行队列|
+|历史压缩归档/恢复范围|[2026-11-15归档说明](../Qwen_vl/outputs/research_archive/20261115/README.md)|
+
+旧handoff含已过期的启动状态、方向建议和历史确认集使用，不能按其中某个“下一阶段”直接启动。不同run的分数/样本/确认身份不能混为一组。现有VisionZip/DivPrune/CDPruner等本机适配并非全部官方recipe复现；未来与SOTA比较前必须说明兼容性和复现程度。
+
+## 仓库与数据保护
+
+- 不移动、删除或改写旧脚本、outputs、SQLite、模型、特征cache、manifest和失败。它们被路径/SHA或其他run引用；需要修复用独立新版本。
+- `docs/project_handoff.md`既有未提交改动属于用户工作，且当前字节被历史freeze引用。本次原样保留；不要直接在其头部插新状态，也不要改旧SHA让检查通过。当前入口解决“历史交接不可随便改、现行状态又需更新”的冲突。
+- 本次整理前既有dirty还含`Qwen_vl/scripts/context_substitution/`、`Qwen_vl/scripts/idea_sweep/`及两份prereg，不纳入本次整理commit，不清理。
+- 此入口、AGENTS和README是可更新导航。未来若实验需要保存当时研究决策，将入口复制到该run的不可变snapshot再绑定；不要把可变导航的live路径加入新的推理依赖freeze。原代码、协议和输入仍按正常科研冻结。
+- 本轮后续计时有桌面图形竞争，只是探索成本。旧正式timing另有边界；不能追溯假设其全部污染，也不能据此宣称新原型正式更快。不得干扰他人进程。
+
+## 给新对话的接手文字
+
+> 请先核Git与最新产物，完整读AGENTS、当前入口和历史handoff；再读docs/hawk_full_results_20261120.md和docs/rres_repair_prereg_20261119.md。HAWK七条件已于11月20日09:30完成57855QA、1008计时，独立复算一致。R-res为强且有任务边界的基线；当前熵/facility移植无稳定收益，不自动追加追分。11月19日用户已明确授权R-res必要训练后直接全量，取代更早“不训练/无队列”边界；新run已自动接上，在四臂训练后跑五臂41325QA/720计时。先核rres_repair/run_20261119/status.json、launch.json和DB，不能把TRAIN-val CE当全量准确率，也不能误恢复旧队列或重复启动worker。历史参考CPU report后缀错误用另版修复，不改冻结源/旧输出，不重跑GPU。除此固定协议不加候选、训练或调参。保留240确认父图、用户dirty、历史handoff字节和全部冻结源／原始输出。

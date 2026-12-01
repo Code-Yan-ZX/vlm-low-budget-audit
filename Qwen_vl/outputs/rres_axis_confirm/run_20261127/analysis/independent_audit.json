@@ -1,0 +1,162 @@
+{
+  "status": "verified",
+  "frozen_files_verified": 2588,
+  "model_prehashed_weight_stat_pins_verified": 5,
+  "frozen_files_byte_hashed": 2583,
+  "freeze_sha256": "d5957c08d3d4029c9b9294a8e5ffa7d05abb1ab9d1f027d3804786b9060b4fba",
+  "reference_freeze_sha256": "af1c1922a954b0d8041d7058f54ce5bc121debe5ec271c1512ccaee166acbef0",
+  "audit_source_sha256": "4604edb5fac32905e6b6b43327b8740548376d3873dc8be06e37f00e8f67efce",
+  "data": {
+    "status": "verified",
+    "manifest_sha256": "138b9e09ecbdb3517e5c7993d0deaecb207c4c84bf47fa85ddfa179e7f844714",
+    "full_panel_parent_count": 2048,
+    "earlier_exposed_parent_rosters": {
+      "rres_keep_where": 1568,
+      "rres_patch_alignment": 192,
+      "rres_edit_transplant": 96
+    },
+    "recent_exposed_parent_rosters": {
+      "rres_counterfactual_train": 950,
+      "rres_effect_distill": 950,
+      "rres_row_transport": 768,
+      "rres_context_strip": 768,
+      "rres_axis_sampling": 768,
+      "rres_conditional_decode": 128
+    },
+    "known_exact_and_perceptual_overlap": 0,
+    "test_actions": {
+      "uniform118": 456,
+      "axis_x": 710,
+      "rres20": 882
+    },
+    "gates": [
+      "TextVQA_TRAIN_33079",
+      "TextVQA_TRAIN_33464",
+      "TextVQA_TRAIN_28435",
+      "TextVQA_TRAIN_5542"
+    ],
+    "timing_parents": 64,
+    "audited_pinned_shard_and_photo_bytes": true,
+    "raw_ranked_prefix_exclusions": {
+      "invalid_source_frame": 30,
+      "dhash": 6
+    },
+    "reused_frozen_axis_hashes": {
+      "axis.py": "dabbeece5411769b3bcfb8f8528a0128bbca632fd659b65a83bbf259bb6c0a41",
+      "worker.py": "00e67b809aa9abcafe10cd6ad7e4bd940747ce5cce331c16295a46326c732f6a"
+    }
+  },
+  "gates": {
+    "verified": true,
+    "ids": [
+      "TextVQA_TRAIN_33079",
+      "TextVQA_TRAIN_33464",
+      "TextVQA_TRAIN_28435",
+      "TextVQA_TRAIN_5542"
+    ],
+    "actions": {
+      "TextVQA_TRAIN_33079": "axis_x",
+      "TextVQA_TRAIN_33464": "uniform118",
+      "TextVQA_TRAIN_28435": "rres20",
+      "TextVQA_TRAIN_5542": "rres20"
+    }
+  },
+  "raw_qualified_records_sha256": "ab42b289e5645a489ac2e65cff2d00e118c0c1430d207d7a63be6d2c80fd2a47",
+  "exact_direct_original_rgb_and_single_vision_encode_requests": 4374,
+  "fixed_length_timing_resource_witness": {
+    "mode": "sampled NVML, not continuous tracing",
+    "resource_trace_sha256": "d4aa07cba8defb49c4ed3fa07a0d08a03ddafb6867a8f54059fed5e322d20d36",
+    "timing_intervals_verified": 256,
+    "minimum_in_window_samples": 1
+  },
+  "results": {
+    "freeze_sha256": "d5957c08d3d4029c9b9294a8e5ffa7d05abb1ab9d1f027d3804786b9060b4fba",
+    "reference_freeze_sha256": "af1c1922a954b0d8041d7058f54ce5bc121debe5ec271c1512ccaee166acbef0",
+    "counts": {
+      "gate": 20,
+      "qa": 4096,
+      "timing": 256,
+      "warmup": 2
+    },
+    "attempts": {
+      "qualified": 4374
+    },
+    "quality": {
+      "n": 2048,
+      "left_pct": 82.1240234375,
+      "right_pct": 81.5869140625,
+      "delta_pp": 0.5371093749999999,
+      "ci95_pp": [
+        -0.20996093750000003,
+        1.2939453125
+      ],
+      "gain": 47,
+      "loss": 39,
+      "ties": 1962
+    },
+    "active_quality": {
+      "n": 710,
+      "left_pct": 81.64788732394366,
+      "right_pct": 80.09859154929579,
+      "delta_pp": 1.5492957746478873,
+      "ci95_pp": [
+        -0.5915492957746478,
+        3.774647887323943
+      ],
+      "gain": 47,
+      "loss": 39,
+      "ties": 624
+    },
+    "timing": {
+      "question_uniform118": {
+        "n": 128,
+        "mean_ms": 842.0265302120242,
+        "median_ms": 842.5595629960299,
+        "p95_ms": 882.4726448394358,
+        "first_mean_ms": 278.7014514178736,
+        "mean_visual_tokens": 274.8125
+      },
+      "axis_horizontal": {
+        "n": 128,
+        "mean_ms": 845.0104983057827,
+        "median_ms": 848.7313743680716,
+        "p95_ms": 877.5398692116141,
+        "first_mean_ms": 281.8274776218459,
+        "mean_visual_tokens": 274.8125
+      }
+    },
+    "latency_ratio": {
+      "ratio": 1.0035437934396285,
+      "ci95": [
+        0.9979431432236213,
+        1.009159369793053
+      ]
+    },
+    "actions": {
+      "uniform118": 456,
+      "axis_x": 710,
+      "rres20": 882
+    },
+    "timing_actions": {
+      "uniform118": 16,
+      "rres20": 25,
+      "axis_x": 23
+    },
+    "gates": {
+      "quality": false,
+      "latency": true
+    },
+    "qualified": false,
+    "empty": 0,
+    "truncated": 0,
+    "qa_competition": 3,
+    "same_input_and_output_fallbacks": {
+      "qa": 1338,
+      "timing": 82
+    },
+    "mean_measured_frontend_ms": {
+      "question_uniform118": 0.03432204539421946,
+      "axis_horizontal": 6.216130728716962
+    }
+  }
+}

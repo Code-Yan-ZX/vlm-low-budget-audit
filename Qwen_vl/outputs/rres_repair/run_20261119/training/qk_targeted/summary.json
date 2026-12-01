@@ -1,0 +1,248 @@
+{
+  "status": "complete",
+  "arm": "qk_targeted",
+  "optimizer_updates": 1536,
+  "checkpoint": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_repair/run_20261119/training/qk_targeted/checkpoint_000768.pt",
+  "checkpoint_sha256": "a4dcc78a19bd32bc373a6772af0ac0662e3b46245e01ae83bd3ddf31da88a239",
+  "selection": "minimum held-out TRAIN-val mean answer CE, evaluated with merged QK",
+  "seed": 20261119,
+  "validation_loss": 0.22784145430625813,
+  "initial_validation_loss": 0.37126145479305706,
+  "adapter_metadata": {
+    "schema": "rres_repair_gqa_qk_lora_v1",
+    "units": [
+      [
+        10,
+        2
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        16,
+        3
+      ],
+      [
+        18,
+        3
+      ],
+      [
+        19,
+        0
+      ],
+      [
+        21,
+        0
+      ],
+      [
+        21,
+        2
+      ],
+      [
+        23,
+        1
+      ]
+    ],
+    "rank": 8,
+    "lora_scale": 1.0,
+    "lora_alpha": 8,
+    "adapter_dtype": "float32",
+    "initialization": "A Kaiming uniform; B zeros",
+    "unit_count": 8,
+    "query_head_count": 56,
+    "key_head_count": 8,
+    "parameter_count": 524288,
+    "per_unit": [
+      {
+        "layer": 10,
+        "kv_group": 2,
+        "query_heads": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "key_head": 2,
+        "query_head_count": 7,
+        "key_head_count": 1,
+        "parameter_count": 65536
+      },
+      {
+        "layer": 16,
+        "kv_group": 1,
+        "query_heads": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "key_head": 1,
+        "query_head_count": 7,
+        "key_head_count": 1,
+        "parameter_count": 65536
+      },
+      {
+        "layer": 16,
+        "kv_group": 3,
+        "query_heads": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27
+        ],
+        "key_head": 3,
+        "query_head_count": 7,
+        "key_head_count": 1,
+        "parameter_count": 65536
+      },
+      {
+        "layer": 18,
+        "kv_group": 3,
+        "query_heads": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27
+        ],
+        "key_head": 3,
+        "query_head_count": 7,
+        "key_head_count": 1,
+        "parameter_count": 65536
+      },
+      {
+        "layer": 19,
+        "kv_group": 0,
+        "query_heads": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "key_head": 0,
+        "query_head_count": 7,
+        "key_head_count": 1,
+        "parameter_count": 65536
+      },
+      {
+        "layer": 21,
+        "kv_group": 0,
+        "query_heads": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "key_head": 0,
+        "query_head_count": 7,
+        "key_head_count": 1,
+        "parameter_count": 65536
+      },
+      {
+        "layer": 21,
+        "kv_group": 2,
+        "query_heads": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "key_head": 2,
+        "query_head_count": 7,
+        "key_head_count": 1,
+        "parameter_count": 65536
+      },
+      {
+        "layer": 23,
+        "kv_group": 1,
+        "query_heads": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "key_head": 1,
+        "query_head_count": 7,
+        "key_head_count": 1,
+        "parameter_count": 65536
+      }
+    ],
+    "layouts": {
+      "10": {
+        "num_heads": 28,
+        "num_key_value_heads": 4,
+        "queries_per_group": 7,
+        "head_dim": 128,
+        "in_features": 3584
+      },
+      "16": {
+        "num_heads": 28,
+        "num_key_value_heads": 4,
+        "queries_per_group": 7,
+        "head_dim": 128,
+        "in_features": 3584
+      },
+      "18": {
+        "num_heads": 28,
+        "num_key_value_heads": 4,
+        "queries_per_group": 7,
+        "head_dim": 128,
+        "in_features": 3584
+      },
+      "19": {
+        "num_heads": 28,
+        "num_key_value_heads": 4,
+        "queries_per_group": 7,
+        "head_dim": 128,
+        "in_features": 3584
+      },
+      "21": {
+        "num_heads": 28,
+        "num_key_value_heads": 4,
+        "queries_per_group": 7,
+        "head_dim": 128,
+        "in_features": 3584
+      },
+      "23": {
+        "num_heads": 28,
+        "num_key_value_heads": 4,
+        "queries_per_group": 7,
+        "head_dim": 128,
+        "in_features": 3584
+      }
+    },
+    "merged": false,
+    "closed": false,
+    "merge_numerics": "Native weight rounding; unmerge restores exact saved rows"
+  },
+  "elapsed_seconds": 769.6535297073424,
+  "frozen_base_gradients_none": true,
+  "unselected_base_versions_unchanged": true,
+  "qk_merge_restore_bitwise": true,
+  "test_used_for_training_or_selection": false,
+  "single_seed_exploratory": true
+}

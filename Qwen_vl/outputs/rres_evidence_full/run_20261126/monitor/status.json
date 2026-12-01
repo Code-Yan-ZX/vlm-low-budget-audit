@@ -1,0 +1,192 @@
+{
+  "stage": "complete",
+  "pid": 3435644,
+  "updated_unix": 1795744297.1266553,
+  "stages": {
+    "baselines": {
+      "stage": "inference_complete",
+      "live": false,
+      "terminal": true,
+      "status": {
+        "stage": "inference_complete",
+        "pid": 3395423,
+        "updated_unix": 1795701150.4830012,
+        "counts": {
+          "gate": 12,
+          "qa": 11530,
+          "replay": 6,
+          "timing": 432,
+          "warmup": 3
+        },
+        "elapsed_post_load_s": 5541.044910831377
+      }
+    },
+    "grounded_canvas": {
+      "stage": "inference_complete",
+      "live": false,
+      "terminal": true,
+      "status": {
+        "stage": "inference_complete",
+        "pid": 3399316,
+        "updated_unix": 1795705135.295332,
+        "counts": {
+          "gate": 4,
+          "qa": 8265,
+          "timing": 144,
+          "warmup": 1
+        },
+        "elapsed_post_load_s": 3895.9585946854204
+      }
+    },
+    "attwarp_teacher": {
+      "stage": "inference_complete",
+      "live": false,
+      "terminal": true,
+      "status": {
+        "stage": "inference_complete",
+        "pid": 3399816,
+        "updated_unix": 1795716745.6301298,
+        "counts": {
+          "gate": 4,
+          "qa": 8265,
+          "timing": 144,
+          "warmup": 1
+        },
+        "elapsed_post_load_s": 11508.137488227338
+      }
+    },
+    "glance_cosine": {
+      "stage": "inference_complete",
+      "live": false,
+      "terminal": true,
+      "status": {
+        "stage": "inference_complete",
+        "pid": 3401750,
+        "updated_unix": 1795722035.359086,
+        "counts": {
+          "gate": 4,
+          "qa": 8265,
+          "timing": 144,
+          "warmup": 1
+        },
+        "elapsed_post_load_s": 5254.679632192478
+      }
+    },
+    "glance_fit": {
+      "stage": "complete",
+      "live": false,
+      "terminal": true,
+      "status": {
+        "stage": "complete",
+        "pid": 3403914,
+        "updated_unix": 1795722558.9373627,
+        "done": [
+          {
+            "name": "scorer_fit",
+            "exit_code": 0,
+            "seconds": 512.6429128646851
+          },
+          {
+            "name": "full_evaluation_launch",
+            "exit_code": 0,
+            "seconds": 0.8171103000640869
+          }
+        ]
+      }
+    },
+    "glance_fitted": {
+      "stage": "inference_complete",
+      "live": false,
+      "terminal": true,
+      "status": {
+        "stage": "inference_complete",
+        "pid": 4105240,
+        "updated_unix": 1795739853.3190053,
+        "counts": {
+          "gate": 4,
+          "qa": 8265,
+          "timing": 144,
+          "warmup": 1
+        },
+        "elapsed_post_load_s": 5216.281269622967
+      }
+    },
+    "attwarp_distill_queue_v2": {
+      "stage": "complete",
+      "live": false,
+      "terminal": true,
+      "status": {
+        "stage": "complete",
+        "pid": 3429639,
+        "updated_unix": 1795734600.9687128,
+        "done": [
+          {
+            "name": "distill_fit",
+            "exit_code": 0,
+            "seconds": 37818.0422770977
+          },
+          {
+            "name": "full_evaluation_launch",
+            "exit_code": 0,
+            "seconds": 2.6392998695373535
+          }
+        ]
+      }
+    },
+    "attwarp_distill": {
+      "stage": "inference_complete",
+      "live": false,
+      "terminal": true,
+      "status": {
+        "stage": "inference_complete",
+        "pid": 202285,
+        "updated_unix": 1795744224.715784,
+        "counts": {
+          "gate": 4,
+          "qa": 8265,
+          "timing": 144,
+          "warmup": 1
+        },
+        "elapsed_post_load_s": 3851.650327494368
+      }
+    },
+    "foveated_official": {
+      "stage": "complete",
+      "live": false,
+      "terminal": true,
+      "status": {
+        "stage": "complete",
+        "pid": 3407287,
+        "unix": 1795733701.5668075,
+        "report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_evidence_full/run_20261126/foveated_official/report.json"
+      }
+    },
+    "foveated_oracle": {
+      "stage": "complete",
+      "live": false,
+      "terminal": true,
+      "status": {
+        "stage": "complete",
+        "pid": 3420523,
+        "unix": 1795740352.0402641,
+        "generations": 1152,
+        "report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_evidence_full/run_20261126/foveated_oracle/report.md"
+      }
+    },
+    "grounded_diagnostic": {
+      "stage": "complete",
+      "live": false,
+      "terminal": true,
+      "status": {
+        "stage": "complete",
+        "pid": 3419724,
+        "updated_unix": 1795734008.8671696,
+        "counts": {
+          "qa": 768,
+          "replay": 2
+        }
+      }
+    }
+  },
+  "analysis_error": null
+}

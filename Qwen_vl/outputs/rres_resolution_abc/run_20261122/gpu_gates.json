@@ -1,0 +1,157 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "id": "TextVQA_VAL_35717",
+      "checks": {
+        "A_historical": true,
+        "C_historical": true,
+        "A_processor_rgb_is_B_source": true,
+        "ABC_RGB_matches_CPU_gate": true,
+        "BC_same_prompt_grid_and_ids": true,
+        "BC_same_native_prefill_positions": true,
+        "ABC_finite_logits": true
+      },
+      "historical_A_fields": {
+        "text": true,
+        "output_token_ids": true,
+        "generated_tokens": true,
+        "input_ids_sha256": true,
+        "image_grid_thw": true,
+        "initial_visual_tokens": true,
+        "actual_keep_tokens": true,
+        "original_prompt_tokens": true,
+        "rendered_prompt": true,
+        "min_pixels": true,
+        "max_pixels": true
+      },
+      "historical_C_fields": {
+        "text": true,
+        "output_token_ids": true,
+        "generated_tokens": true,
+        "input_ids_sha256": true,
+        "image_grid_thw": true,
+        "initial_visual_tokens": true,
+        "actual_keep_tokens": true,
+        "original_prompt_tokens": true,
+        "rendered_prompt": true,
+        "min_pixels": true,
+        "max_pixels": true
+      }
+    },
+    {
+      "id": "TextVQA_VAL_35881",
+      "checks": {
+        "A_historical": true,
+        "C_historical": true,
+        "A_processor_rgb_is_B_source": true,
+        "ABC_RGB_matches_CPU_gate": true,
+        "BC_same_prompt_grid_and_ids": true,
+        "BC_same_native_prefill_positions": true,
+        "ABC_finite_logits": true
+      },
+      "historical_A_fields": {
+        "text": true,
+        "output_token_ids": true,
+        "generated_tokens": true,
+        "input_ids_sha256": true,
+        "image_grid_thw": true,
+        "initial_visual_tokens": true,
+        "actual_keep_tokens": true,
+        "original_prompt_tokens": true,
+        "rendered_prompt": true,
+        "min_pixels": true,
+        "max_pixels": true
+      },
+      "historical_C_fields": {
+        "text": true,
+        "output_token_ids": true,
+        "generated_tokens": true,
+        "input_ids_sha256": true,
+        "image_grid_thw": true,
+        "initial_visual_tokens": true,
+        "actual_keep_tokens": true,
+        "original_prompt_tokens": true,
+        "rendered_prompt": true,
+        "min_pixels": true,
+        "max_pixels": true
+      }
+    },
+    {
+      "id": "TextVQA_VAL_34751",
+      "checks": {
+        "A_historical": true,
+        "C_historical": true,
+        "A_processor_rgb_is_B_source": true,
+        "ABC_RGB_matches_CPU_gate": true,
+        "BC_same_prompt_grid_and_ids": true,
+        "BC_same_native_prefill_positions": true,
+        "ABC_finite_logits": true
+      },
+      "historical_A_fields": {
+        "text": true,
+        "output_token_ids": true,
+        "generated_tokens": true,
+        "input_ids_sha256": true,
+        "image_grid_thw": true,
+        "initial_visual_tokens": true,
+        "actual_keep_tokens": true,
+        "original_prompt_tokens": true,
+        "rendered_prompt": true,
+        "min_pixels": true,
+        "max_pixels": true
+      },
+      "historical_C_fields": {
+        "text": true,
+        "output_token_ids": true,
+        "generated_tokens": true,
+        "input_ids_sha256": true,
+        "image_grid_thw": true,
+        "initial_visual_tokens": true,
+        "actual_keep_tokens": true,
+        "original_prompt_tokens": true,
+        "rendered_prompt": true,
+        "min_pixels": true,
+        "max_pixels": true
+      }
+    },
+    {
+      "id": "TextVQA_VAL_35487",
+      "checks": {
+        "A_historical": true,
+        "C_historical": true,
+        "A_processor_rgb_is_B_source": true,
+        "ABC_RGB_matches_CPU_gate": true,
+        "BC_same_prompt_grid_and_ids": true,
+        "BC_same_native_prefill_positions": true,
+        "ABC_finite_logits": true
+      },
+      "historical_A_fields": {
+        "text": true,
+        "output_token_ids": true,
+        "generated_tokens": true,
+        "input_ids_sha256": true,
+        "image_grid_thw": true,
+        "initial_visual_tokens": true,
+        "actual_keep_tokens": true,
+        "original_prompt_tokens": true,
+        "rendered_prompt": true,
+        "min_pixels": true,
+        "max_pixels": true
+      },
+      "historical_C_fields": {
+        "text": true,
+        "output_token_ids": true,
+        "generated_tokens": true,
+        "input_ids_sha256": true,
+        "image_grid_thw": true,
+        "initial_visual_tokens": true,
+        "actual_keep_tokens": true,
+        "original_prompt_tokens": true,
+        "rendered_prompt": true,
+        "min_pixels": true,
+        "max_pixels": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "n": 64,
+  "decisions_sha256": "6ebcf9beb6ed39d281b1a0e9c1afd4d6d0ea975e0690f93fdc1726aa7891c8d9",
+  "reason_counts": {
+    "no_content_token": 3,
+    "no_unique_matching_box": 60,
+    "selected": 1
+  },
+  "strict_unique_anchor": 1,
+  "candidate_switched": 1,
+  "gain": 0,
+  "loss": 0,
+  "actual_quality": {
+    "n": 64,
+    "left_pct": 84.84375,
+    "right_pct": 84.84375,
+    "delta_pp": 0.0,
+    "ci95_pp": [
+      0.0,
+      0.0
+    ],
+    "gain": 0,
+    "loss": 0,
+    "ties": 64
+  },
+  "cpu_frontend_ms": {
+    "mean": 31.863203010289,
+    "p50": 21.109377965331078,
+    "p95": 78.24443718418478
+  },
+  "no_gpu": true,
+  "confirm_answers_read": false
+}

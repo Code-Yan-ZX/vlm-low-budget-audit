@@ -1,0 +1,54 @@
+{
+  "status": "complete",
+  "dataset": "TextVQA_VAL",
+  "groups": {
+    "TextVQA_VAL": {
+      "questions": 5000,
+      "parents": 3166,
+      "score_percent": {
+        "glance_cosine": 56.966000000000165,
+        "rres20": 77.26000000000039,
+        "question_uniform118": 79.01600000000037
+      },
+      "versus": {
+        "rres20": {
+          "delta_pp": -20.293999999999997,
+          "ci_pp": [
+            -21.52198961460307,
+            -19.01106684773152
+          ],
+          "improved": 248,
+          "degraded": 1378,
+          "zero_to_one": 112,
+          "one_to_zero": 974
+        },
+        "question_uniform118": {
+          "delta_pp": -22.05,
+          "ci_pp": [
+            -23.378131585779887,
+            -20.683459397625583
+          ],
+          "improved": 235,
+          "degraded": 1450,
+          "zero_to_one": 96,
+          "one_to_zero": 1042
+        }
+      }
+    }
+  },
+  "outputs": {
+    "changed_ids": 2739,
+    "changed_text": 2726,
+    "truncated": 0,
+    "empty_text": 0,
+    "qa_competition_observed": 0
+  },
+  "mean_K_pass1_pass2_native_patches": [
+    245.3098,
+    1357.124,
+    1326.6264,
+    5302.6608
+  ],
+  "bootstrap": "5000, paired parent clusters, QA-weighted, seed 20261127",
+  "freeze_sha256": "c5cdefcce40241d76bcd9d83c74fed2a29134fcf2e735c0d2edff8d12b093575"
+}

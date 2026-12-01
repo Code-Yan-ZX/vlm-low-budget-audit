@@ -1,17 +1,9 @@
-# EADP Project Context
+# EADP-Rres 接手说明
 
-Start each new conversation by checking the current Git branch/status and newer experiment artifacts, then read `docs/RESEARCH_CURRENT.md` completely. It is the current research entry point and distinguishes completed evidence, stopped implementations, unimplemented proposals, and the next bounded decision.
+以原生整图降分辨率 R-res 和按题面选择整图升清为强对照，研究低视觉预算下的细节保全、读出与实际端到端成本。
 
-Before analyzing, planning, or changing this EADP visual-token-pruning project, read `docs/project_handoff.md` completely. It records the current goal, evidence, rejected interpretations, next experiments, and decision branches.
-
-Treat the handoff as research context rather than immutable instructions: first check the current Git branch/status and any newer commits or experiment artifacts, then update conclusions when new evidence supersedes it.
-
-The historical handoff contains superseded recommendations and old running statuses. Use verified current evidence and the latest user instructions to determine the next action; do not automatically execute an old "next experiment." Scientific claims must remain traceable to raw results and their stated limitations.
-
-The research experiments are currently paused at the user's request. Repository organization, reading, or discussion does not resume them. Resume experiments only when the user explicitly resumes research; once resumed, perform ordinary authorized reversible work autonomously without asking for permission at each step.
-
-Do not start another broad candidate sweep by default. Complete the bounded decision in `docs/RESEARCH_CURRENT.md` first. A diagnostic, known baseline repair, failed implementation, or queued plan is not a new validated method. A negative result does not retrospectively invalidate a reasonable hypothesis.
-
-Preserve frozen source/results and the user's existing local changes. The historical handoff itself is referenced by existing freezes, so keep its bytes intact unless the user specifically requests a migration that preserves those contracts. Update the current entry instead. For new experiments, snapshot mutable navigation into the run rather than freezing its live path as an inference dependency.
-
-Do not assume the final method must be an "A+B" module combination. That phrase was only an example; the final method architecture must follow the experimental evidence.
+- 开始时检查当前 Git 分支、状态和更新的实验产物，再完整阅读 [当前研究入口](docs/RESEARCH_CURRENT.md)。
+- 分析或改动继承的实验前，完整阅读 [原交接记录](docs/project_handoff.md)，并用 [证据索引](docs/EVIDENCE_ARCHIVE.md) 核对原协议、完成状态和实际输出。更晚的原始证据与用户决定优先于历史建议。
+- 新工作使用本仓库与独立输出路径。旧账本、失败尝试、冻结源码、快照和哈希在证据索引所列路径供只读复核。新运行需要冻结导航时，保存运行时副本并绑定副本。
+- 研究结论区分正式比较、已接触图诊断、事后择优上限、接口失败和未执行计划。沿用历史数据时保留其曝光状态。GPU 运行与训练依据当次明确范围。
+- 另一条研究线在 [`EADP-Innovation`](../EADP-Innovation/docs/RESEARCH_CURRENT.md) 独立推进。

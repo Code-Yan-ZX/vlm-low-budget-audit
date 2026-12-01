@@ -1,0 +1,77 @@
+{
+  "comparison": "Uniform downsample versus learned Foveated, separated by actual visual K per question.",
+  "analysis_type": "Exploratory partition by observed K, with frozen official scoring.",
+  "domains": {
+    "ChartQA_TEST": {
+      "raw_qa_sha256": "17e26700db32b71a7f894a4637068a0643605c43afd315e866d864729f4f3b6d",
+      "groups": {
+        "uniform_fewer": {
+          "questions": 2500,
+          "parents": 1509,
+          "selector_and_uniform_scores_percent": [
+            45.879999999999995,
+            56.92
+          ],
+          "uniform_minus_selector_pp": 11.04,
+          "parent_ci95_pp": [
+            8.723484051167123,
+            13.398912514507511
+          ],
+          "mean_uniform_minus_selector_K": -6.1852
+        }
+      }
+    },
+    "RealWorldQA": {
+      "raw_qa_sha256": "fba8e70aaf66b1338785e1c889a007a30c21f9c1e8b371b4ff7050cec2bb8dd1",
+      "groups": {
+        "uniform_fewer": {
+          "questions": 647,
+          "parents": 644,
+          "selector_and_uniform_scores_percent": [
+            58.42349304482226,
+            62.75115919629057
+          ],
+          "uniform_minus_selector_pp": 4.327666151468315,
+          "parent_ci95_pp": [
+            1.2271739130434796,
+            7.59719413549039
+          ],
+          "mean_uniform_minus_selector_K": -7.732612055641422
+        },
+        "uniform_more": {
+          "questions": 118,
+          "parents": 118,
+          "selector_and_uniform_scores_percent": [
+            70.33898305084746,
+            76.27118644067797
+          ],
+          "uniform_minus_selector_pp": 5.932203389830509,
+          "parent_ci95_pp": [
+            -2.5423728813559325,
+            14.40677966101695
+          ],
+          "mean_uniform_minus_selector_K": 14.983050847457626
+        }
+      }
+    },
+    "TextVQA_VAL": {
+      "raw_qa_sha256": "19dccda804ad02fbf8f70b4ca10fd2aaf85b0f92de3384d7e8acac5750c9fe3b",
+      "groups": {
+        "uniform_fewer": {
+          "questions": 5000,
+          "parents": 3166,
+          "selector_and_uniform_scores_percent": [
+            66.20600000000022,
+            74.1400000000004
+          ],
+          "uniform_minus_selector_pp": 7.933999999999999,
+          "parent_ci95_pp": [
+            6.651943871598563,
+            9.283163907523203
+          ],
+          "mean_uniform_minus_selector_K": -12.0996
+        }
+      }
+    }
+  }
+}

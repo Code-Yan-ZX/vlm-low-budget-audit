@@ -1,0 +1,744 @@
+{
+  "schema": 1,
+  "datasets": {
+    "TextVQA_TRAIN": {
+      "source_scope": {
+        "files": [
+          {
+            "path": "/data/models/huggingface/hub/datasets--lmms-lab--TextVQA/snapshots/9c0699cd19768ac5ab97568f6b3cbac4c0062884/data/train-00000-of-00020.parquet",
+            "sha256": "1e0af509ea969d78ad8f243e0205800d1a82b5094e1c8063848ada49b6679d89",
+            "rows": 1731,
+            "eligible_human_questions": 1731
+          }
+        ],
+        "eligible_parent_groups": 1116,
+        "repository": "lmms-lab/TextVQA",
+        "revision": "9c0699cd19768ac5ab97568f6b3cbac4c0062884",
+        "split": "train",
+        "annotation_filter": "ten human votes",
+        "pool_scope": "Only the explicitly listed local TRAIN shards, not a uniform sample of complete TRAIN; no official validation/test shard is used."
+      },
+      "examined_parent_count": 356,
+      "fresh_accepted": 288,
+      "historical_accepted_candidates": 68,
+      "fit_historical_reuse": 0,
+      "rejected_counts": {},
+      "rejected": []
+    },
+    "ChartQA_TRAIN": {
+      "source_scope": {
+        "files": [
+          {
+            "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_repair/run_20261119/data/source_cache/chartqa/data/train-00000-of-00003.parquet",
+            "sha256": "3cca5735d17267ba006b298f78743ef33156c18db9deeadc9c0982ad1ea74bb7",
+            "rows": 9433,
+            "eligible_human_questions": 7397,
+            "duplicate_question_identity": 1,
+            "excluded_augmented": 2035
+          }
+        ],
+        "eligible_parent_groups": 3699,
+        "repository": "ahmed-masry/ChartQA",
+        "revision": "af8b6f5c08c95085271561c2a3f9d15f2b5a9031",
+        "split": "train",
+        "annotation_filter": "type == human; augmented excluded",
+        "pool_scope": "Only the explicitly listed local TRAIN shards, not a uniform sample of complete TRAIN; no official validation/test shard is used."
+      },
+      "examined_parent_count": 288,
+      "fresh_accepted": 288,
+      "historical_accepted_candidates": 0,
+      "fit_historical_reuse": 0,
+      "rejected_counts": {},
+      "rejected": []
+    }
+  },
+  "history": {
+    "files": [
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/attention_calibration/data/development_manifest.json",
+        "sha256": "2f4263bbf2e797c0228df1de964e7914325d3f50e5c46dff8e8bbc80e5f2cf9c",
+        "identity_rows": 2
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/attention_calibration/data/manifest.json",
+        "sha256": "2aa3e4366d838b5b910704f9a4c0e92d4fa3fc89a3481088dc6197cd3db3b5dc",
+        "identity_rows": 64
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/attention_calibration/run_manifest.json",
+        "sha256": "2c4303f3b7f567884fe3c615aee6f8a84e86f6220a3caadbf2d2fadbbc72ea54",
+        "identity_rows": 32
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/binding_oracle/data/combined_manifest.json",
+        "sha256": "74262cca3197c6b369cf75bcf197796639c18f265c6e38927304d42a897383ff",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/binding_oracle/data/extra/manifest.json",
+        "sha256": "9b20161be75ee742a799716c50c07b2d478197c2e8b7f15cf1bdb9a182053399",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/binding_oracle/data/extra/manifest_preview.json",
+        "sha256": "3bcea6c3cdd74d4afc7f61764173206b416f775193605ae198b3922cf3aa8f23",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/binding_oracle/data/manifest.json",
+        "sha256": "5b8ea53fbb1d81340e6572b7e0fc572069df647f3bf0d3046f499f6e2067644a",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/binding_oracle/data/manifest_preview.json",
+        "sha256": "1398955e1327c5b847064468989b150ca6be93e4dd66c4d9c2fb47e9ec2fbc43",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/binding_oracle/data/v2/manifest.json",
+        "sha256": "efda8ae704615eecca63f1fd4c4107788da31caa02fc65a633b9a6efad37498c",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/binding_oracle/data/v2/manifest_preview.json",
+        "sha256": "888e99c2c570c1361ffe0115d267c4a3ce3252585e4c19e57ba160f9327fc822",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/binding_oracle/run_manifest.json",
+        "sha256": "73c2b9141333161216458b47ec019f426cb035d87a30a9a5bef43125b5326400",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/catchup_rerank/data/manifest.json",
+        "sha256": "b20a80daaa6d6c0e68368423c70c6ba13ca5a40ff3864ef274a2341ed9cfed0f",
+        "identity_rows": 32
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/catchup_rerank/run_manifest.json",
+        "sha256": "fc4a5530bfd05cc60ffe9e5e7579a5af472b63c79531c3cda04f76b674f94424",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cf_mining/manifest.json",
+        "sha256": "ceb5a37e5fd37d138a6f4330a05237d63d4068b6c57cec89671b771aa6c00fb3",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cf_mining/manifest_partial.json",
+        "sha256": "0a79c67f494af9e87e35ee85f26d8826ab634bc58dd2e0cc53ca79bc85dea028",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/context_substitution/run_20261116/manifest.json",
+        "sha256": "981b18cd6b918a59944f89c51c4f3004fd8d7bc60167e57b0410e176433237e2",
+        "identity_rows": 488
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/context_substitution/run_20261116/source_snapshot/Qwen_vl/outputs/context_substitution/run_20261116/manifest.json",
+        "sha256": "981b18cd6b918a59944f89c51c4f3004fd8d7bc60167e57b0410e176433237e2",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/context_substitution/run_20261116/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/data/manifest.json",
+        "sha256": "df63ddd95174d14ed6c803774889663d0e0c7143e6c8db7b9d62166176f3d9eb",
+        "identity_rows": 96
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/hilo_setup/build_progress_snapshot_v1/manifest.json",
+        "sha256": "9dbd3b44097fe87ee7f4df00cc6614a3cc781036041d87cdb78da36cffecb2bb",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/snapshot_hawk_v1/sources/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/data/manifest.json",
+        "sha256": "df63ddd95174d14ed6c803774889663d0e0c7143e6c8db7b9d62166176f3d9eb",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/data/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/snapshot_hawk_v1/sources/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/hawk-patch-manifest.json",
+        "sha256": "f922a58e3655b83c4ddd2af7b3dcab00118e9f855720f6aeda2ef4c3ed41f233",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/hawk-patch-manifest.json",
+        "sha256": "f922a58e3655b83c4ddd2af7b3dcab00118e9f855720f6aeda2ef4c3ed41f233",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/snapshot_hawk_v1/sources/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/hawk-patch-manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/decision_closeout/run_20261116/pixel_readout_probe/closeout_manifest.json",
+        "sha256": "60e8cf2cdd5ae1ea07c5a5bf7cd33ed06f73876239b7167106b0c8b6616930a7",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/decision_closeout/run_20261116/pixel_readout_probe/data/manifest.json",
+        "sha256": "f1439bbb49919ba69bdd751c67eea9722bc07ac4fc903ccc02ad0bfb4fe447d4",
+        "identity_rows": 32
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/decision_closeout/run_20261116/pixel_readout_probe/execution_v1/launch_review_snapshot/manifest.json",
+        "sha256": "706f83b06669792015035ec7dba26bbf5e1d3828c87f37cc89393f1eec73186a",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/decision_closeout/run_20261116/pixel_readout_probe/execution_v1/source_snapshot/022_manifest.json",
+        "sha256": "f1439bbb49919ba69bdd751c67eea9722bc07ac4fc903ccc02ad0bfb4fe447d4",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/decision_closeout/run_20261116/pixel_readout_probe/data/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/detail_allocation/run_20261114/manifest.json",
+        "sha256": "6212fe2defc357fea737fd5a6ae16e2fcf6b81c9936565efe585b739d33c6d5d",
+        "identity_rows": 388
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/detail_allocation/run_20261114/manifest_panel96_preflight.json",
+        "sha256": "474779e1eb0c5c9f804d7a6e6a25cac73738d622ad8bfda7719a5b1f970706b6",
+        "identity_rows": 196
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/idea_sweep/run_20261115/manifest.json",
+        "sha256": "d309b61dfc832e266329c4a09a3e461112d446768222e7e1f8356670e5a11a3a",
+        "identity_rows": 411
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/idea_sweep/run_20261115/side_manifest.json",
+        "sha256": "1c68d4ed5f6c6da88f40756172a69915333532a78428fe500b187b56497dd7cd",
+        "identity_rows": 128
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/local_reward_diagnostic/data/manifest.json",
+        "sha256": "91481f5d890893255c2d07144d9453d4c8ec0187fd63a24f92f3fcaed491bb8b",
+        "identity_rows": 96
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/local_reward_diagnostic/run_manifest.json",
+        "sha256": "d3570afde33bbd9a3a91fe68898dbe82a3c144fd5514e5cb8792b918eceb9170",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/local_reward_diagnostic/serial_throughput_probe/run_manifest.json",
+        "sha256": "8b32b409f0948acb97cf3ed2798bffda658d3260aca3413376bfc779d3c2470a",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/multistream_oracle/data/development_manifest.json",
+        "sha256": "0b55b32c8833e612ddcc7852481c2e768a67d14d15cbd6eb2f2383eeb00cf829",
+        "identity_rows": 2
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/multistream_oracle/data/manifest.json",
+        "sha256": "e13579fe2ed5e43c0810789c3338bc5e265d1cfec5493951120c01da7c58d488",
+        "identity_rows": 64
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/multistream_oracle/run_manifest.json",
+        "sha256": "2c8288bd604f0c94f3a6bd27beb7c0b3cae1f79e09f606acaf625ccfcc76f6ff",
+        "identity_rows": 32
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/multistream_oracle/run_manifest_failed_attempt_1.json",
+        "sha256": "2a627690a325bf3d8d8f9534d9de850957856aa5a0224e9ea4b96e9424e3178b",
+        "identity_rows": 32
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/official_reproduction/run_20261117/data/manifest.json",
+        "sha256": "af12335827c2f9fb4b0439c117eb8405d644256c61cf54d7b7799f93d85a5782",
+        "identity_rows": 288
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/official_reproduction/run_20261117/hilo_setup/cpu_integration_v1/fix_manifest_v1.json",
+        "sha256": "a92eb966d0f3db6bd36362cb85947928e7099e1ec8bbe9aaee3c1ed5255df271",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/official_reproduction/run_20261117/hilo_setup/cpu_integration_v2/fix_manifest_v2.json",
+        "sha256": "a89e41f03431ee24ee7d3cca55b3e9ea43a5876ae4e088464d835155a7e512c0",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/official_reproduction/run_20261117/posthoc_summary_v1/artifact_manifest.json",
+        "sha256": "b45fe4fd5a1dc48dfe8ff54276d440c6e8ccebf2b6b2037788c57bbc57f1758d",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/official_reproduction/run_20261117/posthoc_summary_v2/artifact_manifest.json",
+        "sha256": "dc510ca7a1bc6c77e2e887451aba50d1623e65585389677919cc505e0f3b4e01",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/official_reproduction/run_20261117/snapshot_qzoom_v1/sources/Qwen_vl/outputs/official_reproduction/run_20261117/data/manifest.json",
+        "sha256": "af12335827c2f9fb4b0439c117eb8405d644256c61cf54d7b7799f93d85a5782",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/official_reproduction/run_20261117/data/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/paired_pruning/run_20261111/data/manifest.json",
+        "sha256": "c840e74a3b35a9bc1e817f2d463a3ac64e7ac41a77ec9120ff3c2cf680a540e3",
+        "identity_rows": 217
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/prefix_lifecycle/run_20261116/data/manifest.json",
+        "sha256": "03646ff57cb2da839276e32be30d823306872719662b678cff93851f5bb2940a",
+        "identity_rows": 34
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/prefix_lifecycle/run_20261116/execution_v1/source_snapshot/009_manifest.json",
+        "sha256": "03646ff57cb2da839276e32be30d823306872719662b678cff93851f5bb2940a",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/prefix_lifecycle/run_20261116/data/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/prefix_lifecycle/run_20261116/execution_v2/source_snapshot/009_manifest.json",
+        "sha256": "03646ff57cb2da839276e32be30d823306872719662b678cff93851f5bb2940a",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/prefix_lifecycle/run_20261116/data/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/prefix_lifecycle/run_20261116/supplement_v1/data/manifest.json",
+        "sha256": "35c294f300c9d2f7868fb84e3e814031e5e5eccc573b441462cdbd38376f7b77",
+        "identity_rows": 34
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/prefix_lifecycle/run_20261116/supplement_v1/execution_v1/input_dependency_snapshot/data/manifest.json",
+        "sha256": "35c294f300c9d2f7868fb84e3e814031e5e5eccc573b441462cdbd38376f7b77",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/prefix_lifecycle/run_20261116/supplement_v1/data/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/prefix_lifecycle/run_20261116/supplement_v1/execution_v1/source_snapshot/004_manifest.json",
+        "sha256": "03646ff57cb2da839276e32be30d823306872719662b678cff93851f5bb2940a",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/prefix_lifecycle/run_20261116/data/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/prefix_lifecycle/run_20261116/supplement_v1/execution_v1/source_snapshot/102_manifest.json",
+        "sha256": "35c294f300c9d2f7868fb84e3e814031e5e5eccc573b441462cdbd38376f7b77",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/prefix_lifecycle/run_20261116/supplement_v1/data/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/prefix_lifecycle/run_20261116/supplement_v1/execution_v2/input_dependency_snapshot/data/manifest.json",
+        "sha256": "35c294f300c9d2f7868fb84e3e814031e5e5eccc573b441462cdbd38376f7b77",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/prefix_lifecycle/run_20261116/supplement_v1/data/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/prefix_lifecycle/run_20261116/supplement_v1/execution_v2/source_snapshot/009_manifest.json",
+        "sha256": "03646ff57cb2da839276e32be30d823306872719662b678cff93851f5bb2940a",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/prefix_lifecycle/run_20261116/data/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/prefix_lifecycle/run_20261116/supplement_v1/execution_v2/source_snapshot/107_manifest.json",
+        "sha256": "35c294f300c9d2f7868fb84e3e814031e5e5eccc573b441462cdbd38376f7b77",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/prefix_lifecycle/run_20261116/supplement_v1/data/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/attempts/data_v1_before_any_candidate/manifest.json",
+        "sha256": "c11ed20000193e0f10468845fd8b960a6f35b68bec5908b72784b6979b0fc286",
+        "identity_rows": 674
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/r21_report_cpu_fixtures/1794809902666456640/new/manifest.json",
+        "sha256": "50a5e0c80c83d3aead47b4074ecea54aae0c455ebabec6c439f19dd58bbdcae8",
+        "identity_rows": 24
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/r21_report_cpu_fixtures/1794810624190570442/new/manifest.json",
+        "sha256": "50a5e0c80c83d3aead47b4074ecea54aae0c455ebabec6c439f19dd58bbdcae8",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/r21_report_cpu_fixtures/1794809902666456640/new/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/r21_sources_v2/manifest.json",
+        "sha256": "1d78c87e68db4851ede11f63b0a4d3f425c5aa51cac6136c624d217cc933b346",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/manifest.json",
+        "sha256": "18651af55ae6fb7a1f3f878f502d0186df5adeb354db8fdda7bd39693dbcfa2d",
+        "identity_rows": 6
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/manifest.json",
+        "sha256": "18651af55ae6fb7a1f3f878f502d0186df5adeb354db8fdda7bd39693dbcfa2d",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+        "identity_rows": 714
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_v2/manifest.json",
+        "sha256": "18651af55ae6fb7a1f3f878f502d0186df5adeb354db8fdda7bd39693dbcfa2d",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_v2/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_v2/manifest.json",
+        "sha256": "18651af55ae6fb7a1f3f878f502d0186df5adeb354db8fdda7bd39693dbcfa2d",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_v2/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/binding_pair_gate_v1/data/manifest.json",
+        "sha256": "c8c6d190ca12ccba6488d8c401e58a28ac3882bd7c481c44004e41bc2456d745",
+        "identity_rows": 15
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/binding_pair_gate_v1/source_snapshot/51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87/manifest.json",
+        "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/binding_pair_gate_v1/source_snapshot/c8c6d190ca12ccba6488d8c401e58a28ac3882bd7c481c44004e41bc2456d745/manifest.json",
+        "sha256": "c8c6d190ca12ccba6488d8c401e58a28ac3882bd7c481c44004e41bc2456d745",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/binding_pair_gate_v1/data/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/bundle_order_v1/loaded_source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/bundle_order_v1/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/causal_native_v1/sources/51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87/manifest.json",
+        "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/e03_v2/manifest.json",
+        "sha256": "b61e3bff010e39a188d3b13f884c2b2ed2c16fa13e56804ef06a96485abde9fe",
+        "identity_rows": 121
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/e03_v2/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/e03_v2/manifest.json",
+        "sha256": "b61e3bff010e39a188d3b13f884c2b2ed2c16fa13e56804ef06a96485abde9fe",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/e03_v2/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/e03_v2/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/e17_v1/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/e20_v1/manifest.json",
+        "sha256": "4f4f2a0784015b546c1b303e737aba8ca70e35ca0bcb425db74b745f0409202f",
+        "identity_rows": 9
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/e20_v1/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/e20_v1/manifest.json",
+        "sha256": "4f4f2a0784015b546c1b303e737aba8ca70e35ca0bcb425db74b745f0409202f",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/e20_v1/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/e20_v1/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/generative_carrier_v1/sources/51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87/manifest.json",
+        "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/merger_v1/manifest.json",
+        "sha256": "18651af55ae6fb7a1f3f878f502d0186df5adeb354db8fdda7bd39693dbcfa2d",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/merger_v1/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/merger_v1/manifest.json",
+        "sha256": "18651af55ae6fb7a1f3f878f502d0186df5adeb354db8fdda7bd39693dbcfa2d",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/merger_v1/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/merger_v2/loaded_source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/merger_v2/manifest.json",
+        "sha256": "7a018c6057d68865f1f7589fd055e2f4844c64575b3c0472cb1015b4dbb0091e",
+        "identity_rows": 6
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/merger_v2/loaded_source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/merger_v2/manifest.json",
+        "sha256": "7a018c6057d68865f1f7589fd055e2f4844c64575b3c0472cb1015b4dbb0091e",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/merger_v2/loaded_source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/merger_v2/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/merger_v2/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/merger_v2/manifest.json",
+        "sha256": "7a018c6057d68865f1f7589fd055e2f4844c64575b3c0472cb1015b4dbb0091e",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/merger_v2/loaded_source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/merger_v2/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/merger_v2/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/r21_queries_v1/sources/manifest.json",
+        "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/r21_v1/manifest.json",
+        "sha256": "b33156dff9eb74a571d97b9eb5af9c2808dae855ba96f8c64cb7c4235904b5b6",
+        "identity_rows": 26
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/r21_v1/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/r21_v1/manifest.json",
+        "sha256": "b33156dff9eb74a571d97b9eb5af9c2808dae855ba96f8c64cb7c4235904b5b6",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/r21_v1/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/r21_v1/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/shared_gate_collection_v1/sources/51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87/manifest.json",
+        "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/shared_gate_collection_v1/sources/d309b61dfc832e266329c4a09a3e461112d446768222e7e1f8356670e5a11a3a/manifest.json",
+        "sha256": "d309b61dfc832e266329c4a09a3e461112d446768222e7e1f8356670e5a11a3a",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/idea_sweep/run_20261115/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/sparse_l0_cost_v1/manifest.json",
+        "sha256": "8ed59113cf820212e73b759b7e8b1ce8e733c704955da6d582d2830c6f6a6fd1",
+        "identity_rows": 3
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/sparse_l0_cost_v1/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/sparse_l0_cost_v1/manifest.json",
+        "sha256": "8ed59113cf820212e73b759b7e8b1ce8e733c704955da6d582d2830c6f6a6fd1",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/followups/sparse_l0_cost_v1/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/pilot_v1/manifest.json",
+        "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/pilot_v1/source_snapshots/pilot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/pilot_v1/manifest.json",
+        "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/pilot_v2/manifest.json",
+        "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/pilot_v2/source_snapshots/pilot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/pilot_v2/manifest.json",
+        "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/source_snapshots/bundle/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/source_snapshots/multiquestion/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/source_snapshots/screen/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/source_snapshots/timing/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/source_snapshots/validate/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/preflight_freeze_only/source_snapshot/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research_reassessment/run_20261117/deliverables_manifest.json",
+        "sha256": "0f75e8fb170d86c10303d9c3afb20e3aba7d39da2cecd553e1ab17970aff6c67",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research_reassessment/run_20261117/source_manifest.json",
+        "sha256": "6bcfd0ae30f285f00048572a59334d3532fb723e2c2aba546cd104b64a3cfb2b",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research_reassessment/run_20261117/upstream/Q-Zoom/standardized_pipeline/stage1/example_manifest.json",
+        "sha256": "ae4bd38bd3f2bb0f5f9563bf143fcb48ad1e2a98907de140953baa1771b6b921",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research_reassessment/run_20261117/upstream/Q-Zoom/standardized_pipeline/stage2/example_manifest.json",
+        "sha256": "e35cbc483f111fa40d61452b7266de72b75c72e39ede841a2265a5db0db22f51",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research_reassessment/run_20261117/upstream/Q-Zoom/standardized_pipeline/stage3/example_manifest.json",
+        "sha256": "813f07a6334641369a9ed6167958737bef79149be58e6b5dae2e889888309f52",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/student_broad/run_20261113/manifest.json",
+        "sha256": "d807d2fb25a931f4f482d7abc3daf3cdf87cb6f1c7aa592aba1ba566fdff009a",
+        "identity_rows": 38580
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/student_broad/run_20261113/manifest_pre_pandas_na_policy.json",
+        "sha256": "30575d162a0ad367ff4b9378b9602562036121710185c0227264ebd8216545a0",
+        "identity_rows": 38580
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/student_broad/run_20261113_v2/manifest.json",
+        "sha256": "d807d2fb25a931f4f482d7abc3daf3cdf87cb6f1c7aa592aba1ba566fdff009a",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/student_broad/run_20261113/manifest.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/student_broad/run_20261113_v2/manifest_pre_pandas_na_policy.json",
+        "sha256": "30575d162a0ad367ff4b9378b9602562036121710185c0227264ebd8216545a0",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/student_broad/run_20261113/manifest_pre_pandas_na_policy.json",
+        "identity_rows": 0
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/student_distill/data/dev_gate_manifest.json",
+        "sha256": "80bb5ad9bfc788160b3d023e2b67d8e584bb913db0f6b9d2bf3bfe763a6f3477",
+        "identity_rows": 2
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/student_distill/data/dev_manifest.json",
+        "sha256": "5f1b85578c9cf6429799052b48a2e5e3c7b8c1e035a06a0091d4733c4677e9d2",
+        "identity_rows": 2
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/student_distill/data/fit_manifest.json",
+        "sha256": "7737763743e8cf3bd3178f9ade8a844f15f57f34908f087459d14583aae8bfc5",
+        "identity_rows": 240
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/student_distill/data/test_manifest.json",
+        "sha256": "e5357e2b66dca1ab296dcc36a821af54b1ca58d6a45fa57850a9a8ac066df29e",
+        "identity_rows": 64
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/student_distill/data/val_manifest.json",
+        "sha256": "27b696f51ddd67de32da91850b9f8e3c60abb63e8d5d6b864657a0e326008861",
+        "identity_rows": 32
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/student_full/docvqa_val_manifest.json",
+        "sha256": "06393009d8aba42ede0e2d55e565e3e9e38785aac9832972a0cdb23d64265b98",
+        "identity_rows": 5349
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/student_transfer/run_20261112/manifest.json",
+        "sha256": "6b599ad938ca857cda2bd5a731f92007a61a4f76e3f875fb97d1aed3bf037610",
+        "identity_rows": 11520
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/student_transfer/run_20261112_v2/manifest.json",
+        "sha256": "6b599ad938ca857cda2bd5a731f92007a61a4f76e3f875fb97d1aed3bf037610",
+        "duplicate_bytes_of": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/student_transfer/run_20261112/manifest.json",
+        "identity_rows": 0
+      }
+    ],
+    "unique_manifest_bytes": 66,
+    "registry": {
+      "encoded_hashes": 30705,
+      "raster_hashes": 28997,
+      "parent_keys": 21624,
+      "unresolved_rows": 18900,
+      "resolved_from_image_path": 1064
+    },
+    "limitation": "Only identities resolvable from existing manifest metadata or existing image paths are covered; unknown pretraining and unrecorded exposures remain unknown."
+  },
+  "hard_exclusion_registry": {
+    "encoded_hashes": 5677,
+    "raster_hashes": 5677,
+    "parent_keys": 5877,
+    "unresolved_rows": 0,
+    "resolved_from_image_path": 0
+  },
+  "reserved": {
+    "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/research20/run_20261116/manifest.json",
+    "sha256": "51f4d1a82a99228b6e7fafbec0de2f7dc772c62a6f1ae1557c5ce9cc64587d87",
+    "access": "confirmation_identity_only; no reserved targets accessed or copied"
+  },
+  "official_inventory": {
+    "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/inventory.json",
+    "sha256": "9eead93a94d8ed5c2ddd6daf9c90b640a327b41e875dfc0f8cc316d945dac71e"
+  }
+}

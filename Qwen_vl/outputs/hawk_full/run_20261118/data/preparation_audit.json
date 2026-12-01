@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "status": "PASS",
+  "scope": "CPU-only complete-source row/order/annotations, direct native prompt composition, original byte rehash, grid/N and answer-free timing selection checks; no inference or CUDA",
+  "questions": 8265,
+  "targets": 8265,
+  "timing_parents": 24,
+  "unique_materialized_encoded_images": 5437,
+  "checks": {
+    "source_row_question_raw_annotation_prompt_geometry": 8265,
+    "timing_domain_no_gold_selection": 3,
+    "materialized_original_byte_sha": 5437
+  },
+  "dataset_counts": {
+    "TextVQA_VAL": 5000,
+    "ChartQA_TEST": 2500,
+    "RealWorldQA": 765
+  },
+  "annotation_checks": {
+    "TextVQA_VAL": {
+      "all_answers_present": true,
+      "answer_list_length_histogram": {
+        "10": 5000
+      },
+      "option_count_histogram": {},
+      "all_source_rows_in_original_order": true,
+      "rows": 5000
+    },
+    "ChartQA_TEST": {
+      "all_answers_present": true,
+      "answer_list_length_histogram": {
+        "1": 2490,
+        "2": 10
+      },
+      "option_count_histogram": {},
+      "all_source_rows_in_original_order": true,
+      "rows": 2500
+    },
+    "RealWorldQA": {
+      "all_answers_present": true,
+      "answer_list_length_histogram": {
+        "1": 765
+      },
+      "option_count_histogram": {
+        "2": 210,
+        "3": 536,
+        "4": 19
+      },
+      "all_source_rows_in_original_order": true,
+      "rows": 765
+    }
+  },
+  "reserved_intersection": {
+    "TextVQA_VAL": {
+      "reserved_byte_matching_rows": 0,
+      "reserved_pixel_matching_rows": 0,
+      "reserved_byte_matching_parents": 0,
+      "reserved_pixel_matching_parents": 0,
+      "reserved_matching_source_ids": []
+    },
+    "ChartQA_TEST": {
+      "reserved_byte_matching_rows": 0,
+      "reserved_pixel_matching_rows": 0,
+      "reserved_byte_matching_parents": 0,
+      "reserved_pixel_matching_parents": 0,
+      "reserved_matching_source_ids": []
+    },
+    "RealWorldQA": {
+      "reserved_byte_matching_rows": 0,
+      "reserved_pixel_matching_rows": 0,
+      "reserved_byte_matching_parents": 0,
+      "reserved_pixel_matching_parents": 0,
+      "reserved_matching_source_ids": []
+    }
+  },
+  "torch_imported": false,
+  "failure_count": 0
+}

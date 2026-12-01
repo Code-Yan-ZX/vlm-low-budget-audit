@@ -1,0 +1,37 @@
+{
+  "TextVQA_TRAIN_23503__a": {
+    "identity_exact": true,
+    "same_visual_and_language_interface": true,
+    "one_vision_encode": true,
+    "all_finite": true,
+    "raster_differences_reach_visual_encoder": true
+  },
+  "TextVQA_TRAIN_19740__a": {
+    "identity_exact": true,
+    "same_visual_and_language_interface": true,
+    "one_vision_encode": true,
+    "all_finite": true,
+    "raster_differences_reach_visual_encoder": true
+  },
+  "TextVQA_TRAIN_15291__a": {
+    "identity_exact": true,
+    "same_visual_and_language_interface": true,
+    "one_vision_encode": true,
+    "all_finite": true,
+    "raster_differences_reach_visual_encoder": true
+  },
+  "TextVQA_TRAIN_24216__a": {
+    "identity_exact": true,
+    "same_visual_and_language_interface": true,
+    "one_vision_encode": true,
+    "all_finite": true,
+    "raster_differences_reach_visual_encoder": true
+  },
+  "TextVQA_TRAIN_20281__base": {
+    "identity_exact": true,
+    "same_visual_and_language_interface": true,
+    "one_vision_encode": true,
+    "all_finite": true,
+    "raster_differences_reach_visual_encoder": true
+  }
+}

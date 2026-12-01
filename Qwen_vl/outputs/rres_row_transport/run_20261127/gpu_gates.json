@@ -1,0 +1,44 @@
+{
+  "TextVQA_TRAIN_34241": {
+    "selected_action": "rres20",
+    "checks": {
+      "question_rule_exact": true,
+      "historical_natural_replay_exact": true,
+      "candidate_explicit_replay_exact": true,
+      "all_one_visual_encode": true,
+      "candidate_fallback_exact": true
+    }
+  },
+  "TextVQA_TRAIN_9080": {
+    "selected_action": "rres20",
+    "checks": {
+      "question_rule_exact": true,
+      "historical_natural_replay_exact": true,
+      "candidate_explicit_replay_exact": true,
+      "all_one_visual_encode": true,
+      "candidate_fallback_exact": true
+    }
+  },
+  "TextVQA_TRAIN_27157": {
+    "selected_action": "row_native",
+    "checks": {
+      "question_rule_exact": true,
+      "historical_natural_replay_exact": true,
+      "candidate_explicit_replay_exact": true,
+      "all_one_visual_encode": true,
+      "cpu_qualified_active_policy": true,
+      "active_candidate_same_native_grid": true,
+      "active_candidate_routes_distinct_rgb": true
+    }
+  },
+  "TextVQA_TRAIN_31066": {
+    "selected_action": "uniform118",
+    "checks": {
+      "question_rule_exact": true,
+      "historical_natural_replay_exact": true,
+      "candidate_explicit_replay_exact": true,
+      "all_one_visual_encode": true,
+      "candidate_fallback_exact": true
+    }
+  }
+}

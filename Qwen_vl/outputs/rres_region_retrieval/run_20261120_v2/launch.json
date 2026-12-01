@@ -1,0 +1,35 @@
+{
+  "stage": "complete",
+  "supervisor_pid": 3378533,
+  "queued_unix": 1795168482.5177896,
+  "freeze_sha256": "e04abc50733c3dcf4840a985bbbef3e355eb5414c9117edbe88e1d49772148e2",
+  "queue_deadline_unix": 1795211682.5177896,
+  "worker_pid": 3378976,
+  "command": [
+    "/media/disk2/YZX/research/envs/hawk_cvpr2026/bin/python",
+    "-B",
+    "-u",
+    "-m",
+    "scripts.rres_region_retrieval.worker",
+    "--run",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_region_retrieval/run_20261120_v2"
+  ],
+  "started_unix": 1795168489.6967385,
+  "hard_seconds": 8400,
+  "exit_code": 0,
+  "worker_status": {
+    "stage": "complete",
+    "pid": 3378976,
+    "updated_unix": 1795170427.8189132,
+    "count": {
+      "fit": 576,
+      "gate": 13,
+      "qa": 2880,
+      "timing": 360,
+      "warmup": 10
+    },
+    "post_load_seconds": 1911.4444120954722,
+    "exit_code": 0
+  },
+  "finished_unix": 1795170428.6128385
+}

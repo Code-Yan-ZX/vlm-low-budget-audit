@@ -1,0 +1,99 @@
+{
+  "freeze_sha256": "051e98fe0e47a9a6de11353409dee6e2762b431014d8c66f653612688ebfe606",
+  "counts": {
+    "gate": 20,
+    "qa": 2048,
+    "timing": 256,
+    "warmup": 4
+  },
+  "attempts": {
+    "qualified": 2328
+  },
+  "n": 512,
+  "quality": {
+    "rres20": 80.37109375,
+    "question_uniform118": 82.734375,
+    "ordinary_ce": 80.76171875,
+    "counterfactual_margin": 80.76171875
+  },
+  "vs_question_rule": {
+    "n": 512,
+    "left_pct": 80.76171875,
+    "right_pct": 82.734375,
+    "delta_pp": -1.97265625,
+    "ci95_pp": [
+      -4.257812499999999,
+      0.25390624999999983
+    ],
+    "gain": 24,
+    "loss": 33,
+    "ties": 455
+  },
+  "vs_ordinary": {
+    "n": 512,
+    "left_pct": 80.76171875,
+    "right_pct": 80.76171875,
+    "delta_pp": 0.0,
+    "ci95_pp": [
+      -0.5859375,
+      0.5859375
+    ],
+    "gain": 2,
+    "loss": 2,
+    "ties": 508
+  },
+  "vs_native": {
+    "n": 512,
+    "left_pct": 80.76171875,
+    "right_pct": 80.37109375,
+    "delta_pp": 0.3906249999999999,
+    "ci95_pp": [
+      -1.09375,
+      1.8359375000000004
+    ],
+    "gain": 18,
+    "loss": 12,
+    "ties": 482
+  },
+  "timing": {
+    "rres20": {
+      "n": 64,
+      "mean_ms": 819.2417481914163,
+      "p95_ms": 839.0630265697837,
+      "first_mean_ms": 255.79180184286088,
+      "mean_visual_tokens": 243.875
+    },
+    "question_uniform118": {
+      "n": 64,
+      "mean_ms": 840.8261328295339,
+      "p95_ms": 884.09129306674,
+      "first_mean_ms": 277.3448648804333,
+      "mean_visual_tokens": 273.59375
+    },
+    "ordinary_ce": {
+      "n": 64,
+      "mean_ms": 820.7091488293372,
+      "p95_ms": 838.8077076524496,
+      "first_mean_ms": 257.4661637772806,
+      "mean_visual_tokens": 243.875
+    },
+    "counterfactual_margin": {
+      "n": 64,
+      "mean_ms": 818.0706137500238,
+      "p95_ms": 839.2313580960035,
+      "first_mean_ms": 255.35095686791465,
+      "mean_visual_tokens": 243.875
+    }
+  },
+  "latency_ratio_vs_question": {
+    "ratio": 0.9729367128458132,
+    "ci95": [
+      0.9617662466528816,
+      0.9833021522411465
+    ]
+  },
+  "qualified": false,
+  "empty": 0,
+  "truncated": 0,
+  "observed_qa_competition": 0
+}

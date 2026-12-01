@@ -1,0 +1,43 @@
+{
+  "rows": 128,
+  "counts": {
+    "stock_zero": 22,
+    "single_box": 30,
+    "recognizer_called": 22,
+    "high_confidence": 6,
+    "ocr_direct_better": 1,
+    "ocr_direct_worse": 4,
+    "ocr_direct_recovers_zero": 0,
+    "historical_first_change_reachable": 0
+  },
+  "method_sha256": "e8c6d2e3d0814e71959250f9534ff149feb618df0fd3cafa2f1a0201f33e200c",
+  "recognizer_sha256": "e8770c967605983d1570cdf5352041dfb68fa0c21664f49f47b155abd3e0e318",
+  "recognizer_source": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv4/rec/en_PP-OCRv4_rec_mobile.onnx",
+  "detector_sha256": "ea07c15d38ac40cd69da3c493444ec75b44ff23840553ff8ba102c1219ed39c2",
+  "settings": {
+    "preview_edge": 192,
+    "crop_height": 48,
+    "crop_width_cap": 160,
+    "crop_width_min": 16,
+    "max_transcript_chars": 20,
+    "mean_ctc_confidence_min": 0.9,
+    "min_ctc_confidence_min": 0.7,
+    "stock_margin_max_exclusive": 0.75,
+    "stock_top_k": 2,
+    "stock_prefix_max_steps": 4
+  },
+  "cpu_frontend_ms": {
+    "p50": 15.709546394646168,
+    "p95": 38.34439404308796,
+    "mean": 18.96644454973284
+  },
+  "source_files": {
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_conditional_decode/run_20261127/data/manifest.json": "28dc566d099c7d15e31a5be1612776a147db1ab4828892716476509e7b92d91d",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_conditional_decode/run_20261127/data/targets_private.json": "7dbb00adfe36e2e720f3dec6eface2b1377874f4a38a5226f954578f49af3b08",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_conditional_decode/run_20261127/requests.jsonl": "6cf6052d43dee67f92c5e7917ff7cc86531c45b126499527e346be5d601af765",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_conditional_decode/run_20261127/freeze.json": "f016ff63f3f184e543bf8875f5f32b63f724514901a74fe1fdace05ee27b8e0e"
+  },
+  "tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "source_panel": "historically exposed 128 readout parents",
+  "natural_candidate_generations": 0
+}

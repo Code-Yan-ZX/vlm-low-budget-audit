@@ -1,6 +1,10 @@
-# EADP: Entropy-Aware Dense Visual Token Pruning
+# EADP-Rres · R-res 研究
 
-> For ongoing research status and continuation, read [the current research entry](docs/RESEARCH_CURRENT.md). It separates current decisions from historical experiments; the original EADP implementation is documented below.
+以原生整图降分辨率 R-res 和按题面选择整图升清为强对照，研究低视觉预算下的细节保全、读出与实际端到端成本。
+
+从 [当前研究入口](docs/RESEARCH_CURRENT.md) 开始，按 [证据索引](docs/EVIDENCE_ARCHIVE.md) 查阅已验证的结论、实验报告和原始账本。同级 [`EADP-Innovation`](../EADP-Innovation/docs/RESEARCH_CURRENT.md) 有它自己的研究入口。
+
+## 继承的 EADP 实现
 
 ![](assets/pipeline.png)
 

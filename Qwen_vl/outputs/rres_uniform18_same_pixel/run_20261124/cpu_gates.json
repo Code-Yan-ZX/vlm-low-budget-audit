@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "scope": "Previously evaluated full public TextVQA VAL roster",
+  "total_pairs_checked": 5000,
+  "score_epsilon": 1e-09,
+  "groups": {
+    "gain": 368,
+    "loss": 265,
+    "flat": 192
+  },
+  "nearest": 351,
+  "selected_roles_union": 836,
+  "selected_source_images": 798,
+  "timing": 12,
+  "gates": 4,
+  "same_grid_full": 0,
+  "full_grid_axis_change_counts": {
+    "height_grow/width_grow": 4987,
+    "height_grow/width_equal": 10,
+    "height_equal/width_grow": 3
+  },
+  "gate_max_low_tokens": 3185,
+  "gate_max_target_tokens": 3763,
+  "ledger_rres20": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/results.sqlite3",
+  "ledger_plus18_and_rgb_witness": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_shallow_dense/run_20261124/requests.sqlite",
+  "all_flat_questions": 4367,
+  "all_score_change_parents": 595,
+  "eligible_flat_questions": 4004,
+  "eligible_flat_parents": 2571,
+  "strict_gain": 210,
+  "strict_loss": 141
+}

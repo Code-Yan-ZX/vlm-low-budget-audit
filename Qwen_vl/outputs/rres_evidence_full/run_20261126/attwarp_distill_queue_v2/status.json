@@ -1,0 +1,17 @@
+{
+  "stage": "complete",
+  "pid": 3429639,
+  "updated_unix": 1795734600.9687128,
+  "done": [
+    {
+      "name": "distill_fit",
+      "exit_code": 0,
+      "seconds": 37818.0422770977
+    },
+    {
+      "name": "full_evaluation_launch",
+      "exit_code": 0,
+      "seconds": 2.6392998695373535
+    }
+  ]
+}

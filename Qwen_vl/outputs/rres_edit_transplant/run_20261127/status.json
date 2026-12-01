@@ -1,0 +1,10 @@
+{
+  "stage": "inference_complete",
+  "pid": 741600,
+  "updated_unix": 1795758108.220725,
+  "counts": {
+    "gate": 32,
+    "qa": 1152
+  },
+  "elapsed_post_load_s": 1459.0628994833678
+}

@@ -1,0 +1,123 @@
+{
+  "schema": 2,
+  "purpose": "Execution-only UTF8 startup repair and resume of the same bounded study; no inference started by preparation",
+  "created_unix": 1795076039.8179846,
+  "created_utc": "2026-11-19T08:13:59.818005+00:00",
+  "base_freeze": {
+    "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/freeze_v1.json",
+    "sha256": "ed26b75bd3aa06cb0741f69eb70eae391825444832ae2c54aa186f72d3f7d828",
+    "reverified_content_files": 5560,
+    "reverified_weight_stats": 5,
+    "total_entries": 5565
+  },
+  "production_source_changes": [],
+  "scientific_changes": [],
+  "execution_change": {
+    "PYTHONUTF8": "1",
+    "PYTHONIOENCODING": "utf-8",
+    "PYTHONUNBUFFERED": "1",
+    "reason": "Frozen resources.unload_authorized_ollama used text=True with inherited default ASCII codec; valid UTF8 status stderr raised before the next generation attempt began",
+    "historical_evidence": "Original status traceback identifies ASCII stderr decoding in subprocess.run(ollama stop); historical exact LC_ALL/PYTHONUTF8 values were not preserved",
+    "CPU_proof": "Frozen original helper, real ps/stop subprocess pipes, PATH-isolated fake executable: C+UTF8mode0 fails; C+UTF8mode1 succeeds with exact Unicode stderr. No subprocess monkeypatch or real Ollama call.",
+    "inheritance": "Frozen launch_full env=os.environ.copy does not override these keys; worker/analysis same-interpreter subprocesses inherit flags at startup",
+    "scope_limit": "Subprocess decoding stays strict UTF8, not arbitrary-invalid-byte replacement; valid ANSI/Unicode CLI text tested"
+  },
+  "resume_budget": {
+    "captured_unix": 1795076039.8143275,
+    "database_path_provenance_only": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/results.sqlite3",
+    "read_mode": "SQLite mode=ro SELECT only",
+    "freeze_sha256": "ed26b75bd3aa06cb0741f69eb70eae391825444832ae2c54aa186f72d3f7d828",
+    "first_post_load_unix": 1794991342.7571478,
+    "deadline_unix": 1795250542.7571478,
+    "wall_limit_seconds": 259200,
+    "attempt_count": 8161,
+    "attempt_cap": 62000,
+    "counts": {
+      "gate": 47,
+      "qa": 7099,
+      "timing": 1008,
+      "warmup": 7
+    },
+    "gates_pass_calls": 47,
+    "final_complete_present": false,
+    "started_orphan_count": 0,
+    "expected_main": 57855,
+    "expected_timing": 1008,
+    "remaining_qa": 50756,
+    "resume_policy": "Original frozen Study/Journal retain epoch, attempt ledger, completed gates and unique keys; no reset, new gate stage, scientific condition or regeneration of saved keys"
+  },
+  "recommended_launch_argv": [
+    "env",
+    "PYTHONUTF8=1",
+    "PYTHONIOENCODING=utf-8",
+    "PYTHONUNBUFFERED=1",
+    "/media/disk2/YZX/research/envs/hawk_cvpr2026/bin/python",
+    "-B",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/scripts/hawk_full/launch_full.py",
+    "--run",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118",
+    "--launch-index",
+    "2"
+  ],
+  "launch_working_directory": "/media/disk2/YZX/research/EADP",
+  "agent_did_not_launch_GPU": true,
+  "snapshot_policy": "Only immutable pre-resume copies are listed below. Live status/launch/SQLite are provenance labels, not newly frozen mutable dependencies.",
+  "original_frozen_execution_sources": [
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/scripts/hawk_full/launch_full.py",
+      "sha256": "9fd6b004daeb8fc1526769a4ef8602059de33dfd01418c1994b6b716ef6d6b65"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/scripts/hawk_full/run_full.py",
+      "sha256": "abba2e419acb6f2a49cc25538367da921cf60a2744316bcff6c3739b244d3de6"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/scripts/hawk_full/resources.py",
+      "sha256": "64c5b9237350350fd9fda095dc392c12f71c4b92e394b79c1604b8001709a036"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/scripts/hawk_full/storage.py",
+      "sha256": "def966fc990c8c8de057cbeb6849d3da717f55781514c57055ebec7ef8bb60a0"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/scripts/hawk_full/engine.py",
+      "sha256": "f21f4f94774718c1962d1548694b5c989a1c7a7399d39ffcb998d5660852e876"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/scripts/hawk_full/variants.py",
+      "sha256": "1f71242df726f66486aff6b59acad8894dedad9f8aee0187663cc984a3181d8f"
+    }
+  ],
+  "files": [
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/execution_v2/pre_resume_status.json",
+      "size": 2132,
+      "sha256": "4c303f81d72c848849347429b7275fa1261d4f3b22a37da4cdaa517304ec5d78"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/execution_v2/pre_resume_launch_v1.json",
+      "size": 1269,
+      "sha256": "dfd557ca651c106aa0ff5fcee12e1b387ce88d7be38e7651aaf5ccfc3240424d"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/execution_v2/pre_resume_launch_latest.json",
+      "size": 1269,
+      "sha256": "dfd557ca651c106aa0ff5fcee12e1b387ce88d7be38e7651aaf5ccfc3240424d"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/execution_v2/pre_resume_db_metadata.json",
+      "size": 911,
+      "sha256": "a7e97c9daf1d935c96acfee39f0a794f59a0b63dbbc47f2f371e10927231b5cb"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/execution_v2/cpu_utf8_regression_v2.py",
+      "size": 5017,
+      "sha256": "16bd41de9a1da4487e6efd49c4f8525e6548cb85f1f0e9d142cb8f190c717ecb"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/execution_v2/cpu_utf8_regression_v2.json",
+      "size": 2319,
+      "sha256": "8831d066235947e90ec55d66392e8b899c4f7d87ea80d0946308b11fb446c929"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "stage": "failed",
+  "pid": 3483645,
+  "updated_unix": 1795172503.0894852,
+  "error": "InterruptedError('Supervisor received signal 15')",
+  "exit_code": 1
+}

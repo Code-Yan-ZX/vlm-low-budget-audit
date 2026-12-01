@@ -1,0 +1,250 @@
+[
+  {
+    "id": "ChartQA_TEST_1674",
+    "arms": {
+      "shallow_dense": {
+        "input_positions_cache": true,
+        "same_low_rgb": true,
+        "dense_patches_match_native_processor": true,
+        "dense_first_block_only": true,
+        "finite_logits": true
+      },
+      "supplement_zero": {
+        "input_positions_cache": true,
+        "same_low_rgb": true,
+        "dense_patches_match_native_processor": true,
+        "dense_first_block_only": true,
+        "finite_logits": true,
+        "reference": true,
+        "native_block_called_as_specified": true,
+        "fixed_alpha": true,
+        "exact_stock_logits": true,
+        "exact_stock_generation": true
+      },
+      "supplement": {
+        "input_positions_cache": true,
+        "same_low_rgb": true,
+        "dense_patches_match_native_processor": true,
+        "dense_first_block_only": true,
+        "finite_logits": true,
+        "reference": true,
+        "native_block_called_as_specified": true,
+        "fixed_alpha": true
+      },
+      "weak_replace": {
+        "input_positions_cache": true,
+        "same_low_rgb": true,
+        "dense_patches_match_native_processor": true,
+        "dense_first_block_only": true,
+        "finite_logits": true,
+        "reference": true,
+        "native_block_called_as_specified": true,
+        "fixed_alpha": true
+      },
+      "native_gain": {
+        "input_positions_cache": true,
+        "same_low_rgb": true,
+        "dense_patches_match_native_processor": true,
+        "dense_first_block_only": true,
+        "finite_logits": true,
+        "reference": true,
+        "native_block_called_as_specified": true,
+        "fixed_alpha": true
+      },
+      "rres20_history": {
+        "stock_history_answer_and_ids": true,
+        "stock_history_geometry": true
+      },
+      "shallow_dense_history": {
+        "stock_history_answer_and_ids": true,
+        "stock_history_geometry": true
+      }
+    }
+  },
+  {
+    "id": "TextVQA_VAL_36283",
+    "arms": {
+      "shallow_dense": {
+        "input_positions_cache": true,
+        "same_low_rgb": true,
+        "dense_patches_match_native_processor": true,
+        "dense_first_block_only": true,
+        "finite_logits": true
+      },
+      "supplement_zero": {
+        "input_positions_cache": true,
+        "same_low_rgb": true,
+        "dense_patches_match_native_processor": true,
+        "dense_first_block_only": true,
+        "finite_logits": true,
+        "reference": true,
+        "native_block_called_as_specified": true,
+        "fixed_alpha": true,
+        "exact_stock_logits": true,
+        "exact_stock_generation": true
+      },
+      "supplement": {
+        "input_positions_cache": true,
+        "same_low_rgb": true,
+        "dense_patches_match_native_processor": true,
+        "dense_first_block_only": true,
+        "finite_logits": true,
+        "reference": true,
+        "native_block_called_as_specified": true,
+        "fixed_alpha": true
+      },
+      "weak_replace": {
+        "input_positions_cache": true,
+        "same_low_rgb": true,
+        "dense_patches_match_native_processor": true,
+        "dense_first_block_only": true,
+        "finite_logits": true,
+        "reference": true,
+        "native_block_called_as_specified": true,
+        "fixed_alpha": true
+      },
+      "native_gain": {
+        "input_positions_cache": true,
+        "same_low_rgb": true,
+        "dense_patches_match_native_processor": true,
+        "dense_first_block_only": true,
+        "finite_logits": true,
+        "reference": true,
+        "native_block_called_as_specified": true,
+        "fixed_alpha": true
+      },
+      "rres20_history": {
+        "stock_history_answer_and_ids": true,
+        "stock_history_geometry": true
+      },
+      "shallow_dense_history": {
+        "stock_history_answer_and_ids": true,
+        "stock_history_geometry": true
+      }
+    }
+  },
+  {
+    "id": "RealWorldQA_198",
+    "arms": {
+      "shallow_dense": {
+        "input_positions_cache": true,
+        "same_low_rgb": true,
+        "dense_patches_match_native_processor": true,
+        "dense_first_block_only": true,
+        "finite_logits": true
+      },
+      "supplement_zero": {
+        "input_positions_cache": true,
+        "same_low_rgb": true,
+        "dense_patches_match_native_processor": true,
+        "dense_first_block_only": true,
+        "finite_logits": true,
+        "reference": true,
+        "native_block_called_as_specified": true,
+        "fixed_alpha": true,
+        "exact_stock_logits": true,
+        "exact_stock_generation": true
+      },
+      "supplement": {
+        "input_positions_cache": true,
+        "same_low_rgb": true,
+        "dense_patches_match_native_processor": true,
+        "dense_first_block_only": true,
+        "finite_logits": true,
+        "reference": true,
+        "native_block_called_as_specified": true,
+        "fixed_alpha": true
+      },
+      "weak_replace": {
+        "input_positions_cache": true,
+        "same_low_rgb": true,
+        "dense_patches_match_native_processor": true,
+        "dense_first_block_only": true,
+        "finite_logits": true,
+        "reference": true,
+        "native_block_called_as_specified": true,
+        "fixed_alpha": true
+      },
+      "native_gain": {
+        "input_positions_cache": true,
+        "same_low_rgb": true,
+        "dense_patches_match_native_processor": true,
+        "dense_first_block_only": true,
+        "finite_logits": true,
+        "reference": true,
+        "native_block_called_as_specified": true,
+        "fixed_alpha": true
+      },
+      "rres20_history": {
+        "stock_history_answer_and_ids": true,
+        "stock_history_geometry": true
+      },
+      "shallow_dense_history": {
+        "stock_history_answer_and_ids": true,
+        "stock_history_geometry": true
+      }
+    }
+  },
+  {
+    "id": "TextVQA_VAL_35389",
+    "arms": {
+      "shallow_dense": {
+        "input_positions_cache": true,
+        "same_low_rgb": true,
+        "dense_patches_match_native_processor": true,
+        "dense_first_block_only": true,
+        "finite_logits": true
+      },
+      "supplement_zero": {
+        "input_positions_cache": true,
+        "same_low_rgb": true,
+        "dense_patches_match_native_processor": true,
+        "dense_first_block_only": true,
+        "finite_logits": true,
+        "reference": true,
+        "native_block_called_as_specified": true,
+        "fixed_alpha": true,
+        "exact_stock_logits": true,
+        "exact_stock_generation": true
+      },
+      "supplement": {
+        "input_positions_cache": true,
+        "same_low_rgb": true,
+        "dense_patches_match_native_processor": true,
+        "dense_first_block_only": true,
+        "finite_logits": true,
+        "reference": true,
+        "native_block_called_as_specified": true,
+        "fixed_alpha": true
+      },
+      "weak_replace": {
+        "input_positions_cache": true,
+        "same_low_rgb": true,
+        "dense_patches_match_native_processor": true,
+        "dense_first_block_only": true,
+        "finite_logits": true,
+        "reference": true,
+        "native_block_called_as_specified": true,
+        "fixed_alpha": true
+      },
+      "native_gain": {
+        "input_positions_cache": true,
+        "same_low_rgb": true,
+        "dense_patches_match_native_processor": true,
+        "dense_first_block_only": true,
+        "finite_logits": true,
+        "reference": true,
+        "native_block_called_as_specified": true,
+        "fixed_alpha": true
+      },
+      "rres20_history": {
+        "stock_history_answer_and_ids": true,
+        "stock_history_geometry": true
+      },
+      "shallow_dense_history": {
+        "stock_history_answer_and_ids": true,
+        "stock_history_geometry": true
+      }
+    }
+  }
+]

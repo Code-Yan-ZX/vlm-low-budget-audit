@@ -1,0 +1,174 @@
+[
+  {
+    "id": "ChartQA_TEST_1674",
+    "checks": {
+      "identity_logits": true,
+      "identity_output_and_cache": true,
+      "candidate_finite": true,
+      "candidate_interface": true,
+      "candidate_positions_and_cache": true,
+      "candidate_same_rgb": true,
+      "dense_patches_match_processor": true,
+      "dense_first_block_only": true
+    }
+  },
+  {
+    "id": "ChartQA_TEST_1674",
+    "arm": "rres20",
+    "checks": {
+      "historical_generated_ids": true,
+      "historical_answer": true,
+      "historical_grid": true,
+      "historical_k": true
+    }
+  },
+  {
+    "id": "ChartQA_TEST_1674",
+    "arm": "uniform106",
+    "checks": {
+      "historical_generated_ids": true,
+      "historical_answer": true,
+      "historical_grid": true,
+      "historical_k": true
+    }
+  },
+  {
+    "id": "ChartQA_TEST_1674",
+    "arm": "uniform112",
+    "checks": {
+      "historical_generated_ids": true,
+      "historical_answer": true,
+      "historical_grid": true,
+      "historical_k": true
+    }
+  },
+  {
+    "id": "TextVQA_VAL_36283",
+    "checks": {
+      "identity_logits": true,
+      "identity_output_and_cache": true,
+      "candidate_finite": true,
+      "candidate_interface": true,
+      "candidate_positions_and_cache": true,
+      "candidate_same_rgb": true,
+      "dense_patches_match_processor": true,
+      "dense_first_block_only": true
+    }
+  },
+  {
+    "id": "TextVQA_VAL_36283",
+    "arm": "rres20",
+    "checks": {
+      "historical_generated_ids": true,
+      "historical_answer": true,
+      "historical_grid": true,
+      "historical_k": true
+    }
+  },
+  {
+    "id": "TextVQA_VAL_36283",
+    "arm": "uniform106",
+    "checks": {
+      "historical_generated_ids": true,
+      "historical_answer": true,
+      "historical_grid": true,
+      "historical_k": true
+    }
+  },
+  {
+    "id": "TextVQA_VAL_36283",
+    "arm": "uniform112",
+    "checks": {
+      "historical_generated_ids": true,
+      "historical_answer": true,
+      "historical_grid": true,
+      "historical_k": true
+    }
+  },
+  {
+    "id": "RealWorldQA_198",
+    "checks": {
+      "identity_logits": true,
+      "identity_output_and_cache": true,
+      "candidate_finite": true,
+      "candidate_interface": true,
+      "candidate_positions_and_cache": true,
+      "candidate_same_rgb": true,
+      "dense_patches_match_processor": true,
+      "dense_first_block_only": true
+    }
+  },
+  {
+    "id": "RealWorldQA_198",
+    "arm": "rres20",
+    "checks": {
+      "historical_generated_ids": true,
+      "historical_answer": true,
+      "historical_grid": true,
+      "historical_k": true
+    }
+  },
+  {
+    "id": "RealWorldQA_198",
+    "arm": "uniform106",
+    "checks": {
+      "historical_generated_ids": true,
+      "historical_answer": true,
+      "historical_grid": true,
+      "historical_k": true
+    }
+  },
+  {
+    "id": "RealWorldQA_198",
+    "arm": "uniform112",
+    "checks": {
+      "historical_generated_ids": true,
+      "historical_answer": true,
+      "historical_grid": true,
+      "historical_k": true
+    }
+  },
+  {
+    "id": "TextVQA_VAL_35389",
+    "checks": {
+      "identity_logits": true,
+      "identity_output_and_cache": true,
+      "candidate_finite": true,
+      "candidate_interface": true,
+      "candidate_positions_and_cache": true,
+      "candidate_same_rgb": true,
+      "dense_patches_match_processor": true,
+      "dense_first_block_only": true
+    }
+  },
+  {
+    "id": "TextVQA_VAL_35389",
+    "arm": "rres20",
+    "checks": {
+      "historical_generated_ids": true,
+      "historical_answer": true,
+      "historical_grid": true,
+      "historical_k": true
+    }
+  },
+  {
+    "id": "TextVQA_VAL_35389",
+    "arm": "uniform106",
+    "checks": {
+      "historical_generated_ids": true,
+      "historical_answer": true,
+      "historical_grid": true,
+      "historical_k": true
+    }
+  },
+  {
+    "id": "TextVQA_VAL_35389",
+    "arm": "uniform112",
+    "checks": {
+      "historical_generated_ids": true,
+      "historical_answer": true,
+      "historical_grid": true,
+      "historical_k": true
+    }
+  }
+]

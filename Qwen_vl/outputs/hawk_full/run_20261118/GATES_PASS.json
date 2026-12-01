@@ -1,0 +1,140 @@
+{
+  "checks": [
+    {
+      "id": "TextVQA_VAL_36283",
+      "arm": "full",
+      "first_logits_exact": true,
+      "output_exact": true,
+      "input_exact": true,
+      "first_logits_finite": true
+    },
+    {
+      "id": "TextVQA_VAL_36283",
+      "arm": "hawk20",
+      "first_logits_exact": true,
+      "output_exact": true,
+      "input_exact": true,
+      "first_logits_finite": true
+    },
+    {
+      "id": "TextVQA_VAL_36283",
+      "arm": "hawk_entropy20",
+      "first_logits_repeat_exact": true,
+      "output_repeat_exact": true,
+      "selected_prefix_repeat_exact": true,
+      "first_logits_finite": true
+    },
+    {
+      "id": "TextVQA_VAL_36283",
+      "arm": "hawk_facility20",
+      "first_logits_repeat_exact": true,
+      "output_repeat_exact": true,
+      "selected_prefix_repeat_exact": true,
+      "first_logits_finite": true
+    },
+    {
+      "id": "TextVQA_VAL_36283",
+      "arm": "hawk_entropy_facility20",
+      "first_logits_repeat_exact": true,
+      "output_repeat_exact": true,
+      "selected_prefix_repeat_exact": true,
+      "first_logits_finite": true
+    },
+    {
+      "id": "TextVQA_VAL_36283",
+      "arm": "eadp20",
+      "first_logits_repeat_exact": true,
+      "output_repeat_exact": true,
+      "selected_prefix_repeat_exact": true,
+      "first_logits_finite": true
+    },
+    {
+      "id": "TextVQA_VAL_36283",
+      "arm": "rres20",
+      "first_logits_repeat_exact": true,
+      "output_repeat_exact": true,
+      "selected_prefix_repeat_exact": true,
+      "first_logits_finite": true
+    },
+    {
+      "id": "ChartQA_TEST_1674",
+      "arm": "full",
+      "first_logits_exact": true,
+      "output_exact": true,
+      "input_exact": true,
+      "first_logits_finite": true
+    },
+    {
+      "id": "ChartQA_TEST_1674",
+      "arm": "hawk20",
+      "first_logits_exact": true,
+      "output_exact": true,
+      "input_exact": true,
+      "first_logits_finite": true
+    },
+    {
+      "id": "ChartQA_TEST_1674",
+      "arm": "hawk_entropy20",
+      "first_logits_repeat_exact": true,
+      "output_repeat_exact": true,
+      "selected_prefix_repeat_exact": true,
+      "first_logits_finite": true
+    },
+    {
+      "id": "ChartQA_TEST_1674",
+      "arm": "hawk_facility20",
+      "first_logits_repeat_exact": true,
+      "output_repeat_exact": true,
+      "selected_prefix_repeat_exact": true,
+      "first_logits_finite": true
+    },
+    {
+      "id": "ChartQA_TEST_1674",
+      "arm": "hawk_entropy_facility20",
+      "first_logits_repeat_exact": true,
+      "output_repeat_exact": true,
+      "selected_prefix_repeat_exact": true,
+      "first_logits_finite": true
+    },
+    {
+      "id": "ChartQA_TEST_1674",
+      "arm": "eadp20",
+      "first_logits_repeat_exact": true,
+      "output_repeat_exact": true,
+      "selected_prefix_repeat_exact": true,
+      "first_logits_finite": true
+    },
+    {
+      "id": "ChartQA_TEST_1674",
+      "arm": "rres20",
+      "first_logits_repeat_exact": true,
+      "output_repeat_exact": true,
+      "selected_prefix_repeat_exact": true,
+      "first_logits_finite": true
+    },
+    {
+      "arm": "hawk_entropy20",
+      "keep_all_output_exact": true,
+      "keep_all_prefix_exact": true
+    },
+    {
+      "arm": "hawk_facility20",
+      "keep_all_output_exact": true,
+      "keep_all_prefix_exact": true
+    },
+    {
+      "arm": "hawk_entropy_facility20",
+      "keep_all_output_exact": true,
+      "keep_all_prefix_exact": true
+    },
+    {
+      "arm": "eadp20",
+      "keep_all_output_exact": true,
+      "keep_all_prefix_exact": true
+    }
+  ],
+  "calls": 47,
+  "max_native_N": 16170,
+  "max_native_id": "TextVQA_VAL_36283",
+  "unix": 1794992211.8208344
+}

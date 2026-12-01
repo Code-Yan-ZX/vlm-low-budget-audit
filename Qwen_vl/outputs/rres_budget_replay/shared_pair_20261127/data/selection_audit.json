@@ -1,0 +1,16 @@
+{
+  "selection_salt": "rres-shared-two-question-20261127",
+  "source_sha256": {
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_uniform18_same_pixel/run_20261124/data/manifest.json": "870d12446243ca210e722bc719d9db1a5e4bd844eee2fb78d0d66c0a333a6fe5",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_uniform18_same_pixel/run_20261124/data/geometry.json": "7b120e0819c9ddef61a39aeb90ecf6d29b8d7a8eac758bbe55c91de2e39737e5",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_uniform18_same_pixel/run_20261124/data/targets_private.json": "dad099afc5ce97f4c420deed71e04159ca136ff4043ca5d63df4fcfd2823a906",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_uniform18_same_pixel/run_20261124/freeze.json": "90f139223415c6ae4b75661f497b49e9a79a438708573ea984d5b12782f618d7"
+  },
+  "eligible_exposed_parent_counts": {
+    "mixed": 796,
+    "both_readout": 654,
+    "both_native": 384
+  },
+  "labels_loaded_after_selection": true,
+  "scope": "Only historically exposed static photos with both official questions provided at start"
+}

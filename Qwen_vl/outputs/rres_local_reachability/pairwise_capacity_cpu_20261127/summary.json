@@ -1,0 +1,52 @@
+{
+  "source_scope": "completed fit/dev only; no active confirmation answers",
+  "sources_sha256": {
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_keep_where/run_20261127/data/manifest.json": "d0715eadf4249fb2a86b3d6a7d51b2ea168e4498b61b9f1c50de0d00e0265a7a",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_keep_where/run_20261127/data/fit_dev_targets_private.json": "77e6c4b096d4fda98dfcaf4a5be857dac3799db5a2470144515becb8ccfaa2a7",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_keep_where/run_20261127/fit_dev_scores.json": "c7f91c18347ab16e352d3d58da3fc91d913b9036f9fe521dfa8e2218174700a4",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_keep_where/run_20261127/requests.sqlite": "5a8fcce74e471c77de7339d45d57e5769171e274e2ef29dc908eedea4de4327b",
+    "/media/disk2/YZX/research/EADP/docs/rres_pairwise_label_capacity_20261127.md": "e2e39e5315d5c1f1e5f41684f8839991c2120f1cfea3811b59c5b8b83061db9c",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/scripts/rres_local_reachability/pairwise_capacity.py": "86fd58cb790209efb9e4084b123db92c70f83da14fce97d5817818191df9f7e8"
+  },
+  "counts": {
+    "fit": {
+      "parents": 640,
+      "local5_total_pairs": 6400,
+      "local5_strict_pairs": 1751,
+      "local5_strict_at_least_0.3_pairs": 1674,
+      "local5_strict_at_least_0.6_pairs": 1467,
+      "local5_parents_with_strict": 322,
+      "all_valid_total_pairs": 11784,
+      "all_valid_strict_pairs": 2994,
+      "all_valid_strict_at_least_0.3_pairs": 2859,
+      "all_valid_strict_at_least_0.6_pairs": 2498,
+      "all_valid_parents_with_strict": 329,
+      "parents_any_local_gain": 85,
+      "parents_any_local_loss": 256,
+      "parents_both_gain_and_loss": 15,
+      "parents_positive_and_unique_best_local": 33,
+      "parents_positive_and_multiple_best_local": 52,
+      "parents_baseline_native": 276
+    },
+    "dev": {
+      "parents": 160,
+      "local5_total_pairs": 1600,
+      "local5_strict_pairs": 411,
+      "local5_strict_at_least_0.3_pairs": 396,
+      "local5_strict_at_least_0.6_pairs": 342,
+      "local5_parents_with_strict": 73,
+      "all_valid_total_pairs": 2910,
+      "all_valid_strict_pairs": 677,
+      "all_valid_strict_at_least_0.3_pairs": 647,
+      "all_valid_strict_at_least_0.6_pairs": 564,
+      "all_valid_parents_with_strict": 73,
+      "parents_any_local_gain": 20,
+      "parents_any_local_loss": 57,
+      "parents_both_gain_and_loss": 4,
+      "parents_positive_and_unique_best_local": 7,
+      "parents_positive_and_multiple_best_local": 13,
+      "parents_baseline_native": 75
+    }
+  },
+  "new_training_or_gpu": false
+}

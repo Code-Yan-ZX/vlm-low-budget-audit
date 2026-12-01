@@ -1,0 +1,88 @@
+{
+  "dataset": "ChartQA_TEST",
+  "complete_qas": 7500,
+  "raw_sorted_qa_sha256": "17e26700db32b71a7f894a4637068a0643605c43afd315e866d864729f4f3b6d",
+  "chartqa_audit_sha256": "3499f9d4322b8fb0c5fefc5aa4d2c16d2948c064fd218ad998046ea40105bd33",
+  "analysis_type": "Exploratory grouping of completed ChartQA responses, with no extra generation.",
+  "raster_identity": "Same canonical pixel parent; rechecked effective RGB and geometry for every repeated parent.",
+  "question_pair_policy": "Distinct exact raw question texts within a single parent; unordered pairs; counts are descriptive.",
+  "parent_count": 1509,
+  "pixel_verified_repeated_parents": 822,
+  "multi_unique_question_parents": 818,
+  "different_cell_parents": 29,
+  "parent_counts_by_number_of_unique_questions": {
+    "1": 691,
+    "2": 687,
+    "3": 105,
+    "4": 20,
+    "5": 6
+  },
+  "multi_question_parent_counts_by_number_of_cells": {
+    "1": 789,
+    "2": 29
+  },
+  "distinct_within_parent_question_pairs": {
+    "agree": 1147,
+    "differ": 35
+  },
+  "different_pair_cell_counts": {
+    "1,7": 1,
+    "2,7": 1,
+    "3,4": 3,
+    "3,5": 1,
+    "4,5": 10,
+    "4,7": 10,
+    "4,8": 2,
+    "5,7": 6,
+    "5,8": 1
+  },
+  "repeated_exact_question_rows_beyond_first": 10,
+  "same_cell_score_vector_repeat_count": 10,
+  "learner_choice_matches_fixed": 1371,
+  "observed_group_scores": {
+    "same_cell": {
+      "questions": 1739,
+      "parents": 789,
+      "official_correct": {
+        "selector": 734,
+        "fixed": 718,
+        "matched_downsample": 917
+      },
+      "official_percent": {
+        "selector": 42.208165612420935,
+        "fixed": 41.28809660724554,
+        "matched_downsample": 52.731454859114436
+      }
+    },
+    "single_unique_question": {
+      "questions": 698,
+      "parents": 691,
+      "official_correct": {
+        "selector": 381,
+        "fixed": 386,
+        "matched_downsample": 464
+      },
+      "official_percent": {
+        "selector": 54.58452722063037,
+        "fixed": 55.30085959885387,
+        "matched_downsample": 66.4756446991404
+      }
+    },
+    "different_cells": {
+      "questions": 63,
+      "parents": 29,
+      "official_correct": {
+        "selector": 32,
+        "fixed": 36,
+        "matched_downsample": 42
+      },
+      "official_percent": {
+        "selector": 50.79365079365079,
+        "fixed": 57.142857142857146,
+        "matched_downsample": 66.66666666666667
+      }
+    }
+  },
+  "distinct_question_pairs_with_changed_raw_cell_scores": 1182,
+  "rows_with_tied_maximum_raw_cell_score": 0
+}

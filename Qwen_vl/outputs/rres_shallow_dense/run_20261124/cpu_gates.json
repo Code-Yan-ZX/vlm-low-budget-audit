@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "questions_by_domain": {
+    "RealWorldQA": 765,
+    "ChartQA_TEST": 2500,
+    "TextVQA_VAL": 5000
+  },
+  "images_byte_verified": 5437,
+  "paired_reference_rows": 33060,
+  "timing_distinct_parents_by_domain": 24,
+  "calibration_distinct_parents": 12,
+  "scope": "Full previous official public panels. Answers and historical scores are for evaluation and gates."
+}

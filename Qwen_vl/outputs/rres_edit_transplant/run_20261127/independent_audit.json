@@ -1,0 +1,243 @@
+{
+  "status": "verified",
+  "raster_ancestry": {
+    "decoded_rasters": 384,
+    "source_parents": 96,
+    "cohorts": {
+      "prior": 48,
+      "fresh": 48
+    },
+    "prior_source_reference_verified": true,
+    "fresh_history_exact_overlap": 0,
+    "fresh_near_overlap": 0,
+    "changed_rgb_pixels": {
+      "center_a": {
+        "minimum": 15,
+        "maximum": 82,
+        "median": 65.0
+      },
+      "upsample": {
+        "minimum": 147,
+        "maximum": 539,
+        "median": 451.0
+      }
+    }
+  },
+  "frozen_dependencies": 603,
+  "manifest_sha256": "97dbfdfb4d9d1a2184ec95b190c25c472e52f6739aca04f26f9e830fd00c95f7",
+  "audit_source_sha256": "9fa30bd4e7e1153db9888f2cf512e08558694bed9f2b0dbca4045dbdad11f4c4",
+  "qualified_requests_one_encode": 1184,
+  "rms_and_embedding_trace": {
+    "intervention_traces_cross_checked": 792,
+    "gate_families": 2,
+    "coarse_degenerate_qa": 0,
+    "realized_over_high_target_RMS": {
+      "high_coarse": {
+        "n": 192,
+        "min": 0.9997846623504992,
+        "median": 1.0000450932707656,
+        "max": 1.0014492489212699
+      },
+      "high_offtarget": {
+        "n": 192,
+        "min": 0.0756984149933738,
+        "median": 0.39439293979006984,
+        "max": 1.5773630996298353
+      }
+    },
+    "coarse_delivered_RMS_more_than_2pct_off": 0,
+    "digest_scope": "Re-linked cache, source, delivered, and sibling region digests and recorded norm arithmetic; raw visual embedding tensors are not published."
+  },
+  "qa_observed_compute_competition": 3,
+  "recomputed_report": {
+    "qualified": true,
+    "cohorts": {
+      "prior": {
+        "families": 48,
+        "clean_both_correct": {
+          "low_clean": 39,
+          "high_clean": 42
+        },
+        "clean_both_scales_correct": 38,
+        "switched": {
+          "low_target": {
+            "a_to_b": 33,
+            "b_to_a": 39,
+            "both": 31,
+            "strict": 31
+          },
+          "high_target": {
+            "a_to_b": 32,
+            "b_to_a": 38,
+            "both": 28,
+            "strict": 28
+          },
+          "high_coarse": {
+            "a_to_b": 15,
+            "b_to_a": 14,
+            "both": 11,
+            "strict": 11
+          },
+          "high_offtarget": {
+            "a_to_b": 0,
+            "b_to_a": 0,
+            "both": 0,
+            "strict": 0
+          }
+        },
+        "comparisons": {
+          "high_target_minus_high_coarse": {
+            "n": 48,
+            "left_pct": 58.333333333333336,
+            "right_pct": 22.916666666666664,
+            "delta_pp": 35.41666666666667,
+            "ci95_pp": [
+              22.916666666666664,
+              47.91666666666667
+            ],
+            "gain": 17,
+            "loss": 0,
+            "ties": 31
+          },
+          "high_target_minus_high_offtarget": {
+            "n": 48,
+            "left_pct": 58.333333333333336,
+            "right_pct": 0.0,
+            "delta_pp": 58.333333333333336,
+            "ci95_pp": [
+              43.75,
+              72.91666666666666
+            ],
+            "gain": 28,
+            "loss": 0,
+            "ties": 20
+          },
+          "high_target_minus_low_target": {
+            "n": 48,
+            "left_pct": 58.333333333333336,
+            "right_pct": 64.58333333333334,
+            "delta_pp": -6.25,
+            "ci95_pp": [
+              -20.833333333333336,
+              6.25
+            ],
+            "gain": 4,
+            "loss": 7,
+            "ties": 37
+          },
+          "high_clean_minus_low_clean": {
+            "n": 48,
+            "left_pct": 87.5,
+            "right_pct": 81.25,
+            "delta_pp": 6.25,
+            "ci95_pp": [
+              -2.083333333333333,
+              16.666666666666664
+            ],
+            "gain": 4,
+            "loss": 1,
+            "ties": 43
+          }
+        }
+      },
+      "fresh": {
+        "families": 48,
+        "clean_both_correct": {
+          "low_clean": 34,
+          "high_clean": 40
+        },
+        "clean_both_scales_correct": 34,
+        "switched": {
+          "low_target": {
+            "a_to_b": 29,
+            "b_to_a": 32,
+            "both": 26,
+            "strict": 26
+          },
+          "high_target": {
+            "a_to_b": 34,
+            "b_to_a": 37,
+            "both": 27,
+            "strict": 26
+          },
+          "high_coarse": {
+            "a_to_b": 15,
+            "b_to_a": 21,
+            "both": 10,
+            "strict": 10
+          },
+          "high_offtarget": {
+            "a_to_b": 0,
+            "b_to_a": 3,
+            "both": 0,
+            "strict": 0
+          }
+        },
+        "comparisons": {
+          "high_target_minus_high_coarse": {
+            "n": 48,
+            "left_pct": 54.166666666666664,
+            "right_pct": 20.833333333333336,
+            "delta_pp": 33.33333333333333,
+            "ci95_pp": [
+              20.833333333333336,
+              45.83333333333333
+            ],
+            "gain": 16,
+            "loss": 0,
+            "ties": 32
+          },
+          "high_target_minus_high_offtarget": {
+            "n": 48,
+            "left_pct": 54.166666666666664,
+            "right_pct": 0.0,
+            "delta_pp": 54.166666666666664,
+            "ci95_pp": [
+              39.58333333333333,
+              68.75
+            ],
+            "gain": 26,
+            "loss": 0,
+            "ties": 22
+          },
+          "high_target_minus_low_target": {
+            "n": 48,
+            "left_pct": 54.166666666666664,
+            "right_pct": 54.166666666666664,
+            "delta_pp": 0.0,
+            "ci95_pp": [
+              -14.583333333333334,
+              14.583333333333334
+            ],
+            "gain": 7,
+            "loss": 7,
+            "ties": 34
+          },
+          "high_clean_minus_low_clean": {
+            "n": 48,
+            "left_pct": 83.33333333333334,
+            "right_pct": 70.83333333333334,
+            "delta_pp": 12.5,
+            "ci95_pp": [
+              4.166666666666666,
+              22.916666666666664
+            ],
+            "gain": 6,
+            "loss": 0,
+            "ties": 42
+          }
+        }
+      }
+    },
+    "empty": 0,
+    "truncated": 0,
+    "freeze_sha256": "fbb6dceda70cede0458c2d4fd5e5f36a76d347ce261f575c61e0af1f37e4bb8d",
+    "ledger_counts": {
+      "gate": 32,
+      "qa": 1152
+    },
+    "attempts": {
+      "qualified": 1184
+    }
+  }
+}

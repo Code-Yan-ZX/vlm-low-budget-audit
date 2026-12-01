@@ -1,0 +1,45 @@
+{
+  "supervisor_pid": 2957237,
+  "queued_unix": 1795327188.8257272,
+  "stage": "complete",
+  "expected": {
+    "qa": 8382,
+    "timing": 588,
+    "warmup": 6,
+    "gate": 14
+  },
+  "freeze_sha256": "7b237f93f8809de4aa812778693abba2edb30b74a1347e361ebfc3136bfc6d3c",
+  "deadline_unix": 1795334388.8257272,
+  "worker_pid": 2957262,
+  "command": [
+    "/media/disk2/YZX/research/envs/hawk_cvpr2026/bin/python",
+    "-B",
+    "-u",
+    "-m",
+    "scripts.rres_blank_trim.worker",
+    "--run",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_blank_trim/run_20261122"
+  ],
+  "started_unix": 1795327195.841143,
+  "exit_code": 0,
+  "worker_status": {
+    "stage": "complete",
+    "pid": 2957262,
+    "updated_unix": 1795330865.3949025,
+    "count": {
+      "gate": 14,
+      "qa": 8382,
+      "timing": 588,
+      "warmup": 6
+    },
+    "expected": {
+      "qa": 8382,
+      "timing": 588,
+      "warmup": 6,
+      "gate": 14
+    },
+    "post_load_seconds": 3655.5758148878813,
+    "exit_code": 0
+  },
+  "finished_unix": 1795330866.2163985
+}

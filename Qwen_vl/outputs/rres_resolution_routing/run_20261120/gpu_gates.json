@@ -1,0 +1,41 @@
+[
+  {
+    "id": "TextVQA_TRAIN_28701",
+    "action": "rres",
+    "checks": {
+      "raw_generated_ids": true,
+      "image_grid_thw": true,
+      "input_ids_sha256": true,
+      "runtime": true,
+      "original_prompt_tokens": true,
+      "actual_keep_tokens": true,
+      "first_logits": true
+    }
+  },
+  {
+    "id": "TextVQA_TRAIN_5404",
+    "action": "rres",
+    "checks": {
+      "raw_generated_ids": true,
+      "image_grid_thw": true,
+      "input_ids_sha256": true,
+      "runtime": true,
+      "original_prompt_tokens": true,
+      "actual_keep_tokens": true,
+      "first_logits": true
+    }
+  },
+  {
+    "id": "ChartQA_TEST_431",
+    "action": "rres",
+    "checks": {
+      "raw_generated_ids": true,
+      "image_grid_thw": true,
+      "input_ids_sha256": true,
+      "runtime": true,
+      "original_prompt_tokens": true,
+      "actual_keep_tokens": true,
+      "first_logits": true
+    }
+  }
+]

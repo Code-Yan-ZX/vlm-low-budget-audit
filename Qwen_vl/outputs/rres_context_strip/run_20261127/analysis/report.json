@@ -1,0 +1,110 @@
+{
+  "freeze_sha256": "39f8ff260bf279b7b53be86a2174604e2a4d557a5df43bc2a8822bcf9622e397",
+  "counts": {
+    "dev_qa": 256,
+    "diagnostic_qa": 34,
+    "gate": 20,
+    "historical_replay": 4,
+    "qa": 1024,
+    "timing": 128,
+    "warmup": 2
+  },
+  "attempts": {
+    "qualified": 1468
+  },
+  "quality": {
+    "dev": {
+      "n": 256,
+      "left_pct": 85.546875,
+      "right_pct": 84.765625,
+      "delta_pp": 0.78125,
+      "ci95_pp": [
+        0.0,
+        1.953125
+      ],
+      "gain": 2,
+      "loss": 0,
+      "ties": 254
+    },
+    "test": {
+      "n": 512,
+      "left_pct": 82.08984375,
+      "right_pct": 82.109375,
+      "delta_pp": -0.019531250000000038,
+      "ci95_pp": [
+        -0.78125,
+        0.7421875
+      ],
+      "gain": 2,
+      "loss": 2,
+      "ties": 508
+    }
+  },
+  "diagnostic_quality": {
+    "strip_shifted": {
+      "n": 17,
+      "left_pct": 93.52941176470588,
+      "right_pct": 87.6470588235294,
+      "delta_pp": 5.88235294117647,
+      "ci95_pp": [
+        0.0,
+        17.647058823529413
+      ],
+      "gain": 1,
+      "loss": 0,
+      "ties": 16
+    },
+    "strip_low_pixels": {
+      "n": 17,
+      "left_pct": 93.52941176470588,
+      "right_pct": 93.52941176470588,
+      "delta_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "gain": 0,
+      "loss": 0,
+      "ties": 17
+    }
+  },
+  "timing": {
+    "context_strip": {
+      "n": 64,
+      "mean_ms": 849.3914928694721,
+      "p95_ms": 887.5056255608797,
+      "first_mean_ms": 284.43475341191515,
+      "mean_visual_tokens": 271.0
+    },
+    "question_uniform118": {
+      "n": 64,
+      "mean_ms": 844.8171369964257,
+      "p95_ms": 877.9122987762094,
+      "first_mean_ms": 279.79389336542226,
+      "mean_visual_tokens": 271.65625
+    }
+  },
+  "latency_ratio": {
+    "ratio": 1.0054146106568218,
+    "ci95": [
+      1.0013382599772584,
+      1.0098377272782546
+    ]
+  },
+  "actions": {
+    "dev": {
+      "uniform118": 127,
+      "strip_active": 17,
+      "rres20": 112
+    },
+    "test": {
+      "strip_active": 30,
+      "uniform118": 250,
+      "rres20": 232
+    }
+  },
+  "qualified": false,
+  "empty": 0,
+  "truncated": 0,
+  "qa_competition": 0
+}

@@ -1,0 +1,258 @@
+{
+  "schema": 1,
+  "status": "PASS_readonly_stopped_partial_accounting",
+  "checked_unix": 1795075902.521088,
+  "overall_complete": false,
+  "worker_state": "failed",
+  "supervisor_state": "stopped_incomplete",
+  "qualified_counts": {
+    "gate": 47,
+    "qa": 7099,
+    "timing": 1008,
+    "warmup": 7
+  },
+  "attempt_count": 8161,
+  "attempt_status_counts": {
+    "qualified": 8161
+  },
+  "qa_by_dataset_arm": {
+    "TextVQA_VAL": {
+      "full": 0,
+      "hawk20": 0,
+      "hawk_entropy20": 0,
+      "hawk_facility20": 0,
+      "hawk_entropy_facility20": 0,
+      "eadp20": 0,
+      "rres20": 0
+    },
+    "ChartQA_TEST": {
+      "full": 249,
+      "hawk20": 249,
+      "hawk_entropy20": 249,
+      "hawk_facility20": 250,
+      "hawk_entropy_facility20": 249,
+      "eadp20": 249,
+      "rres20": 249
+    },
+    "RealWorldQA": {
+      "full": 765,
+      "hawk20": 765,
+      "hawk_entropy20": 765,
+      "hawk_facility20": 765,
+      "hawk_entropy_facility20": 765,
+      "eadp20": 765,
+      "rres20": 765
+    }
+  },
+  "qa_dataset_totals": {
+    "TextVQA_VAL": 0,
+    "ChartQA_TEST": 1744,
+    "RealWorldQA": 5355
+  },
+  "expected_QA": 57855,
+  "remaining_QA": 50756,
+  "failure": {
+    "class": "resource_control_subprocess_text_decoding_error",
+    "exception": "UnicodeDecodeError",
+    "message": "'ascii' codec can't decode byte 0xe2 in position 18: ordinal not in range(128)",
+    "stop_time_China": "2026-11-18T20:39:24.069623+08:00",
+    "phase": "clear_resources -> wait_clear -> ollama stop qwen3:32b stderr ASCII decoding",
+    "before_next_Journal_begin_and_model_answer": true,
+    "method_failure": false,
+    "OOM_or_budget_exhaustion": false,
+    "lost_started_inference_evidence": false,
+    "last_completed_attempt": [
+      8161,
+      "qa",
+      "ChartQA_TEST_250",
+      "hawk_facility20",
+      1795005543.3442738,
+      1795005544.6819742,
+      "qualified"
+    ],
+    "basis": "All8161 begins qualified and one-to-one match raw records; source and traceback put failure before next begin",
+    "unknown": "ollama stop return code/raw output cannot be inferred after decoding exception"
+  },
+  "fixed_timing": {
+    "expected": 1008,
+    "observed": 1008,
+    "all_expected_keys_present": true,
+    "repetitions_per_parent_arm_cap": 3,
+    "parents_per_dataset": 8,
+    "dataset_arm_cap_groups": 42,
+    "values_per_group": 24,
+    "qualified_sampling_eligible": 1008,
+    "contaminated_attempts": 0,
+    "retry_attempts": 0,
+    "request_failure_attempts": 0,
+    "performance_fields_and_runtime_integrity_valid": true,
+    "sampling_only": true
+  },
+  "RealWorldQA": {
+    "reportable_complete_dataset": true,
+    "questions_per_arm": 765,
+    "official_public_set_not_independent_confirmation": true,
+    "scores": {
+      "full": {
+        "n": 765,
+        "correct": 527,
+        "accuracy_percent": 68.88888888888889,
+        "flags": {
+          "empty": 0,
+          "truncated": 0,
+          "resource_competed": 0,
+          "probe_errors": 0,
+          "not_eos": 0
+        }
+      },
+      "hawk20": {
+        "n": 765,
+        "correct": 499,
+        "accuracy_percent": 65.22875816993464,
+        "flags": {
+          "empty": 0,
+          "truncated": 0,
+          "resource_competed": 0,
+          "probe_errors": 0,
+          "not_eos": 0
+        }
+      },
+      "hawk_entropy20": {
+        "n": 765,
+        "correct": 497,
+        "accuracy_percent": 64.9673202614379,
+        "flags": {
+          "empty": 0,
+          "truncated": 0,
+          "resource_competed": 0,
+          "probe_errors": 0,
+          "not_eos": 0
+        }
+      },
+      "hawk_facility20": {
+        "n": 765,
+        "correct": 500,
+        "accuracy_percent": 65.359477124183,
+        "flags": {
+          "empty": 0,
+          "truncated": 0,
+          "resource_competed": 0,
+          "probe_errors": 0,
+          "not_eos": 0
+        }
+      },
+      "hawk_entropy_facility20": {
+        "n": 765,
+        "correct": 493,
+        "accuracy_percent": 64.44444444444444,
+        "flags": {
+          "empty": 0,
+          "truncated": 0,
+          "resource_competed": 0,
+          "probe_errors": 0,
+          "not_eos": 0
+        }
+      },
+      "eadp20": {
+        "n": 765,
+        "correct": 469,
+        "accuracy_percent": 61.30718954248366,
+        "flags": {
+          "empty": 0,
+          "truncated": 0,
+          "resource_competed": 0,
+          "probe_errors": 0,
+          "not_eos": 0
+        }
+      },
+      "rres20": {
+        "n": 765,
+        "correct": 496,
+        "accuracy_percent": 64.83660130718954,
+        "flags": {
+          "empty": 0,
+          "truncated": 0,
+          "resource_competed": 0,
+          "probe_errors": 0,
+          "not_eos": 0
+        }
+      }
+    },
+    "independently_rescored_5355_match_production": true,
+    "global_pipeline_remains_partial": true
+  },
+  "source_freeze": {
+    "freeze_sha256": "ed26b75bd3aa06cb0741f69eb70eae391825444832ae2c54aa186f72d3f7d828",
+    "current_seven_sources": [
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/scripts/hawk_full/run_full.py",
+        "sha256": "abba2e419acb6f2a49cc25538367da921cf60a2744316bcff6c3739b244d3de6",
+        "freeze_match": true
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/scripts/hawk_full/storage.py",
+        "sha256": "def966fc990c8c8de057cbeb6849d3da717f55781514c57055ebec7ef8bb60a0",
+        "freeze_match": true
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/scripts/hawk_full/resources.py",
+        "sha256": "64c5b9237350350fd9fda095dc392c12f71c4b92e394b79c1604b8001709a036",
+        "freeze_match": true
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/scripts/hawk_full/engine.py",
+        "sha256": "f21f4f94774718c1962d1548694b5c989a1c7a7399d39ffcb998d5660852e876",
+        "freeze_match": true
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/scripts/hawk_full/variants.py",
+        "sha256": "1f71242df726f66486aff6b59acad8894dedad9f8aee0187663cc984a3181d8f",
+        "freeze_match": true
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/scripts/hawk_full/analyze_full.py",
+        "sha256": "c399a5dd31623dab26cfa721cb0f57ebd465c1d45e902b2ca170720c877f6b7f",
+        "freeze_match": true
+      },
+      {
+        "path": "/media/disk2/YZX/research/EADP/Qwen_vl/scripts/hawk_full/launch_full.py",
+        "sha256": "9fd6b004daeb8fc1526769a4ef8602059de33dfd01418c1994b6b716ef6d6b65",
+        "freeze_match": true
+      }
+    ],
+    "all_match": true
+  },
+  "ledger_integrity": {
+    "unique_records": 8161,
+    "records_missing_matching_qualified_attempt": 0,
+    "duplicate_keys": 0,
+    "failed_open_unvalidated_or_orphan_attempts": 0,
+    "failure_event_counts": {
+      "owner_stopped_with_failure": 1
+    }
+  },
+  "production_analysis": {
+    "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/analysis_20261118T123933_729771Z_3622603/report.json",
+    "run_state": "partial",
+    "anomalies": [
+      {
+        "type": "run_partial_or_not_final",
+        "stage_before": "failed",
+        "stage_after": "failed",
+        "qa_rows": 7099,
+        "qa_expected": 57855
+      }
+    ]
+  },
+  "actual_GPU_model_calls": 0,
+  "actual_GPU_control_actions": 0,
+  "old_frozen_source_or_results_modified": false,
+  "torch_imported": false,
+  "limitations": [
+    "Chart is an incomplete source-order prefix,249/250 questions per arm; cannot report full Chart score or fair seven-arm paired result",
+    "Text quality has0 questions; timing is not quality evidence",
+    "Complete fixed timing has8 parents/domain and3 repeats; fixed16 is not natural answer latency",
+    "Real complete native score may be reported per dataset while the overall57855 run remains partial",
+    "Observed compute sampling does not prove continuous exclusivity or exclude graphics"
+  ]
+}

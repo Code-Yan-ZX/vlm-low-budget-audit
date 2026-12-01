@@ -1,0 +1,358 @@
+{
+  "record_type": "Posthoc partition of existing official QA by observed activation decisions. No additional model calls.",
+  "activation": {
+    "grounded_canvas": "evidence.reason equals local_object and includes emitted box",
+    "question_uniform118": "action equals uniform118"
+  },
+  "freeze_sha256": {
+    "grounded_canvas": "260d2e2b4f840f071856782ff3593e25342492a6d5a0d38d50c2e14a331078aa",
+    "baselines": "ed0103bcde69222a73fcee3d7a352d0195bd0d58cdec8c1be280f5902b34cf14"
+  },
+  "verified_input_sha256": {
+    "panel.json": "8bc13046c53b5fe97efca2f2aafa52ff7c3566c8e37ce31566823db46dfd06e3",
+    "items.json": "f6738026dcd00c6595550ef08fb9e60a843a3023371a7dc68a8e411b3466e184",
+    "targets.json": "782f9ee4016cf9f30a25d5c55ba808b48a6d00f0a0ea31ee1d55fda39c594480",
+    "references.json": "b940984e6f8c60300493c9e8e8916ee3361e7371f57b1809ace310fb62c2a76b"
+  },
+  "domains": {
+    "RealWorldQA": {
+      "questions": 765,
+      "strata": {
+        "selected_by_both": {
+          "questions": 5,
+          "parents": 5,
+          "score_percent": {
+            "rres20": 60.0,
+            "grounded_canvas": 60.0,
+            "question_uniform118": 60.0
+          },
+          "grounded_vs_native": {
+            "within_group_pp": 0.0,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 1,
+            "degraded": 1
+          },
+          "route_vs_native": {
+            "within_group_pp": 0.0,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 0,
+            "degraded": 0
+          },
+          "grounded_vs_route": {
+            "within_group_pp": 0.0,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 1,
+            "degraded": 1
+          }
+        },
+        "grounded_only": {
+          "questions": 0,
+          "parents": 0,
+          "score_percent": {
+            "rres20": null,
+            "grounded_canvas": null,
+            "question_uniform118": null
+          },
+          "grounded_vs_native": {
+            "within_group_pp": null,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 0,
+            "degraded": 0
+          },
+          "route_vs_native": {
+            "within_group_pp": null,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 0,
+            "degraded": 0
+          },
+          "grounded_vs_route": {
+            "within_group_pp": null,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 0,
+            "degraded": 0
+          }
+        },
+        "uniform_route_only": {
+          "questions": 13,
+          "parents": 13,
+          "score_percent": {
+            "rres20": 76.92307692307693,
+            "grounded_canvas": 76.92307692307693,
+            "question_uniform118": 76.92307692307693
+          },
+          "grounded_vs_native": {
+            "within_group_pp": 0.0,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 0,
+            "degraded": 0
+          },
+          "route_vs_native": {
+            "within_group_pp": 0.0,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 0,
+            "degraded": 0
+          },
+          "grounded_vs_route": {
+            "within_group_pp": 0.0,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 0,
+            "degraded": 0
+          }
+        },
+        "neither": {
+          "questions": 747,
+          "parents": 744,
+          "score_percent": {
+            "rres20": 64.65863453815261,
+            "grounded_canvas": 64.65863453815261,
+            "question_uniform118": 64.65863453815261
+          },
+          "grounded_vs_native": {
+            "within_group_pp": 0.0,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 0,
+            "degraded": 0
+          },
+          "route_vs_native": {
+            "within_group_pp": 0.0,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 0,
+            "degraded": 0
+          },
+          "grounded_vs_route": {
+            "within_group_pp": 0.0,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 0,
+            "degraded": 0
+          }
+        }
+      }
+    },
+    "ChartQA_TEST": {
+      "questions": 2500,
+      "strata": {
+        "selected_by_both": {
+          "questions": 21,
+          "parents": 19,
+          "score_percent": {
+            "rres20": 80.95238095238095,
+            "grounded_canvas": 76.19047619047619,
+            "question_uniform118": 80.95238095238095
+          },
+          "grounded_vs_native": {
+            "within_group_pp": -4.761904761904762,
+            "contribution_to_domain_pp": -0.04,
+            "improved": 0,
+            "degraded": 1
+          },
+          "route_vs_native": {
+            "within_group_pp": 0.0,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 0,
+            "degraded": 0
+          },
+          "grounded_vs_route": {
+            "within_group_pp": -4.761904761904762,
+            "contribution_to_domain_pp": -0.04,
+            "improved": 0,
+            "degraded": 1
+          }
+        },
+        "grounded_only": {
+          "questions": 0,
+          "parents": 0,
+          "score_percent": {
+            "rres20": null,
+            "grounded_canvas": null,
+            "question_uniform118": null
+          },
+          "grounded_vs_native": {
+            "within_group_pp": null,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 0,
+            "degraded": 0
+          },
+          "route_vs_native": {
+            "within_group_pp": null,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 0,
+            "degraded": 0
+          },
+          "grounded_vs_route": {
+            "within_group_pp": null,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 0,
+            "degraded": 0
+          }
+        },
+        "uniform_route_only": {
+          "questions": 413,
+          "parents": 348,
+          "score_percent": {
+            "rres20": 89.58837772397095,
+            "grounded_canvas": 89.58837772397095,
+            "question_uniform118": 90.31476997578693
+          },
+          "grounded_vs_native": {
+            "within_group_pp": 0.0,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 0,
+            "degraded": 0
+          },
+          "route_vs_native": {
+            "within_group_pp": 0.7263922518159807,
+            "contribution_to_domain_pp": 0.12,
+            "improved": 11,
+            "degraded": 8
+          },
+          "grounded_vs_route": {
+            "within_group_pp": -0.7263922518159807,
+            "contribution_to_domain_pp": -0.12,
+            "improved": 8,
+            "degraded": 11
+          }
+        },
+        "neither": {
+          "questions": 2066,
+          "parents": 1336,
+          "score_percent": {
+            "rres20": 81.8973862536302,
+            "grounded_canvas": 81.8973862536302,
+            "question_uniform118": 81.8973862536302
+          },
+          "grounded_vs_native": {
+            "within_group_pp": 0.0,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 0,
+            "degraded": 0
+          },
+          "route_vs_native": {
+            "within_group_pp": 0.0,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 0,
+            "degraded": 0
+          },
+          "grounded_vs_route": {
+            "within_group_pp": 0.0,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 0,
+            "degraded": 0
+          }
+        }
+      }
+    },
+    "TextVQA_VAL": {
+      "questions": 5000,
+      "strata": {
+        "selected_by_both": {
+          "questions": 939,
+          "parents": 831,
+          "score_percent": {
+            "rres20": 70.70287539936103,
+            "grounded_canvas": 74.92012779552716,
+            "question_uniform118": 74.25985090521831
+          },
+          "grounded_vs_native": {
+            "within_group_pp": 4.217252396166135,
+            "contribution_to_domain_pp": 0.792,
+            "improved": 112,
+            "degraded": 77
+          },
+          "route_vs_native": {
+            "within_group_pp": 3.556975505857295,
+            "contribution_to_domain_pp": 0.668,
+            "improved": 87,
+            "degraded": 52
+          },
+          "grounded_vs_route": {
+            "within_group_pp": 0.6602768903088395,
+            "contribution_to_domain_pp": 0.12400000000000004,
+            "improved": 85,
+            "degraded": 82
+          }
+        },
+        "grounded_only": {
+          "questions": 0,
+          "parents": 0,
+          "score_percent": {
+            "rres20": null,
+            "grounded_canvas": null,
+            "question_uniform118": null
+          },
+          "grounded_vs_native": {
+            "within_group_pp": null,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 0,
+            "degraded": 0
+          },
+          "route_vs_native": {
+            "within_group_pp": null,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 0,
+            "degraded": 0
+          },
+          "grounded_vs_route": {
+            "within_group_pp": null,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 0,
+            "degraded": 0
+          }
+        },
+        "uniform_route_only": {
+          "questions": 1991,
+          "parents": 1679,
+          "score_percent": {
+            "rres20": 77.62430939226519,
+            "grounded_canvas": 77.62430939226519,
+            "question_uniform118": 80.3566047212456
+          },
+          "grounded_vs_native": {
+            "within_group_pp": 0.0,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 0,
+            "degraded": 0
+          },
+          "route_vs_native": {
+            "within_group_pp": 2.7322953289804115,
+            "contribution_to_domain_pp": 1.0879999999999999,
+            "improved": 156,
+            "degraded": 93
+          },
+          "grounded_vs_route": {
+            "within_group_pp": -2.7322953289804115,
+            "contribution_to_domain_pp": -1.0879999999999999,
+            "improved": 93,
+            "degraded": 156
+          }
+        },
+        "neither": {
+          "questions": 2070,
+          "parents": 1686,
+          "score_percent": {
+            "rres20": 79.88405797101449,
+            "grounded_canvas": 79.88405797101449,
+            "question_uniform118": 79.88405797101449
+          },
+          "grounded_vs_native": {
+            "within_group_pp": 0.0,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 0,
+            "degraded": 0
+          },
+          "route_vs_native": {
+            "within_group_pp": 0.0,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 0,
+            "degraded": 0
+          },
+          "grounded_vs_route": {
+            "within_group_pp": 0.0,
+            "contribution_to_domain_pp": 0.0,
+            "improved": 0,
+            "degraded": 0
+          }
+        }
+      }
+    }
+  }
+}

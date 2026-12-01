@@ -1,0 +1,29 @@
+{
+  "status": "verified",
+  "scope": "literal next-token metric on exposed actual native prefixes",
+  "freeze_sha256": "f016ff63f3f184e543bf8875f5f32b63f724514901a74fe1fdace05ee27b8e0e",
+  "frozen_files_verified": 249,
+  "one_image_and_vision_encode": 132,
+  "whole_image_raw_rgb_hashes_replayed": 132,
+  "counts": {
+    "activated": 57,
+    "faithful": 55,
+    "flipped": 16,
+    "eligible": 33,
+    "gains": 5,
+    "losses": 1
+  },
+  "maximum_paired_image_stock_logit_error": 0.25,
+  "token_delta_pp": 3.125,
+  "token_delta_ci95_pp": [
+    0.0,
+    7.03125
+  ],
+  "decoder_cost_ratio_proxy": 1.0790758200328128,
+  "decoder_cost_ratio_proxy_ci95": [
+    1.0639973911248304,
+    1.0941949616861046
+  ],
+  "qualifies": false,
+  "measurement_limit": "Original natural answers and forked single decoder work were measured. Altered natural answers and actual deployed end-to-end latency were not measured."
+}

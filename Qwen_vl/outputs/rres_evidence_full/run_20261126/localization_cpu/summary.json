@@ -1,0 +1,14 @@
+{
+  "all": {
+    "questions": 256,
+    "candidate_hit_ge50": 58,
+    "old_top5_hit_ge50": 138,
+    "activated": 84
+  },
+  "old_known_box_repairs": {
+    "questions": 15,
+    "candidate_hit_ge50": 5,
+    "old_top5_hit_ge50": 2,
+    "activated": 6
+  }
+}

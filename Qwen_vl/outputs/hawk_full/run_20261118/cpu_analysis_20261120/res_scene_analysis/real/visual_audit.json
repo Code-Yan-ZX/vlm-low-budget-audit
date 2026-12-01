@@ -1,0 +1,56 @@
+{
+  "reviewer": "AI visual inspection by Codex; not a human audit or external judge",
+  "viewed": "Eight original source images were opened and visually inspected. Actual Rres pixels and HAWK retained patch locations were not inspected.",
+  "selection": "Two hash-first examples per Rres-only/HAWK-only × Full incorrect/correct stratum; deliberately balanced, not a prevalence sample.",
+  "scores_changed": false,
+  "examples": [
+    {
+      "id": "RealWorldQA_298",
+      "outcome": "Rres only correct; Full incorrect",
+      "observation": "Two large spice grinders occupy much of the image. Their physical containers appear similar; perspective makes projected size comparison ambiguous.",
+      "interpretation_limit": "The coarse cue is visible, but 'bigger' could mean physical or projected size. This example cannot establish that higher resolution caused an error or that the label is wrong."
+    },
+    {
+      "id": "RealWorldQA_608",
+      "outcome": "Rres only correct; Full incorrect",
+      "observation": "The YOUR SPEED radar display on the right is dark/blank. This is consistent with the native 'No' target for whether the radar is on.",
+      "interpretation_limit": "Blank-display contrast is a relatively coarse cue. Why Full and HAWK answered Yes is not identified."
+    },
+    {
+      "id": "RealWorldQA_686",
+      "outcome": "Rres and Full correct; HAWK incorrect",
+      "observation": "The central vehicle visibly presents its rear. Rres and Full answer that it is not driving toward the camera.",
+      "interpretation_limit": "Front/back appearance supports the answer; actual motion cannot be verified from a single image. No retained-token coverage is available."
+    },
+    {
+      "id": "RealWorldQA_719",
+      "outcome": "Rres and Full correct; HAWK incorrect",
+      "observation": "Two large minivans and a third partial car at the right edge are visible nearby. Rres/Full answer three and HAWK answers one.",
+      "interpretation_limit": "This counters any universal claim that downsampling necessarily harms counting. The exact 40-meter boundary is not established by this image inspection."
+    },
+    {
+      "id": "RealWorldQA_185",
+      "outcome": "HAWK only correct; Full incorrect",
+      "observation": "A small white SPEED LIMIT 45 sign is visible on the right. HAWK answers 45; Full and Rres abstain.",
+      "interpretation_limit": "Small digit detail is plausibly relevant, but Full's abstention despite the visible sign shows that original resolution alone does not guarantee successful reading."
+    },
+    {
+      "id": "RealWorldQA_758",
+      "outcome": "HAWK only correct; Full incorrect",
+      "observation": "Several cars appear around the intersection, including two white cars on the cross street and partially occluded vehicles on the left. HAWK answers two; Full/Rres answer one.",
+      "interpretation_limit": "Which vehicles are actively traversing cannot be determined confidently from a static frame. This is not a clean pixel-loss attribution example."
+    },
+    {
+      "id": "RealWorldQA_457",
+      "outcome": "HAWK and Full correct; Rres incorrect",
+      "observation": "The yellow landscaping truck is relatively small in the right-side driveway amid many vehicles. HAWK/Full answer right driveway; Rres answers left at the bottom of the hill.",
+      "interpretation_limit": "Localized target detail and competing objects are plausible factors. No comparison with the actual downsampled input or HAWK patch coverage has been made."
+    },
+    {
+      "id": "RealWorldQA_250",
+      "outcome": "HAWK and Full correct; Rres incorrect",
+      "observation": "A small person in a white hooded top stands at the right roadside. HAWK/Full answer Yes to wearing a hoodie; Rres answers No.",
+      "interpretation_limit": "The garment cue is small, consistent with a possible local-detail limit, but this inspection does not isolate the cause of the model difference."
+    }
+  ]
+}

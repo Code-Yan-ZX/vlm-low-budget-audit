@@ -1,0 +1,742 @@
+{
+  "created_utc": "2026-11-20T04:56:40.798873+00:00",
+  "source_run": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118",
+  "source_database": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/results.sqlite3",
+  "source_database_stat": {
+    "size": 980201472,
+    "mtime_ns": 1795138282545474337
+  },
+  "manifest_sha256": "00eb10051d3e486f94ebd1c83cdf94e83487cd876ab3d53f34c9a657a6704076",
+  "reused_completed_native_scores": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/analysis_20261120T013128_539811Z_2621759/scores.jsonl",
+  "reused_scores_sha256": "145e70f7691876dadb79dac4f6c6950c1a3dabf057976e04f0fd2214bf654947",
+  "score_validation": "All 2,295 prediction strings match original SQLite payloads; binary native scores reused from completed CPU closeout.",
+  "category_method": {
+    "primary": "First matching regex in listed order, question text only; else other",
+    "rules": [
+      [
+        "counting",
+        "\\bhow many\\b|\\bnumber of\\b|\\bcount\\b"
+      ],
+      [
+        "text_or_symbol",
+        "\\bread\\b|\\bwritten\\b|\\bsay(?:s)?\\b|\\bspeed limit\\b|\\blicen[cs]e\\b|\\btext\\b|\\bword\\b"
+      ],
+      [
+        "spatial_direction",
+        "\\bdirection\\b|\\bfacing\\b|\\bcloser\\b|\\bclosest\\b|\\bfurther\\b|\\bfarther\\b|\\bnearest\\b|\\bfar away\\b|\\bdistance\\b|\\bleft\\b|\\bright\\b|\\bbehind\\b|\\bfront\\b|\\babove\\b|\\bbelow\\b|\\btaller\\b|\\bshorter\\b|\\bhigher\\b|\\blower\\b|\\bbetween\\b|\\bwhere\\b|\\bposition\\b|\\bopposite\\b|\\bwhich side\\b"
+      ],
+      [
+        "color",
+        "\\bcolou?r\\b"
+      ],
+      [
+        "state_action_or_presence",
+        "\\bdoing\\b|\\baction\\b|\\bactivity\\b|\\bwearing\\b|\\bopen\\b|\\bclosed\\b|\\bstanding\\b|\\bsitting\\b|\\bturning\\b|\\bmoving\\b|\\bparked\\b|\\bwalking\\b|\\bcrossing\\b|\\bcarrying\\b|\\bholding\\b|\\btraveling\\b|\\btravelling\\b|\\bstop\\b|\\btraffic\\b|\\bis there\\b|\\bare there\\b"
+      ]
+    ],
+    "post_hoc": true,
+    "validated_human_labels": false
+  },
+  "bootstrap": {
+    "unit": "parent image",
+    "resamples": 5000,
+    "seed": 20261120,
+    "estimator": "Question-weighted paired accuracy difference under parent-cluster resampling",
+    "interpretation": "Exploratory resampling interval; not multiplicity-adjusted or a population/causal guarantee."
+  },
+  "overall": {
+    "questions": 765,
+    "parents": 762,
+    "correct_counts": {
+      "full": 527,
+      "hawk20": 499,
+      "rres20": 496
+    },
+    "accuracy_percent": {
+      "full": 68.88888888888889,
+      "hawk20": 65.22875816993464,
+      "rres20": 64.83660130718954
+    },
+    "both_correct": 433,
+    "rres_only_correct": 63,
+    "hawk_only_correct": 66,
+    "neither_correct": 203,
+    "rres_minus_hawk_pp": -0.39215686274509803,
+    "paired_parent_bootstrap_95ci_pp": [
+      -3.2679738562091507,
+      2.600864894885131
+    ],
+    "full_hawk_rres_overlap": {
+      "000": 184,
+      "111": 421,
+      "001": 23,
+      "110": 47,
+      "101": 40,
+      "010": 19,
+      "100": 19,
+      "011": 12
+    }
+  },
+  "stratified": {
+    "category": {
+      "color": {
+        "questions": 16,
+        "parents": 16,
+        "correct_counts": {
+          "full": 13,
+          "hawk20": 13,
+          "rres20": 12
+        },
+        "accuracy_percent": {
+          "full": 81.25,
+          "hawk20": 81.25,
+          "rres20": 75.0
+        },
+        "both_correct": 12,
+        "rres_only_correct": 0,
+        "hawk_only_correct": 1,
+        "neither_correct": 3,
+        "rres_minus_hawk_pp": -6.25,
+        "paired_parent_bootstrap_95ci_pp": [
+          -18.75,
+          0.0
+        ],
+        "full_hawk_rres_overlap": {
+          "111": 12,
+          "000": 3,
+          "110": 1
+        }
+      },
+      "counting": {
+        "questions": 225,
+        "parents": 225,
+        "correct_counts": {
+          "full": 139,
+          "hawk20": 134,
+          "rres20": 121
+        },
+        "accuracy_percent": {
+          "full": 61.77777777777778,
+          "hawk20": 59.55555555555556,
+          "rres20": 53.77777777777778
+        },
+        "both_correct": 102,
+        "rres_only_correct": 19,
+        "hawk_only_correct": 32,
+        "neither_correct": 72,
+        "rres_minus_hawk_pp": -5.777777777777778,
+        "paired_parent_bootstrap_95ci_pp": [
+          -12.0,
+          0.4444444444444444
+        ],
+        "full_hawk_rres_overlap": {
+          "111": 95,
+          "000": 65,
+          "110": 23,
+          "101": 14,
+          "010": 9,
+          "100": 7,
+          "011": 7,
+          "001": 5
+        }
+      },
+      "other": {
+        "questions": 130,
+        "parents": 130,
+        "correct_counts": {
+          "full": 89,
+          "hawk20": 83,
+          "rres20": 89
+        },
+        "accuracy_percent": {
+          "full": 68.46153846153847,
+          "hawk20": 63.84615384615385,
+          "rres20": 68.46153846153847
+        },
+        "both_correct": 76,
+        "rres_only_correct": 13,
+        "hawk_only_correct": 7,
+        "neither_correct": 34,
+        "rres_minus_hawk_pp": 4.615384615384615,
+        "paired_parent_bootstrap_95ci_pp": [
+          -2.307692307692308,
+          11.538461538461538
+        ],
+        "full_hawk_rres_overlap": {
+          "000": 33,
+          "111": 74,
+          "110": 7,
+          "101": 7,
+          "001": 6,
+          "011": 2,
+          "100": 1
+        }
+      },
+      "spatial_direction": {
+        "questions": 308,
+        "parents": 308,
+        "correct_counts": {
+          "full": 227,
+          "hawk20": 211,
+          "rres20": 217
+        },
+        "accuracy_percent": {
+          "full": 73.7012987012987,
+          "hawk20": 68.50649350649351,
+          "rres20": 70.45454545454545
+        },
+        "both_correct": 192,
+        "rres_only_correct": 25,
+        "hawk_only_correct": 19,
+        "neither_correct": 72,
+        "rres_minus_hawk_pp": 1.948051948051948,
+        "paired_parent_bootstrap_95ci_pp": [
+          -2.272727272727273,
+          6.1688311688311686
+        ],
+        "full_hawk_rres_overlap": {
+          "000": 62,
+          "111": 189,
+          "001": 9,
+          "100": 10,
+          "101": 16,
+          "010": 7,
+          "011": 3,
+          "110": 12
+        }
+      },
+      "state_action_or_presence": {
+        "questions": 69,
+        "parents": 68,
+        "correct_counts": {
+          "full": 48,
+          "hawk20": 45,
+          "rres20": 45
+        },
+        "accuracy_percent": {
+          "full": 69.56521739130434,
+          "hawk20": 65.21739130434783,
+          "rres20": 65.21739130434783
+        },
+        "both_correct": 41,
+        "rres_only_correct": 4,
+        "hawk_only_correct": 4,
+        "neither_correct": 20,
+        "rres_minus_hawk_pp": 0.0,
+        "paired_parent_bootstrap_95ci_pp": [
+          -7.352941176470589,
+          7.352941176470589
+        ],
+        "full_hawk_rres_overlap": {
+          "000": 19,
+          "111": 41,
+          "100": 1,
+          "110": 3,
+          "101": 3,
+          "001": 1,
+          "010": 1
+        }
+      },
+      "text_or_symbol": {
+        "questions": 17,
+        "parents": 17,
+        "correct_counts": {
+          "full": 11,
+          "hawk20": 13,
+          "rres20": 12
+        },
+        "accuracy_percent": {
+          "full": 64.70588235294117,
+          "hawk20": 76.47058823529412,
+          "rres20": 70.58823529411765
+        },
+        "both_correct": 10,
+        "rres_only_correct": 2,
+        "hawk_only_correct": 3,
+        "neither_correct": 2,
+        "rres_minus_hawk_pp": -5.882352941176471,
+        "paired_parent_bootstrap_95ci_pp": [
+          -29.411764705882355,
+          17.647058823529413
+        ],
+        "full_hawk_rres_overlap": {
+          "111": 10,
+          "010": 2,
+          "110": 1,
+          "000": 2,
+          "001": 2
+        }
+      }
+    },
+    "orientation": {
+      "landscape": {
+        "questions": 590,
+        "parents": 588,
+        "correct_counts": {
+          "full": 390,
+          "hawk20": 371,
+          "rres20": 361
+        },
+        "accuracy_percent": {
+          "full": 66.10169491525424,
+          "hawk20": 62.88135593220339,
+          "rres20": 61.186440677966104
+        },
+        "both_correct": 314,
+        "rres_only_correct": 47,
+        "hawk_only_correct": 57,
+        "neither_correct": 172,
+        "rres_minus_hawk_pp": -1.694915254237288,
+        "paired_parent_bootstrap_95ci_pp": [
+          -5.076357222747999,
+          1.864406779661017
+        ],
+        "full_hawk_rres_overlap": {
+          "000": 155,
+          "111": 306,
+          "001": 19,
+          "101": 28,
+          "110": 39,
+          "100": 17,
+          "011": 8,
+          "010": 18
+        }
+      },
+      "portrait": {
+        "questions": 174,
+        "parents": 173,
+        "correct_counts": {
+          "full": 136,
+          "hawk20": 127,
+          "rres20": 134
+        },
+        "accuracy_percent": {
+          "full": 78.16091954022988,
+          "hawk20": 72.98850574712644,
+          "rres20": 77.01149425287356
+        },
+        "both_correct": 118,
+        "rres_only_correct": 16,
+        "hawk_only_correct": 9,
+        "neither_correct": 31,
+        "rres_minus_hawk_pp": 4.022988505747127,
+        "paired_parent_bootstrap_95ci_pp": [
+          -1.7241379310344827,
+          9.714285714285714
+        ],
+        "full_hawk_rres_overlap": {
+          "111": 114,
+          "001": 4,
+          "110": 8,
+          "101": 12,
+          "000": 29,
+          "010": 1,
+          "011": 4,
+          "100": 2
+        }
+      },
+      "square": {
+        "questions": 1,
+        "parents": 1,
+        "correct_counts": {
+          "full": 1,
+          "hawk20": 1,
+          "rres20": 1
+        },
+        "accuracy_percent": {
+          "full": 100.0,
+          "hawk20": 100.0,
+          "rres20": 100.0
+        },
+        "both_correct": 1,
+        "rres_only_correct": 0,
+        "hawk_only_correct": 0,
+        "neither_correct": 0,
+        "rres_minus_hawk_pp": 0.0,
+        "paired_parent_bootstrap_95ci_pp": [
+          0.0,
+          0.0
+        ],
+        "full_hawk_rres_overlap": {
+          "111": 1
+        }
+      }
+    },
+    "aspect_bin": {
+      "1.5_to_<2": {
+        "questions": 547,
+        "parents": 545,
+        "correct_counts": {
+          "full": 358,
+          "hawk20": 341,
+          "rres20": 331
+        },
+        "accuracy_percent": {
+          "full": 65.44789762340037,
+          "hawk20": 62.3400365630713,
+          "rres20": 60.51188299817185
+        },
+        "both_correct": 286,
+        "rres_only_correct": 45,
+        "hawk_only_correct": 55,
+        "neither_correct": 161,
+        "rres_minus_hawk_pp": -1.8281535648994516,
+        "paired_parent_bootstrap_95ci_pp": [
+          -5.301645338208409,
+          1.824817518248175
+        ],
+        "full_hawk_rres_overlap": {
+          "000": 147,
+          "111": 278,
+          "001": 18,
+          "101": 27,
+          "110": 39,
+          "100": 14,
+          "011": 8,
+          "010": 16
+        }
+      },
+      "<1.5": {
+        "questions": 189,
+        "parents": 189,
+        "correct_counts": {
+          "full": 148,
+          "hawk20": 137,
+          "rres20": 147
+        },
+        "accuracy_percent": {
+          "full": 78.3068783068783,
+          "hawk20": 72.48677248677248,
+          "rres20": 77.77777777777777
+        },
+        "both_correct": 129,
+        "rres_only_correct": 18,
+        "hawk_only_correct": 8,
+        "neither_correct": 34,
+        "rres_minus_hawk_pp": 5.291005291005291,
+        "paired_parent_bootstrap_95ci_pp": [
+          0.0,
+          10.582010582010582
+        ],
+        "full_hawk_rres_overlap": {
+          "111": 126,
+          "001": 5,
+          "110": 5,
+          "101": 13,
+          "010": 3,
+          "000": 30,
+          "011": 3,
+          "100": 4
+        }
+      },
+      ">=2": {
+        "questions": 29,
+        "parents": 28,
+        "correct_counts": {
+          "full": 21,
+          "hawk20": 21,
+          "rres20": 18
+        },
+        "accuracy_percent": {
+          "full": 72.41379310344827,
+          "hawk20": 72.41379310344827,
+          "rres20": 62.06896551724138
+        },
+        "both_correct": 18,
+        "rres_only_correct": 0,
+        "hawk_only_correct": 3,
+        "neither_correct": 8,
+        "rres_minus_hawk_pp": -10.344827586206897,
+        "paired_parent_bootstrap_95ci_pp": [
+          -23.333333333333332,
+          0.0
+        ],
+        "full_hawk_rres_overlap": {
+          "000": 7,
+          "111": 17,
+          "110": 3,
+          "011": 1,
+          "100": 1
+        }
+      }
+    },
+    "native_n_bin": {
+      "1281_to_2048": {
+        "questions": 644,
+        "parents": 641,
+        "correct_counts": {
+          "full": 433,
+          "hawk20": 413,
+          "rres20": 402
+        },
+        "accuracy_percent": {
+          "full": 67.2360248447205,
+          "hawk20": 64.1304347826087,
+          "rres20": 62.422360248447205
+        },
+        "both_correct": 352,
+        "rres_only_correct": 50,
+        "hawk_only_correct": 61,
+        "neither_correct": 181,
+        "rres_minus_hawk_pp": -1.7080745341614907,
+        "paired_parent_bootstrap_95ci_pp": [
+          -4.968944099378882,
+          1.4019238339627034
+        ],
+        "full_hawk_rres_overlap": {
+          "000": 163,
+          "111": 341,
+          "110": 44,
+          "001": 20,
+          "101": 30,
+          "100": 18,
+          "011": 11,
+          "010": 17
+        }
+      },
+      "2049_to_4096": {
+        "questions": 121,
+        "parents": 121,
+        "correct_counts": {
+          "full": 94,
+          "hawk20": 86,
+          "rres20": 94
+        },
+        "accuracy_percent": {
+          "full": 77.68595041322314,
+          "hawk20": 71.07438016528926,
+          "rres20": 77.68595041322314
+        },
+        "both_correct": 81,
+        "rres_only_correct": 13,
+        "hawk_only_correct": 5,
+        "neither_correct": 22,
+        "rres_minus_hawk_pp": 6.6115702479338845,
+        "paired_parent_bootstrap_95ci_pp": [
+          0.0,
+          13.223140495867769
+        ],
+        "full_hawk_rres_overlap": {
+          "111": 80,
+          "001": 3,
+          "101": 10,
+          "010": 2,
+          "000": 21,
+          "011": 1,
+          "100": 1,
+          "110": 3
+        }
+      }
+    }
+  },
+  "geometry_by_outcome": {
+    "both_correct": {
+      "questions": 433,
+      "native_n": {
+        "median": 1768,
+        "mean": 1799.122401847575
+      },
+      "source_pixels": {
+        "median": 1358224,
+        "mean": 1334337.6928406467
+      },
+      "aspect_ratio_long_short": {
+        "median": 1.5437100213219617,
+        "mean": 1.5071809381588441
+      },
+      "rres_over_full_token_ratio": {
+        "median": 0.19513574660633484,
+        "mean": 0.19231593396238675
+      },
+      "rres_over_hawk_token_ratio": {
+        "median": 0.9745762711864406,
+        "mean": 0.9606830567153608
+      },
+      "rres_encoder_over_source_area": {
+        "median": 0.19914240949946402,
+        "mean": 0.22066815156704278
+      }
+    },
+    "rres_only": {
+      "questions": 63,
+      "native_n": {
+        "median": 1768,
+        "mean": 1842.3174603174602
+      },
+      "source_pixels": {
+        "median": 1358224,
+        "mean": 1387382.111111111
+      },
+      "aspect_ratio_long_short": {
+        "median": 1.5437100213219617,
+        "mean": 1.4855157306718774
+      },
+      "rres_over_full_token_ratio": {
+        "median": 0.19513574660633484,
+        "mean": 0.1932016509702211
+      },
+      "rres_over_hawk_token_ratio": {
+        "median": 0.9745762711864406,
+        "mean": 0.9651248351539665
+      },
+      "rres_encoder_over_source_area": {
+        "median": 0.19914240949946402,
+        "mean": 0.21211098516165192
+      }
+    },
+    "hawk_only": {
+      "questions": 66,
+      "native_n": {
+        "median": 1768.0,
+        "mean": 1758.5454545454545
+      },
+      "source_pixels": {
+        "median": 1358224.0,
+        "mean": 1323312.0909090908
+      },
+      "aspect_ratio_long_short": {
+        "median": 1.5437100213219617,
+        "mean": 1.5510029729759962
+      },
+      "rres_over_full_token_ratio": {
+        "median": 0.19513574660633484,
+        "mean": 0.19322796913094661
+      },
+      "rres_over_hawk_token_ratio": {
+        "median": 0.9745762711864406,
+        "mean": 0.9651940438932887
+      },
+      "rres_encoder_over_source_area": {
+        "median": 0.19914240949946402,
+        "mean": 0.21008056224710656
+      }
+    },
+    "neither_correct": {
+      "questions": 203,
+      "native_n": {
+        "median": 1768,
+        "mean": 1780.7487684729065
+      },
+      "source_pixels": {
+        "median": 1358224,
+        "mean": 1348699.6600985222
+      },
+      "aspect_ratio_long_short": {
+        "median": 1.5437100213219617,
+        "mean": 1.527859625610654
+      },
+      "rres_over_full_token_ratio": {
+        "median": 0.19513574660633484,
+        "mean": 0.19359264779538118
+      },
+      "rres_over_hawk_token_ratio": {
+        "median": 0.9745762711864406,
+        "mean": 0.9669855523745872
+      },
+      "rres_encoder_over_source_area": {
+        "median": 0.19914240949946402,
+        "mean": 0.2075815715666455
+      }
+    }
+  },
+  "prediction_agreement": {
+    "hawk20": 648,
+    "rres20": 636
+  },
+  "rres_hawk_same_extracted": 606,
+  "unresolved_mcq_by_arm": {
+    "full": 16,
+    "hawk20": 17,
+    "rres20": 17
+  },
+  "unresolved_in_discordant_pairs": {
+    "rres_only": {
+      "full": 3,
+      "hawk20": 4,
+      "rres20": 0
+    },
+    "hawk_only": {
+      "full": 2,
+      "hawk20": 0,
+      "rres20": 4
+    }
+  },
+  "geometry_overview": {
+    "source_size_top8": [
+      {
+        "width": 1448,
+        "height": 938,
+        "questions": 529
+      },
+      {
+        "width": 1152,
+        "height": 1536,
+        "questions": 95
+      },
+      {
+        "width": 726,
+        "height": 1536,
+        "questions": 22
+      },
+      {
+        "width": 1536,
+        "height": 1152,
+        "questions": 18
+      },
+      {
+        "width": 540,
+        "height": 720,
+        "questions": 17
+      },
+      {
+        "width": 625,
+        "height": 833,
+        "questions": 14
+      },
+      {
+        "width": 720,
+        "height": 540,
+        "questions": 13
+      },
+      {
+        "width": 1536,
+        "height": 726,
+        "questions": 6
+      }
+    ],
+    "ranges": {
+      "native_n": [
+        1287,
+        2750
+      ],
+      "hawk_k": [
+        258,
+        550
+      ],
+      "rres_n": [
+        234,
+        528
+      ],
+      "rres_over_full_token_ratio": [
+        0.17972350230414746,
+        0.19753086419753085
+      ],
+      "rres_over_hawk_token_ratio": [
+        0.896551724137931,
+        0.987146529562982
+      ]
+    },
+    "rres_has_fewer_visual_tokens_than_hawk_questions": 765,
+    "verified_same_source_image_and_prompt": true,
+    "full_hawk_native_geometry_equal": true
+  },
+  "example_selection": "Two hash-first examples in each rres-only/hawk-only × Full incorrect/correct stratum: eight examples; deliberately balanced, not representative.",
+  "limitations": [
+    "Single backbone, one fixed release/runtime and one public benchmark; no population or cross-model claim.",
+    "Question categories are post-hoc transparent lexical heuristics, not validated semantic annotations.",
+    "Geometry strata are observational and confounded by question/image content; they do not establish resolution or selector causality.",
+    "No evidence here about attention mass, retained object coverage, effective object pixels, or per-head causal mechanisms.",
+    "Full is an additional fallible method, not ground truth; official answer labels define native correctness.",
+    "Selected visual examples and AI image inspection are qualitative audits, not independent confirmation or changed scoring."
+  ]
+}

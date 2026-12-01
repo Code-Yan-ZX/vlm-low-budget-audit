@@ -1,0 +1,1154 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/chat_template.json",
+      "size": 1050,
+      "sha256": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96",
+      "roles": [
+        "model_metadata"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/config.json",
+      "size": 1374,
+      "sha256": "77d9ec7321cc572e3579e2c84799c9cadaded63c49ce93b101733349fc330c43",
+      "roles": [
+        "model_metadata"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "77d9ec7321cc572e3579e2c84799c9cadaded63c49ce93b101733349fc330c43"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/generation_config.json",
+      "size": 216,
+      "sha256": "0a3aea82869fe29f20dc95ccf3e2bcff380eca1f5ad6447a4a4b37110b08e43e",
+      "roles": [
+        "model_metadata"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "0a3aea82869fe29f20dc95ccf3e2bcff380eca1f5ad6447a4a4b37110b08e43e"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/merges.txt",
+      "size": 1671839,
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "roles": [
+        "model_metadata"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/model-00001-of-00005.safetensors",
+      "size": 3900233256,
+      "sha256": "e97b877e47fde53a6c6e77aafb36e58e91ee9d95c4a3eeac6f1b5c0e6a1c986e",
+      "mtime_ns": 1784022690725155614,
+      "verified_weight_stat": true,
+      "byte_hash_verified_in": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v1.json",
+      "roles": [
+        "model_weight"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_freeze_sha256": "9138c7ca42308b1fa37f096d2f3971269bf5ca5b900b0371165ae1e6a6b98ae0",
+      "verification_policy": "Reuse prior byte SHA; current size and mtime_ns must match"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/model-00002-of-00005.safetensors",
+      "size": 3864726320,
+      "sha256": "a9a300a43b4724eee2abe7c18ceb26768d0ab011eb0cad19d9bfd2476a24d024",
+      "mtime_ns": 1784022943372807703,
+      "verified_weight_stat": true,
+      "byte_hash_verified_in": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v1.json",
+      "roles": [
+        "model_weight"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_freeze_sha256": "9138c7ca42308b1fa37f096d2f3971269bf5ca5b900b0371165ae1e6a6b98ae0",
+      "verification_policy": "Reuse prior byte SHA; current size and mtime_ns must match"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/model-00003-of-00005.safetensors",
+      "size": 3864726424,
+      "sha256": "111223d173e00bbee81cba1216fad28668df3476706b7fd26f4d5b50f8b3a507",
+      "mtime_ns": 1784022686757161821,
+      "verified_weight_stat": true,
+      "byte_hash_verified_in": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v1.json",
+      "roles": [
+        "model_weight"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_freeze_sha256": "9138c7ca42308b1fa37f096d2f3971269bf5ca5b900b0371165ae1e6a6b98ae0",
+      "verification_policy": "Reuse prior byte SHA; current size and mtime_ns must match"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/model-00004-of-00005.safetensors",
+      "size": 3864733680,
+      "sha256": "ef47f634fa57d46ee134edcc09f34085a47da1e16c12a2abe0d67118be6d72ed",
+      "mtime_ns": 1784022669137189711,
+      "verified_weight_stat": true,
+      "byte_hash_verified_in": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v1.json",
+      "roles": [
+        "model_weight"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_freeze_sha256": "9138c7ca42308b1fa37f096d2f3971269bf5ca5b900b0371165ae1e6a6b98ae0",
+      "verification_policy": "Reuse prior byte SHA; current size and mtime_ns must match"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/model-00005-of-00005.safetensors",
+      "size": 1089994880,
+      "sha256": "0c859795ad3a627a9b95bcb762e059d5b768a4a36fdd4affeff269d93fdecc67",
+      "mtime_ns": 1784022528713433392,
+      "verified_weight_stat": true,
+      "byte_hash_verified_in": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v1.json",
+      "roles": [
+        "model_weight"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_freeze_sha256": "9138c7ca42308b1fa37f096d2f3971269bf5ca5b900b0371165ae1e6a6b98ae0",
+      "verification_policy": "Reuse prior byte SHA; current size and mtime_ns must match"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/model.safetensors.index.json",
+      "size": 57619,
+      "sha256": "73b333b0b16e5286ddba615d2caebcd495cf7e616f52eb217a81781393d79de9",
+      "roles": [
+        "model_metadata"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "73b333b0b16e5286ddba615d2caebcd495cf7e616f52eb217a81781393d79de9"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/preprocessor_config.json",
+      "size": 350,
+      "sha256": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0",
+      "roles": [
+        "model_metadata"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/tokenizer.json",
+      "size": 7031645,
+      "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "roles": [
+        "model_metadata"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/tokenizer_config.json",
+      "size": 5702,
+      "sha256": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56",
+      "roles": [
+        "model_metadata"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/vocab.json",
+      "size": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "roles": [
+        "model_metadata"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.github/workflows/ci.yml",
+      "size": 636,
+      "sha256": "4301af1a02fb0ff0695701e9b0e6c9977bc4ad7f8031a0610512c59e25b38ed7",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "4301af1a02fb0ff0695701e9b0e6c9977bc4ad7f8031a0610512c59e25b38ed7"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.gitignore",
+      "size": 261,
+      "sha256": "edcb0a10c4d2184106a1de6531aa9cdd7bce5f5cb8155e0c25784d9c38663571",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "edcb0a10c4d2184106a1de6531aa9cdd7bce5f5cb8155e0c25784d9c38663571"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/hawk-patch-manifest.json",
+      "size": 585,
+      "sha256": "f922a58e3655b83c4ddd2af7b3dcab00118e9f855720f6aeda2ef4c3ed41f233",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "f922a58e3655b83c4ddd2af7b3dcab00118e9f855720f6aeda2ef4c3ed41f233"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/qwen_vl_utils/vision_process.py",
+      "size": 19129,
+      "sha256": "77a14dda7d6f3ddf1a1280c75d14f3424155d409296accdee8fb7ebbe883866e",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "77a14dda7d6f3ddf1a1280c75d14f3424155d409296accdee8fb7ebbe883866e"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/cache_utils.py",
+      "size": 119524,
+      "sha256": "948b63ada8229fa46cc0d6eb28bf9a4f2e0a4721c1eb1b1d19b967019d96e4ac",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "948b63ada8229fa46cc0d6eb28bf9a4f2e0a4721c1eb1b1d19b967019d96e4ac"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/generation/configuration_utils.py",
+      "size": 86166,
+      "sha256": "926502e8699178eafa4887518ec6f1fa284edb9f6208817c24b6766502105631",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "926502e8699178eafa4887518ec6f1fa284edb9f6208817c24b6766502105631"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/generation/logits_process.py",
+      "size": 139046,
+      "sha256": "08fe390ae65440b666497b7a469f5f20b2ef0ed215e552d252f0b278dc91149f",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "08fe390ae65440b666497b7a469f5f20b2ef0ed215e552d252f0b278dc91149f"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/generation/stopping_criteria.py",
+      "size": 28951,
+      "sha256": "f55e255d3d704b641a7d8a42a59d78ef2e78d226d1e177c3b2dd3ff5141f0868",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "f55e255d3d704b641a7d8a42a59d78ef2e78d226d1e177c3b2dd3ff5141f0868"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/generation/utils.py",
+      "size": 290466,
+      "sha256": "d41edd728b20578a49a47b6e393b458b68af26235d246d796a5c056eab306483",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "d41edd728b20578a49a47b6e393b458b68af26235d246d796a5c056eab306483"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/models/qwen2_5_vl/configuration_qwen2_5_vl.py",
+      "size": 16516,
+      "sha256": "b988f407143b21854ed2064efabe3d38a432a9f36131001682819a1ac49222eb",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "b988f407143b21854ed2064efabe3d38a432a9f36131001682819a1ac49222eb"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py",
+      "size": 106553,
+      "sha256": "5f2ed3702008df1379f4f4c00fdbc00450ca54479e2b3dc9f1d742c5f4674ff7",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "5f2ed3702008df1379f4f4c00fdbc00450ca54479e2b3dc9f1d742c5f4674ff7"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/models/qwen2_5_vl/processing_qwen2_5_vl.py",
+      "size": 13139,
+      "sha256": "0653f504d37d6ac9fd60a9acef1562e2108fa7cd0e026ff4b7b593249784eb17",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "0653f504d37d6ac9fd60a9acef1562e2108fa7cd0e026ff4b7b593249784eb17"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/models/qwen2_vl/image_processing_qwen2_vl.py",
+      "size": 25249,
+      "sha256": "a9cdb5564063d600de2dd1c16b589452da7869566063fa23f7eebc884604cdc1",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "a9cdb5564063d600de2dd1c16b589452da7869566063fa23f7eebc884604cdc1"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/CITATION.cff",
+      "size": 1845,
+      "sha256": "44d75209a8c3893f2b55a2b20095330be7353b411e76392a3eb8019e87ba8eb2",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "44d75209a8c3893f2b55a2b20095330be7353b411e76392a3eb8019e87ba8eb2"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/CONTRIBUTING.md",
+      "size": 845,
+      "sha256": "e70516a4dcb2f577ab52f570dad507d2b58a7ec1d7bb3144802a8838028fe8b0",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "e70516a4dcb2f577ab52f570dad507d2b58a7ec1d7bb3144802a8838028fe8b0"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/LICENSE",
+      "size": 10173,
+      "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/Makefile",
+      "size": 1149,
+      "sha256": "bf063fed30221897d600c5a28e0a0448644d79b270919ce1cbffab36239aaaf3",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "bf063fed30221897d600c5a28e0a0448644d79b270919ce1cbffab36239aaaf3"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/README.md",
+      "size": 9749,
+      "sha256": "0aba52c8de502fe99f06a91c77d30bb6e97c1b6258fba28b6b15b75bef59b842",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "0aba52c8de502fe99f06a91c77d30bb6e97c1b6258fba28b6b15b75bef59b842"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/README_zh.md",
+      "size": 5562,
+      "sha256": "e0a92d11fd85c9e185de182b138258bcd6c0e307ee093c17371a4cf277fc58f7",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "e0a92d11fd85c9e185de182b138258bcd6c0e307ee093c17371a4cf277fc58f7"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/assets/cvpr2026_radar.png",
+      "size": 674038,
+      "sha256": "3e7a15da5506131b8704b8b03e042d952e1f0d56d59c59167c2c0b9f8f57fa5c",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "3e7a15da5506131b8704b8b03e042d952e1f0d56d59c59167c2c0b9f8f57fa5c"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/assets/method.png",
+      "size": 1356401,
+      "sha256": "8735b036a4aad82eab3c05d69c904c9d238aeceb1ed3dddd418137c020ff6400",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "8735b036a4aad82eab3c05d69c904c9d238aeceb1ed3dddd418137c020ff6400"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/assets/smoke_test.png",
+      "size": 6282,
+      "sha256": "1c728d647bc890a9be54227e09192f39a453dd6b0df98d0a1dc0017218e35a53",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "1c728d647bc890a9be54227e09192f39a453dd6b0df98d0a1dc0017218e35a53"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/pyproject.toml",
+      "size": 1246,
+      "sha256": "84ce556ab11bcef90d5a3b2a5160aa378642911de304e995e3eaa19a7f20fa0b",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "84ce556ab11bcef90d5a3b2a5160aa378642911de304e995e3eaa19a7f20fa0b"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/requirements.txt",
+      "size": 251,
+      "sha256": "c152d3f3cdb0b0833e0ca7797c7f405225409424afba59bb1e40aeb2e2d91773",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "c152d3f3cdb0b0833e0ca7797c7f405225409424afba59bb1e40aeb2e2d91773"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/create_smoke_image.py",
+      "size": 1897,
+      "sha256": "10177fb3fd0ffb8b6c1c9394980fa33959a4526e5bf979aee2e1e40c8b5b985a",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "10177fb3fd0ffb8b6c1c9394980fa33959a4526e5bf979aee2e1e40c8b5b985a"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/download_model.py",
+      "size": 977,
+      "sha256": "88580b69c30bf7787d5a52a4816d15b888213462f9857a863b026670bc68d65d",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "88580b69c30bf7787d5a52a4816d15b888213462f9857a863b026670bc68d65d"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/evaluate.py",
+      "size": 5491,
+      "sha256": "b90c6b67eb825eb56ea9763b9a82da1dc3428619bbf7e98b7ed822effbeef1c3",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "b90c6b67eb825eb56ea9763b9a82da1dc3428619bbf7e98b7ed822effbeef1c3"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/evaluate_vlmeval.sh",
+      "size": 6193,
+      "sha256": "bfe5182e2af02a292dae4e3220a4593be41bd3823adbe53bcfb150c88c81c0dd",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "bfe5182e2af02a292dae4e3220a4593be41bd3823adbe53bcfb150c88c81c0dd"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/infer.py",
+      "size": 4781,
+      "sha256": "5d30ede93e7d769af65a17657022361f7e261afa67610c9f12c91fb4179b1ea2",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "5d30ede93e7d769af65a17657022361f7e261afa67610c9f12c91fb4179b1ea2"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/patch_transformers.py",
+      "size": 12756,
+      "sha256": "575da557e9d5da6e363135d780c0acc032d0b0d08f53a60e38a40ec0b9cc4442",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "575da557e9d5da6e363135d780c0acc032d0b0d08f53a60e38a40ec0b9cc4442"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/patch_vlmevalkit.py",
+      "size": 1517,
+      "sha256": "a46dcb5b5a1d64e8f72f3221ec34e24e5b11a0e27ab63fc5bc943efb4ada272f",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "a46dcb5b5a1d64e8f72f3221ec34e24e5b11a0e27ab63fc5bc943efb4ada272f"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/prepare_chartqa_hf.py",
+      "size": 2860,
+      "sha256": "0dcffb2240beb082b08c18192a23d2573afb45dbd790a23dde69c9562d0ab37b",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "0dcffb2240beb082b08c18192a23d2573afb45dbd790a23dde69c9562d0ab37b"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/prepare_mme_hf.py",
+      "size": 3960,
+      "sha256": "c8f01bcfbc85f068e67c3fdcfcd296777f098dc0325bd00e47df2ed55a9e3e05",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "c8f01bcfbc85f068e67c3fdcfcd296777f098dc0325bd00e47df2ed55a9e3e05"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/prepare_textvqa_hf.py",
+      "size": 3755,
+      "sha256": "d961c20eeed3435a7c53d33cb6daa66818decdd55991e66ddc0c694a5053961b",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "d961c20eeed3435a7c53d33cb6daa66818decdd55991e66ddc0c694a5053961b"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/prepare_vlmeval_datasets.py",
+      "size": 6634,
+      "sha256": "f55b9840705bde04f9dd138752d96746021d7b635f6ce71c0a118893574634ae",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "f55b9840705bde04f9dd138752d96746021d7b635f6ce71c0a118893574634ae"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/run.sh",
+      "size": 448,
+      "sha256": "4a483969cf379044d5c6dfe7bc7f447f54765093de6ea83430d6fc4d4f03445d",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "4a483969cf379044d5c6dfe7bc7f447f54765093de6ea83430d6fc4d4f03445d"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/run_vlmeval.py",
+      "size": 1754,
+      "sha256": "952cd064a6019e5e29927739bea59e9e9e29fb52ae83247877b23b0724a33139",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "952cd064a6019e5e29927739bea59e9e9e29fb52ae83247877b23b0724a33139"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/setup_runtime.sh",
+      "size": 1244,
+      "sha256": "ce62944de21e8e2e9854bae8a97d5381fd7fa37607ddb97c92e3d9b260f23b3b",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "ce62944de21e8e2e9854bae8a97d5381fd7fa37607ddb97c92e3d9b260f23b3b"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/setup_vlmevalkit.sh",
+      "size": 1478,
+      "sha256": "fca8056f207bf4e25980b621e8d8afcb3d8ba3e8da383a154bfe56414d3c8cd2",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "fca8056f207bf4e25980b621e8d8afcb3d8ba3e8da383a154bfe56414d3c8cd2"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/summarize_vlmeval.py",
+      "size": 8701,
+      "sha256": "0c2f4268261babb6e9ed8cdf7587e155a65bfa5d6ec71db28a4cf61ad9047142",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "0c2f4268261babb6e9ed8cdf7587e155a65bfa5d6ec71db28a4cf61ad9047142"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/src/hawk/__init__.py",
+      "size": 453,
+      "sha256": "0ec108b0cbe8b0ad6b85109c1563e2860510b5a3146973e6247aca5c342c12e3",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "0ec108b0cbe8b0ad6b85109c1563e2860510b5a3146973e6247aca5c342c12e3"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/src/hawk/config.py",
+      "size": 2013,
+      "sha256": "b7f66434a35becde84f849c0aa161d1d8c33ac7f16858ccd3740fe9f70537381",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "b7f66434a35becde84f849c0aa161d1d8c33ac7f16858ccd3740fe9f70537381"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/src/hawk/integration.py",
+      "size": 1495,
+      "sha256": "d2027111c04d30b55d131141bca5fbe37a62bcbad87219e866635894d3e97b39",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "d2027111c04d30b55d131141bca5fbe37a62bcbad87219e866635894d3e97b39"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/src/hawk/pruning.py",
+      "size": 12688,
+      "sha256": "d1bae73c832ae9229b3c413ed240f2189e21a26b7f9d1d817d9dc0083c766d86",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "d1bae73c832ae9229b3c413ed240f2189e21a26b7f9d1d817d9dc0083c766d86"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/src/hawk/vlmeval_adapter.py",
+      "size": 8740,
+      "sha256": "273ee993cbcd40d00b112d2728337061750299be0295b7deac154fe51ab44743",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "273ee993cbcd40d00b112d2728337061750299be0295b7deac154fe51ab44743"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/tests/test_config.py",
+      "size": 1177,
+      "sha256": "d10f930f9938b73d0dd517c2252d9ab9bffb82624c6c98433e6c31e72eb57910",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "d10f930f9938b73d0dd517c2252d9ab9bffb82624c6c98433e6c31e72eb57910"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/tests/test_evaluate.py",
+      "size": 1060,
+      "sha256": "0d328272afa65341cb954b8f444a3c722cd450c7744bda4676a0f26a24a3c4b1",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "0d328272afa65341cb954b8f444a3c722cd450c7744bda4676a0f26a24a3c4b1"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/tests/test_patcher.py",
+      "size": 1927,
+      "sha256": "6bc03537f9b76fc7ec160c9425f5a0342e18ac40e23e6d9fa6b6808abfbd3920",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "6bc03537f9b76fc7ec160c9425f5a0342e18ac40e23e6d9fa6b6808abfbd3920"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/tests/test_pruning.py",
+      "size": 3133,
+      "sha256": "614763d80a990677ffe7dc890d3955609ff4f0ce86818829d9badf9aa24995fa",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "614763d80a990677ffe7dc890d3955609ff4f0ce86818829d9badf9aa24995fa"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/1092c8c58355bd2216ea7be7771b5542887326fc8cd60678d33032ff7b6481aa.jpg",
+      "size": 123958,
+      "sha256": "1092c8c58355bd2216ea7be7771b5542887326fc8cd60678d33032ff7b6481aa"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/71e0903fa0fdd0de578cb23dfa92a7de3f6f75087abd33951234370d1232c40f.jpg",
+      "size": 258400,
+      "sha256": "71e0903fa0fdd0de578cb23dfa92a7de3f6f75087abd33951234370d1232c40f"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/79096aa28bced830cd5fc5f43ed78172a3e512af1af3529e6080cf615b5b31d3.jpg",
+      "size": 298197,
+      "sha256": "79096aa28bced830cd5fc5f43ed78172a3e512af1af3529e6080cf615b5b31d3"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/8199a163d6f6d082362d094f761cf8428925ae0682bbb562245e1769523e08db.jpg",
+      "size": 428319,
+      "sha256": "8199a163d6f6d082362d094f761cf8428925ae0682bbb562245e1769523e08db"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/ab1f9b64af16117d114a764ae1d22a92d65dae88e3644ca1d1352660bfaef1e8.jpg",
+      "size": 38510,
+      "sha256": "ab1f9b64af16117d114a764ae1d22a92d65dae88e3644ca1d1352660bfaef1e8"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/efeb4485e0350c807b31ae17d5265387591ca9678cdb1e928e22cd3407e28025.jpg",
+      "size": 391780,
+      "sha256": "efeb4485e0350c807b31ae17d5265387591ca9678cdb1e928e22cd3407e28025"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/1613aaa0799b729dd1da94e894941112438be6bc2af4b1455923ab69777b5a15.jpg",
+      "size": 104061,
+      "sha256": "1613aaa0799b729dd1da94e894941112438be6bc2af4b1455923ab69777b5a15"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/1b06a7b43bf26437555668e32cdb74ee56969ca3c9c4ce63f955b40cbb6919de.jpg",
+      "size": 122103,
+      "sha256": "1b06a7b43bf26437555668e32cdb74ee56969ca3c9c4ce63f955b40cbb6919de"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/215369b1dab9b8ef40fe26b60da2b46660316af45c07897c1ebf811f36b83463.jpg",
+      "size": 116165,
+      "sha256": "215369b1dab9b8ef40fe26b60da2b46660316af45c07897c1ebf811f36b83463"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/30076ab12179825422df088a03beda04b351fa3e6c235cf95b08513c4a7b8c62.jpg",
+      "size": 78175,
+      "sha256": "30076ab12179825422df088a03beda04b351fa3e6c235cf95b08513c4a7b8c62"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/40f0b2b5ab67fb806fdb7ed14469c740879f5807e49c9056c3f0ee7532fba6dd.jpg",
+      "size": 463909,
+      "sha256": "40f0b2b5ab67fb806fdb7ed14469c740879f5807e49c9056c3f0ee7532fba6dd"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/4cbade743c81a3420ca7b5d38d6e873066835472162f2e8710dcee83ba0eeb2c.jpg",
+      "size": 939465,
+      "sha256": "4cbade743c81a3420ca7b5d38d6e873066835472162f2e8710dcee83ba0eeb2c"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/5f5a12a6217f747ef2d3dd16576a93f6c025e84bc616346c7b28dc3fb1876cfa.jpg",
+      "size": 167693,
+      "sha256": "5f5a12a6217f747ef2d3dd16576a93f6c025e84bc616346c7b28dc3fb1876cfa"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/603383dbbfccee396c98c80a13f672d47cf27ef2631e5d0bc562e106f58eb6a9.jpg",
+      "size": 630323,
+      "sha256": "603383dbbfccee396c98c80a13f672d47cf27ef2631e5d0bc562e106f58eb6a9"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/805c8701128c859a18cb37cf42650d1823127ba0829edbc62e00cca7ccf83b07.jpg",
+      "size": 260504,
+      "sha256": "805c8701128c859a18cb37cf42650d1823127ba0829edbc62e00cca7ccf83b07"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/888c51c7cb80bca18a5887361b07123b7c6feb28fa5efabe612ff731f1cd7b26.jpg",
+      "size": 357024,
+      "sha256": "888c51c7cb80bca18a5887361b07123b7c6feb28fa5efabe612ff731f1cd7b26"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/93bcd394814421cfe960c2b5968578f8d96f560363d6bbfc97525dfedff1b1b0.jpg",
+      "size": 280628,
+      "sha256": "93bcd394814421cfe960c2b5968578f8d96f560363d6bbfc97525dfedff1b1b0"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/abeb23a6bbd33acc6b55b0ff4d9fa19448ea1405a0846b1c09d95ec1cf7e0ff8.jpg",
+      "size": 794868,
+      "sha256": "abeb23a6bbd33acc6b55b0ff4d9fa19448ea1405a0846b1c09d95ec1cf7e0ff8"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/b0a10a73742441d4c8592db718c173612e42ccb08ef36914eba57651d1318feb.jpg",
+      "size": 158222,
+      "sha256": "b0a10a73742441d4c8592db718c173612e42ccb08ef36914eba57651d1318feb"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/dbfd38c5f92961d9cdc60f49b6f565a217bfc4f284d5917375dc151b6f36ccb5.jpg",
+      "size": 687828,
+      "sha256": "dbfd38c5f92961d9cdc60f49b6f565a217bfc4f284d5917375dc151b6f36ccb5"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/e789892a263051882f1b6a44e19ce00aef60a3b0318293c89a35aa00d563c857.jpg",
+      "size": 155751,
+      "sha256": "e789892a263051882f1b6a44e19ce00aef60a3b0318293c89a35aa00d563c857"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/f8565a48f53d016c488943667e1f00dcedd278e100c0226c9872f623a6b7cb45.jpg",
+      "size": 363873,
+      "sha256": "f8565a48f53d016c488943667e1f00dcedd278e100c0226c9872f623a6b7cb45"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_foveated_canvas/run_20261126/cpu_data_audit.json",
+      "size": 712,
+      "sha256": "9aaf32ee55baeafa3af23cbb8cd880fb39bc1593ee4e442ad2650f2206ffdd62"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_foveated_canvas/run_20261126/manifest.json",
+      "size": 63062,
+      "sha256": "4e8ec2882af07d70e15d2c45cd16f7170a86c05e33932fd148808a63f03629a3"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_foveated_canvas/run_20261126/snapshot/Qwen_vl/model/pruner.py",
+      "size": 11228,
+      "sha256": "bf809614c207142b8a4fc945f29a8828688c88a2896ebd349d55c4a0b1a917e6"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_foveated_canvas/run_20261126/snapshot/Qwen_vl/scripts/hawk_full/analyze_full.py",
+      "size": 57109,
+      "sha256": "c399a5dd31623dab26cfa721cb0f57ebd465c1d45e902b2ca170720c877f6b7f"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_foveated_canvas/run_20261126/snapshot/Qwen_vl/scripts/hawk_full/engine.py",
+      "size": 31373,
+      "sha256": "f21f4f94774718c1962d1548694b5c989a1c7a7399d39ffcb998d5660852e876"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_foveated_canvas/run_20261126/snapshot/Qwen_vl/scripts/hawk_full/resources.py",
+      "size": 4853,
+      "sha256": "64c5b9237350350fd9fda095dc392c12f71c4b92e394b79c1604b8001709a036"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_foveated_canvas/run_20261126/snapshot/Qwen_vl/scripts/hawk_full/storage.py",
+      "size": 6688,
+      "sha256": "def966fc990c8c8de057cbeb6849d3da717f55781514c57055ebec7ef8bb60a0"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_foveated_canvas/run_20261126/snapshot/Qwen_vl/scripts/hawk_full/variants.py",
+      "size": 19224,
+      "sha256": "1f71242df726f66486aff6b59acad8894dedad9f8aee0187663cc984a3181d8f"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_foveated_canvas/run_20261126/snapshot/Qwen_vl/scripts/rres_foveated_canvas/analyze.py",
+      "size": 23116,
+      "sha256": "a27952b05ef1921746e83056556f67f5d066c3ea79160bc63aa91bc7862c02f5"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_foveated_canvas/run_20261126/snapshot/Qwen_vl/scripts/rres_foveated_canvas/data.py",
+      "size": 10101,
+      "sha256": "d905a21ab959e7650b8cb5f9b52cab9aef813e357f558c1fc8285f85eee4eb13"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_foveated_canvas/run_20261126/snapshot/Qwen_vl/scripts/rres_foveated_canvas/run.py",
+      "size": 19443,
+      "sha256": "12e8371feb0e31918254e6457e6e9ec22bb3872de0e81d7e09d65e3633814615"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_foveated_canvas/run_20261126/snapshot/Qwen_vl/scripts/rres_foveated_canvas/test_warp.py",
+      "size": 2427,
+      "sha256": "e1d8d400feeffe9919bbefa2c2376075e75c36df37e3d4a86530cd1d83335cec"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_foveated_canvas/run_20261126/snapshot/Qwen_vl/scripts/rres_foveated_canvas/warp.py",
+      "size": 5342,
+      "sha256": "56dcd27d7e869a21fe1d70e98f4226fc3007b7f0953cc30b8344e657738c1757"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_foveated_canvas/run_20261126/snapshot/Qwen_vl/scripts/rres_repair/common.py",
+      "size": 2508,
+      "sha256": "8db0d63c3f40de7195f005d5e298b7712fd1cb3bd8e3b9b6995023aba19b1192"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_foveated_canvas/run_20261126/snapshot/Qwen_vl/scripts/rres_repair/telemetry.py",
+      "size": 1783,
+      "sha256": "9777ea578645eee3e0eb398b343e3912248cc3ff0480616dbeb9aeacf463ede2"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_foveated_canvas/run_20261126/snapshot/navigation/AGENTS.md",
+      "size": 4003,
+      "sha256": "05c5665c8699cc066790868060b651b5c8b562d09291aa29eb6093dc61c5c635"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_foveated_canvas/run_20261126/snapshot/navigation/docs/RESEARCH_CURRENT.md",
+      "size": 68200,
+      "sha256": "b5e45f897cff5ca87b2a9a90cefa04fb3f0ac8f2fe360977ee40866b3aea5c32"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_foveated_canvas/run_20261126/snapshot/navigation/docs/rres_foveated_canvas_prereg_20261126.md",
+      "size": 3614,
+      "sha256": "9c69ea81823f2534dfb9e50bf50df77f7b77103269d512a48f2114bd8048e5a0"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_foveated_canvas/run_20261126/targets_private.json",
+      "size": 64608,
+      "sha256": "9bfd0ebe0a9dfb7a3482c7d57068013d7b8811144b4818d80f39466c60858f76"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_foveated_canvas/run_20261126/views.json",
+      "size": 252336,
+      "sha256": "875e2fd92ad2dc07d626955661398eafda346262f184f3f05e43e0c1d52d4166"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_late_relocalization/run_20261124/freeze.json",
+      "size": 27785,
+      "sha256": "f7b3ff9c90ce8b91c2090aa599060013393ff82b5469138beb325924f78a23e9"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_late_relocalization/run_20261124/panel.json",
+      "size": 100607,
+      "sha256": "7479b742c8503e1ea844ca84ef7192c84206967af2105b79f239f0c1cf649100"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_late_relocalization/run_20261124/requests.sqlite",
+      "size": 5193728,
+      "sha256": "d4253b3884dba856dbcc086468c28f45d1d655fc42ba6f0fee9ffa31bba32002"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_late_relocalization/run_20261124/status.json",
+      "size": 343,
+      "sha256": "fe74bb84160140d309fc0ea4e10762fdad51a966cdc906a0d7b18a45ca15e9f4"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V003/B.png",
+      "size": 309006,
+      "sha256": "73031e4edfae2b39faa4039c007007e09fcd83ed66ada205d63d04a540c64be3"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V008/A.png",
+      "size": 347158,
+      "sha256": "9815ebd562aa4c5720dd7dd1d5be2a1f804bc2be4dd4f6e801c190feab1ffcb3"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V011/B.png",
+      "size": 363107,
+      "sha256": "0653c39a2cea656ec2a995add6380f28cdcdc2cbe20a4e87da24e59db2e5d79f"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V013/A.png",
+      "size": 291300,
+      "sha256": "d3960872260d8c56180420b640b6922ac138bf7fda342fea8dec81f104dad4d0"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V017/B.png",
+      "size": 427958,
+      "sha256": "129c66c8035d09f9b42c4c2fd433914ea3e62228293f669ec2aabd564020086b"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V019/A.png",
+      "size": 350929,
+      "sha256": "faa770bf355fcbcf9ae88720cc9eb2650d2d962dcc44e7940dc3382f40d0a117"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V024/A.png",
+      "size": 242357,
+      "sha256": "8f6be3406d9a1e2986c8b08c4486d1609be55b4020ea507cc818faec59244fbd"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V028/B.png",
+      "size": 282371,
+      "sha256": "ef4d8327327f61c229c23f0129d0e6f141e37dd7e7f0396628bb067a9ed89bad"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V030/A.png",
+      "size": 239460,
+      "sha256": "206ac9e796e614488e1ef195dc1f13d3c1d84cba9258fbcaf0df91a322439253"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V033/B.png",
+      "size": 377900,
+      "sha256": "8063dbc24bbf45d6e45fdb1b5c3982984d89d0a2546474b4b1696090e47e11e0"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V036/B.png",
+      "size": 235174,
+      "sha256": "4a64303483da4b99af4c1e1e8dd2458f145a8371a49be4ea8fde61ec62c61cc2"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V037/A.png",
+      "size": 407546,
+      "sha256": "8f80ea8708c936f4fac9558d71d1995f87b6b0c3372a0e7ef005ae86e547bd24"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V038/B.png",
+      "size": 260904,
+      "sha256": "5e26f6048945c959063366d081a3c491cf9722f24eecdccdf50a5d848c3bf834"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V039/A.png",
+      "size": 186181,
+      "sha256": "93f53b5056e79ad4c35376c90864adaf57b13eb235e8a68c309ebae8bebf7a09"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V047/B.png",
+      "size": 388885,
+      "sha256": "a56c57ec333bc463e63500d2f9b1c37068a8437e043e8c5db25500926e07173d"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V060/A.png",
+      "size": 246859,
+      "sha256": "edb9194ea045bfa7e83bbf139d588a1a507d8e62dc3cdb7d99a9ff3e30a8bc6c"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V062/B.png",
+      "size": 220499,
+      "sha256": "717b097697c69afa0c00801027889429c024bc8050d24adb3e2e97ffbbda4207"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V065/A.png",
+      "size": 371648,
+      "sha256": "6120f299ba93477937c447e1969475786f490c9fc3bb5790b57fb25ea042ed00"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V069/B.png",
+      "size": 386353,
+      "sha256": "0379d241033a457a170fe19bfb211aae1d69b87c0f195a297d4b4cc95cea415c"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V071/B.png",
+      "size": 210224,
+      "sha256": "e39be7751ba01d695607106b9892ad382f0d8de9fbcf15f41eab7fa8ac54acf3"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V073/B.png",
+      "size": 272007,
+      "sha256": "79507da83bcaff642d54dc4297408e194df359040ae6129facbd7a698c0c5b7b"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V074/A.png",
+      "size": 280651,
+      "sha256": "16cef7b4c2f25015d94e4193c5c7cefca3ea9965978e503511e589c5ce578014"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V076/A.png",
+      "size": 165940,
+      "sha256": "d2691006333cda973de814ff931d60544cc36ee2bc1b50e88fe8b6e0c598f5d7"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V079/B.png",
+      "size": 386923,
+      "sha256": "cacfbaf55ebe55342edb330518d1547c054ffbbdf8c6804952f2e109e4d9593e"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_diagnostic/cpu_20261124_plus18/private/rasters/Case01_R.png",
+      "size": 205641,
+      "sha256": "4dbc645cb360b2504cf8cf4ba74d43d7c13a12897b49be2d81cf0b6ab17e3807"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_diagnostic/cpu_20261124_plus18/private/rasters/Case02_L.png",
+      "size": 272678,
+      "sha256": "3c4f6a2b3b720f93230cbec86f7b69e47de13e2b3558829e16828c9721b13d7f"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_diagnostic/cpu_20261124_plus18/private/rasters/Case07_L.png",
+      "size": 297993,
+      "sha256": "d4fee3bb9c803e9adc1082dba23ae0684c7bcb21a5d5933b4910fd512e95801b"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_diagnostic/cpu_20261124_plus18/private/rasters/Case10_L.png",
+      "size": 202492,
+      "sha256": "73681e3adb407c1581770c7e605bc504d0194801e9c38b1331afe5b7d3fb1c19"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_diagnostic/cpu_20261124_plus18/private/rasters/Case11_L.png",
+      "size": 331321,
+      "sha256": "bb8b9376d826730743a4e211cdd26e069499b30141b0a7efdd6dbd39b93fdc7c"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_diagnostic/cpu_20261124_plus18/private/rasters/Case12_L.png",
+      "size": 348437,
+      "sha256": "51ee8d6d61b7f6bcc098c608f03771a6439e185c13bbe0998e38db4bf50165d7"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_routing/run_20261120/data/train_images/03acfc909450f255fe05186208a40c01912c005db6a4e3caaa39379e7a5aa3ec.jpg",
+      "size": 379941,
+      "sha256": "03acfc909450f255fe05186208a40c01912c005db6a4e3caaa39379e7a5aa3ec"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_routing/run_20261120/data/train_images/22e7b4f78100758037e2421cc7a15c389047e9642eaeba7a5a44d2d81b4f906e.jpg",
+      "size": 460725,
+      "sha256": "22e7b4f78100758037e2421cc7a15c389047e9642eaeba7a5a44d2d81b4f906e"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_routing/run_20261120/data/train_images/2988bbde51c53bcfa9135edb1da9a962767543afdcc46d94940b55eb0b3bcfb2.jpg",
+      "size": 155261,
+      "sha256": "2988bbde51c53bcfa9135edb1da9a962767543afdcc46d94940b55eb0b3bcfb2"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_routing/run_20261120/data/train_images/2d8866e3bb5741510e8cd1d8a1be622dd86a259f5e9bd72d69b99b392c58b8e7.jpg",
+      "size": 483055,
+      "sha256": "2d8866e3bb5741510e8cd1d8a1be622dd86a259f5e9bd72d69b99b392c58b8e7"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_routing/run_20261120/data/train_images/c532e706dcd4ca8bc335d1e0817113abc81394412b645129ed38b2a4625d788f.jpg",
+      "size": 98429,
+      "sha256": "c532e706dcd4ca8bc335d1e0817113abc81394412b645129ed38b2a4625d788f"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_routing/run_20261120/data/train_images/d8aeca6001807a7b2341da396d6d0c215df081a8b57397b96454f7f1f54ed8bd.jpg",
+      "size": 376809,
+      "sha256": "d8aeca6001807a7b2341da396d6d0c215df081a8b57397b96454f7f1f54ed8bd"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_routing/run_20261120/data/train_images/dd4b23a3099cc6e97997a2997ba525d487c6d316f0cace20c7a6f1918585f197.jpg",
+      "size": 206363,
+      "sha256": "dd4b23a3099cc6e97997a2997ba525d487c6d316f0cace20c7a6f1918585f197"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_routing/run_20261120/data/train_images/f9ccb08fd59076924989e9c04cd8c8a44e98e7adb9350c1c121ed9b3719de133.jpg",
+      "size": 239327,
+      "sha256": "f9ccb08fd59076924989e9c04cd8c8a44e98e7adb9350c1c121ed9b3719de133"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_uniform18_same_pixel/run_20261124/freeze.json",
+      "size": 316828,
+      "sha256": "90f139223415c6ae4b75661f497b49e9a79a438708573ea984d5b12782f618d7"
+    },
+    {
+      "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/ms_vlmeval-0.0.18.dist-info/METADATA",
+      "size": 15450,
+      "sha256": "efd282bf6ebfc49905d45798b07d453e1af0078d7d435404737d964498adb0ea",
+      "roles": [
+        "official_distribution_metadata"
+      ]
+    },
+    {
+      "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/qwen_vl_utils/vision_process.py",
+      "size": 19129,
+      "sha256": "77a14dda7d6f3ddf1a1280c75d14f3424155d409296accdee8fb7ebbe883866e",
+      "roles": [
+        "cpu_geometry_source"
+      ]
+    },
+    {
+      "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/image_base.py",
+      "size": 8055,
+      "sha256": "c8a8d6f6a08ef192207870932ffa745f7ba7d2186af0436861099a151c673d87",
+      "roles": [
+        "official_prompt_builder"
+      ]
+    },
+    {
+      "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/image_mcq.py",
+      "size": 106743,
+      "sha256": "bdf951e14f87ba3aace8dc2d0074beca4a3daa000119b954c0b6ba97f7976d02",
+      "roles": [
+        "official_metric_or_prompt_source",
+        "official_prompt_builder"
+      ]
+    },
+    {
+      "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/image_vqa.py",
+      "size": 119976,
+      "sha256": "a5d3ab3c9706e7db74ebedb4be6d591ffaf0a1f6c4c250e6a73be6ce16df80be",
+      "roles": [
+        "official_metric_or_prompt_source",
+        "official_prompt_builder"
+      ]
+    },
+    {
+      "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/utils/multiple_choice.py",
+      "size": 25040,
+      "sha256": "8d687d8d9144b2bef99cb3794d5002ce06505171af153e272454fd9eb7a117e6",
+      "roles": [
+        "official_metric_or_prompt_source"
+      ]
+    },
+    {
+      "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/utils/vqa_eval.py",
+      "size": 12684,
+      "sha256": "4fd073a60605403d71860f60fee72c41f447e906b16c91135db21a9db5bac465",
+      "roles": [
+        "official_metric_or_prompt_source"
+      ]
+    },
+    {
+      "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/smp/misc.py",
+      "size": 8304,
+      "sha256": "934019395db14064a37c979e272628ed2cbfd08eac5b44ee0b77a40582763bd0",
+      "roles": [
+        "official_metric_or_prompt_source"
+      ]
+    },
+    {
+      "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/utils/matching_util.py",
+      "size": 3590,
+      "sha256": "16978f97ce18765dd982115253aa5c8f598ac8120b687089b267ecfbe6a7abd7",
+      "roles": [
+        "official_metric_or_prompt_source"
+      ]
+    }
+  ]
+}

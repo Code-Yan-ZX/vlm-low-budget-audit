@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "stock_raster_pixel_pairs": {
+    "fresh": 256,
+    "val": 26
+  },
+  "manifest_sha256": "a090293dfed5ef02d65464da8bbcef1adfd3619b883baf1deb2807b52184c5dd"
+}

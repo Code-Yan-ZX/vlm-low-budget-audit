@@ -1,0 +1,75 @@
+{
+  "n": 24,
+  "salt": "phase-cpu-mech-20261127",
+  "context_exact_at_patch_input": true,
+  "local_fixture_px": 56,
+  "per_channel_intensity_residual_cap": 0.03137254901960784,
+  "weight": {
+    "key": "visual.patch_embed.proj.weight",
+    "shape": [
+      1280,
+      3,
+      2,
+      14,
+      14
+    ],
+    "dtype": "torch.bfloat16",
+    "tensor_sha256": "445267f7f85623e04fa7676956de78a26c64aabc259e4c533cd01b5a54589802",
+    "checkpoint_shard": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/model-00001-of-00005.safetensors",
+    "index_sha256": "73b333b0b16e5286ddba615d2caebcd495cf7e616f52eb217a81781393d79de9",
+    "global_frobenius_ratio": 0.04228469356894493,
+    "channels": {
+      "difference_over_sum": {
+        "p10": 0.034482861310243605,
+        "median": 0.04131484962999821,
+        "p90": 0.05051760040223599
+      },
+      "slot_cosine": {
+        "p10": 0.9949176073074341,
+        "median": 0.9966055452823639,
+        "p90": 0.9976315319538116
+      }
+    }
+  },
+  "actual_image_stats": {
+    "symmetric_share_of_nonidentical": {
+      "p10": 0.8676838779103976,
+      "median": 0.9020434852789746,
+      "p90": 0.9348144493561896
+    },
+    "fp32_delta_over_stock_rms": {
+      "p10": 0.0015773671157467677,
+      "median": 0.002506138262805084,
+      "p90": 0.004347190625976115
+    },
+    "bf16_output_delta_over_stock_rms": {
+      "p10": 0.002124929146204161,
+      "median": 0.0029642232944946025,
+      "p90": 0.004776286607375168
+    },
+    "changed_bf16_output_share": {
+      "p10": 0.5220166015625,
+      "median": 0.6136474609375,
+      "p90": 0.7455322265625
+    },
+    "mean_absolute_residual_intensity": {
+      "p10": 0.8624680956127122,
+      "median": 1.2405931146349758,
+      "p90": 2.080256181769073
+    },
+    "bf16_pairs_outside_representable_rgb_range": {
+      "p10": 0.0,
+      "median": 0.0,
+      "p90": 38.39999999999999
+    }
+  },
+  "total_bf16_pair_range_violations": 338,
+  "source_scope": "prior exposed axis development images, no votes or QA outputs accessed",
+  "source_manifest_sha256": "d3af7575ae79e817f2c695843a00f0d6f7d9cb89666bfd57ad2ed0a3f97ee8a2",
+  "source_freeze_sha256": "af1c1922a954b0d8041d7058f54ce5bc121debe5ec271c1512ccaee166acbef0",
+  "preprocessor_sha256": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0",
+  "method_sha256": "7be3f1d9e0a3af501bab8bdbf853a9f961214531213227300c2c6ecb6dc7c3f3",
+  "vision_blocks_evaluated": 0,
+  "window_aggregation_evaluated": false,
+  "qa_generations": 0
+}

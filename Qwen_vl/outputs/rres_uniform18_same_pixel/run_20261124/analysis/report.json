@@ -1,0 +1,686 @@
+{
+  "counts": {
+    "gate": 16,
+    "qa": 1176,
+    "timing": 72,
+    "warmup": 3
+  },
+  "attempts": {
+    "qualified": 1267
+  },
+  "new_qa_flags": {
+    "blank": 0,
+    "truncated": 0,
+    "observed_competition": 0
+  },
+  "gpu_gates": [
+    {
+      "id": "TextVQA_VAL_35389",
+      "checks": {
+        "A_bicubic_and_nearest_use_stock_RGB": true,
+        "BCN_same_positions_and_prefill": true,
+        "finite_first_logits": true,
+        "A_historical_answers": true,
+        "C_historical_answers": true
+      }
+    },
+    {
+      "id": "TextVQA_VAL_36331",
+      "checks": {
+        "A_bicubic_and_nearest_use_stock_RGB": true,
+        "BCN_same_positions_and_prefill": true,
+        "finite_first_logits": true,
+        "A_historical_answers": true,
+        "C_historical_answers": true
+      }
+    },
+    {
+      "id": "TextVQA_VAL_35904",
+      "checks": {
+        "A_bicubic_and_nearest_use_stock_RGB": true,
+        "BCN_same_positions_and_prefill": true,
+        "finite_first_logits": true,
+        "A_historical_answers": true,
+        "C_historical_answers": true
+      }
+    },
+    {
+      "id": "TextVQA_VAL_37528",
+      "checks": {
+        "A_bicubic_and_nearest_use_stock_RGB": true,
+        "BCN_same_positions_and_prefill": true,
+        "finite_first_logits": true,
+        "A_historical_answers": true,
+        "C_historical_answers": true
+      }
+    }
+  ],
+  "freeze_sha256": "90f139223415c6ae4b75661f497b49e9a79a438708573ea984d5b12782f618d7",
+  "bootstrap_seed": 20261124,
+  "bootstrap_draws": 5000,
+  "full": {
+    "questions": 5000,
+    "parents": 3166,
+    "scores_pct": {
+      "A": 77.25999999999999,
+      "U106": 78.51799999999999,
+      "U112": 78.62599999999999,
+      "C": 79.088
+    },
+    "paired": {
+      "C-A": {
+        "pp": 1.828,
+        "ci_pp": [
+          0.9814852236877095,
+          2.6706682696659176
+        ],
+        "gains": 368,
+        "harms": 265
+      },
+      "C-U106": {
+        "pp": 0.5700000000000001,
+        "ci_pp": [
+          -0.22565891383312292,
+          1.374229263556303
+        ],
+        "gains": 317,
+        "harms": 270
+      },
+      "C-U112": {
+        "pp": 0.462,
+        "ci_pp": [
+          -0.16809945735616427,
+          1.0682209040170327
+        ],
+        "gains": 192,
+        "harms": 147
+      }
+    },
+    "gross_positive_pp": 5.91,
+    "gross_negative_pp": 4.082,
+    "lexical": {
+      "questions": 5000,
+      "answer_changed_verbatim": 1401,
+      "answer_changed_casefold_whitespace": 1056,
+      "C_answer_already_at_U106_or_U112": 4452,
+      "intermediate_scores_both_at_A": 4261,
+      "score_ladder_changes_both_directions": 290,
+      "numeric_to_numeric_changed_answer": 138
+    },
+    "lexical_by_stratum": {
+      "gain": {
+        "questions": 368,
+        "answer_changed_verbatim": 368,
+        "answer_changed_casefold_whitespace": 368,
+        "C_answer_already_at_U106_or_U112": 267,
+        "intermediate_scores_both_at_A": 84,
+        "score_ladder_changes_both_directions": 17,
+        "numeric_to_numeric_changed_answer": 59
+      },
+      "loss": {
+        "questions": 265,
+        "answer_changed_verbatim": 265,
+        "answer_changed_casefold_whitespace": 265,
+        "C_answer_already_at_U106_or_U112": 162,
+        "intermediate_scores_both_at_A": 67,
+        "score_ladder_changes_both_directions": 16,
+        "numeric_to_numeric_changed_answer": 30
+      },
+      "flat": {
+        "questions": 4367,
+        "answer_changed_verbatim": 768,
+        "answer_changed_casefold_whitespace": 423,
+        "C_answer_already_at_U106_or_U112": 4023,
+        "intermediate_scores_both_at_A": 4110,
+        "score_ladder_changes_both_directions": 257,
+        "numeric_to_numeric_changed_answer": 49
+      }
+    },
+    "grid_groups": {
+      "h+ w+": {
+        "questions": 4987,
+        "mean_actual_k_A": 245.26809705233606,
+        "mean_actual_k_C": 300.64347302987767,
+        "C_minus_A_pp": 1.832765189492681,
+        "flat": 4354,
+        "loss": 265,
+        "gain": 368
+      },
+      "h+ w=": {
+        "questions": 10,
+        "mean_actual_k_A": 260.5,
+        "mean_actual_k_C": 281.1,
+        "C_minus_A_pp": 0.0,
+        "flat": 10
+      },
+      "h= w+": {
+        "questions": 3,
+        "mean_actual_k_A": 264.0,
+        "mean_actual_k_C": 286.0,
+        "C_minus_A_pp": 0.0,
+        "flat": 3
+      }
+    }
+  },
+  "partition": {
+    "gain": {
+      "questions": 368,
+      "parents": 352,
+      "paired": {
+        "B-A": {
+          "pp": 61.05978260869564,
+          "ci_pp": [
+            56.46852424049846,
+            65.63007284270685
+          ],
+          "gains": 279,
+          "harms": 4
+        },
+        "C-B": {
+          "pp": 19.239130434782613,
+          "ci_pp": [
+            15.46195652173913,
+            23.199114656381486
+          ],
+          "gains": 95,
+          "harms": 2
+        },
+        "C-A": {
+          "pp": 80.29891304347827,
+          "ci_pp": [
+            77.43153849571281,
+            83.1807784395955
+          ],
+          "gains": 368,
+          "harms": 0
+        }
+      },
+      "signed": {
+        "B-A": {
+          "sum_score_units": 224.7,
+          "observed_contribution_pp_to_5000": 4.494
+        },
+        "C-B": {
+          "sum_score_units": 70.80000000000001,
+          "observed_contribution_pp_to_5000": 1.4160000000000001
+        },
+        "C-A": {
+          "sum_score_units": 295.49999999999983,
+          "observed_contribution_pp_to_5000": 5.909999999999997
+        }
+      }
+    },
+    "loss": {
+      "questions": 265,
+      "parents": 261,
+      "paired": {
+        "B-A": {
+          "pp": -50.52830188679245,
+          "ci_pp": [
+            -55.7199629724208,
+            -45.1514866712235
+          ],
+          "gains": 6,
+          "harms": 180
+        },
+        "C-B": {
+          "pp": -26.490566037735846,
+          "ci_pp": [
+            -31.369906103967725,
+            -21.56479681602769
+          ],
+          "gains": 1,
+          "harms": 87
+        },
+        "C-A": {
+          "pp": -77.01886792452831,
+          "ci_pp": [
+            -80.37878787878788,
+            -73.33333333333336
+          ],
+          "gains": 0,
+          "harms": 265
+        }
+      },
+      "signed": {
+        "B-A": {
+          "sum_score_units": -133.9,
+          "observed_contribution_pp_to_5000": -2.678
+        },
+        "C-B": {
+          "sum_score_units": -70.19999999999999,
+          "observed_contribution_pp_to_5000": -1.404
+        },
+        "C-A": {
+          "sum_score_units": -204.09999999999994,
+          "observed_contribution_pp_to_5000": -4.081999999999999
+        }
+      }
+    },
+    "all_changed": {
+      "questions": 633,
+      "parents": 595,
+      "paired": {
+        "B-A": {
+          "pp": 14.344391785150082,
+          "ci_pp": [
+            8.992006378949474,
+            19.827664399092967
+          ],
+          "gains": 285,
+          "harms": 184
+        },
+        "C-B": {
+          "pp": 0.09478672985781901,
+          "ci_pp": [
+            -3.437512264521191,
+            3.5738026629570743
+          ],
+          "gains": 96,
+          "harms": 89
+        },
+        "C-A": {
+          "pp": 14.439178515007894,
+          "ci_pp": [
+            8.006249502428151,
+            20.75501838567725
+          ],
+          "gains": 368,
+          "harms": 265
+        }
+      },
+      "signed": {
+        "B-A": {
+          "sum_score_units": 90.79999999999983,
+          "observed_contribution_pp_to_5000": 1.8159999999999963
+        },
+        "C-B": {
+          "sum_score_units": 0.6000000000000194,
+          "observed_contribution_pp_to_5000": 0.012000000000000387
+        },
+        "C-A": {
+          "sum_score_units": 91.3999999999997,
+          "observed_contribution_pp_to_5000": 1.8279999999999939
+        }
+      }
+    },
+    "flat_sample": {
+      "questions": 192,
+      "parents": 192,
+      "paired": {
+        "B-A": {
+          "pp": 1.40625,
+          "ci_pp": [
+            -1.6666666666666667,
+            4.53125
+          ],
+          "gains": 6,
+          "harms": 4
+        },
+        "C-B": {
+          "pp": -1.40625,
+          "ci_pp": [
+            -4.53125,
+            1.6666666666666667
+          ],
+          "gains": 4,
+          "harms": 6
+        },
+        "C-A": {
+          "pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ],
+          "gains": 0,
+          "harms": 0
+        }
+      },
+      "signed": {
+        "B-A": {
+          "sum_score_units": 2.7,
+          "observed_contribution_pp_to_5000": 0.054
+        },
+        "C-B": {
+          "sum_score_units": -2.7,
+          "observed_contribution_pp_to_5000": -0.054
+        },
+        "C-A": {
+          "sum_score_units": 0.0,
+          "observed_contribution_pp_to_5000": 0.0
+        }
+      }
+    }
+  },
+  "strict": {
+    "gain": {
+      "questions": 210,
+      "parents": 202,
+      "counts": {
+        "B": {
+          "zero": 39,
+          "partial": 5,
+          "full": 166
+        },
+        "N": {
+          "zero": 60,
+          "partial": 6,
+          "full": 144
+        }
+      },
+      "joint_full": {
+        "both": 126,
+        "B_only": 40,
+        "N_only": 18,
+        "neither": 26
+      },
+      "at_least_one_full": 184,
+      "bicubic_by_nearest": {
+        "zero": {
+          "zero": 24,
+          "partial": 0,
+          "full": 15
+        },
+        "partial": {
+          "zero": 0,
+          "partial": 2,
+          "full": 3
+        },
+        "full": {
+          "zero": 36,
+          "partial": 4,
+          "full": 126
+        }
+      },
+      "paired": {
+        "N-B": {
+          "pp": -10.333333333333334,
+          "ci_pp": [
+            -17.109164236237692,
+            -3.3010931771438905
+          ],
+          "gains": 18,
+          "harms": 40
+        }
+      }
+    },
+    "loss": {
+      "questions": 141,
+      "parents": 140,
+      "counts": {
+        "B": {
+          "zero": 93,
+          "partial": 1,
+          "full": 47
+        },
+        "N": {
+          "zero": 86,
+          "partial": 2,
+          "full": 53
+        }
+      },
+      "joint_full": {
+        "both": 28,
+        "B_only": 19,
+        "N_only": 25,
+        "neither": 69
+      },
+      "at_least_one_full": 72,
+      "bicubic_by_nearest": {
+        "zero": {
+          "zero": 67,
+          "partial": 1,
+          "full": 25
+        },
+        "partial": {
+          "zero": 1,
+          "partial": 0,
+          "full": 0
+        },
+        "full": {
+          "zero": 18,
+          "partial": 1,
+          "full": 28
+        }
+      },
+      "paired": {
+        "N-B": {
+          "pp": 4.680851063829787,
+          "ci_pp": [
+            -4.295774647887324,
+            14.285714285714285
+          ],
+          "gains": 26,
+          "harms": 20
+        }
+      }
+    }
+  },
+  "timing": {
+    "A": {
+      "total": {
+        "mean_ms": 826.4025060925633,
+        "p95_ms": 839.9482752196491,
+        "over_A_pct": 0.0,
+        "over_A_ci_pct": [
+          0.0,
+          0.0
+        ]
+      },
+      "first_token": {
+        "mean_ms": 264.2509169721355,
+        "p95_ms": 278.4076923504472,
+        "over_A_pct": 0.0,
+        "over_A_ci_pct": [
+          0.0,
+          0.0
+        ]
+      },
+      "vision_cuda": {
+        "mean_ms": 160.8606662750244,
+        "p95_ms": 167.6391929626465,
+        "over_A_pct": 0.0,
+        "over_A_ci_pct": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "B": {
+      "total": {
+        "mean_ms": 855.7824784268936,
+        "p95_ms": 882.3853232897818,
+        "over_A_pct": 3.555164961109103,
+        "over_A_ci_pct": [
+          2.6640463426893626,
+          4.390647433989891
+        ]
+      },
+      "first_token": {
+        "mean_ms": 293.2844631529103,
+        "p95_ms": 317.1736629679799,
+        "over_A_pct": 10.987112746267712,
+        "over_A_ci_pct": [
+          8.248701245120179,
+          13.61201906989186
+        ]
+      },
+      "vision_cuda": {
+        "mean_ms": 177.7718702952067,
+        "p95_ms": 197.6449935913086,
+        "over_A_pct": 10.512951619427646,
+        "over_A_ci_pct": [
+          5.785088077878045,
+          15.192628425694327
+        ]
+      }
+    },
+    "C": {
+      "total": {
+        "mean_ms": 855.6785000643382,
+        "p95_ms": 873.9636991173029,
+        "over_A_pct": 3.542582912798653,
+        "over_A_ci_pct": [
+          2.824400030255534,
+          4.290506183825129
+        ]
+      },
+      "first_token": {
+        "mean_ms": 293.0042628819744,
+        "p95_ms": 311.5086260251701,
+        "over_A_pct": 10.881077060887122,
+        "over_A_ci_pct": [
+          8.991445734050213,
+          12.875557856295497
+        ]
+      },
+      "vision_cuda": {
+        "mean_ms": 180.92637825012207,
+        "p95_ms": 200.00738601684571,
+        "over_A_pct": 12.473970448929506,
+        "over_A_ci_pct": [
+          8.541781258122976,
+          16.5603205327945
+        ]
+      }
+    }
+  },
+  "examples": [
+    {
+      "id": "TextVQA_VAL_34805",
+      "parent": "pixel_6a513deca781556091c09a3fba18a9d6ca818e11b71ca64f96f6ba66c1c6d21b",
+      "question": "what is the 4 digit number written at the bottom of the black book?",
+      "scores": {
+        "A": 0.0,
+        "U106": 0.0,
+        "U112": 0.0,
+        "C": 1.0,
+        "B": 1.0,
+        "N": 1.0
+      },
+      "predictions": {
+        "A": "0350",
+        "U106": "9250",
+        "U112": "9380",
+        "C": "9350",
+        "B": "9350",
+        "N": "9350"
+      },
+      "grids": {
+        "A": [
+          1,
+          26,
+          38
+        ],
+        "C": [
+          1,
+          28,
+          42
+        ]
+      },
+      "visual_tokens": {
+        "A": 247,
+        "C": 294
+      },
+      "rgb": {
+        "A": {
+          "delivered_sha256": "5225fcc8402bc73aa8914e4b711d1942d5973b46ad2cedcd0ffe7b96b44f2d58"
+        },
+        "C": {
+          "delivered_sha256": "d25799da0ee12fa5ad8c2db371cc110c4ab5cf8ae21f3f113e0f2cf8d2406a4f"
+        },
+        "B": {
+          "low_sha256": "5225fcc8402bc73aa8914e4b711d1942d5973b46ad2cedcd0ffe7b96b44f2d58",
+          "delivered_sha256": "957e0e8f520852ac5006d272b2d85cf524bf0064cbfef8ccd9d2b47d775c8bbd"
+        },
+        "N": {
+          "low_sha256": "5225fcc8402bc73aa8914e4b711d1942d5973b46ad2cedcd0ffe7b96b44f2d58",
+          "delivered_sha256": "3ec783282556b7a0ba3968cb889d3ef9909a88cdd512967bf747b9f9105b7885"
+        }
+      },
+      "stratum": "gain",
+      "visual_note": "原图右下方黑书封底部有“9,350 UPDATED PRICES”，四周另有多只钟表。",
+      "source_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/297b790022592ab13317ddf4fb1181493af273e0f3c9154e16aeb3e2ecf59afd.jpg",
+      "answer_votes": [
+        "9350",
+        "9350",
+        "9,350 ",
+        "9350",
+        "9350",
+        "9350",
+        "9350",
+        "9350",
+        "9350",
+        "9350"
+      ]
+    },
+    {
+      "id": "TextVQA_VAL_34929",
+      "parent": "pixel_152094cf17d935f7b6ac62320314850cda7412efb62c04ce00e382dc766b3e51",
+      "question": "what numbers are on the book?",
+      "scores": {
+        "A": 1.0,
+        "U106": 0.0,
+        "U112": 0.0,
+        "C": 0.0,
+        "B": 1.0,
+        "N": 0.0
+      },
+      "predictions": {
+        "A": "999",
+        "U106": "666",
+        "U112": "666",
+        "C": "666",
+        "B": "999",
+        "N": "666"
+      },
+      "grids": {
+        "A": [
+          1,
+          26,
+          36
+        ],
+        "C": [
+          1,
+          30,
+          40
+        ]
+      },
+      "visual_tokens": {
+        "A": 234,
+        "C": 300
+      },
+      "rgb": {
+        "A": {
+          "delivered_sha256": "c70e70e969fa94a78531ae1764d45a0a868c8d7af9cd85cd41be693865c67b3c"
+        },
+        "C": {
+          "delivered_sha256": "97277f72ed7c0d1ea67462088a33d3afe738db1aff955ba70abde7c2258da0c5"
+        },
+        "B": {
+          "low_sha256": "c70e70e969fa94a78531ae1764d45a0a868c8d7af9cd85cd41be693865c67b3c",
+          "delivered_sha256": "0ae1bd8e0c308dc93c68e1c3d3d8b775d65e4c05bfff302dc0ac990303885422"
+        },
+        "N": {
+          "low_sha256": "c70e70e969fa94a78531ae1764d45a0a868c8d7af9cd85cd41be693865c67b3c",
+          "delivered_sha256": "5a1574558b08b39810b081d3fed37380049d28cde8de7157fa331f6bbcf6cb4b"
+        }
+      },
+      "stratum": "loss",
+      "visual_note": "原图书封侧转，按人脸与封面朝向读三枚大号白色数字为 999，反向字形与 666 相似。",
+      "source_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/a28169127394d84f4c920be8d4f92e018373d5e89c7dda3e8ae1fec54b4bf5ad.jpg",
+      "answer_votes": [
+        "999",
+        "999",
+        "999",
+        "999",
+        "999",
+        "999",
+        "999",
+        "999",
+        "999",
+        "999"
+      ]
+    }
+  ]
+}

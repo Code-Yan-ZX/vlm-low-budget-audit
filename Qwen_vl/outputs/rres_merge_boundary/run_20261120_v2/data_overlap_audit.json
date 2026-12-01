@@ -1,0 +1,11 @@
+{
+  "priority_1": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120_v3",
+  "priority_1_total": 440,
+  "priority_2_total": 123,
+  "exact_intersections": {
+    "image_sha256": 0,
+    "pixel_sha256": 0,
+    "qwen_rgb_pixel_sha256": 0,
+    "source_image_id": 0
+  }
+}

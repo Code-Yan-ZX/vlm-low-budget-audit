@@ -1,0 +1,44 @@
+{
+  "supervisor_pid": 1636935,
+  "queued_unix": 1795446788.126699,
+  "stage": "failed",
+  "freeze_sha256": "553bec4254d04886a78719d5b56e0e162f2a37937cc020840324c77438811a75",
+  "worker_pid": 1637283,
+  "command": [
+    "/media/disk2/YZX/research/envs/hawk_cvpr2026/bin/python",
+    "-B",
+    "-u",
+    "-m",
+    "scripts.hawk_same_pixel.worker",
+    "--run",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123"
+  ],
+  "started_unix": 1795446802.2825487,
+  "worker_exit_code": 0,
+  "worker_status": {
+    "stage": "complete",
+    "pid": 1637283,
+    "updated_unix": 1795451034.6988306,
+    "count": {
+      "calibration": 192,
+      "gate": 24,
+      "qa": 2811,
+      "timing": 288,
+      "warmup": 6
+    },
+    "expected": {
+      "gate": 24,
+      "warmup": 6,
+      "calibration": 192,
+      "timing": 288,
+      "qa": 2811
+    },
+    "post_load_seconds": 4178.846521742642,
+    "latency_confirmed": true,
+    "exit_code": 0
+  },
+  "worker_finished_unix": 1795451035.720562,
+  "error": "CalledProcessError(1, ['/media/disk2/YZX/research/envs/hawk_cvpr2026/bin/python', '-B', '-m', 'scripts.hawk_same_pixel.analyze', '--run-dir', '/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123'])",
+  "traceback": "Traceback (most recent call last):\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/scripts/hawk_same_pixel/launch.py\", line 135, in supervise\n    subprocess.run(analysis, cwd=snapshot, env=env, stdout=log, stderr=subprocess.STDOUT,\n  File \"/home/dell/miniconda3/envs/vllm_prod/lib/python3.10/subprocess.py\", line 526, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/media/disk2/YZX/research/envs/hawk_cvpr2026/bin/python', '-B', '-m', 'scripts.hawk_same_pixel.analyze', '--run-dir', '/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_same_pixel/run_20261123']' returned non-zero exit status 1.\n",
+  "finished_unix": 1795451037.6440632
+}

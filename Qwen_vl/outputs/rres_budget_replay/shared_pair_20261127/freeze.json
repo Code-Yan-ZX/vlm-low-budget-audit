@@ -1,0 +1,3509 @@
+{
+  "files": [
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/chat_template.json",
+      "size": 1050,
+      "sha256": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96",
+      "roles": [
+        "model_metadata"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/config.json",
+      "size": 1374,
+      "sha256": "77d9ec7321cc572e3579e2c84799c9cadaded63c49ce93b101733349fc330c43",
+      "roles": [
+        "model_metadata"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "77d9ec7321cc572e3579e2c84799c9cadaded63c49ce93b101733349fc330c43"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/generation_config.json",
+      "size": 216,
+      "sha256": "0a3aea82869fe29f20dc95ccf3e2bcff380eca1f5ad6447a4a4b37110b08e43e",
+      "roles": [
+        "model_metadata"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "0a3aea82869fe29f20dc95ccf3e2bcff380eca1f5ad6447a4a4b37110b08e43e"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/merges.txt",
+      "size": 1671839,
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "roles": [
+        "model_metadata"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/model-00001-of-00005.safetensors",
+      "size": 3900233256,
+      "sha256": "e97b877e47fde53a6c6e77aafb36e58e91ee9d95c4a3eeac6f1b5c0e6a1c986e",
+      "mtime_ns": 1784022690725155614,
+      "verified_weight_stat": true,
+      "byte_hash_verified_in": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v1.json",
+      "roles": [
+        "model_weight"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_freeze_sha256": "9138c7ca42308b1fa37f096d2f3971269bf5ca5b900b0371165ae1e6a6b98ae0",
+      "verification_policy": "Reuse prior byte SHA; current size and mtime_ns must match"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/model-00002-of-00005.safetensors",
+      "size": 3864726320,
+      "sha256": "a9a300a43b4724eee2abe7c18ceb26768d0ab011eb0cad19d9bfd2476a24d024",
+      "mtime_ns": 1784022943372807703,
+      "verified_weight_stat": true,
+      "byte_hash_verified_in": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v1.json",
+      "roles": [
+        "model_weight"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_freeze_sha256": "9138c7ca42308b1fa37f096d2f3971269bf5ca5b900b0371165ae1e6a6b98ae0",
+      "verification_policy": "Reuse prior byte SHA; current size and mtime_ns must match"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/model-00003-of-00005.safetensors",
+      "size": 3864726424,
+      "sha256": "111223d173e00bbee81cba1216fad28668df3476706b7fd26f4d5b50f8b3a507",
+      "mtime_ns": 1784022686757161821,
+      "verified_weight_stat": true,
+      "byte_hash_verified_in": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v1.json",
+      "roles": [
+        "model_weight"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_freeze_sha256": "9138c7ca42308b1fa37f096d2f3971269bf5ca5b900b0371165ae1e6a6b98ae0",
+      "verification_policy": "Reuse prior byte SHA; current size and mtime_ns must match"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/model-00004-of-00005.safetensors",
+      "size": 3864733680,
+      "sha256": "ef47f634fa57d46ee134edcc09f34085a47da1e16c12a2abe0d67118be6d72ed",
+      "mtime_ns": 1784022669137189711,
+      "verified_weight_stat": true,
+      "byte_hash_verified_in": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v1.json",
+      "roles": [
+        "model_weight"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_freeze_sha256": "9138c7ca42308b1fa37f096d2f3971269bf5ca5b900b0371165ae1e6a6b98ae0",
+      "verification_policy": "Reuse prior byte SHA; current size and mtime_ns must match"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/model-00005-of-00005.safetensors",
+      "size": 1089994880,
+      "sha256": "0c859795ad3a627a9b95bcb762e059d5b768a4a36fdd4affeff269d93fdecc67",
+      "mtime_ns": 1784022528713433392,
+      "verified_weight_stat": true,
+      "byte_hash_verified_in": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v1.json",
+      "roles": [
+        "model_weight"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_freeze_sha256": "9138c7ca42308b1fa37f096d2f3971269bf5ca5b900b0371165ae1e6a6b98ae0",
+      "verification_policy": "Reuse prior byte SHA; current size and mtime_ns must match"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/model.safetensors.index.json",
+      "size": 57619,
+      "sha256": "73b333b0b16e5286ddba615d2caebcd495cf7e616f52eb217a81781393d79de9",
+      "roles": [
+        "model_metadata"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "73b333b0b16e5286ddba615d2caebcd495cf7e616f52eb217a81781393d79de9"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/preprocessor_config.json",
+      "size": 350,
+      "sha256": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0",
+      "roles": [
+        "model_metadata"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/tokenizer.json",
+      "size": 7031645,
+      "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "roles": [
+        "model_metadata"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/tokenizer_config.json",
+      "size": 5702,
+      "sha256": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56",
+      "roles": [
+        "model_metadata"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5/vocab.json",
+      "size": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "roles": [
+        "model_metadata"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.github/workflows/ci.yml",
+      "size": 636,
+      "sha256": "4301af1a02fb0ff0695701e9b0e6c9977bc4ad7f8031a0610512c59e25b38ed7",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "4301af1a02fb0ff0695701e9b0e6c9977bc4ad7f8031a0610512c59e25b38ed7"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.gitignore",
+      "size": 261,
+      "sha256": "edcb0a10c4d2184106a1de6531aa9cdd7bce5f5cb8155e0c25784d9c38663571",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "edcb0a10c4d2184106a1de6531aa9cdd7bce5f5cb8155e0c25784d9c38663571"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/hawk-patch-manifest.json",
+      "size": 585,
+      "sha256": "f922a58e3655b83c4ddd2af7b3dcab00118e9f855720f6aeda2ef4c3ed41f233",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "f922a58e3655b83c4ddd2af7b3dcab00118e9f855720f6aeda2ef4c3ed41f233"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/qwen_vl_utils/vision_process.py",
+      "size": 19129,
+      "sha256": "77a14dda7d6f3ddf1a1280c75d14f3424155d409296accdee8fb7ebbe883866e",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "77a14dda7d6f3ddf1a1280c75d14f3424155d409296accdee8fb7ebbe883866e"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/cache_utils.py",
+      "size": 119524,
+      "sha256": "948b63ada8229fa46cc0d6eb28bf9a4f2e0a4721c1eb1b1d19b967019d96e4ac",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "948b63ada8229fa46cc0d6eb28bf9a4f2e0a4721c1eb1b1d19b967019d96e4ac"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/generation/configuration_utils.py",
+      "size": 86166,
+      "sha256": "926502e8699178eafa4887518ec6f1fa284edb9f6208817c24b6766502105631",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "926502e8699178eafa4887518ec6f1fa284edb9f6208817c24b6766502105631"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/generation/logits_process.py",
+      "size": 139046,
+      "sha256": "08fe390ae65440b666497b7a469f5f20b2ef0ed215e552d252f0b278dc91149f",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "08fe390ae65440b666497b7a469f5f20b2ef0ed215e552d252f0b278dc91149f"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/generation/stopping_criteria.py",
+      "size": 28951,
+      "sha256": "f55e255d3d704b641a7d8a42a59d78ef2e78d226d1e177c3b2dd3ff5141f0868",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "f55e255d3d704b641a7d8a42a59d78ef2e78d226d1e177c3b2dd3ff5141f0868"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/generation/utils.py",
+      "size": 290466,
+      "sha256": "d41edd728b20578a49a47b6e393b458b68af26235d246d796a5c056eab306483",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "d41edd728b20578a49a47b6e393b458b68af26235d246d796a5c056eab306483"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/models/qwen2_5_vl/configuration_qwen2_5_vl.py",
+      "size": 16516,
+      "sha256": "b988f407143b21854ed2064efabe3d38a432a9f36131001682819a1ac49222eb",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "b988f407143b21854ed2064efabe3d38a432a9f36131001682819a1ac49222eb"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py",
+      "size": 106553,
+      "sha256": "5f2ed3702008df1379f4f4c00fdbc00450ca54479e2b3dc9f1d742c5f4674ff7",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "5f2ed3702008df1379f4f4c00fdbc00450ca54479e2b3dc9f1d742c5f4674ff7"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/models/qwen2_5_vl/processing_qwen2_5_vl.py",
+      "size": 13139,
+      "sha256": "0653f504d37d6ac9fd60a9acef1562e2108fa7cd0e026ff4b7b593249784eb17",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "0653f504d37d6ac9fd60a9acef1562e2108fa7cd0e026ff4b7b593249784eb17"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/models/qwen2_vl/image_processing_qwen2_vl.py",
+      "size": 25249,
+      "sha256": "a9cdb5564063d600de2dd1c16b589452da7869566063fa23f7eebc884604cdc1",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "a9cdb5564063d600de2dd1c16b589452da7869566063fa23f7eebc884604cdc1"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/CITATION.cff",
+      "size": 1845,
+      "sha256": "44d75209a8c3893f2b55a2b20095330be7353b411e76392a3eb8019e87ba8eb2",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "44d75209a8c3893f2b55a2b20095330be7353b411e76392a3eb8019e87ba8eb2"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/CONTRIBUTING.md",
+      "size": 845,
+      "sha256": "e70516a4dcb2f577ab52f570dad507d2b58a7ec1d7bb3144802a8838028fe8b0",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "e70516a4dcb2f577ab52f570dad507d2b58a7ec1d7bb3144802a8838028fe8b0"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/LICENSE",
+      "size": 10173,
+      "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/Makefile",
+      "size": 1149,
+      "sha256": "bf063fed30221897d600c5a28e0a0448644d79b270919ce1cbffab36239aaaf3",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "bf063fed30221897d600c5a28e0a0448644d79b270919ce1cbffab36239aaaf3"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/README.md",
+      "size": 9749,
+      "sha256": "0aba52c8de502fe99f06a91c77d30bb6e97c1b6258fba28b6b15b75bef59b842",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "0aba52c8de502fe99f06a91c77d30bb6e97c1b6258fba28b6b15b75bef59b842"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/README_zh.md",
+      "size": 5562,
+      "sha256": "e0a92d11fd85c9e185de182b138258bcd6c0e307ee093c17371a4cf277fc58f7",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "e0a92d11fd85c9e185de182b138258bcd6c0e307ee093c17371a4cf277fc58f7"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/assets/cvpr2026_radar.png",
+      "size": 674038,
+      "sha256": "3e7a15da5506131b8704b8b03e042d952e1f0d56d59c59167c2c0b9f8f57fa5c",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "3e7a15da5506131b8704b8b03e042d952e1f0d56d59c59167c2c0b9f8f57fa5c"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/assets/method.png",
+      "size": 1356401,
+      "sha256": "8735b036a4aad82eab3c05d69c904c9d238aeceb1ed3dddd418137c020ff6400",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "8735b036a4aad82eab3c05d69c904c9d238aeceb1ed3dddd418137c020ff6400"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/assets/smoke_test.png",
+      "size": 6282,
+      "sha256": "1c728d647bc890a9be54227e09192f39a453dd6b0df98d0a1dc0017218e35a53",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "1c728d647bc890a9be54227e09192f39a453dd6b0df98d0a1dc0017218e35a53"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/pyproject.toml",
+      "size": 1246,
+      "sha256": "84ce556ab11bcef90d5a3b2a5160aa378642911de304e995e3eaa19a7f20fa0b",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "84ce556ab11bcef90d5a3b2a5160aa378642911de304e995e3eaa19a7f20fa0b"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/requirements.txt",
+      "size": 251,
+      "sha256": "c152d3f3cdb0b0833e0ca7797c7f405225409424afba59bb1e40aeb2e2d91773",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "c152d3f3cdb0b0833e0ca7797c7f405225409424afba59bb1e40aeb2e2d91773"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/create_smoke_image.py",
+      "size": 1897,
+      "sha256": "10177fb3fd0ffb8b6c1c9394980fa33959a4526e5bf979aee2e1e40c8b5b985a",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "10177fb3fd0ffb8b6c1c9394980fa33959a4526e5bf979aee2e1e40c8b5b985a"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/download_model.py",
+      "size": 977,
+      "sha256": "88580b69c30bf7787d5a52a4816d15b888213462f9857a863b026670bc68d65d",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "88580b69c30bf7787d5a52a4816d15b888213462f9857a863b026670bc68d65d"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/evaluate.py",
+      "size": 5491,
+      "sha256": "b90c6b67eb825eb56ea9763b9a82da1dc3428619bbf7e98b7ed822effbeef1c3",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "b90c6b67eb825eb56ea9763b9a82da1dc3428619bbf7e98b7ed822effbeef1c3"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/evaluate_vlmeval.sh",
+      "size": 6193,
+      "sha256": "bfe5182e2af02a292dae4e3220a4593be41bd3823adbe53bcfb150c88c81c0dd",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "bfe5182e2af02a292dae4e3220a4593be41bd3823adbe53bcfb150c88c81c0dd"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/infer.py",
+      "size": 4781,
+      "sha256": "5d30ede93e7d769af65a17657022361f7e261afa67610c9f12c91fb4179b1ea2",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "5d30ede93e7d769af65a17657022361f7e261afa67610c9f12c91fb4179b1ea2"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/patch_transformers.py",
+      "size": 12756,
+      "sha256": "575da557e9d5da6e363135d780c0acc032d0b0d08f53a60e38a40ec0b9cc4442",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "575da557e9d5da6e363135d780c0acc032d0b0d08f53a60e38a40ec0b9cc4442"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/patch_vlmevalkit.py",
+      "size": 1517,
+      "sha256": "a46dcb5b5a1d64e8f72f3221ec34e24e5b11a0e27ab63fc5bc943efb4ada272f",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "a46dcb5b5a1d64e8f72f3221ec34e24e5b11a0e27ab63fc5bc943efb4ada272f"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/prepare_chartqa_hf.py",
+      "size": 2860,
+      "sha256": "0dcffb2240beb082b08c18192a23d2573afb45dbd790a23dde69c9562d0ab37b",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "0dcffb2240beb082b08c18192a23d2573afb45dbd790a23dde69c9562d0ab37b"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/prepare_mme_hf.py",
+      "size": 3960,
+      "sha256": "c8f01bcfbc85f068e67c3fdcfcd296777f098dc0325bd00e47df2ed55a9e3e05",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "c8f01bcfbc85f068e67c3fdcfcd296777f098dc0325bd00e47df2ed55a9e3e05"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/prepare_textvqa_hf.py",
+      "size": 3755,
+      "sha256": "d961c20eeed3435a7c53d33cb6daa66818decdd55991e66ddc0c694a5053961b",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "d961c20eeed3435a7c53d33cb6daa66818decdd55991e66ddc0c694a5053961b"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/prepare_vlmeval_datasets.py",
+      "size": 6634,
+      "sha256": "f55b9840705bde04f9dd138752d96746021d7b635f6ce71c0a118893574634ae",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "f55b9840705bde04f9dd138752d96746021d7b635f6ce71c0a118893574634ae"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/run.sh",
+      "size": 448,
+      "sha256": "4a483969cf379044d5c6dfe7bc7f447f54765093de6ea83430d6fc4d4f03445d",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "4a483969cf379044d5c6dfe7bc7f447f54765093de6ea83430d6fc4d4f03445d"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/run_vlmeval.py",
+      "size": 1754,
+      "sha256": "952cd064a6019e5e29927739bea59e9e9e29fb52ae83247877b23b0724a33139",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "952cd064a6019e5e29927739bea59e9e9e29fb52ae83247877b23b0724a33139"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/setup_runtime.sh",
+      "size": 1244,
+      "sha256": "ce62944de21e8e2e9854bae8a97d5381fd7fa37607ddb97c92e3d9b260f23b3b",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "ce62944de21e8e2e9854bae8a97d5381fd7fa37607ddb97c92e3d9b260f23b3b"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/setup_vlmevalkit.sh",
+      "size": 1478,
+      "sha256": "fca8056f207bf4e25980b621e8d8afcb3d8ba3e8da383a154bfe56414d3c8cd2",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "fca8056f207bf4e25980b621e8d8afcb3d8ba3e8da383a154bfe56414d3c8cd2"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/scripts/summarize_vlmeval.py",
+      "size": 8701,
+      "sha256": "0c2f4268261babb6e9ed8cdf7587e155a65bfa5d6ec71db28a4cf61ad9047142",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "0c2f4268261babb6e9ed8cdf7587e155a65bfa5d6ec71db28a4cf61ad9047142"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/src/hawk/__init__.py",
+      "size": 453,
+      "sha256": "0ec108b0cbe8b0ad6b85109c1563e2860510b5a3146973e6247aca5c342c12e3",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "0ec108b0cbe8b0ad6b85109c1563e2860510b5a3146973e6247aca5c342c12e3"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/src/hawk/config.py",
+      "size": 2013,
+      "sha256": "b7f66434a35becde84f849c0aa161d1d8c33ac7f16858ccd3740fe9f70537381",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "b7f66434a35becde84f849c0aa161d1d8c33ac7f16858ccd3740fe9f70537381"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/src/hawk/integration.py",
+      "size": 1495,
+      "sha256": "d2027111c04d30b55d131141bca5fbe37a62bcbad87219e866635894d3e97b39",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "d2027111c04d30b55d131141bca5fbe37a62bcbad87219e866635894d3e97b39"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/src/hawk/pruning.py",
+      "size": 12688,
+      "sha256": "d1bae73c832ae9229b3c413ed240f2189e21a26b7f9d1d817d9dc0083c766d86",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "d1bae73c832ae9229b3c413ed240f2189e21a26b7f9d1d817d9dc0083c766d86"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/src/hawk/vlmeval_adapter.py",
+      "size": 8740,
+      "sha256": "273ee993cbcd40d00b112d2728337061750299be0295b7deac154fe51ab44743",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "273ee993cbcd40d00b112d2728337061750299be0295b7deac154fe51ab44743"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/tests/test_config.py",
+      "size": 1177,
+      "sha256": "d10f930f9938b73d0dd517c2252d9ab9bffb82624c6c98433e6c31e72eb57910",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "d10f930f9938b73d0dd517c2252d9ab9bffb82624c6c98433e6c31e72eb57910"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/tests/test_evaluate.py",
+      "size": 1060,
+      "sha256": "0d328272afa65341cb954b8f444a3c722cd450c7744bda4676a0f26a24a3c4b1",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "0d328272afa65341cb954b8f444a3c722cd450c7744bda4676a0f26a24a3c4b1"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/tests/test_patcher.py",
+      "size": 1927,
+      "sha256": "6bc03537f9b76fc7ec160c9425f5a0342e18ac40e23e6d9fa6b6808abfbd3920",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "6bc03537f9b76fc7ec160c9425f5a0342e18ac40e23e6d9fa6b6808abfbd3920"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/tests/test_pruning.py",
+      "size": 3133,
+      "sha256": "614763d80a990677ffe7dc890d3955609ff4f0ce86818829d9badf9aa24995fa",
+      "roles": [
+        "author_or_reference_source"
+      ],
+      "previous_freeze": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/freeze_hawk_v2.json",
+      "previous_sha256": "614763d80a990677ffe7dc890d3955609ff4f0ce86818829d9badf9aa24995fa"
+    },
+    {
+      "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/ms_vlmeval-0.0.18.dist-info/METADATA",
+      "size": 15450,
+      "sha256": "efd282bf6ebfc49905d45798b07d453e1af0078d7d435404737d964498adb0ea",
+      "roles": [
+        "official_distribution_metadata"
+      ]
+    },
+    {
+      "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/qwen_vl_utils/vision_process.py",
+      "size": 19129,
+      "sha256": "77a14dda7d6f3ddf1a1280c75d14f3424155d409296accdee8fb7ebbe883866e",
+      "roles": [
+        "cpu_geometry_source"
+      ]
+    },
+    {
+      "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/image_base.py",
+      "size": 8055,
+      "sha256": "c8a8d6f6a08ef192207870932ffa745f7ba7d2186af0436861099a151c673d87",
+      "roles": [
+        "official_prompt_builder"
+      ]
+    },
+    {
+      "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/image_mcq.py",
+      "size": 106743,
+      "sha256": "bdf951e14f87ba3aace8dc2d0074beca4a3daa000119b954c0b6ba97f7976d02",
+      "roles": [
+        "official_metric_or_prompt_source",
+        "official_prompt_builder"
+      ]
+    },
+    {
+      "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/image_vqa.py",
+      "size": 119976,
+      "sha256": "a5d3ab3c9706e7db74ebedb4be6d591ffaf0a1f6c4c250e6a73be6ce16df80be",
+      "roles": [
+        "official_metric_or_prompt_source",
+        "official_prompt_builder"
+      ]
+    },
+    {
+      "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/utils/multiple_choice.py",
+      "size": 25040,
+      "sha256": "8d687d8d9144b2bef99cb3794d5002ce06505171af153e272454fd9eb7a117e6",
+      "roles": [
+        "official_metric_or_prompt_source"
+      ]
+    },
+    {
+      "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/utils/vqa_eval.py",
+      "size": 12684,
+      "sha256": "4fd073a60605403d71860f60fee72c41f447e906b16c91135db21a9db5bac465",
+      "roles": [
+        "official_metric_or_prompt_source"
+      ]
+    },
+    {
+      "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/smp/misc.py",
+      "size": 8304,
+      "sha256": "934019395db14064a37c979e272628ed2cbfd08eac5b44ee0b77a40582763bd0",
+      "roles": [
+        "official_metric_or_prompt_source"
+      ]
+    },
+    {
+      "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/utils/matching_util.py",
+      "size": 3590,
+      "sha256": "16978f97ce18765dd982115253aa5c8f598ac8120b687089b267ecfbe6a7abd7",
+      "roles": [
+        "official_metric_or_prompt_source"
+      ]
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/__init__.py",
+      "sha256": "70f0bec1d73b195b07f4a27490cfe97b5661efaea08e0485a6e22acbd7dec995",
+      "size": 13999
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/backend/__init__.py",
+      "sha256": "92ad7c59c0743a5dfc0921872fe38dc2991f504d0a726a233aaea4f951ada306",
+      "size": 328
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/backend/backend.py",
+      "sha256": "cb46362115ad5a0727274028aa3d52b52a96c5e0d5fe2abdaf3d753261f28548",
+      "size": 8012
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/backend/backend_rep.py",
+      "sha256": "0976905e49deb486fcfdc53c288f5dcfe65e7cf7b8616f655a7663d49794d2a8",
+      "size": 1724
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/capi/__init__.py",
+      "sha256": "592371b77978964580ff4be1c35103e08eca38ed269c0b87c1280562a6ead0b8",
+      "size": 247
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/capi/_ld_preload.py",
+      "sha256": "fcbae721c4dae4e8d3be93414636d282176c786965be9ef116d3c1053e2ad13a",
+      "size": 406
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/capi/_pybind_state.py",
+      "sha256": "9f0392aee0402506fd8da1b58398aea6a77896743cce8abab0739b9aac9e3c00",
+      "size": 1500
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/capi/build_and_package_info.py",
+      "sha256": "82ecfa7111d58415efb2771b4f7231ede690c8e03d4c1ca901722a95677ac9a6",
+      "size": 52
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/capi/convert_npz_to_onnx_adapter.py",
+      "sha256": "b2008e1314fe424777416aba16e8a25f63c7916024e9ca4f542b33232e207940",
+      "size": 1533
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/capi/libonnxruntime.so.1.22.0",
+      "sha256": "7520bc1b4f649ee8fa956442a66ded303e8fd3b465b0159b7e893bdc87df4e38",
+      "size": 21050608
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/capi/libonnxruntime_providers_shared.so",
+      "sha256": "e4706ea02be3999167f000bb1ff7391c86e95d2d96f78eb33225c14b172a8451",
+      "size": 14632
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/capi/onnxruntime_collect_build_info.py",
+      "sha256": "8fd2e904489839779f5ff3e422e9ff1355ac6d6d8fcab20d324c1b1a7bea3986",
+      "size": 2062
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/capi/onnxruntime_inference_collection.py",
+      "sha256": "46ff5aa2fe2b472840e7a0f64b05b86b88d4e395030bde532316828938c9056d",
+      "size": 47140
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/capi/onnxruntime_pybind11_state.cpython-310-x86_64-linux-gnu.so",
+      "sha256": "52af25bb1a511ba1f30dd0939ca17475c1522609aecd11cd08bca8e77a29febc",
+      "size": 21915120
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/capi/onnxruntime_validation.py",
+      "sha256": "2a6154d656352b09e7c18548012c3ce73de2cb950540a1423553bcdd865c3b4e",
+      "size": 6583
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/datasets/__init__.py",
+      "sha256": "28244c8b55c33ad8aa29e063d5b9ac0e3520ee582fe19d20d8b16c0ad6a4062d",
+      "size": 455
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/CalTableFlatBuffers/KeyValue.py",
+      "sha256": "fecc58656ee31b11d336456ad3e6e5fce4e8ab60dd31718e9e968756180dd8cb",
+      "size": 2172
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/CalTableFlatBuffers/TrtTable.py",
+      "sha256": "ce303e58577f203918948f8f98040099f44278de2dc5323137b01da2a2055ba2",
+      "size": 2575
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/CalTableFlatBuffers/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/__init__.py",
+      "sha256": "5048dfa16807744339073291a58450b857cab4316f5807d7f470935e303c68c1",
+      "size": 628
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/base_quantizer.py",
+      "sha256": "47b233b966f32eae18c20a0af9ef20a74998e44f6c4b6ca59e347821b825c248",
+      "size": 27388
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/calibrate.py",
+      "sha256": "f921d19172a52ebd32ff4bcd02b7a5c32502603092153160286253dc6f4c2c9a",
+      "size": 52762
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/execution_providers/qnn/__init__.py",
+      "sha256": "99a13e72b8e602904cfac188b98fcfce386542eb10afc0fe140840f5eaa6f758",
+      "size": 118
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/execution_providers/qnn/fusion_lpnorm.py",
+      "sha256": "6767db32ff39da3cc2c9691f4d36acab90883d2bed0fe1161a6507d677c7cf5f",
+      "size": 5195
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/execution_providers/qnn/mixed_precision_overrides_utils.py",
+      "sha256": "beff0aa9254a724556906333c169615ab64de047b45c09c1f325fee0b334da07",
+      "size": 18582
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/execution_providers/qnn/preprocess.py",
+      "sha256": "fa6218bb67dc9ccdcc14b8542a321ffbeca25a74d5d711bfb389c028b8b9b01f",
+      "size": 13885
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/execution_providers/qnn/quant_config.py",
+      "sha256": "9e9d6ef527fdf57ec817374669d79d7ce4d9078831c40b0b22e815119ec2cd2d",
+      "size": 19429
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/fusions/__init__.py",
+      "sha256": "df306d1eb2e5bc51a9b752dd368a4306687016f5f9247d570ab967abdddccf1d",
+      "size": 160
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/fusions/fusion.py",
+      "sha256": "f2f4cb00704942a8143f02b6539c9de94c14b64d4c1cfc8ace52e3fb89574112",
+      "size": 11777
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/fusions/fusion_gelu.py",
+      "sha256": "a2216ab4e51cba690f6601f96dd4aa9ad7a898ce9611a7b0c0cd7cc29bf79b2c",
+      "size": 10375
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/fusions/fusion_layernorm.py",
+      "sha256": "13819fca2fb530e741e40d7a256c504103589e495c90bda109174da743b27ae4",
+      "size": 5171
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/matmul_bnb4_quantizer.py",
+      "sha256": "56f022568fb3cc009d7fbb546466b2fd937e6bf0c4481c83558924fbf338d519",
+      "size": 9029
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/matmul_nbits_quantizer.py",
+      "sha256": "6868fe2cac8a93af754bd3b5006ee57a4d4b712b713a109afc463b6602143e0f",
+      "size": 63269
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/onnx_model.py",
+      "sha256": "4fb0949d9d559543e64b5b68ad987932e466a7e412a68e214dc4acade2740652",
+      "size": 23933
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/onnx_quantizer.py",
+      "sha256": "1695c08aca76501ade6a6246df85116ce3091262cce9fdef41b1dcd9aed99d70",
+      "size": 42956
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/operators/__init__.py",
+      "sha256": "7b531614058e27f1678fbea573c2e71b6dafd8ac22ff236f2a1d1aaa489d10a5",
+      "size": 83
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/operators/activation.py",
+      "sha256": "63d8004592e07fedc847da426b135e541a06bb465889063c646e0a72dc3829ff",
+      "size": 4426
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/operators/argmax.py",
+      "sha256": "86b3b40c8808df3c33956e8c7207d25b3f7b6d4bc7b96193b321f6ba11b540d1",
+      "size": 571
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/operators/attention.py",
+      "sha256": "45b7d496416d2cfd4ee702e5c2fe47f18a2535e8dfd17cae07845fa8629595e3",
+      "size": 2564
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/operators/base_operator.py",
+      "sha256": "74a29cf70d2a2e7afd1ceb4a4c6f222452993f037077956576efb544998fcaf9",
+      "size": 1092
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/operators/binary_op.py",
+      "sha256": "407cb36bfb9b087e8a2caa7b26d586a0d2d804e2d5c61b8287572b98860bf4ca",
+      "size": 2472
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/operators/concat.py",
+      "sha256": "731ec69fc8e1e1fa016e8a516f824f02836c4b23f500a737fe01969d5c891344",
+      "size": 2081
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/operators/conv.py",
+      "sha256": "be3bc477995318cfd45619453444abb19638e746b6907318cacfe54ec1b34d7e",
+      "size": 9943
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/operators/direct_q8.py",
+      "sha256": "ed3514d7e2409b916efffe11a91c463e05f0aaa0f7ff472e4b44944788aa28d5",
+      "size": 3311
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/operators/embed_layernorm.py",
+      "sha256": "686ab6cb0e19b63be00b9fed78023f7c09f5f14120af54a126b5d3eedd7c2464",
+      "size": 3937
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/operators/gather.py",
+      "sha256": "2cac2de86bcc9bcd327047580cf73bc8e0ecee1a52b832e279289bd7695b9b7a",
+      "size": 2166
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/operators/gavgpool.py",
+      "sha256": "cdb2d953162af78b71f8e553656bfae005becbc32f9a4fb671740d6ca3352896",
+      "size": 2383
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/operators/gemm.py",
+      "sha256": "47a69b633ef4b298582c13e967b17e769b75a81f2fa0ca76e7b365487ab70061",
+      "size": 6069
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/operators/lstm.py",
+      "sha256": "1cdd3fb3c00ded7503747824a1dbd773ba08e3172f4b63da9c6fe9238c613cec",
+      "size": 5117
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/operators/matmul.py",
+      "sha256": "0f2d334bddda991e8fb65d880cdd0862a7a889982e25edb1004ebf79d38d3dbe",
+      "size": 8268
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/operators/maxpool.py",
+      "sha256": "e85d83e3ac7eeec2f96d73ea4eae0e8de2bc1dca6ca20bdd5cd0883d302611e9",
+      "size": 927
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/operators/norm.py",
+      "sha256": "0da2c43dc5677e4c1a0fa7a94e0ac2ee1784f838e25814ecda8b0048c613f741",
+      "size": 1609
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/operators/pad.py",
+      "sha256": "92ee11d6df95801111f345685eb132ff8c41754a3dec363d7ac0df999d736b01",
+      "size": 7779
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/operators/pooling.py",
+      "sha256": "65323c1632f093e79aa3bfaa638e5c0ac52da1b95956f27b3c86745bd629404c",
+      "size": 2218
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/operators/qdq_base_operator.py",
+      "sha256": "833a553185bda598964606d9107a4a806b96a9c3a232cb18b61f93a7269ddac8",
+      "size": 801
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/operators/resize.py",
+      "sha256": "5caa4667dafb624f433982c041173f98acbe8ef884f375a74f8155eb908b4cb4",
+      "size": 928
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/operators/softmax.py",
+      "sha256": "377d90c9cf445eb62c4c84fd24e009804662f838740f81551c54ac98e226bd1d",
+      "size": 2640
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/operators/split.py",
+      "sha256": "1d76742cae13f2fb116e1c8723c0e30710a62769c0df321258cf486bdca50212",
+      "size": 2195
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/operators/where.py",
+      "sha256": "b43afc5d219013a56e43653f9a244db0e8b0efee9766478ef7a74cd67697e1e8",
+      "size": 3040
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/preprocess.py",
+      "sha256": "105d56a717cc3a81922596c1d3804bf4ae3e9801d8ef15a3e6d86fcf5b7ae1d7",
+      "size": 4904
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/qdq_loss_debug.py",
+      "sha256": "f8fcf18ea1e0081ba77ecb6664e67650c068bdf206f0d3ff63351833da480629",
+      "size": 15440
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/qdq_quantizer.py",
+      "sha256": "2aaa0a508b35d2d2ff57fa35aa1a9fd257a40c7ea5f2848ec3d07cdfa5710f79",
+      "size": 69902
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/quant_utils.py",
+      "sha256": "b768055fd059f69a3b2b2972eefb541a37704c2655e7f34d3f50b924eb882e17",
+      "size": 38899
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/quantize.py",
+      "sha256": "3709d571f3a826717e1f4c14043d544ff78bf079743ee24cb8a08e03e9bb7bfc",
+      "size": 52421
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/registry.py",
+      "sha256": "431cd2dc0d034e6396264daf69b1cc0388c69aae63941786d9906c0c19547b07",
+      "size": 3686
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/shape_inference.py",
+      "sha256": "f362c34d8eb6364496109d8a0064175681bc479ae4ad202fb04b08e058817678",
+      "size": 8901
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/static_quantize_runner.py",
+      "sha256": "6ff6a23d7c68188327723d360133db338e3998194f91dce4de1904324bbdcdf5",
+      "size": 11059
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/quantization/tensor_quant_overrides.py",
+      "sha256": "6663d764c9f0ff6e0979da69a9a34fa91d15b87e640e11d7d10c13abc0d650ca",
+      "size": 20767
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/__init__.py",
+      "sha256": "8b1e1ecad6d6555f1029e66ef8d54f8dbf2820c5ab484d262b37d5867edc8419",
+      "size": 518
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/check_onnx_model_mobile_usability.py",
+      "sha256": "f163240311641dad9d34cc033fde11c711b4e314a01bfc11bfe710f88229bb39",
+      "size": 1670
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/convert_onnx_models_to_ort.py",
+      "sha256": "0bcc1854bc16e799bb2ff226ff348874504f38065abe4da64b5b2747890c40cc",
+      "size": 16433
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/file_utils.py",
+      "sha256": "4158f78e261deb4be3ce3b14273c6a79affa3e95ea2f8ce6d160875f894aa16f",
+      "size": 1525
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/logger.py",
+      "sha256": "e9d41a866f29808aab807d679569c2546048846e898ed95d2aff5f7676892a67",
+      "size": 322
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/make_dynamic_shape_fixed.py",
+      "sha256": "c2467ae5ea357592b330e8c5027d1e16b3be5c68bbad9206f3be7477d9ead161",
+      "size": 2569
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/mobile_helpers/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/mobile_helpers/usability_checker.py",
+      "sha256": "f1d41e18032b634e761cd336dc7cb966095f7243bd3bc1b35c0e1a16b168bb1b",
+      "size": 31623
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/offline_tuning.py",
+      "sha256": "25572a4ab56c7a34c7b9d45c5a5ffca36ec480892a5eb79342b3039bca1d67e9",
+      "size": 6199
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/onnx_model_utils.py",
+      "sha256": "7251f1253da8e8e3c70907e041848e5d57733a8f8edbc5bc15d827aac0f2a409",
+      "size": 16273
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/onnx_randomizer.py",
+      "sha256": "4eb705a57590426a13551884c325b4e1e37d126d879500997dd3af656f71e78a",
+      "size": 3276
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/onnxruntime_test.py",
+      "sha256": "34a6cc232ea2a1ff5516194e75888eccd31a8df700ab4a9707259728238fb9cb",
+      "size": 5606
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/optimize_onnx_model.py",
+      "sha256": "f9834b6d94d6bf0123ed92cc222844e7ac7dd605686575a6cfaf5d7821889bd9",
+      "size": 1949
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/__init__.py",
+      "sha256": "6ad6e1088a303c660e4a2ad9c18082dfede79ec7a72c787237637cbcc9dc10b8",
+      "size": 1280
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/operator_type_usage_processors.py",
+      "sha256": "9e33e7d1567e9267aad28b4c6599ba85ee878694e9cb95ab2e3435e67ff4ce4e",
+      "size": 26379
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/ArgType.py",
+      "sha256": "a88de1f4ce5b7b545d37dc63b4f65f3c0f1fd6760ff5f4e744e3411d565c9cb7",
+      "size": 140
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/ArgTypeAndIndex.py",
+      "sha256": "be7d76a9d9944741d4d071c4468e5fe542f81d691f5cf5baa317878dcb525319",
+      "size": 2026
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/Attribute.py",
+      "sha256": "01152d7eb462c7a492727187602ae4846677db8f3495d3567f179004e17edf94",
+      "size": 10850
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/AttributeType.py",
+      "sha256": "9df4a33bcd3e69b0659d03add0bfaf772b82a88494872ad6fd8eb0d6a71ecd16",
+      "size": 328
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/Checkpoint.py",
+      "sha256": "097abb2972ca172eda88de8cc9e42b91db4099ba4ec5fd6ed3c2d7c2f9ead0ec",
+      "size": 4217
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/DeprecatedKernelCreateInfos.py",
+      "sha256": "1152d036336b214a86996fde4aa8f26235d24cd41dd0c0d12d2f43c5b90b3351",
+      "size": 4528
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/DeprecatedNodeIndexAndKernelDefHash.py",
+      "sha256": "f6f8422df0c69d56830ba601f9b20f6baa4b04cae4701ef172b322b047b3b12e",
+      "size": 2458
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/DeprecatedSessionState.py",
+      "sha256": "e799014012fbe7de1511f6ed99caf2f0c263f2950e8b8836026a8e9ea8366a49",
+      "size": 3582
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/DeprecatedSubGraphSessionState.py",
+      "sha256": "cf84d32a8e906d07ab9c125baf2d25ffd1bd2a8d458df677437255c2a672bb17",
+      "size": 2610
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/Dimension.py",
+      "sha256": "7eb48109664528f7e2ac59450b32a71775ecd8c90eeadebfc9bd11e6afa3d9e3",
+      "size": 2191
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/DimensionValue.py",
+      "sha256": "c89d085f6c9f37521af1dc9decde67ac21e568a7f56dcba284c0ea097ded6562",
+      "size": 2494
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/DimensionValueType.py",
+      "sha256": "300163a0d73be3ad4f94209adddd4de8cc74fae9ec9bf973c64ddbad0970019f",
+      "size": 166
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/EdgeEnd.py",
+      "sha256": "716b8c340f58e956d5990864c88143f4decd34f3ac0db32b64fed5b8a819ecb4",
+      "size": 1105
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/FloatProperty.py",
+      "sha256": "3221abf8ef0bc744e840bfe498bbbc768eba6c1f8174d33c20abea77085d827b",
+      "size": 2008
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/Graph.py",
+      "sha256": "c1305274847455693a90b9445688c403fd70768fe36e0ffac8277d1f2e8ebc74",
+      "size": 10719
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/InferenceSession.py",
+      "sha256": "eab477f6ef5dfe053845d94b7b7f4bd2ece5fb964099e0a1227f3565df864fe3",
+      "size": 3037
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/IntProperty.py",
+      "sha256": "91f04d09c4fb1d410fb7d4d97c8711860777c9f47f1ab0e3b0597ae851d4f10a",
+      "size": 1970
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/KernelTypeStrArgsEntry.py",
+      "sha256": "91ecddf655af14f6d6323cbd2e3e0e316d6f72ba2d646a382c307ad3ef61180a",
+      "size": 3102
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/KernelTypeStrResolver.py",
+      "sha256": "841d1183dd99668aef5287b6335b2d6a0bbdb4ab47be201458736c92faaa22d0",
+      "size": 2789
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/MapType.py",
+      "sha256": "f919a9b99457326882d85a62576eb480bb506fa261f6a7015f22a5a776c46e88",
+      "size": 2123
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/Model.py",
+      "sha256": "dc81559f18e8f3fd4c910e8f58eb305bcf1df8221036637ae8d7e40e4adaf8ec",
+      "size": 7440
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/ModuleState.py",
+      "sha256": "5e6eeb48c5be4893c71162e8601ee0fc59cff799e7d62d41eca4bd55d6c5eb4e",
+      "size": 4853
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/Node.py",
+      "sha256": "20a5ddb00fb84a51f23933837adbdef95fed61ed3d2d107a7176f82b5ffb3c48",
+      "size": 10401
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/NodeEdge.py",
+      "sha256": "d982bdedc50faf7172750d51ba50c0a38a893007a9640df341b5e50f9f64e253",
+      "size": 4057
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/NodeType.py",
+      "sha256": "f1e340673696bc427d7084bbd63a06f56a3ab9847e1935707d2c3b99f545d79d",
+      "size": 144
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/NodesToOptimizeIndices.py",
+      "sha256": "912b540e3b76db7a7f6a40fa6ea436843d09138205247b720dbccc948764982b",
+      "size": 5984
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/OpIdKernelTypeStrArgsEntry.py",
+      "sha256": "44e854d35c62987fb0c30265e72e539058c06f94d1c8d29b5840e4038d663381",
+      "size": 3296
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/OperatorSetId.py",
+      "sha256": "074775e23b00f821576ead93262c456ad34f61b68c7cc6bdacddfa73688ef125",
+      "size": 2032
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/OptimizerGroup.py",
+      "sha256": "f6711ed86d69b37e763041096ea27c543082608f2e0f20166c84192e7adf9c43",
+      "size": 4018
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/ParameterOptimizerState.py",
+      "sha256": "8dacfbd095bf019addbc9a3d83f4658b3865283d81c06190528ce596339872b2",
+      "size": 3127
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/PropertyBag.py",
+      "sha256": "1b08c5faadfab986afd3d85641d261e6ea22edc5eb6e5bb82f549e6f1dcd1cef",
+      "size": 4947
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/RuntimeOptimizationRecord.py",
+      "sha256": "9383580a2fc1660fcab29d475909c867d14dda8cfc2a7c7c6111998773f79b41",
+      "size": 3962
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/RuntimeOptimizationRecordContainerEntry.py",
+      "sha256": "d2c0fe10456793f70a19c31c49415464fcd32793703ca08d60cbd02cc1e6d597",
+      "size": 3741
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/RuntimeOptimizations.py",
+      "sha256": "18b9673fa41177169dfe3c8a6c4ff79b85157bd380c07dc6cf744ee36ef02858",
+      "size": 2721
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/SequenceType.py",
+      "sha256": "e02c0cbaa5380d86c349186ba76effad2b964638c30738c3bf47b54bb7f77bb0",
+      "size": 1771
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/Shape.py",
+      "sha256": "ea6e0838faf80ceececa1012d616cc570104ac7077442f7981334746174c6f72",
+      "size": 2274
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/SparseTensor.py",
+      "sha256": "78b5695691cfdac8d34497f4dcbe97d3994a273ef92c979d7822205aacf7ba91",
+      "size": 3692
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/StringProperty.py",
+      "sha256": "77d80a24826b57b412875dc2b376699b2e53fdd3ed9aaa6682e9654ff23d7ab7",
+      "size": 2043
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/StringStringEntry.py",
+      "sha256": "e48415976dcc158bfa4f8da7286bc92a54f1e72ef19b4f5a419d92e8b1e3d38c",
+      "size": 2080
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/Tensor.py",
+      "sha256": "1b3d0bf9ac30e0e2ad81a2bafadcf1705443ab9fa0cf035f0536036ccf20e5e2",
+      "size": 6599
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/TensorDataType.py",
+      "sha256": "05236aba77882eb2fc32e328023c5c42b2fdbe0f562b8b4ee4dc6e8023863dbf",
+      "size": 474
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/TensorTypeAndShape.py",
+      "sha256": "94d423a69770d8b7f93b647789cd634b54ea2b5712342a682d37aaf55b992fd2",
+      "size": 2255
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/TypeInfo.py",
+      "sha256": "234ef8b3bf051579fdd8b7b44ba0e47d2ba54b2fc719fbc1bd4a25fd698e9444",
+      "size": 2516
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/TypeInfoValue.py",
+      "sha256": "7749eeec4b0bd5db475c6556a2c40801da5463396204e90fd62cb3982766e2ad",
+      "size": 189
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/ValueInfo.py",
+      "sha256": "efec99056d794421bfdaa80a4c67e6154c640d8431d77eb8182248670eb4af8a",
+      "size": 2571
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_flatbuffers_py/fbs/__init__.py",
+      "sha256": "ea499fd8cfe2c9e5dccd3d6855aa78e1d1ee3b7d6c5214bec13f719d02aa2992",
+      "size": 245
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/ort_model_processor.py",
+      "sha256": "6c9212ac5055e382dbd602d3aacb6032e89420dc737dcf7cb3da3359c11028ff",
+      "size": 4386
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/types.py",
+      "sha256": "65bf1669af8025cf781c95931740f17cdace55559c85b68833090538462d6748",
+      "size": 4383
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/ort_format_model/utils.py",
+      "sha256": "72b4121d9bf772edf181755099f4f1d564bbc4778ed1003f1b11fcdb59b21b18",
+      "size": 2542
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/pytorch_export_contrib_ops.py",
+      "sha256": "a93fe02d2bf36b8783492396a245b4b2b2fb00e8c0d68fe915bcdbd1da4e3c12",
+      "size": 4763
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/pytorch_export_helpers.py",
+      "sha256": "2dce1575bb257eb43a52d9c6ed4e99261c4dff4206fe81cc8167e3e052143f75",
+      "size": 5840
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/qdq_helpers/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/qdq_helpers/optimize_qdq_model.py",
+      "sha256": "58bb1989f54d570c245fc5229784de03c99fb2ab69c5432d6f47e544dda08f30",
+      "size": 1242
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/reduced_build_config_parser.py",
+      "sha256": "7bf7afd69cd4af1958a4c6ea710f632a224850274ea25be2df3c8b9cdf645a58",
+      "size": 9958
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/symbolic_shape_infer.py",
+      "sha256": "5306c1ba685d285b35acd35e3124c2400bad0b27dd65f312e26bb689dd445f3e",
+      "size": 142549
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/tools/update_onnx_opset.py",
+      "sha256": "9df145f2cae3a53c8ef120a71d932ddf374c581d10e4707506071d6409dced42",
+      "size": 1151
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/__init__.py",
+      "sha256": "452e41e705a7c05287d0a5d9796c9d863b3d5a5f6c3d1aa053f941d7f75460de",
+      "size": 313
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/affinity_helper.py",
+      "sha256": "374411da3974cfabf800cd797322a7cd67fb4fc4b94f7641c1e390e56135971f",
+      "size": 1402
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/benchmark.py",
+      "sha256": "faace39abbe2b8a15dac6fb99542abd4380d5eacce6f77ec5798beca6c5fab06",
+      "size": 32737
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/benchmark_helper.py",
+      "sha256": "642bd98bcb981a9be8bfac2d1171a41f5871ea7c9afe538067a85c3ef9a47e5e",
+      "size": 22494
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/bert_perf_test.py",
+      "sha256": "0f2b156b6941cf7b649f52193626743f6771d386eb21a764bc079332cfdf3b2b",
+      "size": 20321
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/bert_test_data.py",
+      "sha256": "7b704e5f3eb10cc3866c747b43a627496ebb50c5ab528467bc1b084c0d067334",
+      "size": 22788
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/compare_bert_results.py",
+      "sha256": "ea5e3da8842966fc9144b57229c495f757ac52536fbca707c187f7092eea5bcc",
+      "size": 8175
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/constants.py",
+      "sha256": "d0c8f1e1e103f063a38c6fe9e40f2176e34824288fa9c5aa70958a9d932d5b09",
+      "size": 1080
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/convert_generation.py",
+      "sha256": "d7c63159504b8f82cbb22fa6453d9e014c9a0d57e26250f6b36a9679cc7ba99d",
+      "size": 138982
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/convert_tf_models_to_pytorch.py",
+      "sha256": "b5847fc2624005183d0501bd6a3de83b78f40014aee328b8fd2836cf1e95785e",
+      "size": 6500
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/convert_to_packing_mode.py",
+      "sha256": "c226bdcf0ebf8ddc8c50b66834bf51b4483a2dcedff0ac8b78fa495db778964c",
+      "size": 16406
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/dynamo_onnx_helper.py",
+      "sha256": "37de528f7bff37ec1c74c048d1da6540c09e815d16fb8cfa4a2fd6f1e450ae2e",
+      "size": 7580
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/float16.py",
+      "sha256": "9dfd1f1ee6c2e2a7ab35e18b617b9396762b52c797e6c0b1f0beff137dbbf7c4",
+      "size": 24186
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_attention.py",
+      "sha256": "ebfe29684144c7758e0db3141d65d6933292901fbde0ccfd6fd1f1abbec750cb",
+      "size": 50204
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_attention_clip.py",
+      "sha256": "227a5d57e9d2137d6224b7f982917d62630fb1bd4cd46cf38a8adc151e29fc5d",
+      "size": 13430
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_attention_sam2.py",
+      "sha256": "24d7a5ea2b7cd969687cbf1691abaca3ab76ac181f894161a6640c3b2678d89e",
+      "size": 20774
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_attention_unet.py",
+      "sha256": "51cf78870a57685cbda57d38593332cdb65c49859420d82abbc2c66d745b80ea",
+      "size": 55648
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_attention_vae.py",
+      "sha256": "de0941ff5f94e96ebb8c7518ccbc916753b83070f82c5810a3c2a7bbe6bf9e28",
+      "size": 12079
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_bart_attention.py",
+      "sha256": "6a2c9530955238d457be94d71fc0cc0e52ffb284eb10747627cc9dee101c0337",
+      "size": 29346
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_base.py",
+      "sha256": "15b838aed7b2c3f20f0686f91a0657636b0fc35b3dd83d104b939f4ab7ecd014",
+      "size": 5837
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_bias_add.py",
+      "sha256": "dc49a0450f61b0cc738c2dfc70247c61455fc55241ec7304198e142459f8ebce",
+      "size": 1984
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_biasgelu.py",
+      "sha256": "f99fd3b1014efbd46c58b7b31977b85366898ee5f88558081b03847256e5240a",
+      "size": 2234
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_biassplitgelu.py",
+      "sha256": "d856e1ef7d4f333d7a02080855746307fa881726cabe2ac9dac3cea9eae0cd53",
+      "size": 4381
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_conformer_attention.py",
+      "sha256": "a563cf542c8e91e453bd57cdc38db5415afbb084fd9753ca543b3448fb075626",
+      "size": 8202
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_constant_fold.py",
+      "sha256": "dcd3d8804c240745947f21566e01d76d602782d90de721801d879ba433ac0a7c",
+      "size": 5870
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_embedlayer.py",
+      "sha256": "42d1da6196aa2cca6336e5d49b696afc2e731d9feb009ac10d395b8065452a05",
+      "size": 35864
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_fastgelu.py",
+      "sha256": "66c84c9135e487e8caf568ca948d598ed552690ca0399b0a7c534acc80ca4618",
+      "size": 17689
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_gelu.py",
+      "sha256": "80a2988228e71698c5b28cc2b07f33e8ccfdc021a4c37a99a69eb95e8af12232",
+      "size": 10193
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_gelu_approximation.py",
+      "sha256": "8b6c465bef7397a5dbbabaaad05f0323cec0caab209e18cb7855beac188df72b",
+      "size": 1004
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_gemmfastgelu.py",
+      "sha256": "47d580db9e1cb06c0ed242e2fc89899a1232fb12a4341a9f0db47a34bf07092f",
+      "size": 4087
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_gpt_attention.py",
+      "sha256": "9a4f942888e8bb3aed90c97703e2dd2ee2dceb094eab101d6c4da0462618c293",
+      "size": 21962
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_gpt_attention_megatron.py",
+      "sha256": "1db0e80d75d886acb8b0415426f69fe4bcb953abbaba90a0f09500d5defc0901",
+      "size": 13284
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_gpt_attention_no_past.py",
+      "sha256": "0e4f25e9a4fbae5e2c83fe7cc8c3beb8536a39d0a703a6c195af1df2de2d48a7",
+      "size": 10534
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_group_norm.py",
+      "sha256": "c84deab405cfc829f34a6c4f50c75844a414b2d8f5f5bc242318ba8773e942a7",
+      "size": 7465
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_layernorm.py",
+      "sha256": "7737ed0ba90bea4c5f772a229dccbf55a05e786cc1d5a0d6ce2c624ac8ead7be",
+      "size": 20356
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_mha_mmdit.py",
+      "sha256": "e039b687f3e89de7fe319f72dea3b7082f95e2df488b29aacc8342ca22d559e7",
+      "size": 25149
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_nhwc_conv.py",
+      "sha256": "1b5556f90910d8c499502b083c0b6591452fc47ced9e1d4f1dada076b9aa3f6f",
+      "size": 3849
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_options.py",
+      "sha256": "b3cde1f0a913b7c578fe5010b7ce58a48967c78e3eea045cb95b746fcbee368e",
+      "size": 12364
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_qordered_attention.py",
+      "sha256": "11441d152d57a4f4fbe6a9946e28ce473641bb64ebf2c90d901c093a4532c795",
+      "size": 16717
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_qordered_gelu.py",
+      "sha256": "a41b85369be7ca68d26b08943cd4d0806c5cd630469ab7f11c00bf77e6b84374",
+      "size": 4292
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_qordered_layernorm.py",
+      "sha256": "467d5123c319e18e5c6ad7d5cb98b53aa8a80b128f9b3665e8356e3c98d23cce",
+      "size": 4810
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_qordered_matmul.py",
+      "sha256": "7d97f166b6a65e186beb3c14a3582991b787fd947cde41cc81b59833549471fc",
+      "size": 8325
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_quickgelu.py",
+      "sha256": "202faeae88d9167d8b5ede588f3d3e887d22ec1064b68cdbb95e3da66b976828",
+      "size": 2795
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_reshape.py",
+      "sha256": "26bc95ae7564eb6dbe31693c11834b973cfc0230354821d6fd397d4ab7270e68",
+      "size": 6230
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_rotary_attention.py",
+      "sha256": "0752cc5c74d5110bf6d9d8e69b3eac17eae1a7b2a0507cf452323e88ceebe042",
+      "size": 66631
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_shape.py",
+      "sha256": "b816bf775b55763e5493abafa2b51b37133a5ea6e2f0fc635fdae7794a011092",
+      "size": 3654
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_simplified_layernorm.py",
+      "sha256": "b3219d7e57b783b724fdb10a84b12850ccd45d7b84a6ed3e940db3495fbd461d",
+      "size": 7666
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_skip_group_norm.py",
+      "sha256": "223d7991f65beb7da8095dca9b7c436502dffcd915e9790bef1310b4b767107e",
+      "size": 10601
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_skiplayernorm.py",
+      "sha256": "181bac5a12722c760e3271cc76501b840691032d9c15da0a2b214f8933d64368",
+      "size": 8959
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_transpose.py",
+      "sha256": "a143990f0a381085d2d07e7723a06f7940cf9fa4f1a32ffdc13b3e8d609428bb",
+      "size": 6837
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/fusion_utils.py",
+      "sha256": "7f863c8209c3636bacda505d4345b878cd139303c7d51d2c644c4792143d29c2",
+      "size": 12860
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/huggingface_models.py",
+      "sha256": "7f156fea1f63aeae00029521e23df1efecf6a341abec92f5899d813c73f4b022",
+      "size": 3931
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/import_utils.py",
+      "sha256": "b08bcfa3c226d2a239dbb909157371a812b8fef8bd5e6a4c3ed2a77dd78f80ad",
+      "size": 631
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/io_binding_helper.py",
+      "sha256": "6047ac7dc1fa87bf1b88110f1200916f27b25c4d91c323165ff6341dfae47bbb",
+      "size": 17105
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/large_model_exporter.py",
+      "sha256": "ea17befa95bbdf47d7f4dfb845db82e4c5f3a41f402b19d5925fdba5ba45ada5",
+      "size": 14901
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/machine_info.py",
+      "sha256": "610a983ddaa8d04af3429e4561e215fdc2325d3715b36565afdfb0206e77b231",
+      "size": 7225
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/metrics.py",
+      "sha256": "f96c28503271887115f5a693ff86581c2c362ad3223d41a0fa7bffe17adb8a8e",
+      "size": 5060
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/bart/__init__.py",
+      "sha256": "07046f69491f612ac655dcf64fa8c28be707f2047d503deadc6aed32d9092fcc",
+      "size": 483
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/bart/export.py",
+      "sha256": "6307027daca8876dc535842b6daa70b294dd2f4a9244d269dbc6c0cab14e984e",
+      "size": 4187
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/bert/__init__.py",
+      "sha256": "07046f69491f612ac655dcf64fa8c28be707f2047d503deadc6aed32d9092fcc",
+      "size": 483
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/bert/eval_squad.py",
+      "sha256": "2738696764077e0e4428bd337a7271a73a9c59a1579dafae06ba0ae66150fd81",
+      "size": 12024
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/gpt2/__init__.py",
+      "sha256": "07046f69491f612ac655dcf64fa8c28be707f2047d503deadc6aed32d9092fcc",
+      "size": 483
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/gpt2/benchmark_gpt2.py",
+      "sha256": "2159c8d1969c55b2d009c2c30248db59a86a3e8829300b970b10dcd9489644ab",
+      "size": 15517
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/gpt2/convert_to_onnx.py",
+      "sha256": "0e921157448eafe3ce8f53f5d5df382db299a035c209d5be3bcd7a5935670ad1",
+      "size": 20060
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/gpt2/gpt2_helper.py",
+      "sha256": "85b9e214eb772a980b444a0f425ec36c2ba104319cf3e69db91bd44cca90471b",
+      "size": 40300
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/gpt2/gpt2_parity.py",
+      "sha256": "d5fc5e1ba1fe4f7760d47af99354c89a810b5dbbdc9cceeba396606f75bb9a40",
+      "size": 17718
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/gpt2/gpt2_tester.py",
+      "sha256": "c58c02b13dd7fa932f765afbee53b1538494afe89ff40f31c682d5a7413a9997",
+      "size": 19519
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/gpt2/parity_check_helper.py",
+      "sha256": "14504c2fbc3437c475603fd0b27faf02c79211d734e8f1ad73d012ca22516ec0",
+      "size": 5660
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/llama/__init__.py",
+      "sha256": "c74bfebb1533dfd0926b02c6d5107e26c761f63e57db09614b7289bb0be4dcf8",
+      "size": 478
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/llama/benchmark.py",
+      "sha256": "892597f3cbac9151c650a612829f3c72dad1ed76c675ce03289fe26e9bc5db5c",
+      "size": 26785
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/llama/benchmark_all.py",
+      "sha256": "a9c3eddeb897f4dc7d97c958824c5423dcd5550ab355033dfc79f7cb6cbdf09f",
+      "size": 15279
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/llama/benchmark_e2e.py",
+      "sha256": "4da543b764f7a8d7e46d382d9c464b3860e512591468d93a1e38230b45a458dc",
+      "size": 24869
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/llama/convert_to_onnx.py",
+      "sha256": "99b38bb1b184017558c9c597c9e08d1eb85c674b8215788728a0f0c29e397138",
+      "size": 43718
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/llama/dist_settings.py",
+      "sha256": "be18ec4fc177d8f6c256b1263ec58b1186fdedc1f7f1a8d182060d86e2d2e9ca",
+      "size": 1579
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/llama/llama_inputs.py",
+      "sha256": "79931e42126f61c3882da3991c3ebc1ab31c105aa8ef9d19e45c3fb74dcb386e",
+      "size": 20222
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/llama/llama_parity.py",
+      "sha256": "c8c16a2ba8ad7a25aad0ecf155daa58e41153dcc60f173a526bad29aea3f3767",
+      "size": 11476
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/llama/llama_torch.py",
+      "sha256": "7163fcc7518d07631c9cf0d26c0109ba1b8762e5d99cf97c4ab21c732abf6e4e",
+      "size": 1685
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/llama/quant_kv_dataloader.py",
+      "sha256": "b16219e144292dc19d3642bbb3a4600a797c279c1c74c035eda910c6827e5649",
+      "size": 4851
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/longformer/__init__.py",
+      "sha256": "07046f69491f612ac655dcf64fa8c28be707f2047d503deadc6aed32d9092fcc",
+      "size": 483
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/longformer/benchmark_longformer.py",
+      "sha256": "6b961e8dc05ea4bb9e7726fa148acf9e384d9740f1fbd075ae85b113d98c11ee",
+      "size": 29417
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/longformer/convert_to_onnx.py",
+      "sha256": "133d207f263bcba1049d40c8cf0e85cf223891061234fee88c58c7f7c6d343af",
+      "size": 14806
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/longformer/generate_test_data.py",
+      "sha256": "d2e445029cf94720d42abf702a5004ac54f1bf95c73225eb01aff51ed2687a17",
+      "size": 9617
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/longformer/longformer_helper.py",
+      "sha256": "efd948098c7b85a1774ea52daba4f0e98fd6e4033d4b5149e7674744ab922e7f",
+      "size": 3047
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/phi2/__init__.py",
+      "sha256": "c74bfebb1533dfd0926b02c6d5107e26c761f63e57db09614b7289bb0be4dcf8",
+      "size": 478
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/phi2/convert_to_onnx.py",
+      "sha256": "2ab6f6d00b9e91390b2b913dfb57c67ee9e4123e454834b31af942a187a1fc37",
+      "size": 20058
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/phi2/inference_example.py",
+      "sha256": "644567d29fe57b31065d0aa29a91c3fb8f9c2753bf97d0668d3bdef4f46ced5f",
+      "size": 17286
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/sam2/__init__.py",
+      "sha256": "07046f69491f612ac655dcf64fa8c28be707f2047d503deadc6aed32d9092fcc",
+      "size": 483
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/sam2/benchmark_sam2.py",
+      "sha256": "ee0ad5947692b3a99767ba5d758d0b4d20f17d23b2605ae2ac537cf1d7fa45e1",
+      "size": 21728
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/sam2/convert_to_onnx.py",
+      "sha256": "4a77473b232208d9568c267e1bb002f733c5f3ea45933953438576e5f35f84de",
+      "size": 10382
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/sam2/image_decoder.py",
+      "sha256": "37811921edc67e122c56d7f3e390e9697ca5211429e25ff63641bf3df53819e1",
+      "size": 10787
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/sam2/image_encoder.py",
+      "sha256": "5249aa77f18bcc1b7e0732070bac567c6cecdea36bad4d906b96b47d2d6d1629",
+      "size": 9484
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/sam2/mask_decoder.py",
+      "sha256": "a4f969c138d63cea4a4f4f8028d957983ff74fac9377ad217c4b6079586db3fe",
+      "size": 8841
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/sam2/nvtx_helper.py",
+      "sha256": "31d76e7c6599a47f4320c2740deca6b96ee73e623fce9190c434a86234b42a1d",
+      "size": 1279
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/sam2/prompt_encoder.py",
+      "sha256": "abcf97fd7f5abbfc5ce6cf41d044d71eaa4fb43845fb41ef37b3d42f46556671",
+      "size": 8324
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/sam2/sam2_demo.py",
+      "sha256": "357cabb2cd7ba49ac0c4cf7cc2d4fd0f2b297b37dc290c3058b6c2d2b20f9fe3",
+      "size": 10484
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/sam2/sam2_image_onnx_predictor.py",
+      "sha256": "7feb0499bf8375ac3f1144fbce6338cdb7f750c36eb35685835db257e66c9687",
+      "size": 12423
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/sam2/sam2_utils.py",
+      "sha256": "0fcd9919c85215e79cdaf848c7cd6e7e19fd326ab594ff63202e8979315ae4d0",
+      "size": 5520
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/stable_diffusion/__init__.py",
+      "sha256": "07046f69491f612ac655dcf64fa8c28be707f2047d503deadc6aed32d9092fcc",
+      "size": 483
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/stable_diffusion/benchmark.py",
+      "sha256": "4a8a4ef7e4b34d1278ff9a63e9310b47434c3a63de9bbc1b6b80ddd199ee8d59",
+      "size": 49616
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/stable_diffusion/benchmark_controlnet.py",
+      "sha256": "88aebf9e23d035a79c4ca3635a656f6cc830ec38f5ed9a7d76c3ec8f40c72b12",
+      "size": 12827
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/stable_diffusion/demo_txt2img.py",
+      "sha256": "2a8350dc34399a4789fabdc0d3b00d5208fd1f71e965d10263c1357a9fccc076",
+      "size": 3292
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/stable_diffusion/demo_txt2img_xl.py",
+      "sha256": "8269489800b6f794433ffd361d46d82db207024748f9879303ae5ec8dd5681c1",
+      "size": 9911
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/stable_diffusion/demo_utils.py",
+      "sha256": "e166dc377e4de53f18ea71e2a989b23b753142853a2f0d2220476adff478a270",
+      "size": 28564
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/stable_diffusion/diffusion_models.py",
+      "sha256": "4aa5af1ae65f4af43fe91924c90739bc12b73b9ae5e05a3a89d21e38a67bc921",
+      "size": 50398
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/stable_diffusion/diffusion_schedulers.py",
+      "sha256": "267fac61dfcb3ee2510ad17051b50993eca50ca84124b80a609dc6ddfc273745",
+      "size": 48289
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/stable_diffusion/engine_builder.py",
+      "sha256": "7bc007482ba39120d4be09520bbca6e085a3a69753282aae5c77c6ab03985d1d",
+      "size": 11653
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/stable_diffusion/engine_builder_ort_cuda.py",
+      "sha256": "31a113189c1ee4cd2f37e1075ba4d38c43bf394c683d467713211057fa31eb9d",
+      "size": 15854
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/stable_diffusion/engine_builder_ort_trt.py",
+      "sha256": "4bd404e9842808a3a491823b6b8d1eb26553c780a4ed8d5224fd16657eba8de3",
+      "size": 11163
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/stable_diffusion/engine_builder_tensorrt.py",
+      "sha256": "1a07461aa64ad7dd37f9f62d4375fc59b0dcc76f02968e900b2a7bcfffd64703",
+      "size": 15604
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/stable_diffusion/engine_builder_torch.py",
+      "sha256": "363586bb73e814808c745cf54f6dccde1014cd7faca6299959d4eaf692331349",
+      "size": 4181
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/stable_diffusion/optimize_pipeline.py",
+      "sha256": "de42b26aa3a5d4f00a449ba9615280f1bc1b9851ce059845b40a565f49f5ce53",
+      "size": 21491
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/stable_diffusion/ort_optimizer.py",
+      "sha256": "c1509c784d7e613eac3b504ebff25286ef9c045d7fa878f2f4aeb75329e7dd11",
+      "size": 5700
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/stable_diffusion/pipeline_stable_diffusion.py",
+      "sha256": "d311a66c934b85052d5fae92fe8a9af3a201036e2150c70de5504ce680e24cc2",
+      "size": 33130
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/stable_diffusion/trt_utilities.py",
+      "sha256": "f021e0208c01ae2ab24748142d53c5235b85d6b6c01f8f7f88c3d4750bce9c02",
+      "size": 420
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/t5/__init__.py",
+      "sha256": "07046f69491f612ac655dcf64fa8c28be707f2047d503deadc6aed32d9092fcc",
+      "size": 483
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/t5/convert_to_onnx.py",
+      "sha256": "5e4137f86b1c1424ea112e7cabff4ef30f59a44067f1ab8bb0ad7920f51b813a",
+      "size": 10192
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/t5/t5_decoder.py",
+      "sha256": "1bd3d552645993ba05b79377c6bd21218d259cb96fa9af959906c3a96da48477",
+      "size": 16751
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/t5/t5_encoder.py",
+      "sha256": "aa1b2052dd60f47057c9229cb6ece6c2b7395bb206d65a68cd41c1dc48457a4e",
+      "size": 2249
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/t5/t5_encoder_decoder_init.py",
+      "sha256": "de20ee88d092fc02740aa5aa877a7c02db39939bd086a402e83aa43e5aaed72a",
+      "size": 15060
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/t5/t5_helper.py",
+      "sha256": "9a3d9ba9d9d81efa906041f63b9e3d90b293b15d2743ca61949b22ec8ca28301",
+      "size": 12179
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/whisper/__init__.py",
+      "sha256": "c74bfebb1533dfd0926b02c6d5107e26c761f63e57db09614b7289bb0be4dcf8",
+      "size": 478
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/whisper/benchmark.py",
+      "sha256": "0008e582b1b1129a2442bb495e211a5bd8a3b2ae7e8f9923811dc08f0950abbe",
+      "size": 22746
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/whisper/benchmark_all.py",
+      "sha256": "2b6ca6e72f93afe3a8f31cdc4318ce7bd3d44e6b8216224bd68bf422ab9f5602",
+      "size": 18808
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/whisper/convert_to_onnx.py",
+      "sha256": "084d6d0268f0447e3f96e447ae536fe3b94ef6f7fc68e911d5c69dc8908353bc",
+      "size": 18395
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/whisper/whisper_chain.py",
+      "sha256": "b3ce675d4b6894cebaa35f60c290e10bebca2cd5a887a9cd20ae80ce78c62ddc",
+      "size": 14899
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/whisper/whisper_decoder.py",
+      "sha256": "260ec2b995d0410680e582698f72ba81ef16125814e8524d85648f38faf6137e",
+      "size": 21433
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/whisper/whisper_encoder.py",
+      "sha256": "a0795876a49b3fc4077e6856727749f45177616f97503d004446f47cb05dae92",
+      "size": 6178
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/whisper/whisper_encoder_decoder_init.py",
+      "sha256": "70115dae257ce2d778e3ebf11c4cb737d025206860e80745aedfc5b4ee0e7728",
+      "size": 16437
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/whisper/whisper_helper.py",
+      "sha256": "c50b2e2e96cfa39687928c716513970e042eb8937e9183948c118cfd5ae68ea1",
+      "size": 21376
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/whisper/whisper_inputs.py",
+      "sha256": "06629c906ad3217567b90042b96871de8b99b1465f6c700803890dda0eac679c",
+      "size": 15670
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/models/whisper/whisper_jump_times.py",
+      "sha256": "72a9a2ed368175f8e5a6ca35c6aa4e1c748ae3b876485a5afd5c2eb94927e368",
+      "size": 19476
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/onnx_exporter.py",
+      "sha256": "abcf5378a98324fa54b057c425690539ffd45e0764035b7718bcb562da142c6c",
+      "size": 24451
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/onnx_model.py",
+      "sha256": "c90934078ce41466ae5166620f62c6a2feef006bcc60a6cd76489218413ace28",
+      "size": 67817
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/onnx_model_bart.py",
+      "sha256": "27a3e965cb9547c24e14429bc88bae29ea6c48b51c355575b3b80bbef45cf1ff",
+      "size": 5406
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/onnx_model_bert.py",
+      "sha256": "8df6d46d33f736edda0a015e3d87cd99c7a211088dd1140af32e6d2bc295a153",
+      "size": 19914
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/onnx_model_bert_keras.py",
+      "sha256": "8d77db7a7110b6246238df74cd3b6aaa2101ecdecc283442a10011017b755b1c",
+      "size": 18536
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/onnx_model_bert_tf.py",
+      "sha256": "f705bc910c2399d15a84abf8053be718cd4716084bf1cb5c898587d150db5d61",
+      "size": 24915
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/onnx_model_clip.py",
+      "sha256": "515d246319365c25806ff26a55f55ad1dda90c86c5b21413db4ef7bbe08822e6",
+      "size": 1352
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/onnx_model_conformer.py",
+      "sha256": "f46d7e115655579c53d76f04193c87f4351255d8aa490efe5db3223884e0da51",
+      "size": 1380
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/onnx_model_gpt2.py",
+      "sha256": "5c3187b27ebd767670bcfde48c6dea501e1028350b5867815e0fd8789dacb1a7",
+      "size": 3812
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/onnx_model_mmdit.py",
+      "sha256": "51b5b3a8e3afdf19251c4bcca8b8492f7d2af6e373da7664a0ad822a08b39d68",
+      "size": 4063
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/onnx_model_phi.py",
+      "sha256": "71b6a69eca1d56a7ae801baf7e8384c029df66a1c52ae42723804b9953216557",
+      "size": 35410
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/onnx_model_sam2.py",
+      "sha256": "5184357546924129b9ac220fc5a58b1c71ae18cd9479fa9d83a3620e52594fc4",
+      "size": 4810
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/onnx_model_t5.py",
+      "sha256": "5874dcab54ed077c8690e2c3b2ec942b1ed33b611dc570b3c36f71c249389a4d",
+      "size": 37054
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/onnx_model_tnlr.py",
+      "sha256": "85f5a0a560e5aaf1284f6a415d58871f052c4318e8d4180705714e79496bd531",
+      "size": 8179
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/onnx_model_unet.py",
+      "sha256": "a029955a3acb9af4802cdfaafad98a2fedffc9898695cdf000444a3c4c50019f",
+      "size": 9221
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/onnx_model_vae.py",
+      "sha256": "c4b612ec8c2572e0198ee101fdf5bbe7fffa88e79d5ea55820134bea953da000",
+      "size": 1471
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/onnx_utils.py",
+      "sha256": "a6169b72b28fad9719ce8bed5aa0180fcf3e2bdf16a7b16d6646234de9053f8a",
+      "size": 2120
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/optimizer.py",
+      "sha256": "c2a7a51eb352f961cb19d7e7efeb3b9d2fe559a0e183acc5bd40b2b6eec92c52",
+      "size": 25062
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/past_helper.py",
+      "sha256": "53c32cb13c22b3af8f416ce0836ad14267a2a450b54fe86a3e77da1751b075bc",
+      "size": 6806
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/profile_result_processor.py",
+      "sha256": "c1c37bb949c9cc0e959bee463b2bd3d7e3b8ce8b57f91dc4bcdd98e5e7679fc6",
+      "size": 12582
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/profiler.py",
+      "sha256": "c8255aa2aaa4dfb07481228bf11424a8d3b8619dc74cf44ce6a0f3b51ca9e107",
+      "size": 13234
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/quantize_helper.py",
+      "sha256": "dc40fa47327fe7205f2d220261ee80ee8a2136315136ef9a1b7b6e77c171698d",
+      "size": 2817
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/shape_infer_helper.py",
+      "sha256": "19289e11b97704fa06325878f0bbb68ab09fc644f399eff2d574b4129492f6da",
+      "size": 4445
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/shape_optimizer.py",
+      "sha256": "036c6165952ddf9bce303818e5250b9662890a6d0d03ae9e09a1eefd87fc062e",
+      "size": 15068
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/bisheng/lib/python3.10/site-packages/onnxruntime/transformers/torch_onnx_export_helper.py",
+      "sha256": "5eb72d91edbd5a62007a4fbfae6e00e0bba0903b45682acbd8ff1e2bbd9b5b88",
+      "size": 2501
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/cv2/__init__.py",
+      "sha256": "69192904dead3ada37c8b305ee850ac7474924730881a9d5e0b2390944eb5aae",
+      "size": 6630
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/cv2/config-3.py",
+      "sha256": "9a7aadf724b822001f5e963b01fd4e375d45e2cbbe328d2ca7b42a440c083a1c",
+      "size": 724
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/cv2/config.py",
+      "sha256": "974e2d4096ee1a9a9a341df1bf33e16973683bf1ac733006de27ff2f23bc584d",
+      "size": 111
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/cv2/cv2.abi3.so",
+      "sha256": "f7746177b49e0368c73142ab92d3d5a4a9ce989aecce7178d7e05c58679349c9",
+      "size": 74161369
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/cv2/data/__init__.py",
+      "sha256": "d76e4f72d7bf3ad079e59c635a0e64a3cba0a67a20675b113323f8f1db4108cc",
+      "size": 70
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/cv2/gapi/__init__.py",
+      "sha256": "e960408dfab51428910038185c600a2131dd041eadd3f8d9f2191353c062cfe3",
+      "size": 10298
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/cv2/load_config_py2.py",
+      "sha256": "c4ffe1da939bcdf6cdf2d38d57b0804261a1f787d0fb4b741f2b2b5c30e5b7f4",
+      "size": 151
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/cv2/load_config_py3.py",
+      "sha256": "9c22766454a9ac2f6869d37830b2efc699e7b8c3125484e9976c6e677c066029",
+      "size": 244
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/cv2/mat_wrapper/__init__.py",
+      "sha256": "8b627063a9260cbfeced85f3225f8966e582315624462e05ea3eb45b78f83fd0",
+      "size": 1124
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/cv2/misc/__init__.py",
+      "sha256": "cabf4f9312ac97145cf3b861b482519f94689a63fd8daaa4b18afe643ba3edc5",
+      "size": 37
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/cv2/misc/version.py",
+      "sha256": "893131ab58f01a002fde3b58407448f294a999fccfb23906f5baec1f46dd6219",
+      "size": 90
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/cv2/qt/plugins/platforms/libqxcb.so",
+      "sha256": "192199a01685a8373befffae7af3ae225d040bd9fb5fe449bdb217d3457e41d7",
+      "size": 28353
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/cv2/typing/__init__.py",
+      "sha256": "2b3b300c0cb200e24779970429a7e9f447fbcc54e679bd60740d16549ecc63ef",
+      "size": 4306
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/cv2/utils/__init__.py",
+      "sha256": "7eec381871ce5ecc7129cf8069d00438a42afc8d46af81b7c8c951bc06d33f7d",
+      "size": 330
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/cv2/version.py",
+      "sha256": "2ce40cb5304ebfc940682d2646a3f1f53d0a30a546e7cdf73eacb1511238a4d9",
+      "size": 92
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libQt5Core-9088e21b.so.5.15.19",
+      "sha256": "648bc35ad28d32776aac2b572cf9a2ef508e5b8a4f9cc4e9c090c4789bd88023",
+      "size": 7516361
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libQt5Gui-afbd4980.so.5.15.19",
+      "sha256": "536788d31cc7baf50118b6e7145219e2b5792243646d2bd6bc8e24931599d2d5",
+      "size": 9954737
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libQt5Test-2553f470.so.5.15.19",
+      "sha256": "3b19c992c34add06a756c00ab31aa065a47e57ca9cb01b4d699db7dd249f0a17",
+      "size": 440457
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libQt5Widgets-5be2f68b.so.5.15.19",
+      "sha256": "1271c7b6b606be4c802c110b389c1a6645608df668c739999b0cc029b5de506d",
+      "size": 9122297
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libQt5XcbQpa-bb93e554.so.5.15.19",
+      "sha256": "ca88133317c2baf28265d4b91806ca74173663847bc2a4cb2e283f44ce83591b",
+      "size": 1930225
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libX11-xcb-b482bfde.so.1.0.0",
+      "sha256": "bd84887dc1555a36fa203b55b129d7f12856b5979f00dbbcf083785c0dba50b0",
+      "size": 8761
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libXau-154567c4.so.6.0.0",
+      "sha256": "05484d24bf78cb8ed03169f1cb067204d829cb7af21de8820400d29d115e4320",
+      "size": 22081
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libaom-a0d22147.so.3.14.1",
+      "sha256": "1158ff3dfd6b92bdf3f163c02c11c629baadba467604dcf5c579cf8daac071ea",
+      "size": 8141337
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libavcodec-c4204469.so.62.28.101",
+      "sha256": "94401ecabe5cd87f7db30af2843c8ff0674e57947d102f307ebed8788740cbb9",
+      "size": 18439145
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libavdevice-f388f22c.so.62.3.101",
+      "sha256": "5283f510f78eb716fcdc9c94bd23c8e625a5cd3e60845d1738225523819b7af8",
+      "size": 106641
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libavfilter-8d3f2f4f.so.11.14.101",
+      "sha256": "eb0e1201d15ed0d5d65497d7827c41f3a00f422540f82260e2d9ea15967abae2",
+      "size": 5377905
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libavformat-4762a711.so.62.12.101",
+      "sha256": "150705d76b62a20a16cbb131ba5c9e25c086ccb7914bf0b50c084bc66c15c0e1",
+      "size": 2991673
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libavif-43e630fc.so.16.4.2",
+      "sha256": "08bd56025b1f665362a7ac4f1f2ac552e36803817a3637840a376242d38f30da",
+      "size": 1165369
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libavutil-befbbc48.so.60.26.101",
+      "sha256": "fe9258859653c19d0d4029bbb84622bc5c39707d7936372df757661e6b961b18",
+      "size": 1066369
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libcrypto-5409cd36.so.1.1.1k",
+      "sha256": "af6e7717a5384f73fd0c15d6472282f6b4106c58f55575fa33df7e798a0256c2",
+      "size": 3215921
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libdrm-b0291a67.so.2.4.0",
+      "sha256": "2b8f19025340baf49d5fb8b6b68113c429baf3ceb0e04d7b2663f673c44cdbed",
+      "size": 96417
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libgfortran-83c28eba.so.5.0.0",
+      "sha256": "468e71e59e1d784821a76702e5ecd1e0dbcfc024499f74a552d1bea4b26f27ad",
+      "size": 2751569
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libopenblasp-r0-59ffcd50.3.15.so",
+      "sha256": "c073ab726795e391fd4ee09ce941c7d9e23e71a3737a910367f03d89487542f5",
+      "size": 38982937
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libpcre2-16-bca4e6b3.so.0.7.1",
+      "sha256": "3ba35e91573e04d26e114a07dd6e60d2bbca4708d4d596917f092d527a2843a9",
+      "size": 502753
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libpng16-529cb57a.so.16.58.0",
+      "sha256": "e4d04733e75ffa81ab878c0ed628463ee4bba178120c32dc0372963680c6e768",
+      "size": 1076721
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libquadmath-2284e583.so.0.0.0",
+      "sha256": "a9307bbaa353623fa014e8b682d50c4629f5e5c7d61daa9a8652f7d165cd421a",
+      "size": 272193
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libssl-81259c47.so.1.1.1k",
+      "sha256": "3b5222f85e27642d50b37dc42345a65d129b1fcc556f94eac56d008833bdafa4",
+      "size": 687353
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libswresample-2dfded3b.so.6.3.101",
+      "sha256": "45f1bbfcae84449e2293c07398376c478a9ea1c4190c23e1c9a414a055b46657",
+      "size": 150337
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libswscale-fe215b0b.so.9.5.101",
+      "sha256": "146094fd188bf8e6585b21acb5946f298efbdbee88690f0134e1e8fa48c44a73",
+      "size": 2017409
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libvpx-4fb239ff.so.11.0.1",
+      "sha256": "be3407f96ebd5fd5fde8eb91c9bf7d1e083916ddf856cf45784c67f1b2cb7f41",
+      "size": 3692569
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libxcb-icccm-9453e4f7.so.4.0.0",
+      "sha256": "4cce664f12f61f7f5f35ce99b77ffc600125fde677e4140d7c5cbeeed1725557",
+      "size": 28417
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libxcb-image-c881c1c3.so.0.0.0",
+      "sha256": "d2d3aa33012d06db83c422bd2138453edb8d55ca1b79659e4f0005b734e4eff0",
+      "size": 29673
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libxcb-keysyms-28f5419b.so.1.0.0",
+      "sha256": "f12f9472c2b76a78f149129171b97f29cefac19e59aa249bd04e2c1fd0edb3c9",
+      "size": 13889
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libxcb-randr-562554c2.so.0.1.0",
+      "sha256": "32a6509485332f5497d086e4c6bd9f26dd6b0027e06956ff7cab9260b8eb71d8",
+      "size": 138953
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libxcb-render-161c0eb5.so.0.0.0",
+      "sha256": "646dba7950d90dbb03cb22756cabfa5b04635968eaf2136d7a6b2b7e37e5ce60",
+      "size": 106753
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libxcb-render-util-f04ad2c5.so.0.0.0",
+      "sha256": "89cffc2c86fa565b02f53207d7c33f5a15a30c1d7bd8b4e77169e797164d87d8",
+      "size": 30313
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libxcb-shape-7716c890.so.0.0.0",
+      "sha256": "fcab683bb15400cc661666124feec67e25454f62fad04830bdf43a3573c4899b",
+      "size": 29937
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libxcb-shm-0be6dfbf.so.0.0.0",
+      "sha256": "3f6cbaedacdf0eb23246a4c77b59fc8036711b6a23a2baa651001199a5834e29",
+      "size": 29545
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libxcb-sync-e532c63b.so.1.0.0",
+      "sha256": "bc4b29666777726add6b8463f9d574727aac5b6699eb83fd03284a402f707bb6",
+      "size": 47937
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libxcb-util-9255dd30.so.1.0.0",
+      "sha256": "dc208fbcb5c9a8c2e1ccf3694b164a356b063cac662dba1bd4ca3b1ac9cd70bb",
+      "size": 30337
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libxcb-xfixes-6de855b8.so.0.0.0",
+      "sha256": "295225acbb1878c65c1277469528479c7f6f80abaa0ee271d7c0c0865f3e6bf8",
+      "size": 65793
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libxcb-xinerama-fe4b410c.so.0.0.0",
+      "sha256": "35010a319eaf31664707265683b8229445d4a6ce2f18f922527c30db34f9bff6",
+      "size": 25697
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libxcb-xkb-fd53f741.so.1.0.0",
+      "sha256": "aa99b0d07e83480c38ecceb95c39e710840a7b87496c6502c9d7899cb107899b",
+      "size": 219337
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libxkbcommon-de59cad2.so.0.0.0",
+      "sha256": "4c262f4cf31ffbdb94fd6d16bb89c8e8d5d46720e4eec2dd1c6a32d53b5bf395",
+      "size": 347745
+    },
+    {
+      "path": "/home/dell/miniconda3/envs/qwen3vl_clean/lib/python3.10/site-packages/opencv_python.libs/libxkbcommon-x11-27b61ed0.so.0.0.0",
+      "sha256": "dab9fef7e66b923d3ca4bc3c1a3be599beb48ef20734bbb7a0f9db9c99c31f12",
+      "size": 64465
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/model/pruner.py",
+      "sha256": "bf809614c207142b8a4fc945f29a8828688c88a2896ebd349d55c4a0b1a917e6",
+      "size": 11228
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/hawk_full/analyze_full.py",
+      "sha256": "c399a5dd31623dab26cfa721cb0f57ebd465c1d45e902b2ca170720c877f6b7f",
+      "size": 57109
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/hawk_full/cpu_tests.py",
+      "sha256": "cc77c1501a6d1aa3894ba9f76342b32eb7ac40d357a62a70876523f055db65ef",
+      "size": 11629
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/hawk_full/engine.py",
+      "sha256": "f21f4f94774718c1962d1548694b5c989a1c7a7399d39ffcb998d5660852e876",
+      "size": 31373
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/hawk_full/freeze_full.py",
+      "sha256": "e58cee4eb235219aa74b42086d0c717dfead0bd7b9afbce4e69efe896a6bec8e",
+      "size": 16458
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/hawk_full/launch_full.py",
+      "sha256": "9fd6b004daeb8fc1526769a4ef8602059de33dfd01418c1994b6b716ef6d6b65",
+      "size": 6580
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/hawk_full/prepare_full.py",
+      "sha256": "2043f58401635e94fa9a571ea59a47078d914fb118266f172ddc2e837f0b975c",
+      "size": 19240
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/hawk_full/resources.py",
+      "sha256": "64c5b9237350350fd9fda095dc392c12f71c4b92e394b79c1604b8001709a036",
+      "size": 4853
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/hawk_full/run_full.py",
+      "sha256": "abba2e419acb6f2a49cc25538367da921cf60a2744316bcff6c3739b244d3de6",
+      "size": 26310
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/hawk_full/storage.py",
+      "sha256": "def966fc990c8c8de057cbeb6849d3da717f55781514c57055ebec7ef8bb60a0",
+      "size": 6688
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/hawk_full/variants.py",
+      "sha256": "1f71242df726f66486aff6b59acad8894dedad9f8aee0187663cc984a3181d8f",
+      "size": 19224
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_auto_roi/analyze.py",
+      "sha256": "1aa39ec642506859dc3016edbf8b2445cbdf6bf974977a795aa78b30da643406",
+      "size": 32608
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_auto_roi/data.py",
+      "sha256": "0b822ae75e1ceeda9bb8bc7fc93ca13aab9425f0ed0de49f1d246664b531db0f",
+      "size": 19295
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_auto_roi/locator.py",
+      "sha256": "af60801c50dcb5f5af14ccaedcf73459c2214e22fb8bb95be480068c64e5ddc5",
+      "size": 11166
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_auto_roi/run.py",
+      "sha256": "c6259e4e78a52a99bc5bafaf424cb622b581add84e02b3debd6a50a4cb52288a",
+      "size": 19769
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_auto_roi/test_locator.py",
+      "sha256": "169c88616422fa812d039a09e2f70eec45f9901dc29be3de318541c24e21c3da",
+      "size": 2558
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_axis_sampling/axis.py",
+      "sha256": "dabbeece5411769b3bcfb8f8528a0128bbca632fd659b65a83bbf259bb6c0a41",
+      "size": 3131
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_axis_sampling/data.py",
+      "sha256": "55a37999030c3a3a108d44b642efb5abd08de468d107fdeab58fb79931d22978",
+      "size": 9185
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_axis_sampling/launch.py",
+      "sha256": "6b500e9b3d06382462e1a7a6ebe558e8cdef241dd50a74285be23007a18ed4cb",
+      "size": 4643
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_axis_sampling/report.py",
+      "sha256": "84eba3ae7fdfe018e5ac5e68a64999c941d98dc645b119c8dbaad19623787d86",
+      "size": 8530
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_axis_sampling/worker.py",
+      "sha256": "00e67b809aa9abcafe10cd6ad7e4bd940747ce5cce331c16295a46326c732f6a",
+      "size": 15537
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_context_strip/audit.py",
+      "sha256": "4ff9c8f9983a45a3fe843d6e3ebd7c28ad9a6b054f44616aa3a0ccc7f97f945e",
+      "size": 37845
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_context_strip/data.py",
+      "sha256": "7b5242234ebf21cd0ebfe58bb86950b971c04a409be49218f0fda01354d33981",
+      "size": 9326
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_context_strip/launch.py",
+      "sha256": "77122d2e3093f2467b02f0ba1eda99f7e013261a6b93d13b7bf87f72c751b0e7",
+      "size": 4621
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_context_strip/report.py",
+      "sha256": "67ea14f6fa56cc2098b693d27d1591f238a907d691f06f587a4a1d3b52ada701",
+      "size": 8541
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_context_strip/strip.py",
+      "sha256": "78749ba446f24ac55d56427f5a9997bdfe5c75c273c213c00a595d58ce25f81c",
+      "size": 6500
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_context_strip/worker.py",
+      "sha256": "11e290921ac58067fd53d46e640c910790c541a2b31466bfb0342b9d97985ff6",
+      "size": 20296
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_counterfactual_train/audit.py",
+      "sha256": "cfa1d4f7475bd0f4a752967169445703b1c36a51461ab23b63970966a5a564b7",
+      "size": 47521
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_counterfactual_train/data.py",
+      "sha256": "bc6eb369d125027c8d509fc71160ecaa4b6a00fe2d1c7eaf4379946b87603392",
+      "size": 16564
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_counterfactual_train/launch.py",
+      "sha256": "bafd6d6f23f6f08ece4528511901aa4937ddf30b4cc60d93dc2c5ed49aaf97b2",
+      "size": 4900
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_counterfactual_train/report.py",
+      "sha256": "5882b7e74a3d30eb94dbb8718a2cbbffaa6adebf42403991c92c424d8117442b",
+      "size": 7966
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_counterfactual_train/training.py",
+      "sha256": "84f8e2e8ca72ee45e501ccb8c369ebd44fd42d2817d2c215beed744ca9fd1014",
+      "size": 11772
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_counterfactual_train/worker.py",
+      "sha256": "1588e7a042eaf8e4e2e108fe06322c4d1b327f528fb933f35d967dedbfc1e686",
+      "size": 24600
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_edit_transplant/audit.py",
+      "sha256": "9fa30bd4e7e1153db9888f2cf512e08558694bed9f2b0dbca4045dbdad11f4c4",
+      "size": 32207
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_edit_transplant/data.py",
+      "sha256": "f170cb2700372d18f561e39b2fb01d73feb860ef386c4135cb3200ca1b0b5ef2",
+      "size": 16010
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_edit_transplant/launch.py",
+      "sha256": "c0e4cf34652ae9516ffbddb9d5d9f638fc1418586bc52c541dcd07e674558376",
+      "size": 5510
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_edit_transplant/report.py",
+      "sha256": "647886874634a86a9b9135b64b11b60190691ce3c600d4506a3c724a97142e1c",
+      "size": 13606
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_edit_transplant/worker.py",
+      "sha256": "475bcf860e416bd6b61dca35c5359af5b02a1338d4dfe366a6100e98ae5c140e",
+      "size": 27186
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_effect_distill/audit.py",
+      "sha256": "aee77f5ba78a42b5e80c4a96a8d599b6f262d7184227b32b129780d2256c0f64",
+      "size": 43719
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_effect_distill/data.py",
+      "sha256": "4f1fd029a13b52bfe4d8cec57fc86aac0072508e353558248b35f0806870724f",
+      "size": 9802
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_effect_distill/launch.py",
+      "sha256": "d20deafa4d2f2345dd497d9380bd9434651366ab10f85ec49a4cacf947d5dfc2",
+      "size": 4876
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_effect_distill/report.py",
+      "sha256": "ecc9b4573872a7b931ea121f52a1cd402abbf96f3517afa9b7c99dfaedc6a216",
+      "size": 8062
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_effect_distill/training.py",
+      "sha256": "e7b3c95b7ec227e4212e52b046f6d90a4585de5558d1e3aa397dbd561edfc55b",
+      "size": 19841
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_effect_distill/worker.py",
+      "sha256": "0486c4b187ea1d8a354dd3f7662f8b7464b2ff9c53ef9e6618a0a1eebed6637e",
+      "size": 22774
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_field_distill/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_field_distill/cpu_gate.py",
+      "sha256": "10bdd8a038b15001e2b0f4467146c6d7f18596fc41ab5be1dafd40942806a034",
+      "size": 5152
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_field_distill/data.py",
+      "sha256": "13606c4113f40bdabe05be4d30b9f0404ec4b2a6d0bf06abee9f7cd7690f8702",
+      "size": 24158
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_field_distill/launch.py",
+      "sha256": "475e8fda4cb417e410e0105193897cea60956ba4151e8b37f74550636eb77d65",
+      "size": 8583
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_field_distill/protocol.py",
+      "sha256": "f3ae76e4ab2e3f6fa06eb04d5442e6c71f8fe0cdf84d7070f3aa06ed25966137",
+      "size": 3397
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_field_distill/report.py",
+      "sha256": "900201202b681b9dadbcbead472da0602d3a3ae40c89a2692d78c4e4754b545f",
+      "size": 32565
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_field_distill/runtime.py",
+      "sha256": "0f3e44ac07365a5ab804b1bc86f934eb2dc4a4e39d267235e81ccfb58e4f85cc",
+      "size": 15423
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_field_distill/test_report.py",
+      "sha256": "4aa24b9c6a77eeddb239dea8ec4cdebe05d7e1a9740ad9a2455f01455a8bf7cf",
+      "size": 6828
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_field_distill/test_runtime.py",
+      "sha256": "da48dbbbf3be9b871c05bdc27fb4b4014aa5d06a542484321472778652885c1a",
+      "size": 5662
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_field_distill/test_training.py",
+      "sha256": "c396cdee527eaee2d6078151906c2e17455aff42b1305a270b417a1928166ad1",
+      "size": 1800
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_field_distill/training.py",
+      "sha256": "6137dd7f72ad20a738d3730a0ca2401d45cb2cbf62ec3f712b5090ae6b5630d4",
+      "size": 9438
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_field_distill/worker.py",
+      "sha256": "f9186a979b61d3e46408b6eae2f924f81026d40a50a9bdd01ca2255645f19102",
+      "size": 13793
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_foveated_canvas/analyze.py",
+      "sha256": "a27952b05ef1921746e83056556f67f5d066c3ea79160bc63aa91bc7862c02f5",
+      "size": 23116
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_foveated_canvas/data.py",
+      "sha256": "d905a21ab959e7650b8cb5f9b52cab9aef813e357f558c1fc8285f85eee4eb13",
+      "size": 10101
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_foveated_canvas/run.py",
+      "sha256": "12e8371feb0e31918254e6457e6e9ec22bb3872de0e81d7e09d65e3633814615",
+      "size": 19443
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_foveated_canvas/test_warp.py",
+      "sha256": "e1d8d400feeffe9919bbefa2c2376075e75c36df37e3d4a86530cd1d83335cec",
+      "size": 2427
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_foveated_canvas/warp.py",
+      "sha256": "56dcd27d7e869a21fe1d70e98f4226fc3007b7f0953cc30b8344e657738c1757",
+      "size": 5342
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_keep_where/analyze.py",
+      "sha256": "4e6a91d7bd96817e62dfacf122897a66ef2e63660743dc3edf997bebdda2213b",
+      "size": 21325
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_keep_where/data.py",
+      "sha256": "b0ac8e8ab65311eee4985defcdcdb2a7e4166931bd04be6c12c869bf28eaf9da",
+      "size": 23994
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_keep_where/launch.py",
+      "sha256": "09fa68769d3d21a564931563b4cf7b747db1a875039d50cdd5f509a0d8efab3b",
+      "size": 6094
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_keep_where/runner.py",
+      "sha256": "995fb9ab6e84f9647823e623dad603a087992e953192d93e02236b97d19223bd",
+      "size": 23647
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_keep_where/selector.py",
+      "sha256": "a0711ac37fc19c02db9800f6c3684b9501912bbd2bfc383afbcdbdeb994edf39",
+      "size": 13214
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_keep_where/test_selector.py",
+      "sha256": "14214ce60ec2a48699b4fdf33ee98c10809a60c463aa1506c73a95669a5c7654",
+      "size": 3491
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_patch_alignment/audit.py",
+      "sha256": "2dc8ce3a09b055663f3c7d576ed4a5fab0d6e0ca015002717f579720f4651539",
+      "size": 30639
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_patch_alignment/data.py",
+      "sha256": "01fde9652d8316fc5ad636becb6686b86aba68c7ebb10683ed84aa7203d86c88",
+      "size": 30229
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_patch_alignment/exposure.py",
+      "sha256": "19033db2c2ad2dae8a943b90dbc8bbaa737b16682a6429f96f8c1e857f3a8554",
+      "size": 3037
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_patch_alignment/freeze.py",
+      "sha256": "bbb499481e948a482ed9a8a8430a4b0d549d6d70de3e772fb708d893facf0de8",
+      "size": 4970
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_patch_alignment/launch.py",
+      "sha256": "eaa63ca07377e8bbd488ac6caf6bad9ec572262afd58b0ccf7fe3bdf5479be1c",
+      "size": 1776
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_patch_alignment/report.py",
+      "sha256": "852038df3a1c492d6238040a539d9a86c5519acd6b05ccbff8a44d6c721a07f4",
+      "size": 16254
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_patch_alignment/worker.py",
+      "sha256": "35f8a1ca08bb18ea53aa15da0cc2185842529f7522ef14dd0339ceb6de4a46e6",
+      "size": 18409
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_repair/__init__.py",
+      "sha256": "6c84509d7dd4bf1f56b4e9a3b629c43c10386d2ca219c39ef6eb8aecf22f60a0",
+      "size": 76
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_repair/common.py",
+      "sha256": "8db0d63c3f40de7195f005d5e298b7712fd1cb3bd8e3b9b6995023aba19b1192",
+      "size": 2508
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_repair/freeze.py",
+      "sha256": "4deb615d255ddf60bfa3fdf7e4c194d144f59caba9efe77aaf72469a210ee1ab",
+      "size": 3752
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_repair/frequency_adapter.py",
+      "sha256": "271c7428f9cfdd2c14da80f0583b3f5d7fa87d0f9dbb92639daa7c49730246b1",
+      "size": 16384
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_repair/launcher.py",
+      "sha256": "0b4a926dfc1ed9a02fc66656de8b89b518129f2bea8476a6ca9fefa2716cef5a",
+      "size": 3760
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_repair/prepare.py",
+      "sha256": "f0e006cd19022111ac3301f32d93b5e72e5d63e4541efc37b0638553dc4aafb7",
+      "size": 30343
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_repair/qk_adapter.py",
+      "sha256": "85a245d6b19c9c3feb01dd8d7aabe3a102b3ab6b8b30113ab276bb00039a221e",
+      "size": 19135
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_repair/report.py",
+      "sha256": "92dbfea03225fc9c20822f5026fa876ce6ec6908368bd1c32be81cc97ffe79ae",
+      "size": 9637
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_repair/runtime.py",
+      "sha256": "bb5a1b104061659f586114f51e19e6bc2b2ce9f4af6c67b6dc01b6bcdcade481",
+      "size": 8466
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_repair/telemetry.py",
+      "sha256": "9777ea578645eee3e0eb398b343e3912248cc3ff0480616dbeb9aeacf463ede2",
+      "size": 1783
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_repair/test_frequency_adapter.py",
+      "sha256": "ebc42fad3c472e1b04139ecc4979a285d990b9ebc38d01256c085bab47f21216",
+      "size": 13360
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_repair/test_prepare.py",
+      "sha256": "3d5be3aa020eedfb6a54598c00ad2e195f2b5a5a137c9c8e55626264445c7779",
+      "size": 10188
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_repair/test_qk_adapter.py",
+      "sha256": "9ce3df3e8ba0e80149c6663c5bd0a23cc0baf3c4fc4d4313d94a252f7e590463",
+      "size": 13649
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_repair/test_report.py",
+      "sha256": "a51af42455550a00a2dd8953fe69c32c46a749f7430e56201e9768e26ee2d910",
+      "size": 9667
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_repair/test_runtime_contracts.py",
+      "sha256": "a0f5ad41ff20ec2b458900265f9cdffbafe14b381fdfdd03c0d3db1f6902f6d2",
+      "size": 23477
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_repair/training.py",
+      "sha256": "d5c4ac041ae63d4863969a36f63138f1cbe5d75b90a3d3ad7d5ae28ea24a6acf",
+      "size": 13364
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_repair/worker.py",
+      "sha256": "bcf5ecf1342847c58eabae439368ed40a153217316aa4e66217db42e0e8b9d2d",
+      "size": 10123
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_row_transport/audit.py",
+      "sha256": "0d389c8a69b1e376be13a1cc1b5cba93c79b2c72cc400c3cc622985cebba07dd",
+      "size": 42593
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_row_transport/data.py",
+      "sha256": "57a826596db8c929b0cd1ee7d0c5797c80673882030ee51d26979998db227209",
+      "size": 12256
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_row_transport/launch.py",
+      "sha256": "d572957a726d531ffb839a5df10e99def0f3d76f251ae7c144daef4686d3e8c6",
+      "size": 4600
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_row_transport/report.py",
+      "sha256": "afeca9928490ab8549e5dab15019383eac6d4c900736af2267e6ac4109a218a9",
+      "size": 8428
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_row_transport/transport.py",
+      "sha256": "3ee34c6af6e92d9739e8521cf4436f7189ea5e979cdeca98dc63a6cc44c1ee1d",
+      "size": 6353
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_row_transport/worker.py",
+      "sha256": "b55872c93bbffb29620f231401f3c02ebd711ea499636312e7e2584489be6977",
+      "size": 23380
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/student_transfer/__init__.py",
+      "sha256": "ab9e186a673788bdc9c77fcc68a5ece05e0e40397686cdb3e3d453b6347bee46",
+      "size": 76
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/student_transfer/data.py",
+      "sha256": "7d11391d795459dff6f7de87f8bd468b902f9586759d9933b1f16e0e899b0cf3",
+      "size": 18217
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/student_transfer/metrics.py",
+      "sha256": "430570a20b941168eb8f51d34f871d9fe0cb9c1075961e1f9a3189c33364e6b0",
+      "size": 4234
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/student_transfer/report.py",
+      "sha256": "af38fffe4ac58d686c94a19390f57ece6ae54f283cf0da1f8e4142cfc023b65b",
+      "size": 27827
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/student_transfer/run.py",
+      "sha256": "fc8d0700ddd0cda105eb177f1b2b426ba84ac125684d8f23bb46b2191fa751a8",
+      "size": 25554
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/student_transfer/runtime.py",
+      "sha256": "c26d0ba0e66539a3610ba0b720d6136057b6b63749b1f04464e04163800bd1a4",
+      "size": 2942
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/student_transfer/test_data.py",
+      "sha256": "0387c12a83e549cb71ba45b03bfb40ee3733e81d54a6243efe426694f60914d5",
+      "size": 6751
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/student_transfer/test_metrics.py",
+      "sha256": "26fd7983f6e82c76cc066a2fc18bce4dced1d4fec6e14a0077f1f06f5ef3b398",
+      "size": 15821
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/student_transfer/test_runtime.py",
+      "sha256": "135b07ce646186e4df140f75f069b44541f3c9efdb161565cfb133502715cca1",
+      "size": 6027
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_axis_confirm/data.py",
+      "sha256": "3216d97234d75d13663c0a5288aaeafc637e7d23ca06be7f2f55b514586ec6c5",
+      "size": 10766
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_window_bridge/bridge.py",
+      "sha256": "67a4ecec291e3250b2862c604d8b351de020686f2aa9d5a5caffca5bc53eb27c",
+      "size": 7015
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_window_bridge/development.py",
+      "sha256": "c50446a35148c31239350aad9116c85ff2fc9199849d07d4b08dee27eb79f220",
+      "size": 7645
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_window_bridge/launch.py",
+      "sha256": "604723ff7f40fa34ebc38108aa0c85b4743185d77dbd3c67e071781bed57ac40",
+      "size": 7136
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_window_bridge/panel.py",
+      "sha256": "ea454321d079090a4245af524a54a36a517b0157a76fcd821f43b16d42ff852c",
+      "size": 10673
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_window_bridge/report.py",
+      "sha256": "9b6cbad2d7e97ff9d5b91de380b58bcc4da709c975d4902a70a5f1c2d05c9728",
+      "size": 18416
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_window_bridge/test_bridge.py",
+      "sha256": "4f8103ddb983483f73a539e9cba7e5d28ede20ad6e208484b127decae9ce5556",
+      "size": 9736
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_window_bridge/test_worker.py",
+      "sha256": "c63705252ca4a10a58d77c6e369b01dfb687ecc13dd8442082fc21a582266a2c",
+      "size": 2326
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_window_bridge/worker.py",
+      "sha256": "5821497b83b69a81c9647278a1b2231484b736704edc5b02108cca04f8467303",
+      "size": 20660
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/00296730e5cdc0a107dc5eff34e3145d830acf73fd099caba3bda97bfa6b40f7.jpg",
+      "sha256": "00296730e5cdc0a107dc5eff34e3145d830acf73fd099caba3bda97bfa6b40f7",
+      "size": 568924
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/035e84c1d3c8b47dc24ed4e7667051daa7c79ff5df7d4a5cc57cba731e67fd9b.jpg",
+      "sha256": "035e84c1d3c8b47dc24ed4e7667051daa7c79ff5df7d4a5cc57cba731e67fd9b",
+      "size": 82964
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/0fdc4e1e624f7107641631e5c1568460dbbe19959bad4088ac39a8953193ad77.jpg",
+      "sha256": "0fdc4e1e624f7107641631e5c1568460dbbe19959bad4088ac39a8953193ad77",
+      "size": 761282
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/11734a31fe738a0e19af89ce20eaaeaae434c260074ea2f71c9ca19f93659db4.jpg",
+      "sha256": "11734a31fe738a0e19af89ce20eaaeaae434c260074ea2f71c9ca19f93659db4",
+      "size": 138919
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/1556a2857f0b576397b891425b0dc39decbf0a6e2f9c4510726d5ee67188a841.jpg",
+      "sha256": "1556a2857f0b576397b891425b0dc39decbf0a6e2f9c4510726d5ee67188a841",
+      "size": 696354
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/166c9678bb11d830f706c665c0cd9b0e73ae46e3769b217fa607f2854587b3dc.jpg",
+      "sha256": "166c9678bb11d830f706c665c0cd9b0e73ae46e3769b217fa607f2854587b3dc",
+      "size": 202418
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/1e350a82e7a78c31f8ed46cd416e3cd4bc5a58a5a504efce7da88f05c150b338.jpg",
+      "sha256": "1e350a82e7a78c31f8ed46cd416e3cd4bc5a58a5a504efce7da88f05c150b338",
+      "size": 342892
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/2fc64b6df775760a40fc61301ec696b06a5764385cbbbd520798f063b61851e7.jpg",
+      "sha256": "2fc64b6df775760a40fc61301ec696b06a5764385cbbbd520798f063b61851e7",
+      "size": 181603
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/30152a651a4adf91e58973e164f295d97dc9ab427a65bbdcb18abc8ed3135233.jpg",
+      "sha256": "30152a651a4adf91e58973e164f295d97dc9ab427a65bbdcb18abc8ed3135233",
+      "size": 454992
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/318eaa13e837c1e0828220b026058b264b7a2766cb0a33e5ab9105a9fca954ed.jpg",
+      "sha256": "318eaa13e837c1e0828220b026058b264b7a2766cb0a33e5ab9105a9fca954ed",
+      "size": 166506
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/361cf24cff869183f333eccedf4051ce2de7518aca7813921a22c65b5b72a4e4.jpg",
+      "sha256": "361cf24cff869183f333eccedf4051ce2de7518aca7813921a22c65b5b72a4e4",
+      "size": 52629
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/37266997dc7914581495d72d8312da75bb6b1c9715d6be8b9a5ded1fd37b8433.jpg",
+      "sha256": "37266997dc7914581495d72d8312da75bb6b1c9715d6be8b9a5ded1fd37b8433",
+      "size": 322083
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/3b4e4ebd22725cc4ed0b2dac6c2027b88b65b2af654a5126a2df9855d2f4aa7d.jpg",
+      "sha256": "3b4e4ebd22725cc4ed0b2dac6c2027b88b65b2af654a5126a2df9855d2f4aa7d",
+      "size": 98868
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/3c6f38066730ab46972e6f12185164eb9822ba60cfdc176397a689db8bd21214.jpg",
+      "sha256": "3c6f38066730ab46972e6f12185164eb9822ba60cfdc176397a689db8bd21214",
+      "size": 139271
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/3f8742bf64285aeeced2c9ec91388eae39a33559c8aa1bc6086ecfd3be799849.jpg",
+      "sha256": "3f8742bf64285aeeced2c9ec91388eae39a33559c8aa1bc6086ecfd3be799849",
+      "size": 125621
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/4124b2771f68daf68cfd14859802499de31c03dee387762d106d50df02daa817.jpg",
+      "sha256": "4124b2771f68daf68cfd14859802499de31c03dee387762d106d50df02daa817",
+      "size": 103144
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/47ac9db99ab26befc7fecdc444f1c481033a21f8e02655bc11c70dc2ba9e32b0.jpg",
+      "sha256": "47ac9db99ab26befc7fecdc444f1c481033a21f8e02655bc11c70dc2ba9e32b0",
+      "size": 86358
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/4b24cc1fd2fc07aea262615e2fac1a602b0e46115ef36e491210427d9696fc14.jpg",
+      "sha256": "4b24cc1fd2fc07aea262615e2fac1a602b0e46115ef36e491210427d9696fc14",
+      "size": 921609
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/4b869c60e2b3fd8da2bf58234158db26db71745e45ca4f267b0580a6a1a200bd.jpg",
+      "sha256": "4b869c60e2b3fd8da2bf58234158db26db71745e45ca4f267b0580a6a1a200bd",
+      "size": 93568
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/4bd3361da2533b29c39ccd5b988093348764a86ddec87da0e8c27d66d402d4a7.jpg",
+      "sha256": "4bd3361da2533b29c39ccd5b988093348764a86ddec87da0e8c27d66d402d4a7",
+      "size": 1627794
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/51a2961292ea1a458e4249216bf3ef1277f5c020c0c6e3e8315693472560a994.jpg",
+      "sha256": "51a2961292ea1a458e4249216bf3ef1277f5c020c0c6e3e8315693472560a994",
+      "size": 171711
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/523e5444e4e517a6915a504f59ef41a6397b682820bf4ad28fbfca79e4725e0a.jpg",
+      "sha256": "523e5444e4e517a6915a504f59ef41a6397b682820bf4ad28fbfca79e4725e0a",
+      "size": 125120
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/52f15d43a920c7c45e55643a7bd552d9cff55486c7ccd29614ee1ec27a8b9582.jpg",
+      "sha256": "52f15d43a920c7c45e55643a7bd552d9cff55486c7ccd29614ee1ec27a8b9582",
+      "size": 437145
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/6103e2a9e4730c255453a27ed3ad7fbfed8e4f127c65cae6ecc4cec5229867de.jpg",
+      "sha256": "6103e2a9e4730c255453a27ed3ad7fbfed8e4f127c65cae6ecc4cec5229867de",
+      "size": 247625
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/65b68383cbf2d372f98e6a5b60f34db4136630c182d4252cf16361e4918b3f48.jpg",
+      "sha256": "65b68383cbf2d372f98e6a5b60f34db4136630c182d4252cf16361e4918b3f48",
+      "size": 916043
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/65f77997fcd32117836fa71f16a1cba9cbc307199c10f87c198aa7f9931a797c.jpg",
+      "sha256": "65f77997fcd32117836fa71f16a1cba9cbc307199c10f87c198aa7f9931a797c",
+      "size": 198549
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/680a830854c88383ade59a849849dd3c619fba0eadf90ddfb2bb78452881475c.jpg",
+      "sha256": "680a830854c88383ade59a849849dd3c619fba0eadf90ddfb2bb78452881475c",
+      "size": 268089
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/6b6c6f3ef4fb948d6335c0975401d2f08a3dcbd2a51d4914bb27c99535b9ad7b.jpg",
+      "sha256": "6b6c6f3ef4fb948d6335c0975401d2f08a3dcbd2a51d4914bb27c99535b9ad7b",
+      "size": 138702
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/7024486c1c06a284276e45888a985ae30ec1d87fd5bec6dc9cef0759dd3ea063.jpg",
+      "sha256": "7024486c1c06a284276e45888a985ae30ec1d87fd5bec6dc9cef0759dd3ea063",
+      "size": 627824
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/7134caf9e13edf5395428158d9c014d9da0b0bf37d808ef5c0cbfc61c2731862.jpg",
+      "sha256": "7134caf9e13edf5395428158d9c014d9da0b0bf37d808ef5c0cbfc61c2731862",
+      "size": 155170
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/73cbfade1a272ae10f5c40db965fa8108ffba0c49a41561aee2dd38dae41a382.jpg",
+      "sha256": "73cbfade1a272ae10f5c40db965fa8108ffba0c49a41561aee2dd38dae41a382",
+      "size": 226497
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/75ba897b0fd0cfb9750c2bcac52275c9dabdac9276a6e4b49c40353b79b3f957.jpg",
+      "sha256": "75ba897b0fd0cfb9750c2bcac52275c9dabdac9276a6e4b49c40353b79b3f957",
+      "size": 140132
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/760c770e9819e56726696cbbd75864b53682615f8743f2f228c602e5991ea717.jpg",
+      "sha256": "760c770e9819e56726696cbbd75864b53682615f8743f2f228c602e5991ea717",
+      "size": 209328
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/7cfeb550708734f5e03924e4b4c4a7886381d806d0d7d493880cc4f20bc3230c.jpg",
+      "sha256": "7cfeb550708734f5e03924e4b4c4a7886381d806d0d7d493880cc4f20bc3230c",
+      "size": 353162
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/7df7bfc8503a15f67e6f922b5ea1a169dd537d68144203675c81319f108eddfb.jpg",
+      "sha256": "7df7bfc8503a15f67e6f922b5ea1a169dd537d68144203675c81319f108eddfb",
+      "size": 122314
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/85ac9b45543c74324f89d04f518b746be773afe0356ef63392ca9a05343b005b.jpg",
+      "sha256": "85ac9b45543c74324f89d04f518b746be773afe0356ef63392ca9a05343b005b",
+      "size": 480606
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/86b427c585b87c640ccb0d17fd153f61a3fef6a709cca988f20a38411fd35e91.jpg",
+      "sha256": "86b427c585b87c640ccb0d17fd153f61a3fef6a709cca988f20a38411fd35e91",
+      "size": 176044
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/86e908342aad39477364cc6e20585de4d9d921ac531105ee83a20b5b81c58700.jpg",
+      "sha256": "86e908342aad39477364cc6e20585de4d9d921ac531105ee83a20b5b81c58700",
+      "size": 339925
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/885c7121e04d92da1725b77adc4cb3a5b911ec2a7bd416b3f14e20af0066030f.jpg",
+      "sha256": "885c7121e04d92da1725b77adc4cb3a5b911ec2a7bd416b3f14e20af0066030f",
+      "size": 315285
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/88832c94eac3049a602ec3df8675d5e6d94573dcd08f680ea65930075ca39154.jpg",
+      "sha256": "88832c94eac3049a602ec3df8675d5e6d94573dcd08f680ea65930075ca39154",
+      "size": 193506
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/8b037d52c7ad61ae9e99d0f76e5e35eb3a55cc4945fadd516a71d7debaec5d60.jpg",
+      "sha256": "8b037d52c7ad61ae9e99d0f76e5e35eb3a55cc4945fadd516a71d7debaec5d60",
+      "size": 386182
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/907be22d3463ea29e1f0a597f4fe2c8273a34413893250bd4ba31a2bc161fdc8.jpg",
+      "sha256": "907be22d3463ea29e1f0a597f4fe2c8273a34413893250bd4ba31a2bc161fdc8",
+      "size": 134087
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/ad01a8dc7c0f4a187fadcd1f5ff4873c477f9b7c6b9edae660a18819f2e10011.jpg",
+      "sha256": "ad01a8dc7c0f4a187fadcd1f5ff4873c477f9b7c6b9edae660a18819f2e10011",
+      "size": 169978
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/aec3710401dbed6056a5011580b2f6efe75e13a650375aaf01f6d23aea31272d.jpg",
+      "sha256": "aec3710401dbed6056a5011580b2f6efe75e13a650375aaf01f6d23aea31272d",
+      "size": 774783
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/afec8878087d774e61ca04b02bf0b7d259c1ba51e86c63c28da41a30ec560292.jpg",
+      "sha256": "afec8878087d774e61ca04b02bf0b7d259c1ba51e86c63c28da41a30ec560292",
+      "size": 287187
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/b0911906be737504b9b4b3c7e745a37f5dbaa28b7d46dcf8d7856bc9da5c4213.jpg",
+      "sha256": "b0911906be737504b9b4b3c7e745a37f5dbaa28b7d46dcf8d7856bc9da5c4213",
+      "size": 240533
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/b2fc9dcb9beb7986a5df57ba0b31e32f7b1afb88677635f6bab52df27b611968.jpg",
+      "sha256": "b2fc9dcb9beb7986a5df57ba0b31e32f7b1afb88677635f6bab52df27b611968",
+      "size": 281698
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/b5f41c8e7226f7c9e14b3d9a304158809f475a2bfb64c168916a7edaf73087f1.jpg",
+      "sha256": "b5f41c8e7226f7c9e14b3d9a304158809f475a2bfb64c168916a7edaf73087f1",
+      "size": 445919
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/b81ccd65daf5a4dca97b513d80fcbf06be9c75f6157c8219026a1a4522ee8475.jpg",
+      "sha256": "b81ccd65daf5a4dca97b513d80fcbf06be9c75f6157c8219026a1a4522ee8475",
+      "size": 330696
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/b94670308960429ebb63a0a667fa7ad0613441ff45593a32158b4c2c52047027.jpg",
+      "sha256": "b94670308960429ebb63a0a667fa7ad0613441ff45593a32158b4c2c52047027",
+      "size": 345024
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/c3aa3fcf932de68c60641b7c7a1f6074d6174f4fafe7ed24bdbcaa68cef7d7d3.jpg",
+      "sha256": "c3aa3fcf932de68c60641b7c7a1f6074d6174f4fafe7ed24bdbcaa68cef7d7d3",
+      "size": 322949
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/c45850acb3ec87eabb38d65d9574f99ffb73612cee9b3f321c0e1201663194b5.jpg",
+      "sha256": "c45850acb3ec87eabb38d65d9574f99ffb73612cee9b3f321c0e1201663194b5",
+      "size": 461425
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/c53e74111a85b7fbeb2d309b8c67c73dc2972d23dc6190249536ee7b42edd6de.jpg",
+      "sha256": "c53e74111a85b7fbeb2d309b8c67c73dc2972d23dc6190249536ee7b42edd6de",
+      "size": 107445
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/c5536ffe085d3d73084f719e8ec0be49122cd3d9065d42eb05c8256545dea17f.jpg",
+      "sha256": "c5536ffe085d3d73084f719e8ec0be49122cd3d9065d42eb05c8256545dea17f",
+      "size": 207161
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/cf573f0e6fa7bcb74c33a3469813712b5b1a358560ee26736f1a5a4fe505221a.jpg",
+      "sha256": "cf573f0e6fa7bcb74c33a3469813712b5b1a358560ee26736f1a5a4fe505221a",
+      "size": 258085
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/d4af7c35fccf80c786c2f519a3c08d37c65cef31608d1fa094cbd72ec18d9a66.jpg",
+      "sha256": "d4af7c35fccf80c786c2f519a3c08d37c65cef31608d1fa094cbd72ec18d9a66",
+      "size": 203997
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/db7d218f998b8313cf4d6fd822c342b3eab3365032dde645e15318340e2b35e4.jpg",
+      "sha256": "db7d218f998b8313cf4d6fd822c342b3eab3365032dde645e15318340e2b35e4",
+      "size": 216335
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/dc09b98855e44fef25a33d42df0e2397b02e646832307820455bddbea3a90dde.jpg",
+      "sha256": "dc09b98855e44fef25a33d42df0e2397b02e646832307820455bddbea3a90dde",
+      "size": 168607
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/e2077ffc61c145d40b152bd5a8ae371ba62c16a761125bcb87f2f4b28c752387.jpg",
+      "sha256": "e2077ffc61c145d40b152bd5a8ae371ba62c16a761125bcb87f2f4b28c752387",
+      "size": 463919
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/e3826a3d47bdddca4ed1a8b7b31d5adf5aca5643b2c146632b062c8a294e8dbe.jpg",
+      "sha256": "e3826a3d47bdddca4ed1a8b7b31d5adf5aca5643b2c146632b062c8a294e8dbe",
+      "size": 574295
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/e3d42aec38d387d52ac8ac338add52db8eb572fae348a4d73bafe608b7403e47.jpg",
+      "sha256": "e3d42aec38d387d52ac8ac338add52db8eb572fae348a4d73bafe608b7403e47",
+      "size": 215190
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/e3d73b170868cd2ff080c7d01831b7abd02a55284b4ba8f703d5c10b228afa81.jpg",
+      "sha256": "e3d73b170868cd2ff080c7d01831b7abd02a55284b4ba8f703d5c10b228afa81",
+      "size": 234174
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/e91f49959f8c943d95905634a422661f565448595bba04ebda81ecc1cfb5b372.jpg",
+      "sha256": "e91f49959f8c943d95905634a422661f565448595bba04ebda81ecc1cfb5b372",
+      "size": 107004
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/e921bce3fb1a5b56027ecbb3af0323df61301e95b3924e0a852fbd50e0593cc2.jpg",
+      "sha256": "e921bce3fb1a5b56027ecbb3af0323df61301e95b3924e0a852fbd50e0593cc2",
+      "size": 127363
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/f7f0fe340b3d3d4811c58903f336172b8e88187bc7d5c130f76ff4e280415059.jpg",
+      "sha256": "f7f0fe340b3d3d4811c58903f336172b8e88187bc7d5c130f76ff4e280415059",
+      "size": 135767
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/f8e9e61a18d977beac542ec4d112f531bf6bfe7416fa4b7e1478104ac8b93a21.jpg",
+      "sha256": "f8e9e61a18d977beac542ec4d112f531bf6bfe7416fa4b7e1478104ac8b93a21",
+      "size": 392714
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/fbd68f22dc362aac922d92d3175716679ee166d413de40d73a5c3937d6d65020.jpg",
+      "sha256": "fbd68f22dc362aac922d92d3175716679ee166d413de40d73a5c3937d6d65020",
+      "size": 339298
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/ff2eb2dc4b5b94b094f4932d186dc2e010f9be55fc99f7c1583ac1fedbde821d.jpg",
+      "sha256": "ff2eb2dc4b5b94b094f4932d186dc2e010f9be55fc99f7c1583ac1fedbde821d",
+      "size": 80418
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_axis_confirm/run_20261127/freeze.json",
+      "sha256": "d5957c08d3d4029c9b9294a8e5ffa7d05abb1ab9d1f027d3804786b9060b4fba",
+      "size": 759599
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/cpu_preflight.json",
+      "sha256": "399fbd98c169865b101bfc2c937cb707949ea53acb152e9112adc52db81eb3d8",
+      "size": 30955
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/data/manifest.json",
+      "sha256": "30901676704153c2589043c194f3905a1655bee8abc627d9ac58fb081cedd20a",
+      "size": 104846
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/data/schedule.json",
+      "sha256": "253e53898603edd2944a97207f9ee030b3139047a630c50d4b18e999fda699c5",
+      "size": 21347
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/data/selection_audit.json",
+      "sha256": "9412f969d8ef0184944fb7253a0ef3d59404dd145bbb314c9a7d62b10b776e02",
+      "size": 1056
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/data/targets_private.json",
+      "sha256": "9f8bcf79e5c007c89f4907274258ebf7bc41993bf25622f124a8ff6e3896df6d",
+      "size": 35967
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_budget_replay/analyze.py",
+      "sha256": "250971428cdad2ce93c463af776fb3868398c33bc505c96362efb5d42562935b",
+      "size": 13351
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_budget_replay/pair_data.py",
+      "sha256": "7d5dcdfc4cccc05d51b1f4a1442663875b3ff34237eb420e8cb70a1a36d30bab",
+      "size": 6936
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_budget_replay/pair_launch.py",
+      "sha256": "a371c6e61c2e912ec151b8a358225dab930900805b7069705ec46fa35b35e0e2",
+      "size": 5676
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_budget_replay/pair_worker.py",
+      "sha256": "ff3c225f019f3afc62c2643a00ea235cf0ea7a3d3441c324036ed375b2e3123f",
+      "size": 22915
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_budget_replay/shared_cache.py",
+      "sha256": "a913b12abe492964477fb1ed087867c1feb29ac7bbeb9cabb7779b8fdeaca51a",
+      "size": 6582
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_budget_replay/test_pair_worker.py",
+      "sha256": "675ab587c3ae402f998f0a7ba697f09dbe35b1e2bc2ba9810846fbc548e7f561",
+      "size": 3696
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/Qwen_vl/scripts/rres_budget_replay/test_shared_cache.py",
+      "sha256": "6ce5354692291e8c13c01b844e9c6402aaed5d31dd349b1e7d837dad36f3d98b",
+      "size": 13066
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/navigation/RESEARCH_CURRENT.md",
+      "sha256": "c4758a0e907b6be740d98d1a75779a21bde0cc43cfe0f46b36cc28f33b8d576e",
+      "size": 118929
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/navigation/rres_shared_grid_gpu_prereg_20261127.md",
+      "sha256": "8f4cf2badba1770b80470b7638dc0695e75823eb4577b2980031d519e73518f4",
+      "size": 3375
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/snapshot/navigation/rres_shared_grid_probe_20261127.md",
+      "sha256": "92b286aa0e51a6a6b3c9e3adab09a52c6f09b34037beed2f3dd088790191c149",
+      "size": 6705
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_budget_replay/shared_pair_20261127/stage.json",
+      "sha256": "827384df999118f384f18d33ff89e77c0b685aab14a1337c4fe6f511f12f104b",
+      "size": 760
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_uniform18_same_pixel/run_20261124/data/geometry.json",
+      "sha256": "7b120e0819c9ddef61a39aeb90ecf6d29b8d7a8eac758bbe55c91de2e39737e5",
+      "size": 1355028
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_uniform18_same_pixel/run_20261124/data/manifest.json",
+      "sha256": "870d12446243ca210e722bc719d9db1a5e4bd844eee2fb78d0d66c0a333a6fe5",
+      "size": 5741872
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_uniform18_same_pixel/run_20261124/data/targets_private.json",
+      "sha256": "dad099afc5ce97f4c420deed71e04159ca136ff4043ca5d63df4fcfd2823a906",
+      "size": 4326611
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_uniform18_same_pixel/run_20261124/freeze.json",
+      "sha256": "90f139223415c6ae4b75661f497b49e9a79a438708573ea984d5b12782f618d7",
+      "size": 316828
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_window_bridge/mechanism_20261127/freeze.json",
+      "sha256": "68bf91ab76b5f42ebba6ed670a8b62f4ffee035ffe14468cd40360e5f0beef5b",
+      "size": 175129
+    }
+  ],
+  "window_reference_sha256": "68bf91ab76b5f42ebba6ed670a8b62f4ffee035ffe14468cd40360e5f0beef5b"
+}

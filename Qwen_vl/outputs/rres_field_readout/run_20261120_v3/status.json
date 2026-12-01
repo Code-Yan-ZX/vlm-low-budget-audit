@@ -1,0 +1,14 @@
+{
+  "stage": "complete",
+  "pid": 3484724,
+  "updated_unix": 1795174196.17932,
+  "count": {
+    "calibration": 240,
+    "gate": 6,
+    "qa": 832,
+    "timing": 1200,
+    "warmup": 5
+  },
+  "exit_code": 0,
+  "post_load_seconds": 1596.512364614755
+}

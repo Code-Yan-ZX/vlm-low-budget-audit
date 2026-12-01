@@ -1,0 +1,14 @@
+{
+  "RealWorldQA_198": {
+    "glance_cosine": true
+  },
+  "ChartQA_TEST_1674": {
+    "glance_cosine": true
+  },
+  "TextVQA_VAL_39334": {
+    "glance_cosine": true
+  },
+  "TextVQA_VAL_35389": {
+    "glance_cosine": true
+  }
+}

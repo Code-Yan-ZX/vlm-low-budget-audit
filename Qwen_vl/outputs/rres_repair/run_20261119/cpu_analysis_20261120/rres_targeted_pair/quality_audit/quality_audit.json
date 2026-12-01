@@ -1,0 +1,608 @@
+{
+  "read_snapshot_started_utc": "2026-11-20T04:45:36.781244+00:00",
+  "run": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_repair/run_20261119",
+  "counts_at_snapshot": [
+    [
+      "gate",
+      "frequency_hf",
+      4
+    ],
+    [
+      "gate",
+      "frequency_lf",
+      4
+    ],
+    [
+      "gate",
+      "qk_random",
+      4
+    ],
+    [
+      "gate",
+      "qk_targeted",
+      4
+    ],
+    [
+      "gate",
+      "rres20",
+      4
+    ],
+    [
+      "qa",
+      "qk_random",
+      108
+    ],
+    [
+      "qa",
+      "qk_targeted",
+      8265
+    ],
+    [
+      "qa",
+      "rres20",
+      8265
+    ],
+    [
+      "timing",
+      "qk_random",
+      144
+    ],
+    [
+      "timing",
+      "qk_targeted",
+      144
+    ],
+    [
+      "timing",
+      "rres20",
+      144
+    ],
+    [
+      "warmup",
+      "qk_random",
+      1
+    ],
+    [
+      "warmup",
+      "qk_targeted",
+      1
+    ],
+    [
+      "warmup",
+      "rres20",
+      1
+    ]
+  ],
+  "registered_counts": {
+    "TextVQA_VAL": 5000,
+    "ChartQA_TEST": 2500,
+    "RealWorldQA": 765
+  },
+  "scored_rows": 16530,
+  "complete_arms": [
+    "rres20",
+    "qk_targeted"
+  ],
+  "pair_input_mismatches": [],
+  "quality": {
+    "TextVQA_VAL": {
+      "questions": 5000,
+      "parents": 3166,
+      "rres_score_percent": 77.25999999999999,
+      "targeted_score_percent": 76.83399999999999,
+      "targeted_minus_rres_pp": -0.426,
+      "parent_cluster_percentile_95ci_pp": [
+        -0.9519124605929548,
+        0.0994233446013124
+      ],
+      "repairs": 137,
+      "harms": 157,
+      "ties": 4706,
+      "gained_native_score_sum": 94.4,
+      "lost_native_score_sum": 115.69999999999999,
+      "zero_to_positive": 93,
+      "positive_to_zero": 110,
+      "below_full_score_to_full_score": 95,
+      "full_score_to_below_full_score": 110,
+      "quality_counts": {
+        "rres20": {
+          "truncated": 0,
+          "empty": 0
+        },
+        "qk_targeted": {
+          "truncated": 0,
+          "empty": 0
+        }
+      }
+    },
+    "ChartQA_TEST": {
+      "questions": 2500,
+      "parents": 1509,
+      "rres_score_percent": 83.16,
+      "targeted_score_percent": 83.91999999999999,
+      "targeted_minus_rres_pp": 0.76,
+      "parent_cluster_percentile_95ci_pp": [
+        0.20308485982467406,
+        1.3126752922487568
+      ],
+      "repairs": 34,
+      "harms": 15,
+      "ties": 2451,
+      "gained_native_score_sum": 34.0,
+      "lost_native_score_sum": 15.0,
+      "zero_to_positive": 34,
+      "positive_to_zero": 15,
+      "below_full_score_to_full_score": 34,
+      "full_score_to_below_full_score": 15,
+      "quality_counts": {
+        "rres20": {
+          "truncated": 0,
+          "empty": 0
+        },
+        "qk_targeted": {
+          "truncated": 0,
+          "empty": 0
+        }
+      }
+    },
+    "RealWorldQA": {
+      "questions": 765,
+      "parents": 762,
+      "rres_score_percent": 64.83660130718954,
+      "targeted_score_percent": 65.22875816993464,
+      "targeted_minus_rres_pp": 0.39215686274509803,
+      "parent_cluster_percentile_95ci_pp": [
+        -0.7843137254901961,
+        1.5686274509803921
+      ],
+      "repairs": 12,
+      "harms": 9,
+      "ties": 744,
+      "gained_native_score_sum": 12.0,
+      "lost_native_score_sum": 9.0,
+      "zero_to_positive": 12,
+      "positive_to_zero": 9,
+      "below_full_score_to_full_score": 12,
+      "full_score_to_below_full_score": 9,
+      "quality_counts": {
+        "rres20": {
+          "truncated": 0,
+          "empty": 0
+        },
+        "qk_targeted": {
+          "truncated": 0,
+          "empty": 0
+        }
+      }
+    }
+  },
+  "chart_splits": {
+    "test_human": {
+      "questions": 1250,
+      "parents": 625,
+      "rres_score_percent": 74.48,
+      "targeted_score_percent": 75.44,
+      "targeted_minus_rres_pp": 0.96,
+      "parent_cluster_percentile_95ci_pp": [
+        0.0,
+        1.92
+      ],
+      "repairs": 27,
+      "harms": 15,
+      "ties": 1208,
+      "gained_native_score_sum": 27.0,
+      "lost_native_score_sum": 15.0,
+      "zero_to_positive": 27,
+      "positive_to_zero": 15,
+      "below_full_score_to_full_score": 27,
+      "full_score_to_below_full_score": 15
+    },
+    "test_augmented": {
+      "questions": 1250,
+      "parents": 987,
+      "rres_score_percent": 91.84,
+      "targeted_score_percent": 92.4,
+      "targeted_minus_rres_pp": 0.5599999999999999,
+      "parent_cluster_percentile_95ci_pp": [
+        0.1586042823156225,
+        1.051779935275081
+      ],
+      "repairs": 7,
+      "harms": 0,
+      "ties": 1243,
+      "gained_native_score_sum": 7.0,
+      "lost_native_score_sum": -0.0,
+      "zero_to_positive": 7,
+      "positive_to_zero": 0,
+      "below_full_score_to_full_score": 7,
+      "full_score_to_below_full_score": 0
+    }
+  },
+  "historical_rres_output_ids_identity": {
+    "same": 8265,
+    "different": []
+  },
+  "bootstrap": {
+    "seed": 20261120,
+    "replicates": 10000,
+    "unit": "parent image, paired",
+    "statistic": "resampled parent delta sums / resampled parent original question counts",
+    "question_weighted": true,
+    "interval": "percentile 95%; unadjusted, descriptive"
+  },
+  "frozen_input_sha256_verified": {
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_repair/run_20261119/data/manifest.json": "00eb10051d3e486f94ebd1c83cdf94e83487cd876ab3d53f34c9a657a6704076",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_repair/run_20261119/data/targets_private.json": "6ade5c74737bfbea8e330d220d61f56a13d061bc10f20fdeccc1e15f4606a858",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_repair/run_20261119/snapshot/Qwen_vl/scripts/hawk_full/analyze_full.py": "c399a5dd31623dab26cfa721cb0f57ebd465c1d45e902b2ca170720c877f6b7f",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_repair/run_20261119/runtime_config.json": "d931c86e8c70b630a465e050a38679cddd75c4c301faf0ed90ca52896f54642a"
+  },
+  "metric_provenance": {
+    "distribution": "ms-vlmeval",
+    "version": "0.0.18",
+    "metadata_sha256": "efd282bf6ebfc49905d45798b07d453e1af0078d7d435404737d964498adb0ea",
+    "sources": {
+      "dataset/utils/vqa_eval.py": {
+        "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/utils/vqa_eval.py",
+        "sha256": "4fd073a60605403d71860f60fee72c41f447e906b16c91135db21a9db5bac465",
+        "ast_functions": [
+          {
+            "function": "_process_digit_article",
+            "start_line": 9,
+            "end_line": 157
+          },
+          {
+            "function": "hit_calculate",
+            "start_line": 160,
+            "end_line": 168
+          },
+          {
+            "function": "relaxed_correctness",
+            "start_line": 172,
+            "end_line": 211
+          },
+          {
+            "function": "levenshtein_distance",
+            "start_line": 214,
+            "end_line": 227
+          },
+          {
+            "function": "anls_compute",
+            "start_line": 230,
+            "end_line": 236
+          },
+          {
+            "function": "process_answer",
+            "start_line": 239,
+            "end_line": 245
+          },
+          {
+            "function": "process_line",
+            "start_line": 248,
+            "end_line": 285
+          }
+        ]
+      },
+      "smp/misc.py": {
+        "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/smp/misc.py",
+        "sha256": "934019395db14064a37c979e272628ed2cbfd08eac5b44ee0b77a40582763bd0",
+        "ast_functions": [
+          {
+            "function": "process_punctuation",
+            "start_line": 31,
+            "end_line": 47
+          },
+          {
+            "function": "istype",
+            "start_line": 65,
+            "end_line": 71
+          },
+          {
+            "function": "listinstr",
+            "start_line": 124,
+            "end_line": 129
+          }
+        ]
+      },
+      "utils/matching_util.py": {
+        "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/utils/matching_util.py",
+        "sha256": "16978f97ce18765dd982115253aa5c8f598ac8120b687089b267ecfbe6a7abd7",
+        "ast_functions": [
+          {
+            "function": "can_infer_option",
+            "start_line": 8,
+            "end_line": 49
+          },
+          {
+            "function": "can_infer_text",
+            "start_line": 97,
+            "end_line": 109
+          },
+          {
+            "function": "can_infer",
+            "start_line": 112,
+            "end_line": 115
+          }
+        ]
+      },
+      "dataset/utils/multiple_choice.py": {
+        "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/utils/multiple_choice.py",
+        "sha256": "8d687d8d9144b2bef99cb3794d5002ce06505171af153e272454fd9eb7a117e6"
+      },
+      "dataset/image_mcq.py": {
+        "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/image_mcq.py",
+        "sha256": "bdf951e14f87ba3aace8dc2d0074beca4a3daa000119b954c0b6ba97f7976d02"
+      },
+      "dataset/image_vqa.py": {
+        "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/image_vqa.py",
+        "sha256": "a5d3ab3c9706e7db74ebedb4be6d591ffaf0a1f6c4c250e6a73be6ce16df80be"
+      }
+    },
+    "external_judge": false,
+    "matching_verbose": 0,
+    "notes": [
+      "ImageVQADataset.evaluate invokes process_line once per original TSV row and then hit_calculate; ten TextVQA votes remain inside that one question.",
+      "TextVQA uses vqa_score leave-one-annotator-out consensus over all ten original votes, including duplicate answers.",
+      "ChartQA uses unmodified process_line(relaxed_accuracy) then hit_calculate; in this fixed version relaxed_correctness receives prediction first and gold second. The original argument order is preserved.",
+      "ChartQA native reporting contains test_human, test_augmented and Overall; Overall is the ordinary mean over all2500 question rows.",
+      "RealWorldQA uses ImageMCQDataset's exact_matching policy: model=None, original can_infer option/text fallback, unresolved/Z scored incorrect, no external judge."
+    ]
+  },
+  "targeted_training": {
+    "status": "complete",
+    "arm": "qk_targeted",
+    "optimizer_updates": 1536,
+    "checkpoint": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_repair/run_20261119/training/qk_targeted/checkpoint_000768.pt",
+    "checkpoint_sha256": "a4dcc78a19bd32bc373a6772af0ac0662e3b46245e01ae83bd3ddf31da88a239",
+    "selection": "minimum held-out TRAIN-val mean answer CE, evaluated with merged QK",
+    "seed": 20261119,
+    "validation_loss": 0.22784145430625813,
+    "initial_validation_loss": 0.37126145479305706,
+    "adapter_metadata": {
+      "schema": "rres_repair_gqa_qk_lora_v1",
+      "units": [
+        [
+          10,
+          2
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          18,
+          3
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          21,
+          2
+        ],
+        [
+          23,
+          1
+        ]
+      ],
+      "rank": 8,
+      "lora_scale": 1.0,
+      "lora_alpha": 8,
+      "adapter_dtype": "float32",
+      "initialization": "A Kaiming uniform; B zeros",
+      "unit_count": 8,
+      "query_head_count": 56,
+      "key_head_count": 8,
+      "parameter_count": 524288,
+      "per_unit": [
+        {
+          "layer": 10,
+          "kv_group": 2,
+          "query_heads": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "key_head": 2,
+          "query_head_count": 7,
+          "key_head_count": 1,
+          "parameter_count": 65536
+        },
+        {
+          "layer": 16,
+          "kv_group": 1,
+          "query_heads": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "key_head": 1,
+          "query_head_count": 7,
+          "key_head_count": 1,
+          "parameter_count": 65536
+        },
+        {
+          "layer": 16,
+          "kv_group": 3,
+          "query_heads": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "key_head": 3,
+          "query_head_count": 7,
+          "key_head_count": 1,
+          "parameter_count": 65536
+        },
+        {
+          "layer": 18,
+          "kv_group": 3,
+          "query_heads": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "key_head": 3,
+          "query_head_count": 7,
+          "key_head_count": 1,
+          "parameter_count": 65536
+        },
+        {
+          "layer": 19,
+          "kv_group": 0,
+          "query_heads": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "key_head": 0,
+          "query_head_count": 7,
+          "key_head_count": 1,
+          "parameter_count": 65536
+        },
+        {
+          "layer": 21,
+          "kv_group": 0,
+          "query_heads": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "key_head": 0,
+          "query_head_count": 7,
+          "key_head_count": 1,
+          "parameter_count": 65536
+        },
+        {
+          "layer": 21,
+          "kv_group": 2,
+          "query_heads": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "key_head": 2,
+          "query_head_count": 7,
+          "key_head_count": 1,
+          "parameter_count": 65536
+        },
+        {
+          "layer": 23,
+          "kv_group": 1,
+          "query_heads": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "key_head": 1,
+          "query_head_count": 7,
+          "key_head_count": 1,
+          "parameter_count": 65536
+        }
+      ],
+      "layouts": {
+        "10": {
+          "num_heads": 28,
+          "num_key_value_heads": 4,
+          "queries_per_group": 7,
+          "head_dim": 128,
+          "in_features": 3584
+        },
+        "16": {
+          "num_heads": 28,
+          "num_key_value_heads": 4,
+          "queries_per_group": 7,
+          "head_dim": 128,
+          "in_features": 3584
+        },
+        "18": {
+          "num_heads": 28,
+          "num_key_value_heads": 4,
+          "queries_per_group": 7,
+          "head_dim": 128,
+          "in_features": 3584
+        },
+        "19": {
+          "num_heads": 28,
+          "num_key_value_heads": 4,
+          "queries_per_group": 7,
+          "head_dim": 128,
+          "in_features": 3584
+        },
+        "21": {
+          "num_heads": 28,
+          "num_key_value_heads": 4,
+          "queries_per_group": 7,
+          "head_dim": 128,
+          "in_features": 3584
+        },
+        "23": {
+          "num_heads": 28,
+          "num_key_value_heads": 4,
+          "queries_per_group": 7,
+          "head_dim": 128,
+          "in_features": 3584
+        }
+      },
+      "merged": false,
+      "closed": false,
+      "merge_numerics": "Native weight rounding; unmerge restores exact saved rows"
+    },
+    "elapsed_seconds": 769.6535297073424,
+    "frozen_base_gradients_none": true,
+    "unselected_base_versions_unchanged": true,
+    "qk_merge_restore_bitwise": true,
+    "test_used_for_training_or_selection": false,
+    "single_seed_exploratory": true
+  },
+  "limitations": [
+    "Only the two completed arms, not the whole five-arm run.",
+    "Single training seed; public benchmark previously observed; no untouched confirmation claim.",
+    "Targeted-vs-random QK needed to attribute benefit to targeting; random QA not scored here.",
+    "TextVQA repair/harm includes native fractional score changes, not solely binary correctness.",
+    "Bootstrap does not capture training seed, generation seed, or model uncertainty.",
+    "No cross-task macro average and no causal readout mechanism conclusion."
+  ],
+  "source_script_sha256": "8b5fa26c98adda3e1d058de94c60b08ee0881c3256171db83651b568463be93f",
+  "elapsed_seconds": 6.427301155403256
+}

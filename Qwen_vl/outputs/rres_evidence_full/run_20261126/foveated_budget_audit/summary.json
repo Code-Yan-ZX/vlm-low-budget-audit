@@ -1,0 +1,649 @@
+{
+  "scope": "Planned visual-token counts derived from frozen evaluator geometry and original image dimensions, per QA. No inference, metric scores or timing measurements.",
+  "project_revision": "6b4bb643184dec55827bfd556f5967d8d85a4ddc",
+  "author_revision": "d3feaa6701f8b4ab815e8fcbc81f2bcfc28bc1c6",
+  "inputs_sha256": {
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_evidence_full/run_20261126/items.json": "f6738026dcd00c6595550ef08fb9e60a843a3023371a7dc68a8e411b3466e184",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_evidence_full/run_20261126/geometry.json": "abe152f65353317c7a8cd9f39e49eeefc6a20c2760ff9826c9a0b859b8410849",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_evidence_full/run_20261126/panel.json": "8bc13046c53b5fe97efca2f2aafa52ff7c3566c8e37ce31566823db46dfd06e3",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_evidence_full/run_20261126/foveated_oracle/panel.json": "3e7a24907d143c5893b427c05ea499f13d58c666942b1fc6a4647de528643930",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_evidence_full/run_20261126/foveated_official/snapshot/scripts/rres_evidence_full/foveated_eval.py": "5b1e0883277ee725f83615bc077112c42d9850c9ed7bd3fb6aa34ad16491f8e5",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_evidence_full/assets/Foveated-Compression/config.py": "e7d861aae77b1ca454aaaef69869bc2324b83d8011dd0f91f98472cd86782b31",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_evidence_full/assets/Foveated-Compression/utils/geometry.py": "e7fde565ce2d015d24f8a9dafc99a0b4244ebbdd543efd38c3da66d7a3b5ebb6",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_evidence_full/assets/Foveated-Compression/evaluation/evaluate.py": "25e99b59783cd2d9abd7bdc7be2d1092ac07f7058edeec38533786368d2ca592"
+  },
+  "per_question_sha256": "a9812e82069b0fcd0e72c4bfd78939ad5af94da1c54b61d7884583ec059b19bb",
+  "script_sha256": "cdf047121bc9094a334016558a50165d14bea2c6c25175a956c23acbccb245ef",
+  "groups": {
+    "all": {
+      "questions": 8265,
+      "distinct_parents": 5437,
+      "visual_tokens": {
+        "aligned_native": {
+          "mean": 928.5745916515426,
+          "median": 972,
+          "min": 324,
+          "max": 15552
+        },
+        "selector": {
+          "mean": 194.88602540834844,
+          "median": 204,
+          "min": 68,
+          "max": 3264
+        },
+        "fixed": {
+          "mean": 194.88602540834844,
+          "median": 204,
+          "min": 68,
+          "max": 3264
+        },
+        "matched_downsample": {
+          "mean": 185.3039322444041,
+          "median": 192,
+          "min": 64,
+          "max": 3234
+        },
+        "rres20": {
+          "mean": 256.17277676951,
+          "median": 247,
+          "min": 232,
+          "max": 3185
+        }
+      },
+      "paired": {
+        "selector_minus_fixed": {
+          "tokens": {
+            "mean": 0,
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "percent_per_question": {
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "strict_equal_questions": 8265,
+          "less_questions": 0,
+          "greater_questions": 0
+        },
+        "matched_downsample_minus_selector": {
+          "tokens": {
+            "mean": -9.582093163944343,
+            "median": -12,
+            "min": -30,
+            "max": 15
+          },
+          "percent_per_question": {
+            "mean": -5.4538860815550265,
+            "median": -5.882352941176471,
+            "min": -5.882352941176471,
+            "max": 2.9411764705882355
+          },
+          "strict_equal_questions": 0,
+          "less_questions": 8147,
+          "greater_questions": 118
+        },
+        "selector_minus_rres20": {
+          "tokens": {
+            "mean": -61.28675136116153,
+            "median": -43,
+            "min": -221,
+            "max": 175
+          },
+          "percent_per_question": {
+            "mean": -25.405943598211454,
+            "median": -17.408906882591094,
+            "min": -76.47058823529412,
+            "max": 27.81954887218045
+          },
+          "strict_equal_questions": 3,
+          "less_questions": 6972,
+          "greater_questions": 1290
+        }
+      },
+      "all_nine_actions_strictly_equal_questions": 8265
+    },
+    "RealWorldQA": {
+      "questions": 765,
+      "distinct_parents": 762,
+      "visual_tokens": {
+        "aligned_native": {
+          "mean": 1877.6117647058823,
+          "median": 1944,
+          "min": 324,
+          "max": 2916
+        },
+        "selector": {
+          "mean": 394.06666666666666,
+          "median": 408,
+          "min": 68,
+          "max": 612
+        },
+        "fixed": {
+          "mean": 394.06666666666666,
+          "median": 408,
+          "min": 68,
+          "max": 612
+        },
+        "matched_downsample": {
+          "mean": 389.83790849673204,
+          "median": 400,
+          "min": 64,
+          "max": 625
+        },
+        "rres20": {
+          "mean": 346.39607843137253,
+          "median": 345,
+          "min": 234,
+          "max": 528
+        }
+      },
+      "paired": {
+        "selector_minus_fixed": {
+          "tokens": {
+            "mean": 0,
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "percent_per_question": {
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "strict_equal_questions": 765,
+          "less_questions": 0,
+          "greater_questions": 0
+        },
+        "matched_downsample_minus_selector": {
+          "tokens": {
+            "mean": -4.228758169934641,
+            "median": -8,
+            "min": -12,
+            "max": 15
+          },
+          "percent_per_question": {
+            "mean": -1.5245845614934426,
+            "median": -1.9607843137254901,
+            "min": -5.882352941176471,
+            "max": 2.9411764705882355
+          },
+          "strict_equal_questions": 0,
+          "less_questions": 647,
+          "greater_questions": 118
+        },
+        "selector_minus_rres20": {
+          "tokens": {
+            "mean": 47.67058823529412,
+            "median": 63,
+            "min": -179,
+            "max": 84
+          },
+          "percent_per_question": {
+            "mean": 11.926855064442279,
+            "median": 18.26086956521739,
+            "min": -72.46963562753037,
+            "max": 27.81954887218045
+          },
+          "strict_equal_questions": 3,
+          "less_questions": 70,
+          "greater_questions": 692
+        }
+      },
+      "all_nine_actions_strictly_equal_questions": 765
+    },
+    "ChartQA_TEST": {
+      "questions": 2500,
+      "distinct_parents": 1509,
+      "visual_tokens": {
+        "aligned_native": {
+          "mean": 517.3308,
+          "median": 486.0,
+          "min": 324,
+          "max": 1701
+        },
+        "selector": {
+          "mean": 108.5756,
+          "median": 102.0,
+          "min": 68,
+          "max": 357
+        },
+        "fixed": {
+          "mean": 108.5756,
+          "median": 102.0,
+          "min": 68,
+          "max": 357
+        },
+        "matched_downsample": {
+          "mean": 102.3904,
+          "median": 96.0,
+          "min": 64,
+          "max": 348
+        },
+        "rres20": {
+          "mean": 250.2904,
+          "median": 247.0,
+          "min": 234,
+          "max": 336
+        }
+      },
+      "paired": {
+        "selector_minus_fixed": {
+          "tokens": {
+            "mean": 0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "percent_per_question": {
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "strict_equal_questions": 2500,
+          "less_questions": 0,
+          "greater_questions": 0
+        },
+        "matched_downsample_minus_selector": {
+          "tokens": {
+            "mean": -6.1852,
+            "median": -6.0,
+            "min": -12,
+            "max": -3
+          },
+          "percent_per_question": {
+            "mean": -5.809568627450981,
+            "median": -5.882352941176471,
+            "min": -5.882352941176471,
+            "max": -1.1764705882352942
+          },
+          "strict_equal_questions": 0,
+          "less_questions": 2500,
+          "greater_questions": 0
+        },
+        "selector_minus_rres20": {
+          "tokens": {
+            "mean": -141.7148,
+            "median": -145.0,
+            "min": -221,
+            "max": 45
+          },
+          "percent_per_question": {
+            "mean": -56.57734183977948,
+            "median": -58.70445344129555,
+            "min": -76.47058823529412,
+            "max": 15.909090909090908
+          },
+          "strict_equal_questions": 0,
+          "less_questions": 2462,
+          "greater_questions": 38
+        }
+      },
+      "all_nine_actions_strictly_equal_questions": 2500
+    },
+    "TextVQA_VAL": {
+      "questions": 5000,
+      "distinct_parents": 3166,
+      "visual_tokens": {
+        "aligned_native": {
+          "mean": 988.9938,
+          "median": 972.0,
+          "min": 324,
+          "max": 15552
+        },
+        "selector": {
+          "mean": 207.5666,
+          "median": 204.0,
+          "min": 68,
+          "max": 3264
+        },
+        "fixed": {
+          "mean": 207.5666,
+          "median": 204.0,
+          "min": 68,
+          "max": 3264
+        },
+        "matched_downsample": {
+          "mean": 195.467,
+          "median": 192.0,
+          "min": 64,
+          "max": 3234
+        },
+        "rres20": {
+          "mean": 245.3098,
+          "median": 247.0,
+          "min": 232,
+          "max": 3185
+        }
+      },
+      "paired": {
+        "selector_minus_fixed": {
+          "tokens": {
+            "mean": 0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "percent_per_question": {
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "strict_equal_questions": 5000,
+          "less_questions": 0,
+          "greater_questions": 0
+        },
+        "matched_downsample_minus_selector": {
+          "tokens": {
+            "mean": -12.0996,
+            "median": -12.0,
+            "min": -30,
+            "max": -4
+          },
+          "percent_per_question": {
+            "mean": -5.877227941176471,
+            "median": -5.882352941176471,
+            "min": -5.882352941176471,
+            "max": -0.5147058823529411
+          },
+          "strict_equal_questions": 0,
+          "less_questions": 5000,
+          "greater_questions": 0
+        },
+        "selector_minus_rres20": {
+          "tokens": {
+            "mean": -37.7432,
+            "median": -36.0,
+            "min": -193,
+            "max": 175
+          },
+          "percent_per_question": {
+            "mean": -15.532162672813465,
+            "median": -15.0,
+            "min": -73.9463601532567,
+            "max": 13.333333333333334
+          },
+          "strict_equal_questions": 0,
+          "less_questions": 4440,
+          "greater_questions": 560
+        }
+      },
+      "all_nine_actions_strictly_equal_questions": 5000
+    },
+    "oracle_all": {
+      "questions": 128,
+      "distinct_parents": 128,
+      "visual_tokens": {
+        "aligned_native": {
+          "mean": 746.0859375,
+          "median": 729.0,
+          "min": 324,
+          "max": 1296
+        },
+        "selector": {
+          "mean": 156.5859375,
+          "median": 153.0,
+          "min": 68,
+          "max": 272
+        },
+        "fixed": {
+          "mean": 156.5859375,
+          "median": 153.0,
+          "min": 68,
+          "max": 272
+        },
+        "matched_downsample": {
+          "mean": 147.5625,
+          "median": 144.0,
+          "min": 64,
+          "max": 256
+        },
+        "rres20": {
+          "mean": 245.9453125,
+          "median": 247.0,
+          "min": 234,
+          "max": 288
+        }
+      },
+      "paired": {
+        "selector_minus_fixed": {
+          "tokens": {
+            "mean": 0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "percent_per_question": {
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "strict_equal_questions": 128,
+          "less_questions": 0,
+          "greater_questions": 0
+        },
+        "matched_downsample_minus_selector": {
+          "tokens": {
+            "mean": -9.0234375,
+            "median": -9.0,
+            "min": -16,
+            "max": -3
+          },
+          "percent_per_question": {
+            "mean": -5.808823529411765,
+            "median": -5.882352941176471,
+            "min": -5.882352941176471,
+            "max": -1.1764705882352942
+          },
+          "strict_equal_questions": 0,
+          "less_questions": 128,
+          "greater_questions": 0
+        },
+        "selector_minus_rres20": {
+          "tokens": {
+            "mean": -89.359375,
+            "median": -102.0,
+            "min": -220,
+            "max": 32
+          },
+          "percent_per_question": {
+            "mean": -35.88339348015585,
+            "median": -40.0,
+            "min": -76.38888888888889,
+            "max": 13.333333333333334
+          },
+          "strict_equal_questions": 0,
+          "less_questions": 122,
+          "greater_questions": 6
+        }
+      },
+      "all_nine_actions_strictly_equal_questions": 128
+    },
+    "oracle_ChartQA_TEST": {
+      "questions": 64,
+      "distinct_parents": 64,
+      "visual_tokens": {
+        "aligned_native": {
+          "mean": 523.96875,
+          "median": 486.0,
+          "min": 324,
+          "max": 1215
+        },
+        "selector": {
+          "mean": 109.96875,
+          "median": 102.0,
+          "min": 68,
+          "max": 255
+        },
+        "fixed": {
+          "mean": 109.96875,
+          "median": 102.0,
+          "min": 68,
+          "max": 255
+        },
+        "matched_downsample": {
+          "mean": 103.875,
+          "median": 96.0,
+          "min": 64,
+          "max": 252
+        },
+        "rres20": {
+          "mean": 249.921875,
+          "median": 247.0,
+          "min": 234,
+          "max": 288
+        }
+      },
+      "paired": {
+        "selector_minus_fixed": {
+          "tokens": {
+            "mean": 0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "percent_per_question": {
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "strict_equal_questions": 64,
+          "less_questions": 0,
+          "greater_questions": 0
+        },
+        "matched_downsample_minus_selector": {
+          "tokens": {
+            "mean": -6.09375,
+            "median": -6.0,
+            "min": -12,
+            "max": -3
+          },
+          "percent_per_question": {
+            "mean": -5.735294117647059,
+            "median": -5.882352941176471,
+            "min": -5.882352941176471,
+            "max": -1.1764705882352942
+          },
+          "strict_equal_questions": 0,
+          "less_questions": 64,
+          "greater_questions": 0
+        },
+        "selector_minus_rres20": {
+          "tokens": {
+            "mean": -139.953125,
+            "median": -145.0,
+            "min": -220,
+            "max": 8
+          },
+          "percent_per_question": {
+            "mean": -55.83185435878693,
+            "median": -58.70445344129555,
+            "min": -76.38888888888889,
+            "max": 3.2388663967611335
+          },
+          "strict_equal_questions": 0,
+          "less_questions": 62,
+          "greater_questions": 2
+        }
+      },
+      "all_nine_actions_strictly_equal_questions": 64
+    },
+    "oracle_TextVQA_VAL": {
+      "questions": 64,
+      "distinct_parents": 64,
+      "visual_tokens": {
+        "aligned_native": {
+          "mean": 968.203125,
+          "median": 972.0,
+          "min": 648,
+          "max": 1296
+        },
+        "selector": {
+          "mean": 203.203125,
+          "median": 204.0,
+          "min": 136,
+          "max": 272
+        },
+        "fixed": {
+          "mean": 203.203125,
+          "median": 204.0,
+          "min": 136,
+          "max": 272
+        },
+        "matched_downsample": {
+          "mean": 191.25,
+          "median": 192.0,
+          "min": 128,
+          "max": 256
+        },
+        "rres20": {
+          "mean": 241.96875,
+          "median": 247.0,
+          "min": 234,
+          "max": 256
+        }
+      },
+      "paired": {
+        "selector_minus_fixed": {
+          "tokens": {
+            "mean": 0,
+            "median": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "percent_per_question": {
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "strict_equal_questions": 64,
+          "less_questions": 0,
+          "greater_questions": 0
+        },
+        "matched_downsample_minus_selector": {
+          "tokens": {
+            "mean": -11.953125,
+            "median": -12.0,
+            "min": -16,
+            "max": -8
+          },
+          "percent_per_question": {
+            "mean": -5.882352941176471,
+            "median": -5.882352941176471,
+            "min": -5.882352941176471,
+            "max": -5.882352941176471
+          },
+          "strict_equal_questions": 0,
+          "less_questions": 64,
+          "greater_questions": 0
+        },
+        "selector_minus_rres20": {
+          "tokens": {
+            "mean": -38.765625,
+            "median": -43.0,
+            "min": -117,
+            "max": 32
+          },
+          "percent_per_question": {
+            "mean": -15.934932601524778,
+            "median": -17.408906882591094,
+            "min": -46.24505928853755,
+            "max": 13.333333333333334
+          },
+          "strict_equal_questions": 0,
+          "less_questions": 60,
+          "greater_questions": 4
+        }
+      },
+      "all_nine_actions_strictly_equal_questions": 64
+    }
+  }
+}

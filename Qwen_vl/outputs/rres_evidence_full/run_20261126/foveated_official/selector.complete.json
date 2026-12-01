@@ -1,0 +1,8 @@
+{
+  "stage": "selector",
+  "protocol_sha256": "43a4670e8d55513afaa995c64a4814e4424939a50516d80313cbb1880e7254bf",
+  "artifacts": {
+    "selector.pt": "c8896d19cf22bd46ffd44b5e76c2e0f7c69b0398a089c320202de41db9aca187"
+  },
+  "informative_items_before_image_split": 71
+}

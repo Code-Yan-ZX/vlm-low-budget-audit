@@ -1,0 +1,17 @@
+{
+  "stage": "complete",
+  "pid": 3403914,
+  "updated_unix": 1795722558.9373627,
+  "done": [
+    {
+      "name": "scorer_fit",
+      "exit_code": 0,
+      "seconds": 512.6429128646851
+    },
+    {
+      "name": "full_evaluation_launch",
+      "exit_code": 0,
+      "seconds": 0.8171103000640869
+    }
+  ]
+}

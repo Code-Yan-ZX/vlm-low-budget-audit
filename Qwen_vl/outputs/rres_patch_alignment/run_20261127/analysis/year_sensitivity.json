@@ -1,0 +1,103 @@
+{
+  "status": "verified_secondary_sensitivity",
+  "scope": "Secondary sensitivity of the frozen edited-family primary contrast. Retain all 128 parents in the primary analysis and leave its qualification rules unchanged.",
+  "limitation": "A legal one-digit replacement can make a source-derived year historically implausible, especially for past events and products. Language priors and direction imbalance can influence strict edited-family scores even with valid local pixel ancestry.",
+  "plan_sha256": "fe0f36e8eda74087dd6ebf1364fceffd80268069b342d94b73c8b5fba03418e5",
+  "freeze_sha256": "06b7888ba06b01d9c66f8ce886b3d3b17b1a415394ec99ce89ff439257aadc19",
+  "all_edited_families": {
+    "both_correct": {
+      "center_a": 103,
+      "patch_14": 100,
+      "center_b": 100
+    },
+    "primary_contrast": {
+      "n": 128,
+      "delta_pp": 1.171875,
+      "ci95_pp": [
+        -5.078125,
+        7.421875
+      ],
+      "gain": 10,
+      "loss": 9,
+      "ties": 109
+    },
+    "center_a_minus_patch_14": {
+      "n": 128,
+      "delta_pp": 2.34375,
+      "ci95_pp": [
+        -3.90625,
+        8.59375
+      ],
+      "gain": 10,
+      "loss": 7,
+      "ties": 111
+    },
+    "center_b_minus_patch_14": {
+      "n": 128,
+      "delta_pp": 0.0,
+      "ci95_pp": [
+        -6.25,
+        6.25
+      ],
+      "gain": 9,
+      "loss": 9,
+      "ties": 110
+    }
+  },
+  "non_year_families": {
+    "both_correct": {
+      "center_a": 80,
+      "patch_14": 76,
+      "center_b": 77
+    },
+    "primary_contrast": {
+      "n": 101,
+      "delta_pp": 2.4752475247524752,
+      "ci95_pp": [
+        -4.9504950495049505,
+        10.396039603960396
+      ],
+      "gain": 10,
+      "loss": 8,
+      "ties": 83
+    },
+    "center_a_minus_patch_14": {
+      "n": 101,
+      "delta_pp": 3.9603960396039604,
+      "ci95_pp": [
+        -3.9603960396039604,
+        11.881188118811881
+      ],
+      "gain": 10,
+      "loss": 6,
+      "ties": 85
+    },
+    "center_b_minus_patch_14": {
+      "n": 101,
+      "delta_pp": 0.9900990099009901,
+      "ci95_pp": [
+        -6.9306930693069315,
+        8.91089108910891
+      ],
+      "gain": 9,
+      "loss": 8,
+      "ties": 84
+    }
+  },
+  "year_families_descriptive": {
+    "n": 27,
+    "both_correct": {
+      "center_a": 23,
+      "patch_14": 24,
+      "center_b": 23
+    }
+  },
+  "future_year_subset_descriptive": {
+    "n": 9,
+    "both_correct": {
+      "center_a": 8,
+      "patch_14": 8,
+      "center_b": 8
+    }
+  }
+}

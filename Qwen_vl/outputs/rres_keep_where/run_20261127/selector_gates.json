@@ -1,0 +1,18 @@
+{
+  "TextVQA_TRAIN_21062": {
+    "action": "thumbnail",
+    "exact": true
+  },
+  "TextVQA_TRAIN_4336": {
+    "action": "thumbnail",
+    "exact": true
+  },
+  "TextVQA_TRAIN_21741": {
+    "action": "thumbnail",
+    "exact": true
+  },
+  "TextVQA_TRAIN_32847": {
+    "action": "thumbnail",
+    "exact": true
+  }
+}

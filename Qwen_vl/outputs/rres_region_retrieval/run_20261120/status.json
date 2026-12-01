@@ -1,0 +1,8 @@
+{
+  "stage": "failed",
+  "pid": 3376536,
+  "updated_unix": 1795168418.94919,
+  "count": {},
+  "error": "RuntimeError(\"Expected author's local patched runtime: /media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py\")",
+  "traceback": "Traceback (most recent call last):\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_region_retrieval/run_20261120/snapshot/Qwen_vl/scripts/rres_region_retrieval/worker.py\", line 234, in main\n    engine = Engine(MODEL, upstream_path=UPSTREAM)\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_repair/run_20261119/snapshot/Qwen_vl/scripts/hawk_full/engine.py\", line 102, in __init__\n    raise RuntimeError(f\"Expected author's local patched runtime: {source}\")\nRuntimeError: Expected author's local patched runtime: /media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py\n"
+}

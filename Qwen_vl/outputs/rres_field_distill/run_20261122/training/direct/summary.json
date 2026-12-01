@@ -1,0 +1,28 @@
+{
+  "arm": "direct",
+  "optimizer_updates": 384,
+  "checkpoint": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/training/direct/projector.pt",
+  "checkpoint_sha256": "58a369cc9c402da999796e52a801b7f4f731ad86d4f33a31e2bf2f6975852980",
+  "final_step_only": true,
+  "initial_validation_ce": 0.6730059073828064,
+  "final_validation_ce": 0.5105873736689924,
+  "distilled_item_count": 51,
+  "distilled_exposures": 102,
+  "seed": 20261122,
+  "trainable_projection": {
+    "module": "model.visual.merger",
+    "class": "Qwen2_5_VLPatchMerger",
+    "parameters": 44574464,
+    "tensors": [
+      "model.visual.merger.ln_q.weight",
+      "model.visual.merger.mlp.0.weight",
+      "model.visual.merger.mlp.0.bias",
+      "model.visual.merger.mlp.2.weight",
+      "model.visual.merger.mlp.2.bias"
+    ],
+    "train_dtype": "float32",
+    "train_autocast": "bfloat16",
+    "deployment_dtype": "bfloat16"
+  },
+  "elapsed_seconds": 220.615755405277
+}

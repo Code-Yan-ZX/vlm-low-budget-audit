@@ -1,0 +1,16 @@
+{
+  "stage": "failed",
+  "type": "UnicodeDecodeError",
+  "message": "'ascii' codec can't decode byte 0xe2 in position 18: ordinal not in range(128)",
+  "traceback": "Traceback (most recent call last):\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/scripts/hawk_full/run_full.py\", line 466, in main\n    study.execute()\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/scripts/hawk_full/run_full.py\", line 390, in execute\n    self.call(item, arm, 'qa', 2048)\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/scripts/hawk_full/run_full.py\", line 208, in call\n    resource_start = self.clear_resources()\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/scripts/hawk_full/run_full.py\", line 134, in clear_resources\n    sample = wait_clear(self.gpu, deadline=min(self.deadline_epoch, time.time() + 6 * 3600),\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/scripts/hawk_full/resources.py\", line 103, in wait_clear\n    action = unload_authorized_ollama(sample)\n  File \"/media/disk2/YZX/research/EADP/Qwen_vl/scripts/hawk_full/resources.py\", line 82, in unload_authorized_ollama\n    action = subprocess.run(['ollama', 'stop', 'qwen3:32b'], text=True, capture_output=True, timeout=30)\n  File \"/home/dell/miniconda3/envs/vllm_prod/lib/python3.10/subprocess.py\", line 505, in run\n    stdout, stderr = process.communicate(input, timeout=timeout)\n  File \"/home/dell/miniconda3/envs/vllm_prod/lib/python3.10/subprocess.py\", line 1154, in communicate\n    stdout, stderr = self._communicate(input, endtime, timeout)\n  File \"/home/dell/miniconda3/envs/vllm_prod/lib/python3.10/subprocess.py\", line 2063, in _communicate\n    stderr = self._translate_newlines(stderr,\n  File \"/home/dell/miniconda3/envs/vllm_prod/lib/python3.10/subprocess.py\", line 1031, in _translate_newlines\n    data = data.decode(encoding, errors)\nUnicodeDecodeError: 'ascii' codec can't decode byte 0xe2 in position 18: ordinal not in range(128)\n",
+  "unix": 1795005564.069623,
+  "count": {
+    "gate": 47,
+    "qa": 7099,
+    "timing": 1008,
+    "warmup": 7
+  },
+  "attempt_count": 8161,
+  "raw_preserved": true,
+  "no_followup_queue": true
+}

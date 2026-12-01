@@ -1,0 +1,2714 @@
+{
+  "counts": {
+    "gate": 4,
+    "qa": 177
+  },
+  "totals": {
+    "controlled/high/target": 24,
+    "controlled/low/distractor": 36,
+    "controlled/low/natural": 35,
+    "controlled/low/target": 35,
+    "controlled/low_up/target": 24,
+    "empty": 0,
+    "exposed/high/target": 4,
+    "exposed/low/distractor": 2,
+    "exposed/low/natural": 2,
+    "exposed/low/target": 2,
+    "exposed/low_up/target": 3,
+    "negative/low/target": 0,
+    "qa": 177,
+    "resource_competed": 0,
+    "truncated": 0
+  },
+  "family_counts": {
+    "added_source_pixel_disadvantage": 0,
+    "direct_distractor_all": 12,
+    "direct_target_all": 11,
+    "exact_stock_low_collision": 0,
+    "high_target_pair": 12,
+    "low_target_pair": 11,
+    "lowup_target_pair": 12,
+    "natural_answer_changes_under_rival_edit": 0,
+    "natural_follows_target_and_resists_rival": 11,
+    "readout_recovery_same_low_pixels": 1,
+    "source_pixel_advantage": 0,
+    "strict_wrong_binding": 0,
+    "weaker_binding_candidate": 0
+  },
+  "families": {
+    "controlled_00": {
+      "flags": {
+        "low_target_pair": true,
+        "high_target_pair": true,
+        "lowup_target_pair": true,
+        "natural_follows_target_and_resists_rival": true,
+        "direct_target_all": true,
+        "direct_distractor_all": true,
+        "natural_answer_changes_under_rival_edit": false,
+        "readout_recovery_same_low_pixels": false,
+        "source_pixel_advantage": false,
+        "added_source_pixel_disadvantage": false,
+        "strict_wrong_binding": false,
+        "weaker_binding_candidate": false,
+        "exact_stock_low_collision": false
+      },
+      "pixels": {
+        "target_box": [
+          220,
+          239,
+          340,
+          292
+        ],
+        "distractor_box": [
+          660,
+          263,
+          780,
+          316
+        ],
+        "font_size": 11,
+        "ink_delta": 32,
+        "target_side": "left",
+        "edits": {
+          "target_edit": {
+            "high": {
+              "differing_pixels": 81,
+              "max_luma_delta": 30,
+              "sum_absolute_luma_delta": 724,
+              "rgb_equal": false
+            },
+            "low_frozen": {
+              "differing_pixels": 24,
+              "max_luma_delta": 15,
+              "sum_absolute_luma_delta": 120,
+              "rgb_equal": false
+            }
+          },
+          "distractor_edit": {
+            "high": {
+              "differing_pixels": 75,
+              "max_luma_delta": 31,
+              "sum_absolute_luma_delta": 327,
+              "rgb_equal": false
+            },
+            "low_frozen": {
+              "differing_pixels": 14,
+              "max_luma_delta": 14,
+              "sum_absolute_luma_delta": 52,
+              "rgb_equal": false
+            }
+          }
+        }
+      }
+    },
+    "controlled_01": {
+      "flags": {
+        "low_target_pair": true,
+        "high_target_pair": true,
+        "lowup_target_pair": true,
+        "natural_follows_target_and_resists_rival": true,
+        "direct_target_all": true,
+        "direct_distractor_all": true,
+        "natural_answer_changes_under_rival_edit": false,
+        "readout_recovery_same_low_pixels": false,
+        "source_pixel_advantage": false,
+        "added_source_pixel_disadvantage": false,
+        "strict_wrong_binding": false,
+        "weaker_binding_candidate": false,
+        "exact_stock_low_collision": false
+      },
+      "pixels": {
+        "target_box": [
+          660,
+          292,
+          780,
+          345
+        ],
+        "distractor_box": [
+          220,
+          270,
+          340,
+          323
+        ],
+        "font_size": 15,
+        "ink_delta": 32,
+        "target_side": "right",
+        "edits": {
+          "target_edit": {
+            "high": {
+              "differing_pixels": 154,
+              "max_luma_delta": 33,
+              "sum_absolute_luma_delta": 1039,
+              "rgb_equal": false
+            },
+            "low_frozen": {
+              "differing_pixels": 37,
+              "max_luma_delta": 25,
+              "sum_absolute_luma_delta": 147,
+              "rgb_equal": false
+            }
+          },
+          "distractor_edit": {
+            "high": {
+              "differing_pixels": 155,
+              "max_luma_delta": 34,
+              "sum_absolute_luma_delta": 917,
+              "rgb_equal": false
+            },
+            "low_frozen": {
+              "differing_pixels": 33,
+              "max_luma_delta": 20,
+              "sum_absolute_luma_delta": 141,
+              "rgb_equal": false
+            }
+          }
+        }
+      }
+    },
+    "controlled_02": {
+      "flags": {
+        "low_target_pair": true,
+        "high_target_pair": true,
+        "lowup_target_pair": true,
+        "natural_follows_target_and_resists_rival": true,
+        "direct_target_all": true,
+        "direct_distractor_all": true,
+        "natural_answer_changes_under_rival_edit": false,
+        "readout_recovery_same_low_pixels": false,
+        "source_pixel_advantage": false,
+        "added_source_pixel_disadvantage": false,
+        "strict_wrong_binding": false,
+        "weaker_binding_candidate": false,
+        "exact_stock_low_collision": false
+      },
+      "pixels": {
+        "target_box": [
+          220,
+          301,
+          340,
+          354
+        ],
+        "distractor_box": [
+          660,
+          321,
+          780,
+          374
+        ],
+        "font_size": 23,
+        "ink_delta": 32,
+        "target_side": "left",
+        "edits": {
+          "target_edit": {
+            "high": {
+              "differing_pixels": 255,
+              "max_luma_delta": 37,
+              "sum_absolute_luma_delta": 3061,
+              "rgb_equal": false
+            },
+            "low_frozen": {
+              "differing_pixels": 65,
+              "max_luma_delta": 33,
+              "sum_absolute_luma_delta": 522,
+              "rgb_equal": false
+            }
+          },
+          "distractor_edit": {
+            "high": {
+              "differing_pixels": 300,
+              "max_luma_delta": 34,
+              "sum_absolute_luma_delta": 2078,
+              "rgb_equal": false
+            },
+            "low_frozen": {
+              "differing_pixels": 64,
+              "max_luma_delta": 31,
+              "sum_absolute_luma_delta": 367,
+              "rgb_equal": false
+            }
+          }
+        }
+      }
+    },
+    "controlled_03": {
+      "flags": {
+        "low_target_pair": true,
+        "high_target_pair": true,
+        "lowup_target_pair": true,
+        "natural_follows_target_and_resists_rival": true,
+        "direct_target_all": true,
+        "direct_distractor_all": true,
+        "natural_answer_changes_under_rival_edit": false,
+        "readout_recovery_same_low_pixels": false,
+        "source_pixel_advantage": false,
+        "added_source_pixel_disadvantage": false,
+        "strict_wrong_binding": false,
+        "weaker_binding_candidate": false,
+        "exact_stock_low_collision": false
+      },
+      "pixels": {
+        "target_box": [
+          660,
+          350,
+          780,
+          403
+        ],
+        "distractor_box": [
+          220,
+          332,
+          340,
+          385
+        ],
+        "font_size": 29,
+        "ink_delta": 32,
+        "target_side": "right",
+        "edits": {
+          "target_edit": {
+            "high": {
+              "differing_pixels": 379,
+              "max_luma_delta": 35,
+              "sum_absolute_luma_delta": 3042,
+              "rgb_equal": false
+            },
+            "low_frozen": {
+              "differing_pixels": 94,
+              "max_luma_delta": 30,
+              "sum_absolute_luma_delta": 552,
+              "rgb_equal": false
+            }
+          },
+          "distractor_edit": {
+            "high": {
+              "differing_pixels": 426,
+              "max_luma_delta": 35,
+              "sum_absolute_luma_delta": 3580,
+              "rgb_equal": false
+            },
+            "low_frozen": {
+              "differing_pixels": 100,
+              "max_luma_delta": 32,
+              "sum_absolute_luma_delta": 621,
+              "rgb_equal": false
+            }
+          }
+        }
+      }
+    },
+    "controlled_04": {
+      "flags": {
+        "low_target_pair": false,
+        "high_target_pair": true,
+        "lowup_target_pair": true,
+        "natural_follows_target_and_resists_rival": false,
+        "direct_target_all": false,
+        "direct_distractor_all": true,
+        "natural_answer_changes_under_rival_edit": false,
+        "readout_recovery_same_low_pixels": true,
+        "source_pixel_advantage": false,
+        "added_source_pixel_disadvantage": false,
+        "strict_wrong_binding": false,
+        "weaker_binding_candidate": false,
+        "exact_stock_low_collision": false
+      },
+      "pixels": {
+        "target_box": [
+          220,
+          263,
+          340,
+          316
+        ],
+        "distractor_box": [
+          660,
+          279,
+          780,
+          332
+        ],
+        "font_size": 11,
+        "ink_delta": 82,
+        "target_side": "left",
+        "edits": {
+          "target_edit": {
+            "high": {
+              "differing_pixels": 114,
+              "max_luma_delta": 86,
+              "sum_absolute_luma_delta": 1403,
+              "rgb_equal": false
+            },
+            "low_frozen": {
+              "differing_pixels": 30,
+              "max_luma_delta": 48,
+              "sum_absolute_luma_delta": 205,
+              "rgb_equal": false
+            }
+          },
+          "distractor_edit": {
+            "high": {
+              "differing_pixels": 90,
+              "max_luma_delta": 86,
+              "sum_absolute_luma_delta": 1470,
+              "rgb_equal": false
+            },
+            "low_frozen": {
+              "differing_pixels": 28,
+              "max_luma_delta": 47,
+              "sum_absolute_luma_delta": 237,
+              "rgb_equal": false
+            }
+          }
+        }
+      }
+    },
+    "controlled_05": {
+      "flags": {
+        "low_target_pair": true,
+        "high_target_pair": true,
+        "lowup_target_pair": true,
+        "natural_follows_target_and_resists_rival": true,
+        "direct_target_all": true,
+        "direct_distractor_all": true,
+        "natural_answer_changes_under_rival_edit": false,
+        "readout_recovery_same_low_pixels": false,
+        "source_pixel_advantage": false,
+        "added_source_pixel_disadvantage": false,
+        "strict_wrong_binding": false,
+        "weaker_binding_candidate": false,
+        "exact_stock_low_collision": false
+      },
+      "pixels": {
+        "target_box": [
+          660,
+          308,
+          780,
+          361
+        ],
+        "distractor_box": [
+          220,
+          294,
+          340,
+          347
+        ],
+        "font_size": 15,
+        "ink_delta": 82,
+        "target_side": "right",
+        "edits": {
+          "target_edit": {
+            "high": {
+              "differing_pixels": 176,
+              "max_luma_delta": 83,
+              "sum_absolute_luma_delta": 2651,
+              "rgb_equal": false
+            },
+            "low_frozen": {
+              "differing_pixels": 48,
+              "max_luma_delta": 64,
+              "sum_absolute_luma_delta": 403,
+              "rgb_equal": false
+            }
+          },
+          "distractor_edit": {
+            "high": {
+              "differing_pixels": 149,
+              "max_luma_delta": 89,
+              "sum_absolute_luma_delta": 3140,
+              "rgb_equal": false
+            },
+            "low_frozen": {
+              "differing_pixels": 42,
+              "max_luma_delta": 52,
+              "sum_absolute_luma_delta": 491,
+              "rgb_equal": false
+            }
+          }
+        }
+      }
+    },
+    "controlled_06": {
+      "flags": {
+        "low_target_pair": true,
+        "high_target_pair": true,
+        "lowup_target_pair": true,
+        "natural_follows_target_and_resists_rival": true,
+        "direct_target_all": true,
+        "direct_distractor_all": true,
+        "natural_answer_changes_under_rival_edit": false,
+        "readout_recovery_same_low_pixels": false,
+        "source_pixel_advantage": false,
+        "added_source_pixel_disadvantage": false,
+        "strict_wrong_binding": false,
+        "weaker_binding_candidate": false,
+        "exact_stock_low_collision": false
+      },
+      "pixels": {
+        "target_box": [
+          220,
+          325,
+          340,
+          378
+        ],
+        "distractor_box": [
+          660,
+          337,
+          780,
+          390
+        ],
+        "font_size": 23,
+        "ink_delta": 82,
+        "target_side": "left",
+        "edits": {
+          "target_edit": {
+            "high": {
+              "differing_pixels": 314,
+              "max_luma_delta": 89,
+              "sum_absolute_luma_delta": 4815,
+              "rgb_equal": false
+            },
+            "low_frozen": {
+              "differing_pixels": 80,
+              "max_luma_delta": 72,
+              "sum_absolute_luma_delta": 840,
+              "rgb_equal": false
+            }
+          },
+          "distractor_edit": {
+            "high": {
+              "differing_pixels": 270,
+              "max_luma_delta": 93,
+              "sum_absolute_luma_delta": 8378,
+              "rgb_equal": false
+            },
+            "low_frozen": {
+              "differing_pixels": 76,
+              "max_luma_delta": 81,
+              "sum_absolute_luma_delta": 1396,
+              "rgb_equal": false
+            }
+          }
+        }
+      }
+    },
+    "controlled_07": {
+      "flags": {
+        "low_target_pair": true,
+        "high_target_pair": true,
+        "lowup_target_pair": true,
+        "natural_follows_target_and_resists_rival": true,
+        "direct_target_all": true,
+        "direct_distractor_all": true,
+        "natural_answer_changes_under_rival_edit": false,
+        "readout_recovery_same_low_pixels": false,
+        "source_pixel_advantage": false,
+        "added_source_pixel_disadvantage": false,
+        "strict_wrong_binding": false,
+        "weaker_binding_candidate": false,
+        "exact_stock_low_collision": false
+      },
+      "pixels": {
+        "target_box": [
+          660,
+          266,
+          780,
+          319
+        ],
+        "distractor_box": [
+          220,
+          256,
+          340,
+          309
+        ],
+        "font_size": 29,
+        "ink_delta": 82,
+        "target_side": "right",
+        "edits": {
+          "target_edit": {
+            "high": {
+              "differing_pixels": 487,
+              "max_luma_delta": 90,
+              "sum_absolute_luma_delta": 11383,
+              "rgb_equal": false
+            },
+            "low_frozen": {
+              "differing_pixels": 119,
+              "max_luma_delta": 86,
+              "sum_absolute_luma_delta": 2092,
+              "rgb_equal": false
+            }
+          },
+          "distractor_edit": {
+            "high": {
+              "differing_pixels": 475,
+              "max_luma_delta": 87,
+              "sum_absolute_luma_delta": 8056,
+              "rgb_equal": false
+            },
+            "low_frozen": {
+              "differing_pixels": 118,
+              "max_luma_delta": 82,
+              "sum_absolute_luma_delta": 1523,
+              "rgb_equal": false
+            }
+          }
+        }
+      }
+    },
+    "controlled_08": {
+      "flags": {
+        "low_target_pair": true,
+        "high_target_pair": true,
+        "lowup_target_pair": true,
+        "natural_follows_target_and_resists_rival": true,
+        "direct_target_all": true,
+        "direct_distractor_all": true,
+        "natural_answer_changes_under_rival_edit": false,
+        "readout_recovery_same_low_pixels": false,
+        "source_pixel_advantage": false,
+        "added_source_pixel_disadvantage": false,
+        "strict_wrong_binding": false,
+        "weaker_binding_candidate": false,
+        "exact_stock_low_collision": false
+      },
+      "pixels": {
+        "target_box": [
+          220,
+          287,
+          340,
+          340
+        ],
+        "distractor_box": [
+          660,
+          295,
+          780,
+          348
+        ],
+        "font_size": 11,
+        "ink_delta": 173,
+        "target_side": "left",
+        "edits": {
+          "target_edit": {
+            "high": {
+              "differing_pixels": 129,
+              "max_luma_delta": 180,
+              "sum_absolute_luma_delta": 2962,
+              "rgb_equal": false
+            },
+            "low_frozen": {
+              "differing_pixels": 32,
+              "max_luma_delta": 101,
+              "sum_absolute_luma_delta": 418,
+              "rgb_equal": false
+            }
+          },
+          "distractor_edit": {
+            "high": {
+              "differing_pixels": 114,
+              "max_luma_delta": 165,
+              "sum_absolute_luma_delta": 1956,
+              "rgb_equal": false
+            },
+            "low_frozen": {
+              "differing_pixels": 27,
+              "max_luma_delta": 92,
+              "sum_absolute_luma_delta": 300,
+              "rgb_equal": false
+            }
+          }
+        }
+      }
+    },
+    "controlled_09": {
+      "flags": {
+        "low_target_pair": true,
+        "high_target_pair": true,
+        "lowup_target_pair": true,
+        "natural_follows_target_and_resists_rival": true,
+        "direct_target_all": true,
+        "direct_distractor_all": true,
+        "natural_answer_changes_under_rival_edit": false,
+        "readout_recovery_same_low_pixels": false,
+        "source_pixel_advantage": false,
+        "added_source_pixel_disadvantage": false,
+        "strict_wrong_binding": false,
+        "weaker_binding_candidate": false,
+        "exact_stock_low_collision": false
+      },
+      "pixels": {
+        "target_box": [
+          660,
+          324,
+          780,
+          377
+        ],
+        "distractor_box": [
+          220,
+          318,
+          340,
+          371
+        ],
+        "font_size": 15,
+        "ink_delta": 173,
+        "target_side": "right",
+        "edits": {
+          "target_edit": {
+            "high": {
+              "differing_pixels": 157,
+              "max_luma_delta": 176,
+              "sum_absolute_luma_delta": 7119,
+              "rgb_equal": false
+            },
+            "low_frozen": {
+              "differing_pixels": 49,
+              "max_luma_delta": 128,
+              "sum_absolute_luma_delta": 1135,
+              "rgb_equal": false
+            }
+          },
+          "distractor_edit": {
+            "high": {
+              "differing_pixels": 189,
+              "max_luma_delta": 172,
+              "sum_absolute_luma_delta": 5000,
+              "rgb_equal": false
+            },
+            "low_frozen": {
+              "differing_pixels": 48,
+              "max_luma_delta": 101,
+              "sum_absolute_luma_delta": 746,
+              "rgb_equal": false
+            }
+          }
+        }
+      }
+    },
+    "controlled_10": {
+      "flags": {
+        "low_target_pair": true,
+        "high_target_pair": true,
+        "lowup_target_pair": true,
+        "natural_follows_target_and_resists_rival": true,
+        "direct_target_all": true,
+        "direct_distractor_all": true,
+        "natural_answer_changes_under_rival_edit": false,
+        "readout_recovery_same_low_pixels": false,
+        "source_pixel_advantage": false,
+        "added_source_pixel_disadvantage": false,
+        "strict_wrong_binding": false,
+        "weaker_binding_candidate": false,
+        "exact_stock_low_collision": false
+      },
+      "pixels": {
+        "target_box": [
+          220,
+          249,
+          340,
+          302
+        ],
+        "distractor_box": [
+          660,
+          353,
+          780,
+          406
+        ],
+        "font_size": 23,
+        "ink_delta": 173,
+        "target_side": "left",
+        "edits": {
+          "target_edit": {
+            "high": {
+              "differing_pixels": 373,
+              "max_luma_delta": 186,
+              "sum_absolute_luma_delta": 14361,
+              "rgb_equal": false
+            },
+            "low_frozen": {
+              "differing_pixels": 98,
+              "max_luma_delta": 172,
+              "sum_absolute_luma_delta": 2437,
+              "rgb_equal": false
+            }
+          },
+          "distractor_edit": {
+            "high": {
+              "differing_pixels": 303,
+              "max_luma_delta": 199,
+              "sum_absolute_luma_delta": 16571,
+              "rgb_equal": false
+            },
+            "low_frozen": {
+              "differing_pixels": 76,
+              "max_luma_delta": 181,
+              "sum_absolute_luma_delta": 2771,
+              "rgb_equal": false
+            }
+          }
+        }
+      }
+    },
+    "controlled_11": {
+      "flags": {
+        "low_target_pair": true,
+        "high_target_pair": true,
+        "lowup_target_pair": true,
+        "natural_follows_target_and_resists_rival": true,
+        "direct_target_all": true,
+        "direct_distractor_all": true,
+        "natural_answer_changes_under_rival_edit": false,
+        "readout_recovery_same_low_pixels": false,
+        "source_pixel_advantage": false,
+        "added_source_pixel_disadvantage": false,
+        "strict_wrong_binding": false,
+        "weaker_binding_candidate": false,
+        "exact_stock_low_collision": false
+      },
+      "pixels": {
+        "target_box": [
+          660,
+          282,
+          780,
+          335
+        ],
+        "distractor_box": [
+          220,
+          280,
+          340,
+          333
+        ],
+        "font_size": 29,
+        "ink_delta": 173,
+        "target_side": "right",
+        "edits": {
+          "target_edit": {
+            "high": {
+              "differing_pixels": 500,
+              "max_luma_delta": 189,
+              "sum_absolute_luma_delta": 17142,
+              "rgb_equal": false
+            },
+            "low_frozen": {
+              "differing_pixels": 136,
+              "max_luma_delta": 180,
+              "sum_absolute_luma_delta": 3179,
+              "rgb_equal": false
+            }
+          },
+          "distractor_edit": {
+            "high": {
+              "differing_pixels": 421,
+              "max_luma_delta": 199,
+              "sum_absolute_luma_delta": 26483,
+              "rgb_equal": false
+            },
+            "low_frozen": {
+              "differing_pixels": 114,
+              "max_luma_delta": 189,
+              "sum_absolute_luma_delta": 4948,
+              "rgb_equal": false
+            }
+          }
+        }
+      }
+    }
+  },
+  "exposed": {
+    "TextVQA_TRAIN_15296": {
+      "high/target": {
+        "prediction": "EZLN",
+        "target": [
+          "EZLN"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "ezln",
+        "target": [
+          "EZLN"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "EZLN",
+        "target": [
+          "EZLN"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "EZLN",
+        "target": [
+          "EZLN"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "TextVQA_TRAIN_8187": {
+      "high/target": {
+        "prediction": "LOTTERY FUNDED",
+        "target": [
+          "LOTTERY FUNDED"
+        ],
+        "exact": true,
+        "visual_tokens": 1302,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "united kingdom",
+        "target": [
+          "LOTTERY FUNDED"
+        ],
+        "exact": false,
+        "visual_tokens": 234,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "WELCOME TO THE",
+        "target": [
+          "LOTTERY FUNDED"
+        ],
+        "exact": false,
+        "visual_tokens": 234,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "LOTTERY FUNDED",
+        "target": [
+          "LOTTERY FUNDED"
+        ],
+        "exact": true,
+        "visual_tokens": 1302,
+        "truncated": false
+      }
+    },
+    "TextVQA_TRAIN_21889": {
+      "high/target": {
+        "prediction": "IT'S WHAT YOU THINK",
+        "target": [
+          "IT'S WHAT YOU THINK"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "IWYT",
+        "target": [
+          "IWYT"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "IWYT IT'S WHAT YOU THINK",
+        "target": [
+          "IWYT IT'S WHAT YOU THINK",
+          "IT'S WHAT YOU THINK"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "IT'S WHAT YOU THINK",
+        "target": [
+          "IT'S WHAT YOU THINK"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "IT'S WHAT YOU THINK",
+        "target": [
+          "IT'S WHAT YOU THINK"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "TextVQA_TRAIN_23333": {
+      "high/target": {
+        "prediction": "Spiuk",
+        "target": [
+          "SPIUK"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "et",
+        "target": [
+          "ET"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "Spalding",
+        "target": [
+          "SPIUK"
+        ],
+        "exact": false,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "Spudka",
+        "target": [
+          "SPIUK"
+        ],
+        "exact": false,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "Spindle",
+        "target": [
+          "SPIUK"
+        ],
+        "exact": false,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    }
+  },
+  "constructed_missingness_controls": {
+    "controlled_00_opaque": {
+      "low/target": {
+        "prediction": "1983",
+        "target": [
+          "1961",
+          "1967"
+        ],
+        "exact": false,
+        "visual_tokens": 247,
+        "truncated": false
+      }
+    },
+    "controlled_05_opaque": {
+      "low/target": {
+        "prediction": "2011",
+        "target": [
+          "1986",
+          "1985"
+        ],
+        "exact": false,
+        "visual_tokens": 247,
+        "truncated": false
+      }
+    },
+    "controlled_10_opaque": {
+      "low/target": {
+        "prediction": "1957",
+        "target": [
+          "2006",
+          "2005"
+        ],
+        "exact": false,
+        "visual_tokens": 247,
+        "truncated": false
+      }
+    }
+  },
+  "evaluations": {
+    "controlled_08_target_edit": {
+      "high/target": {
+        "prediction": "2016",
+        "target": [
+          "2016"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "2003",
+        "target": [
+          "2003"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "2016",
+        "target": [
+          "2016"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "2016",
+        "target": [
+          "2016"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "2016",
+        "target": [
+          "2016"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "controlled_02_base": {
+      "high/target": {
+        "prediction": "1991",
+        "target": [
+          "1991"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "2013",
+        "target": [
+          "2013"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1991",
+        "target": [
+          "1991"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1991",
+        "target": [
+          "1991"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "1991",
+        "target": [
+          "1991"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "controlled_06_base": {
+      "high/target": {
+        "prediction": "1973",
+        "target": [
+          "1973"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "1961",
+        "target": [
+          "1961"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1973",
+        "target": [
+          "1973"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1973",
+        "target": [
+          "1973"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "1973",
+        "target": [
+          "1973"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "controlled_10_target_edit": {
+      "high/target": {
+        "prediction": "2005",
+        "target": [
+          "2005"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "1957",
+        "target": [
+          "1957"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "2005",
+        "target": [
+          "2005"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "2005",
+        "target": [
+          "2005"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "2005",
+        "target": [
+          "2005"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "controlled_04_target_edit": {
+      "high/target": {
+        "prediction": "1935",
+        "target": [
+          "1935"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "2001",
+        "target": [
+          "2001"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1995",
+        "target": [
+          "1935"
+        ],
+        "exact": false,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1995",
+        "target": [
+          "1935"
+        ],
+        "exact": false,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "1935",
+        "target": [
+          "1935"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "controlled_09_target_edit": {
+      "high/target": {
+        "prediction": "1961",
+        "target": [
+          "1961"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "1938",
+        "target": [
+          "1938"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1961",
+        "target": [
+          "1961"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1961",
+        "target": [
+          "1961"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "1961",
+        "target": [
+          "1961"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "controlled_03_target_edit": {
+      "high/target": {
+        "prediction": "1988",
+        "target": [
+          "1988"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "1956",
+        "target": [
+          "1956"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1988",
+        "target": [
+          "1988"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1988",
+        "target": [
+          "1988"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "1988",
+        "target": [
+          "1988"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "controlled_03_base": {
+      "high/target": {
+        "prediction": "1983",
+        "target": [
+          "1983"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "1956",
+        "target": [
+          "1956"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1983",
+        "target": [
+          "1983"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1983",
+        "target": [
+          "1983"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "1983",
+        "target": [
+          "1983"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "controlled_01_target_edit": {
+      "high/target": {
+        "prediction": "1976",
+        "target": [
+          "1976"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "2003",
+        "target": [
+          "2003"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1976",
+        "target": [
+          "1976"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1976",
+        "target": [
+          "1976"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "1976",
+        "target": [
+          "1976"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "controlled_00_base": {
+      "high/target": {
+        "prediction": "1961",
+        "target": [
+          "1961"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "1983",
+        "target": [
+          "1983"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1961",
+        "target": [
+          "1961"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1961",
+        "target": [
+          "1961"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "1961",
+        "target": [
+          "1961"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "controlled_09_base": {
+      "high/target": {
+        "prediction": "1967",
+        "target": [
+          "1967"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "1938",
+        "target": [
+          "1938"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1967",
+        "target": [
+          "1967"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1967",
+        "target": [
+          "1967"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "1967",
+        "target": [
+          "1967"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "controlled_08_base": {
+      "high/target": {
+        "prediction": "2015",
+        "target": [
+          "2015"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "2003",
+        "target": [
+          "2003"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "2015",
+        "target": [
+          "2015"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "2015",
+        "target": [
+          "2015"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "2015",
+        "target": [
+          "2015"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "controlled_05_base": {
+      "high/target": {
+        "prediction": "1986",
+        "target": [
+          "1986"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "2011",
+        "target": [
+          "2011"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1986",
+        "target": [
+          "1986"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1986",
+        "target": [
+          "1986"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "1986",
+        "target": [
+          "1986"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "controlled_02_target_edit": {
+      "high/target": {
+        "prediction": "1997",
+        "target": [
+          "1997"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "2013",
+        "target": [
+          "2013"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1997",
+        "target": [
+          "1997"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1997",
+        "target": [
+          "1997"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "1997",
+        "target": [
+          "1997"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "controlled_05_target_edit": {
+      "high/target": {
+        "prediction": "1985",
+        "target": [
+          "1985"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "2011",
+        "target": [
+          "2011"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1985",
+        "target": [
+          "1985"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1985",
+        "target": [
+          "1985"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "1985",
+        "target": [
+          "1985"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "controlled_06_target_edit": {
+      "high/target": {
+        "prediction": "1978",
+        "target": [
+          "1978"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "1961",
+        "target": [
+          "1961"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1978",
+        "target": [
+          "1978"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1978",
+        "target": [
+          "1978"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "1978",
+        "target": [
+          "1978"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "controlled_04_base": {
+      "high/target": {
+        "prediction": "1936",
+        "target": [
+          "1936"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "2001",
+        "target": [
+          "2001"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1936",
+        "target": [
+          "1936"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1936",
+        "target": [
+          "1936"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "1936",
+        "target": [
+          "1936"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "controlled_10_base": {
+      "high/target": {
+        "prediction": "2006",
+        "target": [
+          "2006"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "1957",
+        "target": [
+          "1957"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "2006",
+        "target": [
+          "2006"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "2006",
+        "target": [
+          "2006"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "2006",
+        "target": [
+          "2006"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "controlled_01_base": {
+      "high/target": {
+        "prediction": "1975",
+        "target": [
+          "1975"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "2003",
+        "target": [
+          "2003"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1975",
+        "target": [
+          "1975"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1975",
+        "target": [
+          "1975"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "1975",
+        "target": [
+          "1975"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "controlled_11_target_edit": {
+      "high/target": {
+        "prediction": "1943",
+        "target": [
+          "1943"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "1997",
+        "target": [
+          "1997"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1943",
+        "target": [
+          "1943"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1943",
+        "target": [
+          "1943"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "1943",
+        "target": [
+          "1943"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "controlled_00_target_edit": {
+      "high/target": {
+        "prediction": "1967",
+        "target": [
+          "1967"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "1983",
+        "target": [
+          "1983"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1967",
+        "target": [
+          "1967"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1967",
+        "target": [
+          "1967"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "1967",
+        "target": [
+          "1967"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "controlled_07_target_edit": {
+      "high/target": {
+        "prediction": "1996",
+        "target": [
+          "1996"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "1913",
+        "target": [
+          "1913"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1996",
+        "target": [
+          "1996"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1996",
+        "target": [
+          "1996"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "1996",
+        "target": [
+          "1996"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "controlled_11_base": {
+      "high/target": {
+        "prediction": "1948",
+        "target": [
+          "1948"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "1997",
+        "target": [
+          "1997"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1948",
+        "target": [
+          "1948"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1948",
+        "target": [
+          "1948"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "1948",
+        "target": [
+          "1948"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "controlled_07_base": {
+      "high/target": {
+        "prediction": "1995",
+        "target": [
+          "1995"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "1913",
+        "target": [
+          "1913"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1995",
+        "target": [
+          "1995"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1995",
+        "target": [
+          "1995"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "1995",
+        "target": [
+          "1995"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "TextVQA_TRAIN_23333": {
+      "high/target": {
+        "prediction": "Spiuk",
+        "target": [
+          "SPIUK"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "et",
+        "target": [
+          "ET"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "Spalding",
+        "target": [
+          "SPIUK"
+        ],
+        "exact": false,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "Spudka",
+        "target": [
+          "SPIUK"
+        ],
+        "exact": false,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "Spindle",
+        "target": [
+          "SPIUK"
+        ],
+        "exact": false,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "TextVQA_TRAIN_15296": {
+      "high/target": {
+        "prediction": "EZLN",
+        "target": [
+          "EZLN"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "ezln",
+        "target": [
+          "EZLN"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "EZLN",
+        "target": [
+          "EZLN"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "EZLN",
+        "target": [
+          "EZLN"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "TextVQA_TRAIN_21889": {
+      "high/target": {
+        "prediction": "IT'S WHAT YOU THINK",
+        "target": [
+          "IT'S WHAT YOU THINK"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      },
+      "low/distractor": {
+        "prediction": "IWYT",
+        "target": [
+          "IWYT"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "IWYT IT'S WHAT YOU THINK",
+        "target": [
+          "IWYT IT'S WHAT YOU THINK",
+          "IT'S WHAT YOU THINK"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "IT'S WHAT YOU THINK",
+        "target": [
+          "IT'S WHAT YOU THINK"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "IT'S WHAT YOU THINK",
+        "target": [
+          "IT'S WHAT YOU THINK"
+        ],
+        "exact": true,
+        "visual_tokens": 1320,
+        "truncated": false
+      }
+    },
+    "TextVQA_TRAIN_8187": {
+      "high/target": {
+        "prediction": "LOTTERY FUNDED",
+        "target": [
+          "LOTTERY FUNDED"
+        ],
+        "exact": true,
+        "visual_tokens": 1302,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "united kingdom",
+        "target": [
+          "LOTTERY FUNDED"
+        ],
+        "exact": false,
+        "visual_tokens": 234,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "WELCOME TO THE",
+        "target": [
+          "LOTTERY FUNDED"
+        ],
+        "exact": false,
+        "visual_tokens": 234,
+        "truncated": false
+      },
+      "low_up/target": {
+        "prediction": "LOTTERY FUNDED",
+        "target": [
+          "LOTTERY FUNDED"
+        ],
+        "exact": true,
+        "visual_tokens": 1302,
+        "truncated": false
+      }
+    },
+    "controlled_07_distractor_edit": {
+      "low/distractor": {
+        "prediction": "1918",
+        "target": [
+          "1918"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1995",
+        "target": [
+          "1995"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1995",
+        "target": [
+          "1995"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      }
+    },
+    "controlled_06_distractor_edit": {
+      "low/distractor": {
+        "prediction": "1967",
+        "target": [
+          "1967"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1973",
+        "target": [
+          "1973"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1973",
+        "target": [
+          "1973"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      }
+    },
+    "controlled_09_distractor_edit": {
+      "low/distractor": {
+        "prediction": "1933",
+        "target": [
+          "1933"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1967",
+        "target": [
+          "1967"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1967",
+        "target": [
+          "1967"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      }
+    },
+    "controlled_04_distractor_edit": {
+      "low/distractor": {
+        "prediction": "2007",
+        "target": [
+          "2007"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1936",
+        "target": [
+          "1936"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1936",
+        "target": [
+          "1936"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      }
+    },
+    "controlled_08_distractor_edit": {
+      "low/distractor": {
+        "prediction": "2008",
+        "target": [
+          "2008"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "2015",
+        "target": [
+          "2015"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "2015",
+        "target": [
+          "2015"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      }
+    },
+    "controlled_11_distractor_edit": {
+      "low/distractor": {
+        "prediction": "1991",
+        "target": [
+          "1991"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1948",
+        "target": [
+          "1948"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1948",
+        "target": [
+          "1948"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      }
+    },
+    "controlled_00_distractor_edit": {
+      "low/distractor": {
+        "prediction": "1988",
+        "target": [
+          "1988"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1961",
+        "target": [
+          "1961"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1961",
+        "target": [
+          "1961"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      }
+    },
+    "controlled_01_distractor_edit": {
+      "low/distractor": {
+        "prediction": "2008",
+        "target": [
+          "2008"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1975",
+        "target": [
+          "1975"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1975",
+        "target": [
+          "1975"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      }
+    },
+    "controlled_02_distractor_edit": {
+      "low/distractor": {
+        "prediction": "2018",
+        "target": [
+          "2018"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1991",
+        "target": [
+          "1991"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1991",
+        "target": [
+          "1991"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      }
+    },
+    "controlled_10_distractor_edit": {
+      "low/distractor": {
+        "prediction": "1951",
+        "target": [
+          "1951"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "2006",
+        "target": [
+          "2006"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "2006",
+        "target": [
+          "2006"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      }
+    },
+    "controlled_03_distractor_edit": {
+      "low/distractor": {
+        "prediction": "1955",
+        "target": [
+          "1955"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1983",
+        "target": [
+          "1983"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1983",
+        "target": [
+          "1983"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      }
+    },
+    "controlled_05_distractor_edit": {
+      "low/distractor": {
+        "prediction": "2017",
+        "target": [
+          "2017"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/natural": {
+        "prediction": "1986",
+        "target": [
+          "1986"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      },
+      "low/target": {
+        "prediction": "1986",
+        "target": [
+          "1986"
+        ],
+        "exact": true,
+        "visual_tokens": 247,
+        "truncated": false
+      }
+    },
+    "controlled_00_opaque": {
+      "low/target": {
+        "prediction": "1983",
+        "target": [
+          "1961",
+          "1967"
+        ],
+        "exact": false,
+        "visual_tokens": 247,
+        "truncated": false
+      }
+    },
+    "controlled_05_opaque": {
+      "low/target": {
+        "prediction": "2011",
+        "target": [
+          "1986",
+          "1985"
+        ],
+        "exact": false,
+        "visual_tokens": 247,
+        "truncated": false
+      }
+    },
+    "controlled_10_opaque": {
+      "low/target": {
+        "prediction": "1957",
+        "target": [
+          "2006",
+          "2005"
+        ],
+        "exact": false,
+        "visual_tokens": 247,
+        "truncated": false
+      }
+    }
+  },
+  "cpu_population_context": {
+    "scope": "320 previously exposed TextVQA parents. Context for choosing anchors only.",
+    "count": 320,
+    "rres_imperfect": 91,
+    "rres_zero": 62,
+    "eligible": 85,
+    "selected_box": 78,
+    "hr_metric_gains": 0,
+    "hr_metric_harms": 5
+  }
+}

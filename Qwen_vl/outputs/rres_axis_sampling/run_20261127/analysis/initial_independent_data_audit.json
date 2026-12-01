@@ -1,0 +1,33 @@
+{
+  "status": "verified",
+  "manifest_sha256": "d3af7575ae79e817f2c695843a00f0d6f7d9cb89666bfd57ad2ed0a3f97ee8a2",
+  "roles": {
+    "dev": 256,
+    "test": 512
+  },
+  "fresh_recent_and_historical_overlap": 0,
+  "recent_roster_parent_counts": {
+    "rres_keep_where": 1568,
+    "rres_patch_alignment": 192,
+    "rres_edit_transplant": 96,
+    "rres_counterfactual_train": 950,
+    "rres_effect_distill": 950,
+    "rres_row_transport": 768,
+    "rres_context_strip": 768
+  },
+  "fresh_ids_bytes_rgbs_and_dhash_recomputed": 512,
+  "dev_and_test_raw_files_rehashed": 768,
+  "native_and_uniform_geometry_recomputed": 768,
+  "original_official_parquet_annotations_verified": 768,
+  "official_train_shards_checked": 20,
+  "raw_jpeg_sha_recomputed": 768,
+  "official_parquet_image_bytes_reloaded": false,
+  "independent_gates": 4,
+  "independent_timing_parents": 32,
+  "fresh_question_hash_and_parent_order_verified": true,
+  "development_reference_policy_sha256": "dabbeece5411769b3bcfb8f8528a0128bbca632fd659b65a83bbf259bb6c0a41",
+  "manifest_contains_no_answer_or_score_fields": true,
+  "test_vs_dev_private_role_overlap": 0,
+  "development_references_released_after_rule_freeze": true,
+  "fresh_run_qwen_outputs_accessed": false
+}

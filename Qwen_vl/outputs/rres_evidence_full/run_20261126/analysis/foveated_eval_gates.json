@@ -1,0 +1,55 @@
+{
+  "gate_count": 16,
+  "fixed_cell": 7,
+  "winner_counts": [
+    26,
+    31,
+    30,
+    21,
+    34,
+    38,
+    28,
+    39,
+    28
+  ],
+  "gates": {
+    "ChartQA_TEST_1674": {
+      "native_tokens": 486,
+      "selector_fixed_tokens": 102,
+      "uniform_tokens": 96,
+      "selected_cell": 7
+    },
+    "RealWorldQA_198": {
+      "native_tokens": 486,
+      "selector_fixed_tokens": 102,
+      "uniform_tokens": 96,
+      "selected_cell": 8
+    },
+    "TextVQA_VAL_35389": {
+      "native_tokens": 15552,
+      "selector_fixed_tokens": 3264,
+      "uniform_tokens": 3234,
+      "selected_cell": 3
+    },
+    "TextVQA_VAL_39334": {
+      "native_tokens": 972,
+      "selector_fixed_tokens": 204,
+      "uniform_tokens": 192,
+      "selected_cell": 7
+    }
+  },
+  "freeze_sha256": "1c857286804f9b210052f17b93e12225390a80e4791fcf4e8ffc2886e4ef6301",
+  "training_artifact_sha256": {
+    "teacher": "5cf7a01be940bb17dda4667fac809432c916c615d5eb57b80e64fd570213a917",
+    "merger": "b636a73b23a95b140b13abd23273ba4bef205e8431075be74160e2ee0f4bdf73",
+    "labels": "c2e87cf56327a66babdb2d10be4ef072b0ceccd0e5c176fff59a4a7f85cfdebe",
+    "selector": "c8896d19cf22bd46ffd44b5e76c2e0f7c69b0398a089c320202de41db9aca187"
+  },
+  "verified": [
+    "frozen specifications and training receipts",
+    "all four gate parents and sixteen requests",
+    "actual placeholders matched independent geometry",
+    "same selected cell outputs matched token for token",
+    "sixteen generated tokens, first logits timestamps and no observed resource competition"
+  ]
+}

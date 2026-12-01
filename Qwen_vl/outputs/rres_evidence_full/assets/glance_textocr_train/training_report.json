@@ -1,0 +1,37 @@
+{
+  "checkpoint_sha256": "4a669e9a45dfb11ddc39442ede5c20299634dbbb0ffbd43f1045d4998530a760",
+  "manifest_sha256": "c4a5617d43afcc366d5ab05c122ee93f576181c343775796776c7c3ebe58457f",
+  "fit_count": 512,
+  "validation_count": 64,
+  "updates": 96,
+  "epochs": 3,
+  "seed": 20261126,
+  "metrics": [
+    {
+      "epoch": 0,
+      "mean_loss": 7.042107939720154,
+      "top5pct_box_hit": 0.390625
+    },
+    {
+      "epoch": 1,
+      "mean_fit_loss": 4.615125642390922,
+      "mean_loss": 3.9831776563078165,
+      "top5pct_box_hit": 0.984375
+    },
+    {
+      "epoch": 2,
+      "mean_fit_loss": 3.690022866707295,
+      "mean_loss": 3.7422546334564686,
+      "top5pct_box_hit": 0.984375
+    },
+    {
+      "epoch": 3,
+      "mean_fit_loss": 3.4254485223209485,
+      "mean_loss": 3.731264842674136,
+      "top5pct_box_hit": 1.0
+    }
+  ],
+  "seconds": 471.147033944726,
+  "checkpoint_choice": "fixed epoch 3; no evaluation output used",
+  "training_scope": "local Qwen2.5 scorer; frozen VLM; TextOCR only; no visual CoT or self-distillation"
+}

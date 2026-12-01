@@ -1,0 +1,116 @@
+{
+  "status": "complete",
+  "mode": "gate",
+  "expected_per_arm": 4,
+  "raw_sha256": {
+    "attwarp_distill": "5ae084b4f7e17bf50f799f68ecad3ed020cf4c927bb047e45ceec7a2be709737",
+    "attwarp_teacher": "100e03ce01e429e7bc2302fd06dab7606490962409fb2c1365795b12236aa7c4",
+    "rres20": "c876bffec81f22589435d5847bc7d1e57fe2bb987014fe177018de8049093e64",
+    "question_uniform118": "1bb05717bfbbf2e5e99805624f6ecd888aea21e4c45853c1579f3a6c0efa7dc0"
+  },
+  "provenance": {
+    "training_protocol_sha256": "96822586ff653eb61396d47614b9e668ee0b17527cf37dc1e045560d544f3439",
+    "training_source_sha256": "bf11c8e2b9bd03092921cc49381e49c4b96fb5043491ede20b1ba815c76bfbc5",
+    "clip_evidence": "One call site to features and one call to self.vision in the frozen source. Per-request extra_clip_forwards=1 is declared metadata; no separate CLIP forward-hook counter.",
+    "reader_evidence": "vision_calls counts actual stock Qwen visual-module forwards through a hook.",
+    "checkpoint_sha256": "6c5dbbf4fb48b535c54853fef014949e65bfe81305ae35578f18efb0b0868831",
+    "selected_epoch": 6,
+    "validation_loss": 0.17441053315997124,
+    "training_result_sha256": "dc4cc42431f498e9a41423dadcb7db905ec4e61a08a18165b6633a7deb30578c",
+    "history_sha256": "cf10ca8c635f84e8f72fc17a92885a349658b69465549f4bc20ec795ebe9e5d0"
+  },
+  "source_of_native": "Original HAWK raw QA journal; shared fresh R-res fixed-16 timing journal.",
+  "qa_ci": "5000 unadjusted 95% paired image-parent bootstrap resamples, questions weighted, seed 20261127",
+  "timing_ci": "10000 draws paired by image parent, two repetitions jointly carried, overall stratified by dataset, seed 20261127",
+  "groups": {
+    "RealWorldQA_198": {
+      "attwarp_distill": {
+        "K": 234,
+        "actual_stock_calls": 1,
+        "declared_clip": 1
+      },
+      "attwarp_teacher": {
+        "K": 234,
+        "actual_stock_calls": 2,
+        "declared_clip": null
+      },
+      "rres20": {
+        "K": 234,
+        "actual_stock_calls": null,
+        "declared_clip": null
+      },
+      "question_uniform118": {
+        "K": 234,
+        "actual_stock_calls": null,
+        "declared_clip": null
+      }
+    },
+    "ChartQA_TEST_1674": {
+      "attwarp_distill": {
+        "K": 247,
+        "actual_stock_calls": 1,
+        "declared_clip": 1
+      },
+      "attwarp_teacher": {
+        "K": 247,
+        "actual_stock_calls": 2,
+        "declared_clip": null
+      },
+      "rres20": {
+        "K": 247,
+        "actual_stock_calls": null,
+        "declared_clip": null
+      },
+      "question_uniform118": {
+        "K": 280,
+        "actual_stock_calls": null,
+        "declared_clip": null
+      }
+    },
+    "TextVQA_VAL_39334": {
+      "attwarp_distill": {
+        "K": 247,
+        "actual_stock_calls": 1,
+        "declared_clip": 1
+      },
+      "attwarp_teacher": {
+        "K": 247,
+        "actual_stock_calls": 2,
+        "declared_clip": null
+      },
+      "rres20": {
+        "K": 247,
+        "actual_stock_calls": null,
+        "declared_clip": null
+      },
+      "question_uniform118": {
+        "K": 247,
+        "actual_stock_calls": null,
+        "declared_clip": null
+      }
+    },
+    "TextVQA_VAL_35389": {
+      "attwarp_distill": {
+        "K": 3185,
+        "actual_stock_calls": 1,
+        "declared_clip": 1
+      },
+      "attwarp_teacher": {
+        "K": 3185,
+        "actual_stock_calls": 2,
+        "declared_clip": null
+      },
+      "rres20": {
+        "K": 3185,
+        "actual_stock_calls": null,
+        "declared_clip": null
+      },
+      "question_uniform118": {
+        "K": 3763,
+        "actual_stock_calls": null,
+        "declared_clip": null
+      }
+    }
+  },
+  "independent_auditor_sha256": "36d0c58f5168c088b5177a2cae8d33125ec415598264b6a18b11af9d12c32614"
+}

@@ -1,0 +1,187 @@
+{
+  "dev": {
+    "n": 160,
+    "reasons": {
+      "qualified_geometry": 17,
+      "no_confident_text_component": 49,
+      "question_no_readout_cue": 75,
+      "ambiguous_separated_components": 11,
+      "no_whole_field_gain": 8
+    },
+    "active": 17,
+    "true_action_opportunities": 20,
+    "opportunities_activated": 1,
+    "true_vs_strong": {
+      "n": 160,
+      "left_pct": 84.0625,
+      "right_pct": 84.6875,
+      "delta_pp": -0.625,
+      "ci95_pp": [
+        -1.875,
+        0.0
+      ],
+      "gain": 0,
+      "loss": 1,
+      "ties": 159
+    },
+    "reflected_vs_strong": {
+      "n": 160,
+      "left_pct": 83.24999999999999,
+      "right_pct": 84.6875,
+      "delta_pp": -1.4375,
+      "ci95_pp": [
+        -3.9375,
+        0.6874999999999998
+      ],
+      "gain": 1,
+      "loss": 3,
+      "ties": 156
+    },
+    "true_vs_reflection": {
+      "n": 160,
+      "left_pct": 84.0625,
+      "right_pct": 83.24999999999999,
+      "delta_pp": 0.8125,
+      "ci95_pp": [
+        -0.8749999999999999,
+        3.125
+      ],
+      "gain": 2,
+      "loss": 1,
+      "ties": 157
+    },
+    "reflected_active": 17,
+    "both_active_same_arm": 6,
+    "cpu_front_readout_ms": {
+      "n": 85,
+      "mean": 16.01880100720069,
+      "p50": 15.225796028971672,
+      "p95": 22.084903717041016
+    },
+    "independent_textocr_target_count": 17,
+    "annotation_exclusions": {
+      "not_literal_field_question": 109,
+      "no_high_consensus_single_literal": 21,
+      "absent_or_nonunique_field": 8,
+      "visible_competing_voted_field": 1,
+      "invalid_raw_word_box": 1,
+      "no_textocr_annotation": 3
+    },
+    "annotated_activated": 1,
+    "active_detection_covers_under_half_target": 1,
+    "active_true_target_crosses_a_band": 0,
+    "failure_witnesses": [
+      {
+        "id": "TextVQA_TRAIN_674",
+        "question": "what is the aircraft number?",
+        "selected_arm": "nw",
+        "expected_literal": "56-798",
+        "strong_answer": "56-798",
+        "chosen_answer": "56-798",
+        "target_fraction": 0.4669901335443417,
+        "target_cross_boundary_xy": [
+          false,
+          false
+        ],
+        "target_gain": 1.217948717948718
+      }
+    ]
+  },
+  "oracle": {
+    "n": 256,
+    "reasons": {
+      "question_no_readout_cue": 109,
+      "no_confident_text_component": 96,
+      "ambiguous_separated_components": 18,
+      "qualified_geometry": 23,
+      "no_whole_field_gain": 10
+    },
+    "active": 23,
+    "true_action_opportunities": 28,
+    "opportunities_activated": 0,
+    "true_vs_strong": {
+      "n": 256,
+      "left_pct": 83.04687500000001,
+      "right_pct": 84.8828125,
+      "delta_pp": -1.8359375,
+      "ci95_pp": [
+        -3.5546875,
+        -0.390625
+      ],
+      "gain": 0,
+      "loss": 5,
+      "ties": 251
+    },
+    "reflected_vs_strong": {
+      "n": 256,
+      "left_pct": 83.82812500000001,
+      "right_pct": 84.8828125,
+      "delta_pp": -1.0546875,
+      "ci95_pp": [
+        -2.3828125,
+        0.0
+      ],
+      "gain": 0,
+      "loss": 3,
+      "ties": 253
+    },
+    "true_vs_reflection": {
+      "n": 256,
+      "left_pct": 83.04687500000001,
+      "right_pct": 83.82812500000001,
+      "delta_pp": -0.78125,
+      "ci95_pp": [
+        -2.34375,
+        0.78125
+      ],
+      "gain": 1,
+      "loss": 3,
+      "ties": 252
+    },
+    "reflected_active": 23,
+    "both_active_same_arm": 6,
+    "cpu_front_readout_ms": {
+      "n": 147,
+      "mean": 30.522604618652338,
+      "p50": 26.497485116124153,
+      "p95": 72.17919956892725
+    },
+    "independent_textocr_target_count": 27,
+    "annotation_exclusions": {
+      "not_literal_field_question": 157,
+      "absent_or_nonunique_field": 20,
+      "no_high_consensus_single_literal": 45,
+      "no_textocr_annotation": 4,
+      "visible_competing_voted_field": 3
+    },
+    "annotated_activated": 2,
+    "active_detection_covers_under_half_target": 1,
+    "active_true_target_crosses_a_band": 1,
+    "failure_witnesses": [
+      {
+        "id": "TextVQA_TRAIN_20690",
+        "question": "what is centeno's player number?",
+        "selected_arm": "ne",
+        "expected_literal": "36",
+        "strong_answer": "36",
+        "chosen_answer": "36",
+        "target_fraction": 0.0,
+        "target_cross_boundary_xy": [
+          false,
+          true
+        ],
+        "target_gain": 0.5286654135338346
+      }
+    ]
+  },
+  "preflight_selection_sha256": "bfd4d9040d76933c9b5eab6fcd4a7d204f84982c065e7b45ecce98e9d88ab931",
+  "source_sha256": "daf2de133a06c1021926689331c5762d5fefec64a099bda1eb1447f8b4b627ca",
+  "new_gpu_calls": 0,
+  "active_confirmation_accessed": false,
+  "pose": "fixed detector, tight physical field gain, reflected spatial diagnostic, no fit or threshold search",
+  "source_hashes": {
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_keep_where/run_20261127/freeze.json": "920dc158a32bf9d4f4b775a3b0578b3319bcd36f6c6dd7c83cce954288296f10",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_distill/run_20261122/data/source_cache/TextOCR_0.1_train.json": "5bac8303c5999a3ddf630efde8ac9743b4461be6022b193a1075df90fbd2ce0c",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_keep_where/run_20261127/analysis/scores.jsonl": "413ba29c9f461cd79efa68c4b18d6c376f110a055a3d0902c0f236fd84ecf7b1"
+  }
+}

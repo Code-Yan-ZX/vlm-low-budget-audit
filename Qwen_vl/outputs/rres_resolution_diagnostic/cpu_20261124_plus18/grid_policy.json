@@ -1,0 +1,410 @@
+{
+  "scope": "Exposed official 5000, group highlighted after reviewing score differences. These data do not establish out-of-sample superiority. Bootstrap is conditional on this fixed post-hoc rule. No end-to-end router was executed.",
+  "rule": "Use C if the orientation-normalized A and C vision patch grids are exactly 26x36 and 30x40; otherwise use the specified fixed arm.",
+  "sections": {
+    "all": {
+      "n": 5000,
+      "parents": 3166,
+      "selected": 1749,
+      "scores_pct": {
+        "A": 77.26000000000039,
+        "U112": 78.62600000000036,
+        "C": 79.08800000000036,
+        "C_group_A_else": 78.24600000000035,
+        "C_group_U112_else": 79.08400000000037
+      },
+      "paired_pp": {
+        "C_group_A_else_minus_A": {
+          "mean": 0.9859999999999999,
+          "interval": [
+            0.4934626387494407,
+            1.4858085613759597
+          ]
+        },
+        "C_group_U112_else_minus_U112": {
+          "mean": 0.45799999999999996,
+          "interval": [
+            -0.015933398641392784,
+            0.9448038472113061
+          ]
+        },
+        "C_group_U112_else_minus_C": {
+          "mean": -0.003999999999999986,
+          "interval": [
+            -0.3579346370642823,
+            0.35938687206392345
+          ]
+        },
+        "C_minus_A": {
+          "mean": 1.828,
+          "interval": [
+            0.9814852236877095,
+            2.6706682696659176
+          ]
+        },
+        "C_minus_U112": {
+          "mean": 0.462,
+          "interval": [
+            -0.16809945735616424,
+            1.0682209040170327
+          ]
+        }
+      }
+    },
+    "group": {
+      "n": 1749,
+      "parents": 1099,
+      "selected": 1749,
+      "scores_pct": {
+        "A": 76.68953687821597,
+        "U112": 78.19897084048016,
+        "C": 79.50829045168656,
+        "C_group_A_else": 79.50829045168656,
+        "C_group_U112_else": 79.50829045168656
+      },
+      "paired_pp": {
+        "C_group_A_else_minus_A": {
+          "mean": 2.8187535734705547,
+          "interval": [
+            1.3748149138218877,
+            4.230208018269823
+          ]
+        },
+        "C_group_U112_else_minus_U112": {
+          "mean": 1.3093196112064036,
+          "interval": [
+            -0.0345599737166003,
+            2.6694123990141034
+          ]
+        },
+        "C_group_U112_else_minus_C": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "C_minus_A": {
+          "mean": 2.8187535734705547,
+          "interval": [
+            1.3748149138218877,
+            4.230208018269823
+          ]
+        },
+        "C_minus_U112": {
+          "mean": 1.3093196112064036,
+          "interval": [
+            -0.0345599737166003,
+            2.6694123990141034
+          ]
+        }
+      }
+    },
+    "outside": {
+      "n": 3251,
+      "parents": 2067,
+      "selected": 0,
+      "scores_pct": {
+        "A": 77.56690249154117,
+        "U112": 78.85573669640121,
+        "C": 78.86188864964639,
+        "C_group_A_else": 77.56690249154117,
+        "C_group_U112_else": 78.85573669640121
+      },
+      "paired_pp": {
+        "C_group_A_else_minus_A": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "C_group_U112_else_minus_U112": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "C_group_U112_else_minus_C": {
+          "mean": -0.006151953245155369,
+          "interval": [
+            -0.5529839594514878,
+            0.5314965966390673
+          ]
+        },
+        "C_minus_A": {
+          "mean": 1.2949861581051985,
+          "interval": [
+            0.29876057424457486,
+            2.2983976823529866
+          ]
+        },
+        "C_minus_U112": {
+          "mean": 0.006151953245155369,
+          "interval": [
+            -0.5314965966390675,
+            0.5529839594514876
+          ]
+        }
+      }
+    },
+    "landscape": {
+      "n": 3361,
+      "parents": 2143,
+      "selected": 1351,
+      "scores_pct": {
+        "A": 76.21541207973829,
+        "U112": 77.46206486164844,
+        "C": 78.11960725974427,
+        "C_group_A_else": 77.36387979767937,
+        "C_group_U112_else": 78.09878012496296
+      },
+      "paired_pp": {
+        "C_group_A_else_minus_A": {
+          "mean": 1.148467717941089,
+          "interval": [
+            0.4819922387272172,
+            1.833167083706076
+          ]
+        },
+        "C_group_U112_else_minus_U112": {
+          "mean": 0.6367152633144897,
+          "interval": [
+            -0.012094185438497912,
+            1.2806993538768976
+          ]
+        },
+        "C_group_U112_else_minus_C": {
+          "mean": -0.020827134781315076,
+          "interval": [
+            -0.41931109833023417,
+            0.3606907259130694
+          ]
+        },
+        "C_minus_A": {
+          "mean": 1.9041951800059507,
+          "interval": [
+            0.8248601281192796,
+            2.924608012836711
+          ]
+        },
+        "C_minus_U112": {
+          "mean": 0.6575423980958048,
+          "interval": [
+            -0.09818681153464495,
+            1.4135423726615854
+          ]
+        }
+      }
+    },
+    "group_landscape": {
+      "n": 1351,
+      "parents": 856,
+      "selected": 1351,
+      "scores_pct": {
+        "A": 75.94374537379703,
+        "U112": 77.21687638786074,
+        "C": 78.80088823093993,
+        "C_group_A_else": 78.80088823093993,
+        "C_group_U112_else": 78.80088823093993
+      },
+      "paired_pp": {
+        "C_group_A_else_minus_A": {
+          "mean": 2.857142857142857,
+          "interval": [
+            1.1958005000316267,
+            4.486694802805438
+          ]
+        },
+        "C_group_U112_else_minus_U112": {
+          "mean": 1.5840118430792007,
+          "interval": [
+            8.130590250785132e-17,
+            3.201262099241747
+          ]
+        },
+        "C_group_U112_else_minus_C": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "C_minus_A": {
+          "mean": 2.857142857142857,
+          "interval": [
+            1.1958005000316267,
+            4.486694802805438
+          ]
+        },
+        "C_minus_U112": {
+          "mean": 1.5840118430792007,
+          "interval": [
+            8.130590250785132e-17,
+            3.201262099241747
+          ]
+        }
+      }
+    },
+    "portrait": {
+      "n": 1206,
+      "parents": 743,
+      "selected": 398,
+      "scores_pct": {
+        "A": 78.6401326699833,
+        "U112": 80.0082918739634,
+        "C": 80.2736318407959,
+        "C_group_A_else": 79.52736318407949,
+        "C_group_U112_else": 80.13266998341615
+      },
+      "paired_pp": {
+        "C_group_A_else_minus_A": {
+          "mean": 0.8872305140961859,
+          "interval": [
+            0.00829170221799041,
+            1.7958180605294558
+          ]
+        },
+        "C_group_U112_else_minus_U112": {
+          "mean": 0.12437810945273632,
+          "interval": [
+            -0.6975274456160483,
+            0.9091278640059122
+          ]
+        },
+        "C_group_U112_else_minus_C": {
+          "mean": -0.14096185737976785,
+          "interval": [
+            -0.7724563475760065,
+            0.48763919278636375
+          ]
+        },
+        "C_minus_A": {
+          "mean": 1.6334991708126037,
+          "interval": [
+            -6.858106345266018e-17,
+            3.2646373782379476
+          ]
+        },
+        "C_minus_U112": {
+          "mean": 0.26533996683250416,
+          "interval": [
+            -0.7603739651926857,
+            1.2738284879861932
+          ]
+        }
+      }
+    },
+    "group_portrait": {
+      "n": 398,
+      "parents": 243,
+      "selected": 398,
+      "scores_pct": {
+        "A": 79.22110552763823,
+        "U112": 81.53266331658294,
+        "C": 81.9095477386935,
+        "C_group_A_else": 81.9095477386935,
+        "C_group_U112_else": 81.9095477386935
+      },
+      "paired_pp": {
+        "C_group_A_else_minus_A": {
+          "mean": 2.688442211055276,
+          "interval": [
+            2.837502669310361e-17,
+            5.566822370308961
+          ]
+        },
+        "C_group_U112_else_minus_U112": {
+          "mean": 0.37688442211055273,
+          "interval": [
+            -2.0603015075376883,
+            2.769374999999998
+          ]
+        },
+        "C_group_U112_else_minus_C": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "C_minus_A": {
+          "mean": 2.688442211055276,
+          "interval": [
+            2.837502669310361e-17,
+            5.566822370308961
+          ]
+        },
+        "C_minus_U112": {
+          "mean": 0.37688442211055273,
+          "interval": [
+            -2.0603015075376883,
+            2.769374999999998
+          ]
+        }
+      }
+    },
+    "square": {
+      "n": 433,
+      "parents": 280,
+      "selected": 0,
+      "scores_pct": {
+        "A": 81.52424942263285,
+        "U112": 83.81062355658207,
+        "C": 83.30254041570446,
+        "C_group_A_else": 81.52424942263285,
+        "C_group_U112_else": 83.81062355658207
+      },
+      "paired_pp": {
+        "C_group_A_else_minus_A": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "C_group_U112_else_minus_U112": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "C_group_U112_else_minus_C": {
+          "mean": 0.5080831408775983,
+          "interval": [
+            -1.760632822456782,
+            2.7213456488690246
+          ]
+        },
+        "C_minus_A": {
+          "mean": 1.7782909930715936,
+          "interval": [
+            -0.599269921814322,
+            4.279497681294419
+          ]
+        },
+        "C_minus_U112": {
+          "mean": -0.5080831408775983,
+          "interval": [
+            -2.721345648869028,
+            1.760632822456781
+          ]
+        }
+      }
+    }
+  },
+  "timing": {
+    "all_current": 12,
+    "selected_current": 4,
+    "selected_ids": [
+      "TextVQA_VAL_34721",
+      "TextVQA_VAL_36442",
+      "TextVQA_VAL_37076",
+      "TextVQA_VAL_37983"
+    ],
+    "direct_subgroup_mean_suppressed": "Only 4 parents (3 landscape, 1 portrait)."
+  },
+  "set_sha256": "0fa7ab80ea43f6d375f8635ccceea9acf02641edfd2f366721c274418642a21d"
+}

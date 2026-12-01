@@ -1,0 +1,42 @@
+{
+  "TextVQA_TRAIN_21062": {
+    "decoded_thumbnail_exact": true,
+    "baseline_exact": true,
+    "local_actions_same_interface": true,
+    "local_actions_change_raster_and_embedding": true,
+    "local_actions_equal_box_allocation": true
+  },
+  "TextVQA_TRAIN_4336": {
+    "decoded_thumbnail_exact": true,
+    "baseline_exact": true,
+    "local_actions_same_interface": true,
+    "local_actions_change_raster_and_embedding": true,
+    "local_actions_equal_box_allocation": true
+  },
+  "TextVQA_TRAIN_21741": {
+    "decoded_thumbnail_exact": true,
+    "baseline_exact": true,
+    "local_actions_same_interface": true,
+    "local_actions_change_raster_and_embedding": true,
+    "local_actions_equal_box_allocation": true
+  },
+  "TextVQA_TRAIN_32847": {
+    "decoded_thumbnail_exact": true,
+    "baseline_exact": true,
+    "local_actions_same_interface": true,
+    "local_actions_change_raster_and_embedding": true,
+    "local_actions_equal_box_allocation": true
+  },
+  "TextVQA_VAL_39420": {
+    "historical_natural_replay_exact": true
+  },
+  "TextVQA_VAL_38600": {
+    "historical_natural_replay_exact": true
+  },
+  "TextVQA_VAL_35341": {
+    "historical_natural_replay_exact": true
+  },
+  "TextVQA_VAL_38068": {
+    "historical_natural_replay_exact": true
+  }
+}

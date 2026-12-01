@@ -1,0 +1,21 @@
+{
+  "stage": "inference_complete",
+  "pid": 3625304,
+  "updated_unix": 1795529825.3386233,
+  "count": {
+    "gate": 12,
+    "qa": 180,
+    "timing": 96,
+    "warmup": 6
+  },
+  "arms": [
+    "rres20",
+    "late_zero",
+    "late_target",
+    "late_control",
+    "early_target",
+    "early_zero"
+  ],
+  "interrupted_arms": {},
+  "exit_code": 0
+}

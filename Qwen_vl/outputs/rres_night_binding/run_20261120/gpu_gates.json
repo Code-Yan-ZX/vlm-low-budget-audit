@@ -1,0 +1,16 @@
+{
+  "controlled_00_base": {
+    "raw_generated_ids": true,
+    "input_ids_sha256": true,
+    "runtime": true,
+    "image_grid_thw": true,
+    "first_logits": true
+  },
+  "TextVQA_TRAIN_15296": {
+    "raw_generated_ids": true,
+    "input_ids_sha256": true,
+    "runtime": true,
+    "image_grid_thw": true,
+    "first_logits": true
+  }
+}

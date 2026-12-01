@@ -1,0 +1,234 @@
+[
+  {
+    "parent": "TextVQA:image:ab5a21ba38715b8c",
+    "questions": [
+      {
+        "id": "TextVQA_TRAIN_6767",
+        "text": "what is the first word on the bottle?"
+      },
+      {
+        "id": "TextVQA_TRAIN_6768",
+        "text": "what is the second word on the bottle?"
+      }
+    ],
+    "coverage_query_by_target": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "own": 0.0,
+    "swapped": 0.0,
+    "difference": 0.0,
+    "own_both_half_covered": false,
+    "swapped_both_half_covered": false,
+    "same_final_box": true
+  },
+  {
+    "parent": "TextVQA:image:66205b52e0179a8a",
+    "questions": [
+      {
+        "id": "TextVQA_TRAIN_33277",
+        "text": "what is the year of the garment the man is holding up?"
+      },
+      {
+        "id": "TextVQA_TRAIN_33276",
+        "text": "what two letters are written in black on the right side of the scarf?"
+      }
+    ],
+    "coverage_query_by_target": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "own": 0.0,
+    "swapped": 0.0,
+    "difference": 0.0,
+    "own_both_half_covered": false,
+    "swapped_both_half_covered": false,
+    "same_final_box": true
+  },
+  {
+    "parent": "TextVQA:image:d1a06246b1c1dc46",
+    "questions": [
+      {
+        "id": "TextVQA_TRAIN_33143",
+        "text": "what is the man race number?"
+      },
+      {
+        "id": "TextVQA_TRAIN_33142",
+        "text": "what is the women's number?"
+      }
+    ],
+    "coverage_query_by_target": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "own": 0.0,
+    "swapped": 0.0,
+    "difference": 0.0,
+    "own_both_half_covered": false,
+    "swapped_both_half_covered": false,
+    "same_final_box": true
+  },
+  {
+    "parent": "TextVQA:image:fe037cee57224016",
+    "questions": [
+      {
+        "id": "TextVQA_TRAIN_24469",
+        "text": "what is the player number of the man near the wall?"
+      },
+      {
+        "id": "TextVQA_TRAIN_24470",
+        "text": "which number is highlighted in blue on the wall?"
+      }
+    ],
+    "coverage_query_by_target": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "own": 0.5,
+    "swapped": 0.0,
+    "difference": 0.5,
+    "own_both_half_covered": false,
+    "swapped_both_half_covered": false,
+    "same_final_box": false
+  },
+  {
+    "parent": "TextVQA:image:bf0bd5b1da980f92",
+    "questions": [
+      {
+        "id": "TextVQA_TRAIN_29811",
+        "text": "what is the letter above the right cup?"
+      },
+      {
+        "id": "TextVQA_TRAIN_29812",
+        "text": "what letter is above the left cup?"
+      }
+    ],
+    "coverage_query_by_target": [
+      [
+        0.1913861976316929,
+        0.0
+      ],
+      [
+        0.004919479813859996,
+        0.30160774410774394
+      ]
+    ],
+    "own": 0.24649697086971842,
+    "swapped": 0.002459739906929998,
+    "difference": 0.24403723096278843,
+    "own_both_half_covered": false,
+    "swapped_both_half_covered": false,
+    "same_final_box": false
+  },
+  {
+    "parent": "TextVQA:image:ff01377487811073",
+    "questions": [
+      {
+        "id": "TextVQA_TRAIN_29881",
+        "text": "what is written in the blue?"
+      },
+      {
+        "id": "TextVQA_TRAIN_29880",
+        "text": "what number is on the bin?"
+      }
+    ],
+    "coverage_query_by_target": [
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "own": 1.0,
+    "swapped": 1.0,
+    "difference": 0.0,
+    "own_both_half_covered": true,
+    "swapped_both_half_covered": true,
+    "same_final_box": true
+  },
+  {
+    "parent": "TextVQA:image:ba4e957c76519764",
+    "questions": [
+      {
+        "id": "TextVQA_TRAIN_8119",
+        "text": "what word is in the pink box?"
+      },
+      {
+        "id": "TextVQA_TRAIN_8120",
+        "text": "what number is displayed in the white box?"
+      }
+    ],
+    "coverage_query_by_target": [
+      [
+        1.0,
+        0.5438256842424949
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "own": 0.5,
+    "swapped": 0.27191284212124744,
+    "difference": 0.22808715787875256,
+    "own_both_half_covered": false,
+    "swapped_both_half_covered": false,
+    "same_final_box": false
+  },
+  {
+    "parent": "TextVQA:image:7d8bcc0a5f8ceb54",
+    "questions": [
+      {
+        "id": "TextVQA_TRAIN_22539",
+        "text": "what number is on the black jersey?"
+      },
+      {
+        "id": "TextVQA_TRAIN_22538",
+        "text": "what is the jersey number of the player trying to slide to the base?"
+      }
+    ],
+    "coverage_query_by_target": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "own": 0.5,
+    "swapped": 0.5,
+    "difference": 0.0,
+    "own_both_half_covered": false,
+    "swapped_both_half_covered": false,
+    "same_final_box": false
+  }
+]

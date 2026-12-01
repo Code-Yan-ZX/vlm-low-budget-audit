@@ -1,0 +1,45 @@
+{
+  "registry": {
+    "encoded_hashes": 35073,
+    "raster_hashes": 33365,
+    "parent_keys": 32409,
+    "unresolved_rows": 18900,
+    "resolved_from_image_path": 7259,
+    "path_only_images_unresolved": 4524
+  },
+  "unreadable_manifests": {},
+  "historical_manifest_count": 162,
+  "head_confirmation_parents": 640,
+  "source_parents": 21953,
+  "literal_candidate_parents": 4282,
+  "eligible_after_source_history": 3565,
+  "annotation_rejected": {
+    "not_literal_field_question": 20306,
+    "no_high_consensus_single_literal": 6548,
+    "absent_or_nonunique_field": 2410,
+    "visible_competing_voted_field": 438,
+    "invalid_raw_word_box": 21,
+    "parent_without_textocr_annotation": 175
+  },
+  "decoded_rejected_before_quota": {
+    "historical_rgb_or_encoded_bytes": 9
+  },
+  "minimum_consensus_votes": 8,
+  "counts": {
+    "fresh": 256,
+    "val": 5000
+  },
+  "gate_counts": {
+    "fresh": 2,
+    "val": 2
+  },
+  "timing_counts": {
+    "fresh": 16,
+    "val": 24
+  },
+  "historical_val_control_pairs": 5000,
+  "val_parent_count": 3166,
+  "field_scope": "Raw TextOCR single-word rectangles, unique under normalized word matching, at least 8/10 identical normalized TextVQA votes, no alternate voted word visible. Source parents and questions are hash-ordered, with no model outputs used to select fresh cases.",
+  "val_scope": "TextOCR publishes human word rectangles for validation images, but the official 5,000-question TextVQA release lacks per-question grounded field boxes. Full VAL has no known-box condition.",
+  "exposure_scope": "All known exact parents, encoded bytes and RGB identities from available historical manifests/panels were excluded. Near duplicates, unresolvable history and base pretraining exposure are unknown."
+}

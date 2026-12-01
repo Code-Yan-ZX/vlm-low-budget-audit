@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "questions": 8265,
+  "unique_images_sha_verified": 5437,
+  "by_dataset": {
+    "TextVQA_VAL": {
+      "question": {
+        "items": 5000,
+        "detected": 67,
+        "adaptive_eligible": 41,
+        "matched_trim106": 59,
+        "matched_trim85": 54,
+        "detector_reasons": {
+          "insufficient_blank_area": 4931,
+          "trimable": 67,
+          "scan_limit": 2
+        },
+        "adaptive_actions": {
+          "uniform106": 4959,
+          "trim85": 41
+        }
+      },
+      "parent": {
+        "items": 3166,
+        "detected": 42,
+        "adaptive_eligible": 25,
+        "matched_trim106": 38,
+        "matched_trim85": 34,
+        "detector_reasons": {
+          "insufficient_blank_area": 3122,
+          "trimable": 42,
+          "scan_limit": 2
+        },
+        "adaptive_actions": {
+          "uniform106": 3141,
+          "trim85": 25
+        }
+      }
+    },
+    "ChartQA_TEST": {
+      "question": {
+        "items": 2500,
+        "detected": 2,
+        "adaptive_eligible": 2,
+        "matched_trim106": 2,
+        "matched_trim85": 2,
+        "detector_reasons": {
+          "insufficient_blank_area": 2498,
+          "trimable": 2
+        },
+        "adaptive_actions": {
+          "uniform106": 2498,
+          "trim85": 2
+        }
+      },
+      "parent": {
+        "items": 1509,
+        "detected": 1,
+        "adaptive_eligible": 1,
+        "matched_trim106": 1,
+        "matched_trim85": 1,
+        "detector_reasons": {
+          "insufficient_blank_area": 1508,
+          "trimable": 1
+        },
+        "adaptive_actions": {
+          "uniform106": 1508,
+          "trim85": 1
+        }
+      }
+    },
+    "RealWorldQA": {
+      "question": {
+        "items": 765,
+        "detected": 0,
+        "adaptive_eligible": 0,
+        "matched_trim106": 0,
+        "matched_trim85": 0,
+        "detector_reasons": {
+          "insufficient_blank_area": 765
+        },
+        "adaptive_actions": {
+          "uniform106": 765
+        }
+      },
+      "parent": {
+        "items": 762,
+        "detected": 0,
+        "adaptive_eligible": 0,
+        "matched_trim106": 0,
+        "matched_trim85": 0,
+        "detector_reasons": {
+          "insufficient_blank_area": 762
+        },
+        "adaptive_actions": {
+          "uniform106": 762
+        }
+      }
+    }
+  },
+  "stock_qwen_vision_source": {
+    "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/qwen_vl_utils/vision_process.py",
+    "sha256": "77a14dda7d6f3ddf1a1280c75d14f3424155d409296accdee8fb7ebbe883866e",
+    "size": 19129
+  },
+  "blank_geometry_source": {
+    "path": "/media/disk2/YZX/research/EADP/Qwen_vl/scripts/rres_blank_trim/geometry.py",
+    "sha256": "e8ff72935695aa8d2007c77d814380eec0a991139fd974b7101c5057aaf476c8",
+    "size": 6750
+  },
+  "plans_sha256": "98ce844276b88769108a06566b75c0d54400ce2769f6adb015c419c9610a063b",
+  "scope": "Raw source pixels and frozen stock grids only."
+}

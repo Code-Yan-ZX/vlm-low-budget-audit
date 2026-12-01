@@ -1,0 +1,93 @@
+{
+  "domain": "ChartQA_TEST",
+  "analysis_type": "Exploratory group by gold answer parseability using the frozen scorer rule.",
+  "official_qa_audit_sha256": "e5a9af2d19ef781cf73b253b03600774766d78706d37fae21b800da2d17415ed",
+  "pinned_group_rule": "All gold answers parse via float or terminal percent; otherwise text.",
+  "shared_source_parents": 324,
+  "boot_draws": 5000,
+  "seed": 20261127,
+  "groups": {
+    "numeric_gold": {
+      "questions": 1925,
+      "parents": 1348,
+      "scores_percent": {
+        "glance_fitted": 62.857142857142854,
+        "glance_cosine": 50.701298701298704,
+        "rres20": 83.53246753246754
+      },
+      "candidate_minus": {
+        "glance_cosine": {
+          "delta_pp": 12.155844155844155,
+          "ci_pp": [
+            9.872724224313076,
+            14.514504465475872
+          ],
+          "improved": 372,
+          "degraded": 138,
+          "zero_to_one": 372,
+          "one_to_zero": 138
+        },
+        "rres20": {
+          "delta_pp": -20.675324675324674,
+          "ci_pp": [
+            -22.734316931767502,
+            -18.606987116563765
+          ],
+          "improved": 44,
+          "degraded": 442,
+          "zero_to_one": 44,
+          "one_to_zero": 442
+        }
+      }
+    },
+    "text_gold": {
+      "questions": 575,
+      "parents": 485,
+      "scores_percent": {
+        "glance_fitted": 68.52173913043478,
+        "glance_cosine": 62.43478260869565,
+        "rres20": 81.91304347826087
+      },
+      "candidate_minus": {
+        "glance_cosine": {
+          "delta_pp": 6.086956521739131,
+          "ci_pp": [
+            2.2686620938759874,
+            9.632224168126093
+          ],
+          "improved": 78,
+          "degraded": 43,
+          "zero_to_one": 78,
+          "one_to_zero": 43
+        },
+        "rres20": {
+          "delta_pp": -13.391304347826086,
+          "ci_pp": [
+            -17.05226828821198,
+            -9.876228269085416
+          ],
+          "improved": 22,
+          "degraded": 99,
+          "zero_to_one": 22,
+          "one_to_zero": 99
+        }
+      }
+    }
+  },
+  "numeric_minus_text_effect": {
+    "glance_cosine": {
+      "numeric_minus_text_effect_pp": 6.068887634105026,
+      "joint_parent_ci95_pp": [
+        1.838093548226726,
+        10.392393810253067
+      ]
+    },
+    "rres20": {
+      "numeric_minus_text_effect_pp": -7.284020327498592,
+      "joint_parent_ci95_pp": [
+        -11.363507521247891,
+        -3.112964682727661
+      ]
+    }
+  }
+}

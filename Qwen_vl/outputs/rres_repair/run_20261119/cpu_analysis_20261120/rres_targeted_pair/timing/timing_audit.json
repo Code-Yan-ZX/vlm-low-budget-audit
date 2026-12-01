@@ -1,0 +1,3449 @@
+{
+  "schema": 1,
+  "created_utc": "2026-11-20T04:46:59.628190+00:00",
+  "scope": "Current new run, completed Rres/targeted-QK arms only; all three official datasets; remaining arms continue independently",
+  "policy": "CPU/read-only SQLite transaction; no targets opened, no scoring, no GPU or experiment mutation",
+  "source": {
+    "database": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_repair/run_20261119/results.sqlite",
+    "completed_pair_logical_sha256": "72625225e693a1d4fc1da13aece8b91f65b3613e969ef813c9e54143c12ee4bb",
+    "logical_hash_definition": "sha256 of UTF8 JSON arrays [kind,id,arm,repeat,cap,payload_json] plus newline, SELECT sorted by kind,id,arm,repeat,cap, restricted to the two completed arms",
+    "inference_freeze_sha256": "0ae82c49d54f49712866930b2287cffd2e94098c45a86013ca94d5d23925f2e7",
+    "manifest_sha256": "00eb10051d3e486f94ebd1c83cdf94e83487cd876ab3d53f34c9a657a6704076",
+    "timing_manifest_sha256": "3aa2016b616f590573cd28b4d10feba8a6ecb400035cf9a672d74e8b3bdebabe",
+    "script_sha256": "4df70db0c5d3c252a6d5e69de673767fd7f6d173420eee353ea4f94f5e3c38c0"
+  },
+  "record_counts": [
+    {
+      "kind": "gate",
+      "arm": "qk_targeted",
+      "dataset": "ChartQA_TEST",
+      "count": 1
+    },
+    {
+      "kind": "gate",
+      "arm": "qk_targeted",
+      "dataset": "RealWorldQA",
+      "count": 1
+    },
+    {
+      "kind": "gate",
+      "arm": "qk_targeted",
+      "dataset": "TextVQA_VAL",
+      "count": 2
+    },
+    {
+      "kind": "gate",
+      "arm": "rres20",
+      "dataset": "ChartQA_TEST",
+      "count": 1
+    },
+    {
+      "kind": "gate",
+      "arm": "rres20",
+      "dataset": "RealWorldQA",
+      "count": 1
+    },
+    {
+      "kind": "gate",
+      "arm": "rres20",
+      "dataset": "TextVQA_VAL",
+      "count": 2
+    },
+    {
+      "kind": "qa",
+      "arm": "qk_targeted",
+      "dataset": "ChartQA_TEST",
+      "count": 2500
+    },
+    {
+      "kind": "qa",
+      "arm": "qk_targeted",
+      "dataset": "RealWorldQA",
+      "count": 765
+    },
+    {
+      "kind": "qa",
+      "arm": "qk_targeted",
+      "dataset": "TextVQA_VAL",
+      "count": 5000
+    },
+    {
+      "kind": "qa",
+      "arm": "rres20",
+      "dataset": "ChartQA_TEST",
+      "count": 2500
+    },
+    {
+      "kind": "qa",
+      "arm": "rres20",
+      "dataset": "RealWorldQA",
+      "count": 765
+    },
+    {
+      "kind": "qa",
+      "arm": "rres20",
+      "dataset": "TextVQA_VAL",
+      "count": 5000
+    },
+    {
+      "kind": "timing",
+      "arm": "qk_targeted",
+      "dataset": "ChartQA_TEST",
+      "count": 48
+    },
+    {
+      "kind": "timing",
+      "arm": "qk_targeted",
+      "dataset": "RealWorldQA",
+      "count": 48
+    },
+    {
+      "kind": "timing",
+      "arm": "qk_targeted",
+      "dataset": "TextVQA_VAL",
+      "count": 48
+    },
+    {
+      "kind": "timing",
+      "arm": "rres20",
+      "dataset": "ChartQA_TEST",
+      "count": 48
+    },
+    {
+      "kind": "timing",
+      "arm": "rres20",
+      "dataset": "RealWorldQA",
+      "count": 48
+    },
+    {
+      "kind": "timing",
+      "arm": "rres20",
+      "dataset": "TextVQA_VAL",
+      "count": 48
+    },
+    {
+      "kind": "warmup",
+      "arm": "qk_targeted",
+      "dataset": "TextVQA_VAL",
+      "count": 1
+    },
+    {
+      "kind": "warmup",
+      "arm": "rres20",
+      "dataset": "TextVQA_VAL",
+      "count": 1
+    }
+  ],
+  "violations": {
+    "incomplete_status": 0,
+    "budget_interrupted": 0,
+    "invalid_runtime_integrity": 0,
+    "unexpected_pruning": 0,
+    "changed_original_geometry": 0,
+    "changed_input_prompt_or_path": 0,
+    "fixed_cap_mismatch": 0,
+    "unmatched_pair_input": 0
+  },
+  "fixed_timings": {
+    "TextVQA_VAL": {
+      "1": {
+        "independent_parents": 8,
+        "repeats": 3,
+        "records_per_arm": 24,
+        "aggregation": "Within-question three-repeat median, then within-parent and across-parent median; one timing question per parent",
+        "arms": {
+          "rres20": {
+            "elapsed_ms": {
+              "n": 8,
+              "mean": 267.40491134114563,
+              "median": 266.86013117432594,
+              "min": 263.3229922503233,
+              "max": 272.5821379572153,
+              "p95": 271.888932865113,
+              "p99": 272.44349693879485,
+              "sum": 2139.239290729165
+            },
+            "first_token_ms": {
+              "n": 8,
+              "mean": 266.8959517031908,
+              "median": 266.36864989995956,
+              "min": 262.84406520426273,
+              "max": 272.09932915866375,
+              "p95": 271.4074526913464,
+              "p99": 271.9609538652003,
+              "sum": 2135.1676136255264
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "mean": 265.75616491027176,
+              "median": 265.222099609673,
+              "min": 261.83560863137245,
+              "max": 270.9705177694559,
+              "p95": 270.2760538086295,
+              "p99": 270.83162497729063,
+              "sum": 2126.049319282174
+            },
+            "vision_encoder_ms": {
+              "n": 8,
+              "mean": 166.24089431762695,
+              "median": 165.02835083007812,
+              "min": 162.8026885986328,
+              "max": 174.7230682373047,
+              "p95": 172.46013259887695,
+              "p99": 174.27048110961914,
+              "sum": 1329.9271545410156
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "mean": 16767694336,
+              "median": 16768453120.0,
+              "min": 16763358720,
+              "max": 16769875456,
+              "p95": 16769855385.600002,
+              "p99": 16769871441.92,
+              "sum": 134141554688
+            },
+            "generated_tokens": {
+              "n": 8,
+              "mean": 1,
+              "median": 1.0,
+              "min": 1,
+              "max": 1,
+              "p95": 1.0,
+              "p99": 1.0,
+              "sum": 8
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "mean": 243.75,
+              "median": 247.0,
+              "min": 234,
+              "max": 252,
+              "p95": 252.0,
+              "p99": 252.0,
+              "sum": 1950
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "mean": 243.75,
+              "median": 247.0,
+              "min": 234,
+              "max": 252,
+              "p95": 252.0,
+              "p99": 252.0,
+              "sum": 1950
+            }
+          },
+          "qk_targeted": {
+            "elapsed_ms": {
+              "n": 8,
+              "mean": 271.0824196692556,
+              "median": 270.6917291507125,
+              "min": 266.26201532781124,
+              "max": 277.8680194169283,
+              "p95": 276.5391762368381,
+              "p99": 277.60225078091025,
+              "sum": 2168.659357354045
+            },
+            "first_token_ms": {
+              "n": 8,
+              "mean": 270.6134656909853,
+              "median": 270.27719281613827,
+              "min": 265.73176123201847,
+              "max": 277.25826017558575,
+              "p95": 276.03307515382767,
+              "p99": 277.01322317123413,
+              "sum": 2164.9077255278826
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "mean": 269.36204242520034,
+              "median": 269.09549813717604,
+              "min": 264.3550932407379,
+              "max": 275.61243809759617,
+              "p95": 274.60737582296133,
+              "p99": 275.4114256426692,
+              "sum": 2154.8963394016027
+            },
+            "vision_encoder_ms": {
+              "n": 8,
+              "mean": 170.26675033569336,
+              "median": 169.28716278076172,
+              "min": 166.01394653320312,
+              "max": 176.99635314941406,
+              "p95": 175.95089797973634,
+              "p99": 176.78726211547854,
+              "sum": 1362.1340026855469
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "mean": 16832088064,
+              "median": 16832660992.0,
+              "min": 16827297280,
+              "max": 16835202560,
+              "p95": 16835182489.599998,
+              "p99": 16835198545.92,
+              "sum": 134656704512
+            },
+            "generated_tokens": {
+              "n": 8,
+              "mean": 1,
+              "median": 1.0,
+              "min": 1,
+              "max": 1,
+              "p95": 1.0,
+              "p99": 1.0,
+              "sum": 8
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "mean": 243.75,
+              "median": 247.0,
+              "min": 234,
+              "max": 252,
+              "p95": 252.0,
+              "p99": 252.0,
+              "sum": 1950
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "mean": 243.75,
+              "median": 247.0,
+              "min": 234,
+              "max": 252,
+              "p95": 252.0,
+              "p99": 252.0,
+              "sum": 1950
+            }
+          }
+        },
+        "paired": {
+          "elapsed_ms": {
+            "targeted_minus_rres": {
+              "n": 8,
+              "mean": 3.6775083281099796,
+              "median": 3.656669519841671,
+              "min": 1.4937147498130798,
+              "max": 6.468992680311203,
+              "p95": 6.054903753101825,
+              "p99": 6.3861748948693275,
+              "sum": 29.420066624879837
+            },
+            "paired_units": 8,
+            "ratio_of_medians_targeted_over_rres": 1.0143580757437445,
+            "per_unit_ratio": {
+              "n": 8,
+              "mean": 1.0137671903486052,
+              "median": 1.01370941836459,
+              "min": 1.0056415920884496,
+              "max": 1.0245286965558988,
+              "p95": 1.022730812495146,
+              "p99": 1.0241691197437484,
+              "sum": 8.110137522788841
+            },
+            "targeted_faster": 0,
+            "equal": 0,
+            "targeted_slower": 8,
+            "paired_parent_bootstrap_mean_difference_95ci_ms": [
+              2.5702069979161024,
+              4.766018915688616
+            ],
+            "bootstrap_repeats": 2000,
+            "multiplicity_adjusted": false,
+            "ci_scope": "Conditional eight-parent measurement panel; cannot remove the confounding from sequential arm blocks"
+          },
+          "first_token_ms": {
+            "targeted_minus_rres": {
+              "n": 8,
+              "mean": 3.7175139877945185,
+              "median": 3.741314634680748,
+              "min": 1.4326777309179306,
+              "max": 6.664244458079338,
+              "p95": 6.137384753674268,
+              "p99": 6.558872517198324,
+              "sum": 29.740111902356148
+            },
+            "paired_units": 8,
+            "ratio_of_medians_targeted_over_rres": 1.0146734344212303,
+            "per_unit_ratio": {
+              "n": 8,
+              "mean": 1.0139455607463026,
+              "median": 1.0140476421033895,
+              "min": 1.0054206685545013,
+              "max": 1.0253357628246083,
+              "p95": 1.02310415288327,
+              "p99": 1.0248894408363407,
+              "sum": 8.11156448597042
+            },
+            "targeted_faster": 0,
+            "equal": 0,
+            "targeted_slower": 8,
+            "paired_parent_bootstrap_mean_difference_95ci_ms": [
+              2.5970749149564654,
+              4.868414829252288
+            ],
+            "bootstrap_repeats": 2000,
+            "multiplicity_adjusted": false,
+            "ci_scope": "Conditional eight-parent measurement panel; cannot remove the confounding from sequential arm blocks"
+          },
+          "first_logits_ms": {
+            "targeted_minus_rres": {
+              "n": 8,
+              "mean": 3.6058775149285793,
+              "median": 3.7378668785095215,
+              "min": 1.1753067374229431,
+              "max": 6.610104814171791,
+              "p95": 5.921240244060754,
+              "p99": 6.472331900149584,
+              "sum": 28.847020119428635
+            },
+            "paired_units": 8,
+            "ratio_of_medians_targeted_over_rres": 1.0146043581330646,
+            "per_unit_ratio": {
+              "n": 8,
+              "mean": 1.0135842207548817,
+              "median": 1.014085029051428,
+              "min": 1.0044657940985453,
+              "max": 1.0252338060970183,
+              "p95": 1.0223977262988617,
+              "p99": 1.024666590137387,
+              "sum": 8.108673766039054
+            },
+            "targeted_faster": 0,
+            "equal": 0,
+            "targeted_slower": 8,
+            "paired_parent_bootstrap_mean_difference_95ci_ms": [
+              2.5319917185697705,
+              4.734137206105514
+            ],
+            "bootstrap_repeats": 2000,
+            "multiplicity_adjusted": false,
+            "ci_scope": "Conditional eight-parent measurement panel; cannot remove the confounding from sequential arm blocks"
+          },
+          "vision_encoder_ms": {
+            "targeted_minus_rres": {
+              "n": 8,
+              "mean": 4.025856018066406,
+              "median": 4.2163238525390625,
+              "min": 1.4120941162109375,
+              "max": 5.8152923583984375,
+              "p95": 5.793070220947266,
+              "p99": 5.810847930908203,
+              "sum": 32.20684814453125
+            },
+            "paired_units": 8,
+            "ratio_of_medians_targeted_over_rres": 1.0258065473554219,
+            "per_unit_ratio": {
+              "n": 8,
+              "mean": 1.024289234606005,
+              "median": 1.0256052364551553,
+              "min": 1.0085788470510868,
+              "max": 1.0356886774828362,
+              "p95": 1.0351622168922432,
+              "p99": 1.0355833853647176,
+              "sum": 8.19431387684804
+            },
+            "targeted_faster": 0,
+            "equal": 0,
+            "targeted_slower": 8,
+            "paired_parent_bootstrap_mean_difference_95ci_ms": [
+              3.027151346206665,
+              4.971780109405517
+            ],
+            "bootstrap_repeats": 2000,
+            "multiplicity_adjusted": false,
+            "ci_scope": "Conditional eight-parent measurement panel; cannot remove the confounding from sequential arm blocks"
+          }
+        }
+      },
+      "16": {
+        "independent_parents": 8,
+        "repeats": 3,
+        "records_per_arm": 24,
+        "aggregation": "Within-question three-repeat median, then within-parent and across-parent median; one timing question per parent",
+        "arms": {
+          "rres20": {
+            "elapsed_ms": {
+              "n": 8,
+              "mean": 830.6488441303372,
+              "median": 829.9026433378458,
+              "min": 819.288456812501,
+              "max": 838.8418480753899,
+              "p95": 838.2514301687479,
+              "p99": 838.7237644940615,
+              "sum": 6645.190753042698
+            },
+            "first_token_ms": {
+              "n": 8,
+              "mean": 267.4910859204829,
+              "median": 265.9018915146589,
+              "min": 260.4701165109873,
+              "max": 274.6713235974312,
+              "p95": 273.876865953207,
+              "p99": 274.51243206858635,
+              "sum": 2139.928687363863
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "mean": 266.3510872516781,
+              "median": 264.82350565493107,
+              "min": 259.479908272624,
+              "max": 273.5417317599058,
+              "p95": 272.7095243521035,
+              "p99": 273.37529027834535,
+              "sum": 2130.808698013425
+            },
+            "vision_encoder_ms": {
+              "n": 8,
+              "mean": 167.1101531982422,
+              "median": 166.1322250366211,
+              "min": 162.3889923095703,
+              "max": 175.8883819580078,
+              "p95": 173.89532165527345,
+              "p99": 175.48976989746095,
+              "sum": 1336.8812255859375
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "mean": 16767694336,
+              "median": 16768453120.0,
+              "min": 16763358720,
+              "max": 16769875456,
+              "p95": 16769855385.600002,
+              "p99": 16769871441.92,
+              "sum": 134141554688
+            },
+            "generated_tokens": {
+              "n": 8,
+              "mean": 16,
+              "median": 16.0,
+              "min": 16,
+              "max": 16,
+              "p95": 16.0,
+              "p99": 16.0,
+              "sum": 128
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "mean": 243.75,
+              "median": 247.0,
+              "min": 234,
+              "max": 252,
+              "p95": 252.0,
+              "p99": 252.0,
+              "sum": 1950
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "mean": 243.75,
+              "median": 247.0,
+              "min": 234,
+              "max": 252,
+              "p95": 252.0,
+              "p99": 252.0,
+              "sum": 1950
+            }
+          },
+          "qk_targeted": {
+            "elapsed_ms": {
+              "n": 8,
+              "mean": 836.890829494223,
+              "median": 835.9894715249538,
+              "min": 828.3772561699152,
+              "max": 846.3119994848967,
+              "p95": 844.1336819902062,
+              "p99": 845.8763359859586,
+              "sum": 6695.126635953784
+            },
+            "first_token_ms": {
+              "n": 8,
+              "mean": 272.2338601015508,
+              "median": 270.44792752712965,
+              "min": 268.2513799518347,
+              "max": 277.34305523335934,
+              "p95": 276.9432604312897,
+              "p99": 277.2630962729454,
+              "sum": 2177.8708808124065
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "mean": 270.9992313757539,
+              "median": 269.21827252954245,
+              "min": 267.1218551695347,
+              "max": 276.2129381299019,
+              "p95": 275.68237874656916,
+              "p99": 276.10682625323534,
+              "sum": 2167.993851006031
+            },
+            "vision_encoder_ms": {
+              "n": 8,
+              "mean": 171.11975860595703,
+              "median": 170.39666748046875,
+              "min": 168.24525451660156,
+              "max": 175.99693298339844,
+              "p95": 174.67941818237304,
+              "p99": 175.73343002319336,
+              "sum": 1368.9580688476562
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "mean": 16832088064,
+              "median": 16832660992.0,
+              "min": 16827297280,
+              "max": 16835202560,
+              "p95": 16835182489.599998,
+              "p99": 16835198545.92,
+              "sum": 134656704512
+            },
+            "generated_tokens": {
+              "n": 8,
+              "mean": 16,
+              "median": 16.0,
+              "min": 16,
+              "max": 16,
+              "p95": 16.0,
+              "p99": 16.0,
+              "sum": 128
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "mean": 243.75,
+              "median": 247.0,
+              "min": 234,
+              "max": 252,
+              "p95": 252.0,
+              "p99": 252.0,
+              "sum": 1950
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "mean": 243.75,
+              "median": 247.0,
+              "min": 234,
+              "max": 252,
+              "p95": 252.0,
+              "p99": 252.0,
+              "sum": 1950
+            }
+          }
+        },
+        "paired": {
+          "elapsed_ms": {
+            "targeted_minus_rres": {
+              "n": 8,
+              "mean": 6.24198536388576,
+              "median": 5.542036145925522,
+              "min": -0.0667031854391098,
+              "max": 14.892477542161942,
+              "p95": 14.358663093298674,
+              "p99": 14.785714652389288,
+              "sum": 49.93588291108608
+            },
+            "paired_units": 8,
+            "ratio_of_medians_targeted_over_rres": 1.0073343882393566,
+            "per_unit_ratio": {
+              "n": 8,
+              "mean": 1.0075394380391591,
+              "median": 1.0066778048571894,
+              "min": 0.9999194837687138,
+              "max": 1.018177331095451,
+              "p95": 1.017432147889524,
+              "p99": 1.0180282944542656,
+              "sum": 8.060315504313273
+            },
+            "targeted_faster": 1,
+            "equal": 0,
+            "targeted_slower": 7,
+            "paired_parent_bootstrap_mean_difference_95ci_ms": [
+              2.8569744899868965,
+              9.817644255235791
+            ],
+            "bootstrap_repeats": 2000,
+            "multiplicity_adjusted": false,
+            "ci_scope": "Conditional eight-parent measurement panel; cannot remove the confounding from sequential arm blocks"
+          },
+          "first_token_ms": {
+            "targeted_minus_rres": {
+              "n": 8,
+              "mean": 4.742774181067944,
+              "median": 4.307083785533905,
+              "min": 2.6716049760580063,
+              "max": 7.781263440847397,
+              "p95": 7.51380631700158,
+              "p99": 7.727772016078234,
+              "sum": 37.94219344854355
+            },
+            "paired_units": 8,
+            "ratio_of_medians_targeted_over_rres": 1.017096666693776,
+            "per_unit_ratio": {
+              "n": 8,
+              "mean": 1.0178425116274912,
+              "median": 1.0161982554289322,
+              "min": 1.009727013366142,
+              "max": 1.0298739200683666,
+              "p95": 1.0287605786588776,
+              "p99": 1.0296512517864689,
+              "sum": 8.14274009301993
+            },
+            "targeted_faster": 0,
+            "equal": 0,
+            "targeted_slower": 8,
+            "paired_parent_bootstrap_mean_difference_95ci_ms": [
+              3.5551448818296194,
+              5.955577170243487
+            ],
+            "bootstrap_repeats": 2000,
+            "multiplicity_adjusted": false,
+            "ci_scope": "Conditional eight-parent measurement panel; cannot remove the confounding from sequential arm blocks"
+          },
+          "first_logits_ms": {
+            "targeted_minus_rres": {
+              "n": 8,
+              "mean": 4.64814412407577,
+              "median": 4.254511557519436,
+              "min": 2.671206369996071,
+              "max": 7.641946896910667,
+              "p95": 7.427263818681239,
+              "p99": 7.599010281264782,
+              "sum": 37.18515299260616
+            },
+            "paired_units": 8,
+            "ratio_of_medians_targeted_over_rres": 1.016595078536336,
+            "per_unit_ratio": {
+              "n": 8,
+              "mean": 1.017562315826671,
+              "median": 1.0160659612453937,
+              "min": 1.009765260871934,
+              "max": 1.0294510158716474,
+              "p95": 1.028541950308644,
+              "p99": 1.0292692027590467,
+              "sum": 8.140498526613367
+            },
+            "targeted_faster": 0,
+            "equal": 0,
+            "targeted_slower": 8,
+            "paired_parent_bootstrap_mean_difference_95ci_ms": [
+              3.4966612001881003,
+              5.855415464611723
+            ],
+            "bootstrap_repeats": 2000,
+            "multiplicity_adjusted": false,
+            "ci_scope": "Conditional eight-parent measurement panel; cannot remove the confounding from sequential arm blocks"
+          },
+          "vision_encoder_ms": {
+            "targeted_minus_rres": {
+              "n": 8,
+              "mean": 4.009605407714844,
+              "median": 4.2270660400390625,
+              "min": 0.108551025390625,
+              "max": 7.1556396484375,
+              "p95": 6.786835479736327,
+              "p99": 7.081878814697266,
+              "sum": 32.07684326171875
+            },
+            "paired_units": 8,
+            "ratio_of_medians_targeted_over_rres": 1.0256689660474219,
+            "per_unit_ratio": {
+              "n": 8,
+              "mean": 1.0243142840373116,
+              "median": 1.0255092054793158,
+              "min": 1.0006171585876351,
+              "max": 1.043905318086798,
+              "p95": 1.0413938159233784,
+              "p99": 1.0434030176541143,
+              "sum": 8.194514272298493
+            },
+            "targeted_faster": 0,
+            "equal": 0,
+            "targeted_slower": 8,
+            "paired_parent_bootstrap_mean_difference_95ci_ms": [
+              2.230806350708008,
+              5.548432588577269
+            ],
+            "bootstrap_repeats": 2000,
+            "multiplicity_adjusted": false,
+            "ci_scope": "Conditional eight-parent measurement panel; cannot remove the confounding from sequential arm blocks"
+          }
+        }
+      }
+    },
+    "ChartQA_TEST": {
+      "1": {
+        "independent_parents": 8,
+        "repeats": 3,
+        "records_per_arm": 24,
+        "aggregation": "Within-question three-repeat median, then within-parent and across-parent median; one timing question per parent",
+        "arms": {
+          "rres20": {
+            "elapsed_ms": {
+              "n": 8,
+              "mean": 262.7646471373737,
+              "median": 262.76219356805086,
+              "min": 259.36018116772175,
+              "max": 265.9347429871559,
+              "p95": 265.5718458816409,
+              "p99": 265.8621635660529,
+              "sum": 2102.1171770989895
+            },
+            "first_token_ms": {
+              "n": 8,
+              "mean": 262.2749377042055,
+              "median": 262.25652266293764,
+              "min": 258.7581016123295,
+              "max": 265.4323000460863,
+              "p95": 265.074272826314,
+              "p99": 265.36069460213184,
+              "sum": 2098.199501633644
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "mean": 261.1000589095056,
+              "median": 260.9978970140219,
+              "min": 257.5267646461725,
+              "max": 264.16476257145405,
+              "p95": 263.8557647354901,
+              "p99": 264.10296300426126,
+              "sum": 2088.800471276045
+            },
+            "vision_encoder_ms": {
+              "n": 8,
+              "mean": 166.16749954223633,
+              "median": 166.8392105102539,
+              "min": 162.334716796875,
+              "max": 168.9528350830078,
+              "p95": 168.44453506469725,
+              "p99": 168.8511750793457,
+              "sum": 1329.3399963378906
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "mean": 16770727296,
+              "median": 16770411008.0,
+              "min": 16768603648,
+              "max": 16772941312,
+              "p95": 16772561766.400002,
+              "p99": 16772865402.880001,
+              "sum": 134165818368
+            },
+            "generated_tokens": {
+              "n": 8,
+              "mean": 1,
+              "median": 1.0,
+              "min": 1,
+              "max": 1,
+              "p95": 1.0,
+              "p99": 1.0,
+              "sum": 8
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "mean": 247,
+              "median": 247.0,
+              "min": 247,
+              "max": 247,
+              "p95": 247.0,
+              "p99": 247.0,
+              "sum": 1976
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "mean": 247,
+              "median": 247.0,
+              "min": 247,
+              "max": 247,
+              "p95": 247.0,
+              "p99": 247.0,
+              "sum": 1976
+            }
+          },
+          "qk_targeted": {
+            "elapsed_ms": {
+              "n": 8,
+              "mean": 268.5909846331924,
+              "median": 268.86984053999186,
+              "min": 264.57219384610653,
+              "max": 272.1420079469681,
+              "p95": 271.91691556945443,
+              "p99": 272.09698947146535,
+              "sum": 2148.7278770655394
+            },
+            "first_token_ms": {
+              "n": 8,
+              "mean": 268.1009788066149,
+              "median": 268.3855975046754,
+              "min": 264.13312181830406,
+              "max": 271.3980581611395,
+              "p95": 271.2626942433417,
+              "p99": 271.3709853775799,
+              "sum": 2144.807830452919
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "mean": 266.77615637890995,
+              "median": 267.04594772309065,
+              "min": 262.5611238181591,
+              "max": 269.870400428772,
+              "p95": 269.7727367281914,
+              "p99": 269.85086768865585,
+              "sum": 2134.2092510312796
+            },
+            "vision_encoder_ms": {
+              "n": 8,
+              "mean": 170.9159698486328,
+              "median": 170.4975357055664,
+              "min": 169.60409545898438,
+              "max": 173.7717742919922,
+              "p95": 173.26786422729492,
+              "p99": 173.6709922790527,
+              "sum": 1367.3277587890625
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "mean": 16834935168,
+              "median": 16834618880.0,
+              "min": 16832811520,
+              "max": 16837149184,
+              "p95": 16836769638.4,
+              "p99": 16837073274.88,
+              "sum": 134679481344
+            },
+            "generated_tokens": {
+              "n": 8,
+              "mean": 1,
+              "median": 1.0,
+              "min": 1,
+              "max": 1,
+              "p95": 1.0,
+              "p99": 1.0,
+              "sum": 8
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "mean": 247,
+              "median": 247.0,
+              "min": 247,
+              "max": 247,
+              "p95": 247.0,
+              "p99": 247.0,
+              "sum": 1976
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "mean": 247,
+              "median": 247.0,
+              "min": 247,
+              "max": 247,
+              "p95": 247.0,
+              "p99": 247.0,
+              "sum": 1976
+            }
+          }
+        },
+        "paired": {
+          "elapsed_ms": {
+            "targeted_minus_rres": {
+              "n": 8,
+              "mean": 5.826337495818734,
+              "median": 4.6740323305130005,
+              "min": 2.603486180305481,
+              "max": 11.778220534324646,
+              "p95": 11.219957564026117,
+              "p99": 11.66656794026494,
+              "sum": 46.61069996654987
+            },
+            "paired_units": 8,
+            "ratio_of_medians_targeted_over_rres": 1.0232440096842137,
+            "per_unit_ratio": {
+              "n": 8,
+              "mean": 1.0222346080961082,
+              "median": 1.0176604479475162,
+              "min": 1.0099381571314494,
+              "max": 1.045237552623467,
+              "p95": 1.043146357567058,
+              "p99": 1.0448193136121853,
+              "sum": 8.177876864768866
+            },
+            "targeted_faster": 0,
+            "equal": 0,
+            "targeted_slower": 8,
+            "paired_parent_bootstrap_mean_difference_95ci_ms": [
+              3.768141445470974,
+              8.211926359217614
+            ],
+            "bootstrap_repeats": 2000,
+            "multiplicity_adjusted": false,
+            "ci_scope": "Conditional eight-parent measurement panel; cannot remove the confounding from sequential arm blocks"
+          },
+          "first_token_ms": {
+            "targeted_minus_rres": {
+              "n": 8,
+              "mean": 5.826041102409363,
+              "median": 4.788809455931187,
+              "min": 2.6585422456264496,
+              "max": 11.536281555891037,
+              "p95": 11.104161012917757,
+              "p99": 11.449857447296381,
+              "sum": 46.6083288192749
+            },
+            "paired_units": 8,
+            "ratio_of_medians_targeted_over_rres": 1.023370533474262,
+            "per_unit_ratio": {
+              "n": 8,
+              "mean": 1.0222762275840478,
+              "median": 1.0181562496027796,
+              "min": 1.0101674979264572,
+              "max": 1.044393914744205,
+              "p95": 1.0427902092692913,
+              "p99": 1.0440731736492221,
+              "sum": 8.178209820672382
+            },
+            "targeted_faster": 0,
+            "equal": 0,
+            "targeted_slower": 8,
+            "paired_parent_bootstrap_mean_difference_95ci_ms": [
+              3.795291611459106,
+              8.117376564769065
+            ],
+            "bootstrap_repeats": 2000,
+            "multiplicity_adjusted": false,
+            "ci_scope": "Conditional eight-parent measurement panel; cannot remove the confounding from sequential arm blocks"
+          },
+          "first_logits_ms": {
+            "targeted_minus_rres": {
+              "n": 8,
+              "mean": 5.67609746940434,
+              "median": 4.85615711659193,
+              "min": 2.2265445441007614,
+              "max": 10.82368940114975,
+              "p95": 10.600461531430483,
+              "p99": 10.779043827205896,
+              "sum": 45.40877975523472
+            },
+            "paired_units": 8,
+            "ratio_of_medians_targeted_over_rres": 1.0231727947936065,
+            "per_unit_ratio": {
+              "n": 8,
+              "mean": 1.0217981363490547,
+              "median": 1.0185408826871987,
+              "min": 1.008552626970683,
+              "max": 1.0418278269552896,
+              "p95": 1.0410315551138363,
+              "p99": 1.041668572586999,
+              "sum": 8.174385090792438
+            },
+            "targeted_faster": 0,
+            "equal": 0,
+            "targeted_slower": 8,
+            "paired_parent_bootstrap_mean_difference_95ci_ms": [
+              3.6778950539883226,
+              7.8718856908380985
+            ],
+            "bootstrap_repeats": 2000,
+            "multiplicity_adjusted": false,
+            "ci_scope": "Conditional eight-parent measurement panel; cannot remove the confounding from sequential arm blocks"
+          },
+          "vision_encoder_ms": {
+            "targeted_minus_rres": {
+              "n": 8,
+              "mean": 4.748470306396484,
+              "median": 4.319236755371094,
+              "min": 2.4463348388671875,
+              "max": 7.90631103515625,
+              "p95": 7.889103698730469,
+              "p99": 7.902869567871093,
+              "sum": 37.987762451171875
+            },
+            "paired_units": 8,
+            "ratio_of_medians_targeted_over_rres": 1.0219272506991854,
+            "per_unit_ratio": {
+              "n": 8,
+              "mean": 1.0286858260287635,
+              "median": 1.0260262747739068,
+              "min": 1.0146348864078572,
+              "max": 1.048703759683452,
+              "p95": 1.048377331101316,
+              "p99": 1.048638473967025,
+              "sum": 8.229486608230108
+            },
+            "targeted_faster": 0,
+            "equal": 0,
+            "targeted_slower": 8,
+            "paired_parent_bootstrap_mean_difference_95ci_ms": [
+              3.4489262104034424,
+              6.191106796264648
+            ],
+            "bootstrap_repeats": 2000,
+            "multiplicity_adjusted": false,
+            "ci_scope": "Conditional eight-parent measurement panel; cannot remove the confounding from sequential arm blocks"
+          }
+        }
+      },
+      "16": {
+        "independent_parents": 8,
+        "repeats": 3,
+        "records_per_arm": 24,
+        "aggregation": "Within-question three-repeat median, then within-parent and across-parent median; one timing question per parent",
+        "arms": {
+          "rres20": {
+            "elapsed_ms": {
+              "n": 8,
+              "mean": 829.4805558398366,
+              "median": 830.2092859521508,
+              "min": 827.0020000636578,
+              "max": 831.050330772996,
+              "p95": 830.959221534431,
+              "p99": 831.032108925283,
+              "sum": 6635.844446718693
+            },
+            "first_token_ms": {
+              "n": 8,
+              "mean": 265.44710784219205,
+              "median": 265.3551371768117,
+              "min": 263.6709436774254,
+              "max": 268.27876828610897,
+              "p95": 267.77422269806266,
+              "p99": 268.1778591684997,
+              "sum": 2123.5768627375364
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "mean": 264.2468560952693,
+              "median": 264.23818059265614,
+              "min": 262.3036541044712,
+              "max": 267.0649103820324,
+              "p95": 266.5852038189769,
+              "p99": 266.9689690694213,
+              "sum": 2113.9748487621546
+            },
+            "vision_encoder_ms": {
+              "n": 8,
+              "mean": 169.3123378753662,
+              "median": 169.6737289428711,
+              "min": 167.04307556152344,
+              "max": 171.7992706298828,
+              "p95": 171.46211471557618,
+              "p99": 171.73183944702149,
+              "sum": 1354.4987030029297
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "mean": 16770727296,
+              "median": 16770411008.0,
+              "min": 16768603648,
+              "max": 16772941312,
+              "p95": 16772561766.400002,
+              "p99": 16772865402.880001,
+              "sum": 134165818368
+            },
+            "generated_tokens": {
+              "n": 8,
+              "mean": 16,
+              "median": 16.0,
+              "min": 16,
+              "max": 16,
+              "p95": 16.0,
+              "p99": 16.0,
+              "sum": 128
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "mean": 247,
+              "median": 247.0,
+              "min": 247,
+              "max": 247,
+              "p95": 247.0,
+              "p99": 247.0,
+              "sum": 1976
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "mean": 247,
+              "median": 247.0,
+              "min": 247,
+              "max": 247,
+              "p95": 247.0,
+              "p99": 247.0,
+              "sum": 1976
+            }
+          },
+          "qk_targeted": {
+            "elapsed_ms": {
+              "n": 8,
+              "mean": 833.8795192539692,
+              "median": 834.2957533895969,
+              "min": 831.9687489420176,
+              "max": 835.4588001966476,
+              "p95": 835.3070546872914,
+              "p99": 835.4284510947764,
+              "sum": 6671.0361540317535
+            },
+            "first_token_ms": {
+              "n": 8,
+              "mean": 269.0217245835811,
+              "median": 268.6763424426317,
+              "min": 266.67873933911324,
+              "max": 271.3032513856888,
+              "p95": 271.27228947356343,
+              "p99": 271.2970590032637,
+              "sum": 2152.1737966686487
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "mean": 267.86065311171114,
+              "median": 267.6123520359397,
+              "min": 265.2579974383116,
+              "max": 270.1719831675291,
+              "p95": 270.0694717466831,
+              "p99": 270.1514808833599,
+              "sum": 2142.885224893689
+            },
+            "vision_encoder_ms": {
+              "n": 8,
+              "mean": 171.98553466796875,
+              "median": 171.33209228515625,
+              "min": 170.5021514892578,
+              "max": 175.23097229003906,
+              "p95": 174.43353347778321,
+              "p99": 175.07148452758787,
+              "sum": 1375.88427734375
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "mean": 16834935168,
+              "median": 16834618880.0,
+              "min": 16832811520,
+              "max": 16837149184,
+              "p95": 16836769638.4,
+              "p99": 16837073274.88,
+              "sum": 134679481344
+            },
+            "generated_tokens": {
+              "n": 8,
+              "mean": 16,
+              "median": 16.0,
+              "min": 16,
+              "max": 16,
+              "p95": 16.0,
+              "p99": 16.0,
+              "sum": 128
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "mean": 247,
+              "median": 247.0,
+              "min": 247,
+              "max": 247,
+              "p95": 247.0,
+              "p99": 247.0,
+              "sum": 1976
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "mean": 247,
+              "median": 247.0,
+              "min": 247,
+              "max": 247,
+              "p95": 247.0,
+              "p99": 247.0,
+              "sum": 1976
+            }
+          }
+        },
+        "paired": {
+          "elapsed_ms": {
+            "targeted_minus_rres": {
+              "n": 8,
+              "mean": 4.398963414132595,
+              "median": 4.123569466173649,
+              "min": 2.414584159851074,
+              "max": 8.331907913088799,
+              "p95": 7.317640446126459,
+              "p99": 8.12905441969633,
+              "sum": 35.19170731306076
+            },
+            "paired_units": 8,
+            "ratio_of_medians_targeted_over_rres": 1.0049222135991402,
+            "per_unit_ratio": {
+              "n": 8,
+              "mean": 1.0053059847811556,
+              "median": 1.0049653582554297,
+              "min": 1.0029081181732233,
+              "max": 1.010073312802206,
+              "p95": 1.0088474062875359,
+              "p99": 1.0098281314992719,
+              "sum": 8.042447878249245
+            },
+            "targeted_faster": 0,
+            "equal": 0,
+            "targeted_slower": 8,
+            "paired_parent_bootstrap_mean_difference_95ci_ms": [
+              3.3660509041510522,
+              5.684118956560267
+            ],
+            "bootstrap_repeats": 2000,
+            "multiplicity_adjusted": false,
+            "ci_scope": "Conditional eight-parent measurement panel; cannot remove the confounding from sequential arm blocks"
+          },
+          "first_token_ms": {
+            "targeted_minus_rres": {
+              "n": 8,
+              "mean": 3.574616741389036,
+              "median": 3.3863605931401253,
+              "min": 0.5360431969165802,
+              "max": 7.632307708263397,
+              "p95": 7.0428931154310686,
+              "p99": 7.514424789696932,
+              "sum": 28.59693393111229
+            },
+            "paired_units": 8,
+            "ratio_of_medians_targeted_over_rres": 1.01251607676096,
+            "per_unit_ratio": {
+              "n": 8,
+              "mean": 1.0134969052807457,
+              "median": 1.0127668101178633,
+              "min": 1.0019980828163968,
+              "max": 1.0289463359208846,
+              "p95": 1.0266634253394384,
+              "p99": 1.0284897538045954,
+              "sum": 8.107975242245965
+            },
+            "targeted_faster": 0,
+            "equal": 0,
+            "targeted_slower": 8,
+            "paired_parent_bootstrap_mean_difference_95ci_ms": [
+              2.1128705178853124,
+              5.117726518074049
+            ],
+            "bootstrap_repeats": 2000,
+            "multiplicity_adjusted": false,
+            "ci_scope": "Conditional eight-parent measurement panel; cannot remove the confounding from sequential arm blocks"
+          },
+          "first_logits_ms": {
+            "targeted_minus_rres": {
+              "n": 8,
+              "mean": 3.613797016441822,
+              "median": 3.573937341570854,
+              "min": 0.6231088191270828,
+              "max": 7.8683290630578995,
+              "p95": 7.117336615920065,
+              "p99": 7.718130573630332,
+              "sum": 28.910376131534576
+            },
+            "paired_units": 8,
+            "ratio_of_medians_targeted_over_rres": 1.0127694318652802,
+            "per_unit_ratio": {
+              "n": 8,
+              "mean": 1.01370859763306,
+              "median": 1.0135393305456608,
+              "min": 1.002333173677649,
+              "max": 1.0299970242119618,
+              "p95": 1.0270804006441443,
+              "p99": 1.0294136994983984,
+              "sum": 8.10966878106448
+            },
+            "targeted_faster": 0,
+            "equal": 0,
+            "targeted_slower": 8,
+            "paired_parent_bootstrap_mean_difference_95ci_ms": [
+              2.100023371167481,
+              5.1810659526381615
+            ],
+            "bootstrap_repeats": 2000,
+            "multiplicity_adjusted": false,
+            "ci_scope": "Conditional eight-parent measurement panel; cannot remove the confounding from sequential arm blocks"
+          },
+          "vision_encoder_ms": {
+            "targeted_minus_rres": {
+              "n": 8,
+              "mean": 2.673196792602539,
+              "median": 1.6537551879882812,
+              "min": 0.084991455078125,
+              "max": 7.8509979248046875,
+              "p95": 6.670821380615233,
+              "p99": 7.614962615966796,
+              "sum": 21.385574340820312
+            },
+            "paired_units": 8,
+            "ratio_of_medians_targeted_over_rres": 1.0097738368374254,
+            "per_unit_ratio": {
+              "n": 8,
+              "mean": 1.015909061449967,
+              "median": 1.0097474820546952,
+              "min": 1.0004975032837897,
+              "max": 1.046905240334625,
+              "p95": 1.039829960271161,
+              "p99": 1.0454901843219322,
+              "sum": 8.127272491599737
+            },
+            "targeted_faster": 0,
+            "equal": 0,
+            "targeted_slower": 8,
+            "paired_parent_bootstrap_mean_difference_95ci_ms": [
+              1.1106074810028077,
+              4.539427137374878
+            ],
+            "bootstrap_repeats": 2000,
+            "multiplicity_adjusted": false,
+            "ci_scope": "Conditional eight-parent measurement panel; cannot remove the confounding from sequential arm blocks"
+          }
+        }
+      }
+    },
+    "RealWorldQA": {
+      "1": {
+        "independent_parents": 8,
+        "repeats": 3,
+        "records_per_arm": 24,
+        "aggregation": "Within-question three-repeat median, then within-parent and across-parent median; one timing question per parent",
+        "arms": {
+          "rres20": {
+            "elapsed_ms": {
+              "n": 8,
+              "mean": 349.77205912582576,
+              "median": 360.7259038835764,
+              "min": 263.285867869854,
+              "max": 448.9222280681133,
+              "p95": 422.5955651141703,
+              "p99": 443.6568954773247,
+              "sum": 2798.176473006606
+            },
+            "first_token_ms": {
+              "n": 8,
+              "mean": 349.27341574802995,
+              "median": 360.2797342464328,
+              "min": 262.89104484021664,
+              "max": 448.3581632375717,
+              "p95": 422.00918225571513,
+              "p99": 443.0883670412004,
+              "sum": 2794.1873259842396
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "mean": 347.9430468287319,
+              "median": 359.0857507660985,
+              "min": 261.5800276398659,
+              "max": 446.66515477001667,
+              "p95": 420.3636098653078,
+              "p99": 441.4048457890749,
+              "sum": 2783.544374629855
+            },
+            "vision_encoder_ms": {
+              "n": 8,
+              "mean": 206.32461738586426,
+              "median": 210.30916595458984,
+              "min": 161.9371795654297,
+              "max": 272.7989196777344,
+              "p95": 251.85682220458983,
+              "p99": 268.61050018310544,
+              "sum": 1650.596939086914
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "mean": 16809947584,
+              "median": 16813529088.0,
+              "min": 16777014784,
+              "max": 16850231808,
+              "p95": 16838018432.0,
+              "p99": 16847789132.8,
+              "sum": 134479580672
+            },
+            "generated_tokens": {
+              "n": 8,
+              "mean": 1,
+              "median": 1.0,
+              "min": 1,
+              "max": 1,
+              "p95": 1.0,
+              "p99": 1.0,
+              "sum": 8
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "mean": 328.125,
+              "median": 345.0,
+              "min": 234,
+              "max": 432,
+              "p95": 401.54999999999995,
+              "p99": 425.90999999999997,
+              "sum": 2625
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "mean": 328.125,
+              "median": 345.0,
+              "min": 234,
+              "max": 432,
+              "p95": 401.54999999999995,
+              "p99": 425.90999999999997,
+              "sum": 2625
+            }
+          },
+          "qk_targeted": {
+            "elapsed_ms": {
+              "n": 8,
+              "mean": 349.80546310544014,
+              "median": 360.638995654881,
+              "min": 270.7620598375797,
+              "max": 444.0161008387804,
+              "p95": 415.924877487123,
+              "p99": 438.3978561684489,
+              "sum": 2798.443704843521
+            },
+            "first_token_ms": {
+              "n": 8,
+              "mean": 349.2732939776033,
+              "median": 360.13318225741386,
+              "min": 270.38045041263103,
+              "max": 443.46800073981285,
+              "p95": 415.3994644060731,
+              "p99": 437.8542934730649,
+              "sum": 2794.1863518208265
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "mean": 348.03108405321836,
+              "median": 358.8429046794772,
+              "min": 269.0929174423218,
+              "max": 442.1260096132755,
+              "p95": 414.1127767972648,
+              "p99": 436.5233630500734,
+              "sum": 2784.248672425747
+            },
+            "vision_encoder_ms": {
+              "n": 8,
+              "mean": 208.69081497192383,
+              "median": 211.10887145996094,
+              "min": 167.03794860839844,
+              "max": 273.5964050292969,
+              "p95": 252.981957244873,
+              "p99": 269.4735154724121,
+              "sum": 1669.5265197753906
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "mean": 16874491136,
+              "median": 16878393856.0,
+              "min": 16840953344,
+              "max": 16914379264,
+              "p95": 16902416947.2,
+              "p99": 16911986800.64,
+              "sum": 134995929088
+            },
+            "generated_tokens": {
+              "n": 8,
+              "mean": 1,
+              "median": 1.0,
+              "min": 1,
+              "max": 1,
+              "p95": 1.0,
+              "p99": 1.0,
+              "sum": 8
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "mean": 328.125,
+              "median": 345.0,
+              "min": 234,
+              "max": 432,
+              "p95": 401.54999999999995,
+              "p99": 425.90999999999997,
+              "sum": 2625
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "mean": 328.125,
+              "median": 345.0,
+              "min": 234,
+              "max": 432,
+              "p95": 401.54999999999995,
+              "p99": 425.90999999999997,
+              "sum": 2625
+            }
+          }
+        },
+        "paired": {
+          "elapsed_ms": {
+            "targeted_minus_rres": {
+              "n": 8,
+              "mean": 0.03340397961437702,
+              "median": 0.32539572566747665,
+              "min": -12.974351644515991,
+              "max": 11.618297547101974,
+              "p95": 9.345793724060055,
+              "p99": 11.16379678249359,
+              "sum": 0.2672318369150162
+            },
+            "paired_units": 8,
+            "ratio_of_medians_targeted_over_rres": 0.9997590740566182,
+            "per_unit_ratio": {
+              "n": 8,
+              "mean": 1.0023572741720486,
+              "median": 1.000904410909234,
+              "min": 0.9652816674970743,
+              "max": 1.0441280712903476,
+              "p95": 1.0336853380553273,
+              "p99": 1.0420395246433436,
+              "sum": 8.018858193376388
+            },
+            "targeted_faster": 4,
+            "equal": 0,
+            "targeted_slower": 4,
+            "paired_parent_bootstrap_mean_difference_95ci_ms": [
+              -4.942602652590722,
+              4.588230513036251
+            ],
+            "bootstrap_repeats": 2000,
+            "multiplicity_adjusted": false,
+            "ci_scope": "Conditional eight-parent measurement panel; cannot remove the confounding from sequential arm blocks"
+          },
+          "first_token_ms": {
+            "targeted_minus_rres": {
+              "n": 8,
+              "mean": -0.00012177042663097382,
+              "median": 0.11048652231693268,
+              "min": -12.884888797998428,
+              "max": 11.586196720600128,
+              "p95": 9.322431962937113,
+              "p99": 11.133443769067524,
+              "sum": -0.0009741634130477905
+            },
+            "paired_units": 8,
+            "ratio_of_medians_targeted_over_rres": 0.9995932272201614,
+            "per_unit_ratio": {
+              "n": 8,
+              "mean": 1.0022825409734246,
+              "median": 1.000314043843469,
+              "min": 0.9654630400059944,
+              "max": 1.044072238092561,
+              "p95": 1.0336487268151977,
+              "p99": 1.0419875358370883,
+              "sum": 8.018260327787397
+            },
+            "targeted_faster": 4,
+            "equal": 0,
+            "targeted_slower": 4,
+            "paired_parent_bootstrap_mean_difference_95ci_ms": [
+              -4.945039952872321,
+              4.595402179984371
+            ],
+            "bootstrap_repeats": 2000,
+            "multiplicity_adjusted": false,
+            "ci_scope": "Conditional eight-parent measurement panel; cannot remove the confounding from sequential arm blocks"
+          },
+          "first_logits_ms": {
+            "targeted_minus_rres": {
+              "n": 8,
+              "mean": 0.08803722448647022,
+              "median": 0.1286715269088745,
+              "min": -12.824766337871552,
+              "max": 11.559555307030678,
+              "p95": 9.278883505612608,
+              "p99": 11.103420946747063,
+              "sum": 0.7042977958917618
+            },
+            "paired_units": 8,
+            "ratio_of_medians_targeted_over_rres": 0.9993237100439013,
+            "per_unit_ratio": {
+              "n": 8,
+              "mean": 1.0025357435012556,
+              "median": 1.0003654807893416,
+              "min": 0.9654800834535158,
+              "max": 1.0441912764186472,
+              "p95": 1.0336681694980827,
+              "p99": 1.0420866550345342,
+              "sum": 8.020285948010045
+            },
+            "targeted_faster": 4,
+            "equal": 0,
+            "targeted_slower": 4,
+            "paired_parent_bootstrap_mean_difference_95ci_ms": [
+              -4.812901915283874,
+              4.635291593149304
+            ],
+            "bootstrap_repeats": 2000,
+            "multiplicity_adjusted": false,
+            "ci_scope": "Conditional eight-parent measurement panel; cannot remove the confounding from sequential arm blocks"
+          },
+          "vision_encoder_ms": {
+            "targeted_minus_rres": {
+              "n": 8,
+              "mean": 2.3661975860595703,
+              "median": 1.9174346923828125,
+              "min": -2.5610198974609375,
+              "max": 7.0115509033203125,
+              "p95": 6.526914978027342,
+              "p99": 6.914623718261718,
+              "sum": 18.929580688476562
+            },
+            "paired_units": 8,
+            "ratio_of_medians_targeted_over_rres": 1.0038025233077277,
+            "per_unit_ratio": {
+              "n": 8,
+              "mean": 1.0131260322533389,
+              "median": 1.0091996092745417,
+              "min": 0.9879744199829875,
+              "max": 1.0432979685217214,
+              "p95": 1.037563474215452,
+              "p99": 1.0421510696604677,
+              "sum": 8.10500825802671
+            },
+            "targeted_faster": 1,
+            "equal": 0,
+            "targeted_slower": 7,
+            "paired_parent_bootstrap_mean_difference_95ci_ms": [
+              0.22287583351135257,
+              4.369889116287231
+            ],
+            "bootstrap_repeats": 2000,
+            "multiplicity_adjusted": false,
+            "ci_scope": "Conditional eight-parent measurement panel; cannot remove the confounding from sequential arm blocks"
+          }
+        }
+      },
+      "16": {
+        "independent_parents": 8,
+        "repeats": 3,
+        "records_per_arm": 24,
+        "aggregation": "Within-question three-repeat median, then within-parent and across-parent median; one timing question per parent",
+        "arms": {
+          "rres20": {
+            "elapsed_ms": {
+              "n": 8,
+              "mean": 913.4168962482363,
+              "median": 928.1499795615673,
+              "min": 821.2477322667837,
+              "max": 1006.1841197311878,
+              "p95": 980.4972495883703,
+              "p99": 1001.0467457026242,
+              "sum": 7307.33516998589
+            },
+            "first_token_ms": {
+              "n": 8,
+              "mean": 345.5789319705218,
+              "median": 360.58597173541784,
+              "min": 251.5381183475256,
+              "max": 439.25128132104874,
+              "p95": 412.84797536209226,
+              "p99": 433.97062012925744,
+              "sum": 2764.6314557641745
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "mean": 344.37216236256063,
+              "median": 359.5157666131854,
+              "min": 250.17207860946655,
+              "max": 437.6485124230385,
+              "p95": 411.4242552779615,
+              "p99": 432.4036609940231,
+              "sum": 2754.977298900485
+            },
+            "vision_encoder_ms": {
+              "n": 8,
+              "mean": 205.51418113708496,
+              "median": 210.80831909179688,
+              "min": 151.7156524658203,
+              "max": 267.65618896484375,
+              "p95": 248.37893066406247,
+              "p99": 263.80073730468746,
+              "sum": 1644.1134490966797
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "mean": 16809947584,
+              "median": 16813529088.0,
+              "min": 16777014784,
+              "max": 16850231808,
+              "p95": 16838018432.0,
+              "p99": 16847789132.8,
+              "sum": 134479580672
+            },
+            "generated_tokens": {
+              "n": 8,
+              "mean": 16,
+              "median": 16.0,
+              "min": 16,
+              "max": 16,
+              "p95": 16.0,
+              "p99": 16.0,
+              "sum": 128
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "mean": 328.125,
+              "median": 345.0,
+              "min": 234,
+              "max": 432,
+              "p95": 401.54999999999995,
+              "p99": 425.90999999999997,
+              "sum": 2625
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "mean": 328.125,
+              "median": 345.0,
+              "min": 234,
+              "max": 432,
+              "p95": 401.54999999999995,
+              "p99": 425.90999999999997,
+              "sum": 2625
+            }
+          },
+          "qk_targeted": {
+            "elapsed_ms": {
+              "n": 8,
+              "mean": 921.5701266657561,
+              "median": 935.2021720260382,
+              "min": 837.9891682416201,
+              "max": 1011.9300987571478,
+              "p95": 987.3139437288046,
+              "p99": 1007.006867751479,
+              "sum": 7372.561013326049
+            },
+            "first_token_ms": {
+              "n": 8,
+              "mean": 350.92483344487846,
+              "median": 364.8080378770828,
+              "min": 267.6500864326954,
+              "max": 439.33895975351334,
+              "p95": 414.93359645828605,
+              "p99": 434.4578870944679,
+              "sum": 2807.3986675590277
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "mean": 349.6096720919013,
+              "median": 363.69807086884975,
+              "min": 266.4237208664417,
+              "max": 438.23395669460297,
+              "p95": 413.7188097462058,
+              "p99": 433.33092730492353,
+              "sum": 2796.8773767352104
+            },
+            "vision_encoder_ms": {
+              "n": 8,
+              "mean": 210.15195846557617,
+              "median": 213.47635650634766,
+              "min": 167.33798217773438,
+              "max": 273.1827087402344,
+              "p95": 253.72696838378903,
+              "p99": 269.2915606689453,
+              "sum": 1681.2156677246094
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "mean": 16874491136,
+              "median": 16878393856.0,
+              "min": 16840953344,
+              "max": 16914379264,
+              "p95": 16902416947.2,
+              "p99": 16911986800.64,
+              "sum": 134995929088
+            },
+            "generated_tokens": {
+              "n": 8,
+              "mean": 16,
+              "median": 16.0,
+              "min": 16,
+              "max": 16,
+              "p95": 16.0,
+              "p99": 16.0,
+              "sum": 128
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "mean": 328.125,
+              "median": 345.0,
+              "min": 234,
+              "max": 432,
+              "p95": 401.54999999999995,
+              "p99": 425.90999999999997,
+              "sum": 2625
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "mean": 328.125,
+              "median": 345.0,
+              "min": 234,
+              "max": 432,
+              "p95": 401.54999999999995,
+              "p99": 425.90999999999997,
+              "sum": 2625
+            }
+          }
+        },
+        "paired": {
+          "elapsed_ms": {
+            "targeted_minus_rres": {
+              "n": 8,
+              "mean": 8.153230417519808,
+              "median": 6.093241274356842,
+              "min": 0.31540170311927795,
+              "max": 21.797653287649155,
+              "p95": 19.140908308327194,
+              "p99": 21.26630429178476,
+              "sum": 65.22584334015846
+            },
+            "paired_units": 8,
+            "ratio_of_medians_targeted_over_rres": 1.0075981173514674,
+            "per_unit_ratio": {
+              "n": 8,
+              "mean": 1.009174439586356,
+              "median": 1.006322036129414,
+              "min": 1.0003390333129711,
+              "max": 1.0265421168682973,
+              "p95": 1.0226141189646696,
+              "p99": 1.0257565172875718,
+              "sum": 8.073395516690848
+            },
+            "targeted_faster": 0,
+            "equal": 0,
+            "targeted_slower": 8,
+            "paired_parent_bootstrap_mean_difference_95ci_ms": [
+              4.209471837384626,
+              12.884336011484255
+            ],
+            "bootstrap_repeats": 2000,
+            "multiplicity_adjusted": false,
+            "ci_scope": "Conditional eight-parent measurement panel; cannot remove the confounding from sequential arm blocks"
+          },
+          "first_token_ms": {
+            "targeted_minus_rres": {
+              "n": 8,
+              "mean": 5.345901474356651,
+              "median": 3.1472519040107727,
+              "min": -0.7538460195064545,
+              "max": 19.07590962946415,
+              "p95": 15.732109826058144,
+              "p99": 18.407149668782946,
+              "sum": 42.76721179485321
+            },
+            "paired_units": 8,
+            "ratio_of_medians_targeted_over_rres": 1.0117089029319282,
+            "per_unit_ratio": {
+              "n": 8,
+              "mean": 1.0175995527432626,
+              "median": 1.0086797028110475,
+              "min": 0.9971913749078892,
+              "max": 1.0758370530668788,
+              "p95": 1.058549534252997,
+              "p99": 1.0723795493041024,
+              "sum": 8.140796421946101
+            },
+            "targeted_faster": 1,
+            "equal": 0,
+            "targeted_slower": 7,
+            "paired_parent_bootstrap_mean_difference_95ci_ms": [
+              1.6531236236914992,
+              10.071608959697185
+            ],
+            "bootstrap_repeats": 2000,
+            "multiplicity_adjusted": false,
+            "ci_scope": "Conditional eight-parent measurement panel; cannot remove the confounding from sequential arm blocks"
+          },
+          "first_logits_ms": {
+            "targeted_minus_rres": {
+              "n": 8,
+              "mean": 5.2375097293406725,
+              "median": 2.667604014277458,
+              "min": -0.8384473621845245,
+              "max": 19.058553501963615,
+              "p95": 15.582188498228783,
+              "p99": 18.363280501216646,
+              "sum": 41.90007783472538
+            },
+            "paired_units": 8,
+            "ratio_of_medians_targeted_over_rres": 1.0116331594996895,
+            "per_unit_ratio": {
+              "n": 8,
+              "mean": 1.0173327791699531,
+              "median": 1.0073839184665234,
+              "min": 0.9968628281071668,
+              "max": 1.0761817769908493,
+              "p95": 1.058413848863431,
+              "p99": 1.0726281913653655,
+              "sum": 8.138662233359625
+            },
+            "targeted_faster": 1,
+            "equal": 0,
+            "targeted_slower": 7,
+            "paired_parent_bootstrap_mean_difference_95ci_ms": [
+              1.5789248864166439,
+              9.974471846362576
+            ],
+            "bootstrap_repeats": 2000,
+            "multiplicity_adjusted": false,
+            "ci_scope": "Conditional eight-parent measurement panel; cannot remove the confounding from sequential arm blocks"
+          },
+          "vision_encoder_ms": {
+            "targeted_minus_rres": {
+              "n": 8,
+              "mean": 4.637777328491211,
+              "median": 2.3660430908203125,
+              "min": -0.8980560302734375,
+              "max": 17.271987915039062,
+              "p95": 13.84927139282226,
+              "p99": 16.5874446105957,
+              "sum": 37.10221862792969
+            },
+            "paired_units": 8,
+            "ratio_of_medians_targeted_over_rres": 1.0126562245078619,
+            "per_unit_ratio": {
+              "n": 8,
+              "mean": 1.0251560438873712,
+              "median": 1.011200008589208,
+              "min": 0.9946619283249938,
+              "max": 1.1138444691389389,
+              "p95": 1.0864808338761636,
+              "p99": 1.108371742086384,
+              "sum": 8.20124835109897
+            },
+            "targeted_faster": 1,
+            "equal": 0,
+            "targeted_slower": 7,
+            "paired_parent_bootstrap_mean_difference_95ci_ms": [
+              1.4519109725952148,
+              8.776396369934082
+            ],
+            "bootstrap_repeats": 2000,
+            "multiplicity_adjusted": false,
+            "ci_scope": "Conditional eight-parent measurement panel; cannot remove the confounding from sequential arm blocks"
+          }
+        }
+      }
+    }
+  },
+  "natural_qa": {
+    "TextVQA_VAL": {
+      "arms": {
+        "rres20": {
+          "questions": 5000,
+          "parents": 3166,
+          "per_question": {
+            "elapsed_ms": {
+              "n": 5000,
+              "mean": 376.33479713462293,
+              "median": 351.270267739892,
+              "min": 239.48825523257256,
+              "max": 4502.317102625966,
+              "p95": 506.16908762604,
+              "p99": 683.7780536897484,
+              "sum": 1881673.9856731147
+            },
+            "first_token_ms": {
+              "n": 5000,
+              "mean": 270.3188730455935,
+              "median": 270.27192153036594,
+              "min": 174.95731264352798,
+              "max": 4419.8958575725555,
+              "p95": 282.8779418952763,
+              "p99": 290.0686879642308,
+              "sum": 1351594.3652279675
+            },
+            "first_logits_ms": {
+              "n": 5000,
+              "mean": 268.97541731745,
+              "median": 268.9699763432145,
+              "min": 173.5956259071827,
+              "max": 4418.5158256441355,
+              "p95": 281.3937124796212,
+              "p99": 288.54832837358117,
+              "sum": 1344877.0865872502
+            },
+            "vision_encoder_ms": {
+              "n": 5000,
+              "mean": 165.4494406097412,
+              "median": 167.79622650146484,
+              "min": 77.41849517822266,
+              "max": 2914.4443359375,
+              "p95": 174.7265594482422,
+              "p99": 177.98886795043947,
+              "sum": 827247.203048706
+            },
+            "peak_allocated_bytes": {
+              "n": 5000,
+              "mean": 16768135089.664,
+              "median": 16767881216.0,
+              "min": 16761913344,
+              "max": 17907681280,
+              "p95": 16772218880.0,
+              "p99": 16773664768.0,
+              "sum": 83840675448320
+            },
+            "generated_tokens": {
+              "n": 5000,
+              "mean": 3.7806,
+              "median": 3.0,
+              "min": 2,
+              "max": 52,
+              "p95": 7.0,
+              "p99": 12.0,
+              "sum": 18903
+            },
+            "initial_visual_tokens": {
+              "n": 5000,
+              "mean": 245.3098,
+              "median": 247.0,
+              "min": 232,
+              "max": 3185,
+              "p95": 256.0,
+              "p99": 260.0,
+              "sum": 1226549
+            },
+            "actual_keep_tokens": {
+              "n": 5000,
+              "mean": 245.3098,
+              "median": 247.0,
+              "min": 232,
+              "max": 3185,
+              "p95": 256.0,
+              "p99": 260.0,
+              "sum": 1226549
+            }
+          },
+          "across_parent_medians": {
+            "elapsed_ms": {
+              "n": 3166,
+              "mean": 377.17187798606136,
+              "median": 355.7829367928207,
+              "min": 248.68255853652954,
+              "max": 4502.317102625966,
+              "p95": 497.0110368449241,
+              "p99": 625.7033377885815,
+              "sum": 1194126.1657038704
+            },
+            "first_token_ms": {
+              "n": 3166,
+              "mean": 271.39332229848094,
+              "median": 270.2597971074283,
+              "min": 174.95731264352798,
+              "max": 4419.8958575725555,
+              "p95": 282.3892021551728,
+              "p99": 289.13252097554505,
+              "sum": 859231.2583969906
+            },
+            "first_logits_ms": {
+              "n": 3166,
+              "mean": 270.05050238721964,
+              "median": 268.8911184668541,
+              "min": 173.5956259071827,
+              "max": 4418.5158256441355,
+              "p95": 280.74989141896367,
+              "p99": 287.6647476106882,
+              "sum": 854979.8905579373
+            },
+            "vision_encoder_ms": {
+              "n": 3166,
+              "mean": 166.09135402672214,
+              "median": 167.80440139770508,
+              "min": 77.41849517822266,
+              "max": 2914.4443359375,
+              "p95": 174.4250087738037,
+              "p99": 177.67402420043945,
+              "sum": 525845.2268486023
+            },
+            "peak_allocated_bytes": {
+              "n": 3166,
+              "mean": 16768451897.40998,
+              "median": 16768073728.0,
+              "min": 16762274816.0,
+              "max": 17907681280,
+              "p95": 16772218880.0,
+              "p99": 16773699174.4,
+              "sum": 53088918707200.0
+            },
+            "generated_tokens": {
+              "n": 3166,
+              "mean": 3.774162981680354,
+              "median": 3.0,
+              "min": 2,
+              "max": 27.5,
+              "p95": 7.0,
+              "p99": 10.0,
+              "sum": 11949.0
+            },
+            "initial_visual_tokens": {
+              "n": 3166,
+              "mean": 246.1367656348705,
+              "median": 247.0,
+              "min": 232.0,
+              "max": 3185,
+              "p95": 256.0,
+              "p99": 260.0,
+              "sum": 779269.0
+            },
+            "actual_keep_tokens": {
+              "n": 3166,
+              "mean": 246.1367656348705,
+              "median": 247.0,
+              "min": 232.0,
+              "max": 3185,
+              "p95": 256.0,
+              "p99": 260.0,
+              "sum": 779269.0
+            }
+          },
+          "truncated": 0,
+          "empty": 0
+        },
+        "qk_targeted": {
+          "questions": 5000,
+          "parents": 3166,
+          "per_question": {
+            "elapsed_ms": {
+              "n": 5000,
+              "mean": 373.75578898526726,
+              "median": 350.5546525120735,
+              "min": 232.55560360848904,
+              "max": 4895.596403628588,
+              "p95": 500.7181983441115,
+              "p99": 656.615606117994,
+              "sum": 1868778.9449263364
+            },
+            "first_token_ms": {
+              "n": 5000,
+              "mean": 269.9809016115963,
+              "median": 270.1454097405076,
+              "min": 188.33623081445694,
+              "max": 4805.516140535474,
+              "p95": 282.36691262573004,
+              "p99": 289.90070629864937,
+              "sum": 1349904.5080579817
+            },
+            "first_logits_ms": {
+              "n": 5000,
+              "mean": 268.6305966973305,
+              "median": 268.82766000926495,
+              "min": 187.16480769217014,
+              "max": 4803.7420604377985,
+              "p95": 281.01165778934956,
+              "p99": 288.4837376512587,
+              "sum": 1343152.9834866524
+            },
+            "vision_encoder_ms": {
+              "n": 5000,
+              "mean": 164.58234100341798,
+              "median": 167.47315216064453,
+              "min": 80.34611511230469,
+              "max": 2903.5458984375,
+              "p95": 173.82254638671876,
+              "p99": 178.02967575073242,
+              "sum": 822911.7050170898
+            },
+            "peak_allocated_bytes": {
+              "n": 5000,
+              "mean": 16832462716.416,
+              "median": 16832089088.0,
+              "min": 16825851904,
+              "max": 17972239872,
+              "p95": 16837545984.0,
+              "p99": 16838991872.0,
+              "sum": 84162313582080
+            },
+            "generated_tokens": {
+              "n": 5000,
+              "mean": 3.7204,
+              "median": 3.0,
+              "min": 2,
+              "max": 52,
+              "p95": 7.0,
+              "p99": 11.0,
+              "sum": 18602
+            },
+            "initial_visual_tokens": {
+              "n": 5000,
+              "mean": 245.3098,
+              "median": 247.0,
+              "min": 232,
+              "max": 3185,
+              "p95": 256.0,
+              "p99": 260.0,
+              "sum": 1226549
+            },
+            "actual_keep_tokens": {
+              "n": 5000,
+              "mean": 245.3098,
+              "median": 247.0,
+              "min": 232,
+              "max": 3185,
+              "p95": 256.0,
+              "p99": 260.0,
+              "sum": 1226549
+            }
+          },
+          "across_parent_medians": {
+            "elapsed_ms": {
+              "n": 3166,
+              "mean": 374.54759108963987,
+              "median": 353.68748707696795,
+              "min": 232.55560360848904,
+              "max": 4895.596403628588,
+              "p95": 488.22797485627234,
+              "p99": 613.1366287358102,
+              "sum": 1185817.6733898
+            },
+            "first_token_ms": {
+              "n": 3166,
+              "mean": 271.05723195594567,
+              "median": 270.1009972952306,
+              "min": 194.2135151475668,
+              "max": 4805.516140535474,
+              "p95": 281.80289827287197,
+              "p99": 288.5047747287899,
+              "sum": 858167.1963725239
+            },
+            "first_logits_ms": {
+              "n": 3166,
+              "mean": 269.7070598812916,
+              "median": 268.8027713447809,
+              "min": 193.05985048413277,
+              "max": 4803.7420604377985,
+              "p95": 280.43139493092895,
+              "p99": 286.89049910753965,
+              "sum": 853892.5515841693
+            },
+            "vision_encoder_ms": {
+              "n": 3166,
+              "mean": 165.23780410197892,
+              "median": 167.48825073242188,
+              "min": 94.5173110961914,
+              "max": 2903.5458984375,
+              "p95": 173.21676635742188,
+              "p99": 177.51713485717772,
+              "sum": 523142.88778686523
+            },
+            "peak_allocated_bytes": {
+              "n": 3166,
+              "mean": 16832783211.866077,
+              "median": 16832281600.0,
+              "min": 16826213376.0,
+              "max": 17972239872,
+              "p95": 16837545984.0,
+              "p99": 16839026278.4,
+              "sum": 53292591648768.0
+            },
+            "generated_tokens": {
+              "n": 3166,
+              "mean": 3.712886923562855,
+              "median": 3.0,
+              "min": 2,
+              "max": 28.0,
+              "p95": 7.0,
+              "p99": 10.0,
+              "sum": 11755.0
+            },
+            "initial_visual_tokens": {
+              "n": 3166,
+              "mean": 246.1367656348705,
+              "median": 247.0,
+              "min": 232.0,
+              "max": 3185,
+              "p95": 256.0,
+              "p99": 260.0,
+              "sum": 779269.0
+            },
+            "actual_keep_tokens": {
+              "n": 3166,
+              "mean": 246.1367656348705,
+              "median": 247.0,
+              "min": 232.0,
+              "max": 3185,
+              "p95": 256.0,
+              "p99": 260.0,
+              "sum": 779269.0
+            }
+          },
+          "truncated": 0,
+          "empty": 0
+        }
+      },
+      "paired_question_differences": {
+        "elapsed_ms": {
+          "targeted_minus_rres": {
+            "n": 5000,
+            "mean": -2.57900814935565,
+            "median": -0.35138335078954697,
+            "min": -371.2697792798281,
+            "max": 393.27930100262165,
+            "p95": 36.53559135273103,
+            "p99": 74.12024997174755,
+            "sum": -12895.04074677825
+          },
+          "paired_units": 5000,
+          "ratio_of_medians_targeted_over_rres": 0.9979627788243428,
+          "per_unit_ratio": {
+            "n": 5000,
+            "mean": 0.9961942476390389,
+            "median": 0.9990279953391005,
+            "min": 0.48591337814445457,
+            "max": 1.958700680045984,
+            "p95": 1.104370473584667,
+            "p99": 1.2109084307019418,
+            "sum": 4980.971238195194
+          },
+          "targeted_faster": 2590,
+          "equal": 0,
+          "targeted_slower": 2410
+        },
+        "first_token_ms": {
+          "targeted_minus_rres": {
+            "n": 5000,
+            "mean": -0.33797143399715424,
+            "median": -0.18886663019657135,
+            "min": -276.82892978191376,
+            "max": 385.6202829629183,
+            "p95": 12.472413387149574,
+            "p99": 39.83511488884688,
+            "sum": -1689.8571699857712
+          },
+          "paired_units": 5000,
+          "ratio_of_medians_targeted_over_rres": 0.9995319092374007,
+          "per_unit_ratio": {
+            "n": 5000,
+            "mean": 0.9992246333919417,
+            "median": 0.9992917721303056,
+            "min": 0.6954925390773697,
+            "max": 1.5322522025350676,
+            "p95": 1.0478926000295223,
+            "p99": 1.1755923143718585,
+            "sum": 4996.123166959708
+          },
+          "targeted_faster": 2561,
+          "equal": 0,
+          "targeted_slower": 2439
+        }
+      },
+      "generated_length": {
+        "delta_targeted_minus_rres": {
+          "n": 5000,
+          "mean": -0.0602,
+          "median": 0.0,
+          "min": -10,
+          "max": 9,
+          "p95": 1.0,
+          "p99": 2.0,
+          "sum": -301
+        },
+        "shorter": 436,
+        "equal": 4257,
+        "longer": 307
+      },
+      "interpretation": "All official questions, natural variable generation; not an independent fixed-length timing panel"
+    },
+    "ChartQA_TEST": {
+      "arms": {
+        "rres20": {
+          "questions": 2500,
+          "parents": 1509,
+          "per_question": {
+            "elapsed_ms": {
+              "n": 2500,
+              "mean": 395.84726857319475,
+              "median": 388.4941218420863,
+              "min": 242.95171536505222,
+              "max": 1544.6983333677053,
+              "p95": 502.9437127523123,
+              "p99": 639.7486325353381,
+              "sum": 989618.1714329869
+            },
+            "first_token_ms": {
+              "n": 2500,
+              "mean": 265.1932091191411,
+              "median": 266.0047896206379,
+              "min": 194.67332400381565,
+              "max": 336.46119199693203,
+              "p95": 278.12277926132083,
+              "p99": 302.32718152925366,
+              "sum": 662983.0227978528
+            },
+            "first_logits_ms": {
+              "n": 2500,
+              "mean": 263.8516187913716,
+              "median": 264.6781764924526,
+              "min": 193.18791292607784,
+              "max": 335.24454198777676,
+              "p95": 276.5919575467706,
+              "p99": 300.68012299016107,
+              "sum": 659629.046978429
+            },
+            "vision_encoder_ms": {
+              "n": 2500,
+              "mean": 166.17759370422363,
+              "median": 167.9436798095703,
+              "min": 89.8519058227539,
+              "max": 214.08665466308594,
+              "p95": 175.48843841552733,
+              "p99": 199.28929580688467,
+              "sum": 415443.9842605591
+            },
+            "peak_allocated_bytes": {
+              "n": 2500,
+              "mean": 16772709998.3872,
+              "median": 16771495936.0,
+              "min": 16763720704,
+              "max": 16811552768,
+              "p95": 16784277504.0,
+              "p99": 16789338112.0,
+              "sum": 41931774995968
+            },
+            "generated_tokens": {
+              "n": 2500,
+              "mean": 4.438,
+              "median": 4.0,
+              "min": 2,
+              "max": 35,
+              "p95": 7.0,
+              "p99": 11.0,
+              "sum": 11095
+            },
+            "initial_visual_tokens": {
+              "n": 2500,
+              "mean": 250.2904,
+              "median": 247.0,
+              "min": 234,
+              "max": 336,
+              "p95": 280.0,
+              "p99": 289.0,
+              "sum": 625726
+            },
+            "actual_keep_tokens": {
+              "n": 2500,
+              "mean": 250.2904,
+              "median": 247.0,
+              "min": 234,
+              "max": 336,
+              "p95": 280.0,
+              "p99": 289.0,
+              "sum": 625726
+            }
+          },
+          "across_parent_medians": {
+            "elapsed_ms": {
+              "n": 1509,
+              "mean": 399.97074016073014,
+              "median": 397.15537428855896,
+              "min": 258.7292492389679,
+              "max": 924.9763498082757,
+              "p95": 499.06147792935366,
+              "p99": 548.8512378931048,
+              "sum": 603555.8469025418
+            },
+            "first_token_ms": {
+              "n": 1509,
+              "mean": 265.4646321584337,
+              "median": 265.98264556378126,
+              "min": 213.48733268678188,
+              "max": 334.1156430542469,
+              "p95": 277.32822336256504,
+              "p99": 302.83599510788923,
+              "sum": 400586.1299270764
+            },
+            "first_logits_ms": {
+              "n": 1509,
+              "mean": 264.125691592876,
+              "median": 264.7545877844095,
+              "min": 212.33689971268177,
+              "max": 332.7474594116211,
+              "p95": 275.79599618911743,
+              "p99": 301.5541038289667,
+              "sum": 398565.6686136499
+            },
+            "vision_encoder_ms": {
+              "n": 1509,
+              "mean": 166.256948356047,
+              "median": 167.8221893310547,
+              "min": 115.30239868164062,
+              "max": 210.53030395507812,
+              "p95": 174.40709838867187,
+              "p99": 195.05747650146492,
+              "sum": 250881.7350692749
+            },
+            "peak_allocated_bytes": {
+              "n": 1509,
+              "mean": 16772717892.707754,
+              "median": 16771857408,
+              "min": 16763720704,
+              "max": 16811552768,
+              "p95": 16782816153.6,
+              "p99": 16788405514.24,
+              "sum": 25310031300096.0
+            },
+            "generated_tokens": {
+              "n": 1509,
+              "mean": 4.542743538767396,
+              "median": 4.5,
+              "min": 2.0,
+              "max": 18.5,
+              "p95": 7.0,
+              "p99": 8.5,
+              "sum": 6855.0
+            },
+            "initial_visual_tokens": {
+              "n": 1509,
+              "mean": 249.93174287607687,
+              "median": 247,
+              "min": 234,
+              "max": 336,
+              "p95": 275.5999999999999,
+              "p99": 289.0,
+              "sum": 377147.0
+            },
+            "actual_keep_tokens": {
+              "n": 1509,
+              "mean": 249.93174287607687,
+              "median": 247,
+              "min": 234,
+              "max": 336,
+              "p95": 275.5999999999999,
+              "p99": 289.0,
+              "sum": 377147.0
+            }
+          },
+          "truncated": 0,
+          "empty": 0
+        },
+        "qk_targeted": {
+          "questions": 2500,
+          "parents": 1509,
+          "per_question": {
+            "elapsed_ms": {
+              "n": 2500,
+              "mean": 400.7324754729867,
+              "median": 390.6383439898491,
+              "min": 261.84782199561596,
+              "max": 1548.7664602696896,
+              "p95": 508.8343577459454,
+              "p99": 646.9073545746495,
+              "sum": 1001831.1886824667
+            },
+            "first_token_ms": {
+              "n": 2500,
+              "mean": 270.0274431653321,
+              "median": 269.9562469497323,
+              "min": 185.56382693350315,
+              "max": 344.22631189227104,
+              "p95": 281.67502488940954,
+              "p99": 306.514172721654,
+              "sum": 675068.6079133302
+            },
+            "first_logits_ms": {
+              "n": 2500,
+              "mean": 268.67961552143095,
+              "median": 268.6106627807021,
+              "min": 184.4397448003292,
+              "max": 343.0169317871332,
+              "p95": 280.0391556695103,
+              "p99": 305.3601406700908,
+              "sum": 671699.0388035774
+            },
+            "vision_encoder_ms": {
+              "n": 2500,
+              "mean": 170.23110756225586,
+              "median": 170.9276123046875,
+              "min": 92.76496124267578,
+              "max": 216.6171875,
+              "p95": 178.71308746337888,
+              "p99": 201.82457656860336,
+              "sum": 425577.76890563965
+            },
+            "peak_allocated_bytes": {
+              "n": 2500,
+              "mean": 16836980485.3248,
+              "median": 16836065280.0,
+              "min": 16827659264,
+              "max": 16876587008,
+              "p95": 16848031744.0,
+              "p99": 16853092352.0,
+              "sum": 42092451213312
+            },
+            "generated_tokens": {
+              "n": 2500,
+              "mean": 4.4332,
+              "median": 4.0,
+              "min": 2,
+              "max": 35,
+              "p95": 7.0,
+              "p99": 11.0,
+              "sum": 11083
+            },
+            "initial_visual_tokens": {
+              "n": 2500,
+              "mean": 250.2904,
+              "median": 247.0,
+              "min": 234,
+              "max": 336,
+              "p95": 280.0,
+              "p99": 289.0,
+              "sum": 625726
+            },
+            "actual_keep_tokens": {
+              "n": 2500,
+              "mean": 250.2904,
+              "median": 247.0,
+              "min": 234,
+              "max": 336,
+              "p95": 280.0,
+              "p99": 289.0,
+              "sum": 625726
+            }
+          },
+          "across_parent_medians": {
+            "elapsed_ms": {
+              "n": 1509,
+              "mean": 404.79893642406716,
+              "median": 401.8283952027559,
+              "min": 285.3904152289033,
+              "max": 932.2044514119625,
+              "p95": 503.33110094070435,
+              "p99": 545.6267838552594,
+              "sum": 610841.5950639173
+            },
+            "first_token_ms": {
+              "n": 1509,
+              "mean": 270.2082564074218,
+              "median": 269.99869104474783,
+              "min": 208.9975867420435,
+              "max": 344.22631189227104,
+              "p95": 280.68728372454643,
+              "p99": 304.0682964399457,
+              "sum": 407744.25891879946
+            },
+            "first_logits_ms": {
+              "n": 1509,
+              "mean": 268.8626429032734,
+              "median": 268.7191255390644,
+              "min": 207.5132541358471,
+              "max": 343.0169317871332,
+              "p95": 279.0495755150914,
+              "p99": 302.79477521777164,
+              "sum": 405713.7281410396
+            },
+            "vision_encoder_ms": {
+              "n": 1509,
+              "mean": 170.13312980242324,
+              "median": 170.87181091308594,
+              "min": 108.07791900634766,
+              "max": 214.84339141845703,
+              "p95": 177.64412689208984,
+              "p99": 197.9753002929688,
+              "sum": 256730.8928718567
+            },
+            "peak_allocated_bytes": {
+              "n": 1509,
+              "mean": 16836994514.194832,
+              "median": 16836065280,
+              "min": 16827659264,
+              "max": 16876587008,
+              "p95": 16846570393.6,
+              "p99": 16852159754.24,
+              "sum": 25407024721920.0
+            },
+            "generated_tokens": {
+              "n": 1509,
+              "mean": 4.536447978793904,
+              "median": 4.5,
+              "min": 2.0,
+              "max": 18.5,
+              "p95": 7.0,
+              "p99": 8.0,
+              "sum": 6845.5
+            },
+            "initial_visual_tokens": {
+              "n": 1509,
+              "mean": 249.93174287607687,
+              "median": 247,
+              "min": 234,
+              "max": 336,
+              "p95": 275.5999999999999,
+              "p99": 289.0,
+              "sum": 377147.0
+            },
+            "actual_keep_tokens": {
+              "n": 1509,
+              "mean": 249.93174287607687,
+              "median": 247,
+              "min": 234,
+              "max": 336,
+              "p95": 275.5999999999999,
+              "p99": 289.0,
+              "sum": 377147.0
+            }
+          },
+          "truncated": 0,
+          "empty": 0
+        }
+      },
+      "paired_question_differences": {
+        "elapsed_ms": {
+          "targeted_minus_rres": {
+            "n": 2500,
+            "mean": 4.885206899791956,
+            "median": 3.9885947480797768,
+            "min": -335.8403239399195,
+            "max": 300.53316056728363,
+            "p95": 24.335952103137924,
+            "p99": 57.42776596918699,
+            "sum": 12213.01724947989
+          },
+          "paired_units": 2500,
+          "ratio_of_medians_targeted_over_rres": 1.005519316837011,
+          "per_unit_ratio": {
+            "n": 2500,
+            "mean": 1.013926947441729,
+            "median": 1.0101482779075117,
+            "min": 0.5589422664422466,
+            "max": 1.7140436798074503,
+            "p95": 1.062404628074246,
+            "p99": 1.1806446675014663,
+            "sum": 2534.8173686043224
+          },
+          "targeted_faster": 583,
+          "equal": 0,
+          "targeted_slower": 1917
+        },
+        "first_token_ms": {
+          "targeted_minus_rres": {
+            "n": 2500,
+            "mean": 4.834234046190977,
+            "median": 3.8164732977747917,
+            "min": -75.37524960935116,
+            "max": 73.67892190814018,
+            "p95": 20.73997585102913,
+            "p99": 53.16504538059227,
+            "sum": 12085.585115477443
+          },
+          "paired_units": 2500,
+          "ratio_of_medians_targeted_over_rres": 1.0148548352634168,
+          "per_unit_ratio": {
+            "n": 2500,
+            "mean": 1.0197284927904793,
+            "median": 1.014270709715275,
+            "min": 0.7111385132193023,
+            "max": 1.376074862381525,
+            "p95": 1.0797300374481982,
+            "p99": 1.2490418722084755,
+            "sum": 2549.321231976198
+          },
+          "targeted_faster": 553,
+          "equal": 0,
+          "targeted_slower": 1947
+        }
+      },
+      "generated_length": {
+        "delta_targeted_minus_rres": {
+          "n": 2500,
+          "mean": -0.0048,
+          "median": 0.0,
+          "min": -9,
+          "max": 8,
+          "p95": 0.0,
+          "p99": 0.0,
+          "sum": -12
+        },
+        "shorter": 36,
+        "equal": 2440,
+        "longer": 24
+      },
+      "interpretation": "All official questions, natural variable generation; not an independent fixed-length timing panel"
+    },
+    "RealWorldQA": {
+      "arms": {
+        "rres20": {
+          "questions": 765,
+          "parents": 762,
+          "per_question": {
+            "elapsed_ms": {
+              "n": 765,
+              "mean": 654.2723179107008,
+              "median": 518.1074738502502,
+              "min": 417.3984173685312,
+              "max": 5638.6543568223715,
+              "p95": 1056.805307790637,
+              "p99": 2886.9836293160924,
+              "sum": 500518.32320168614
+            },
+            "first_token_ms": {
+              "n": 765,
+              "mean": 362.04979737697084,
+              "median": 362.38957941532135,
+              "min": 183.5767850279808,
+              "max": 513.0233503878117,
+              "p95": 447.6724587380886,
+              "p99": 457.83441565930843,
+              "sum": 276968.0949933827
+            },
+            "first_logits_ms": {
+              "n": 765,
+              "mean": 360.6415948495756,
+              "median": 360.9937597066164,
+              "min": 182.37836100161076,
+              "max": 511.6578098386526,
+              "p95": 446.4700359851122,
+              "p99": 454.50570560991764,
+              "sum": 275890.8200599253
+            },
+            "vision_encoder_ms": {
+              "n": 765,
+              "mean": 212.5425205305511,
+              "median": 211.3290252685547,
+              "min": 91.59059143066406,
+              "max": 319.38970947265625,
+              "p95": 270.72099609375,
+              "p99": 273.748916015625,
+              "sum": 162595.02820587158
+            },
+            "peak_allocated_bytes": {
+              "n": 765,
+              "mean": 16816023497.788235,
+              "median": 16813529600,
+              "min": 16772396032,
+              "max": 16891083776,
+              "p95": 16855585177.6,
+              "p99": 16861339811.84,
+              "sum": 12864257975808
+            },
+            "generated_tokens": {
+              "n": 765,
+              "mean": 8.66797385620915,
+              "median": 5,
+              "min": 4,
+              "max": 140,
+              "p95": 18.0,
+              "p99": 67.08000000000004,
+              "sum": 6631
+            },
+            "initial_visual_tokens": {
+              "n": 765,
+              "mean": 346.39607843137253,
+              "median": 345,
+              "min": 234,
+              "max": 528,
+              "p95": 432.0,
+              "p99": 432.0,
+              "sum": 264993
+            },
+            "actual_keep_tokens": {
+              "n": 765,
+              "mean": 346.39607843137253,
+              "median": 345,
+              "min": 234,
+              "max": 528,
+              "p95": 432.0,
+              "p99": 432.0,
+              "sum": 264993
+            }
+          },
+          "across_parent_medians": {
+            "elapsed_ms": {
+              "n": 762,
+              "mean": 654.8847335982296,
+              "median": 518.1915974244475,
+              "min": 417.3984173685312,
+              "max": 5638.6543568223715,
+              "p95": 1056.810958031565,
+              "p99": 2889.3002406693986,
+              "sum": 499022.1670018509
+            },
+            "first_token_ms": {
+              "n": 762,
+              "mean": 362.2110490406084,
+              "median": 362.39505279809237,
+              "min": 183.5767850279808,
+              "max": 513.0233503878117,
+              "p95": 447.6900730282068,
+              "p99": 457.891019936651,
+              "sum": 276004.8193689436
+            },
+            "first_logits_ms": {
+              "n": 762,
+              "mean": 360.80238635815545,
+              "median": 360.99823564291,
+              "min": 182.37836100161076,
+              "max": 511.6578098386526,
+              "p95": 446.5208898298442,
+              "p99": 454.5510035380721,
+              "sum": 274931.41840491444
+            },
+            "vision_encoder_ms": {
+              "n": 762,
+              "mean": 212.65654697568397,
+              "median": 211.35769653320312,
+              "min": 91.59059143066406,
+              "max": 319.38970947265625,
+              "p95": 270.72869567871095,
+              "p99": 273.75957550048827,
+              "sum": 162044.2887954712
+            },
+            "peak_allocated_bytes": {
+              "n": 762,
+              "mean": 16816076591.03412,
+              "median": 16813529600.0,
+              "min": 16772396032,
+              "max": 16891083776,
+              "p95": 16855639398.4,
+              "p99": 16861361500.16,
+              "sum": 12813850362368.0
+            },
+            "generated_tokens": {
+              "n": 762,
+              "mean": 8.67979002624672,
+              "median": 5.0,
+              "min": 4,
+              "max": 140,
+              "p95": 18.0,
+              "p99": 67.16999999999996,
+              "sum": 6614.0
+            },
+            "initial_visual_tokens": {
+              "n": 762,
+              "mean": 346.50787401574803,
+              "median": 345.0,
+              "min": 234,
+              "max": 528,
+              "p95": 432.0,
+              "p99": 432.0,
+              "sum": 264039.0
+            },
+            "actual_keep_tokens": {
+              "n": 762,
+              "mean": 346.50787401574803,
+              "median": 345.0,
+              "min": 234,
+              "max": 528,
+              "p95": 432.0,
+              "p99": 432.0,
+              "sum": 264039.0
+            }
+          },
+          "truncated": 0,
+          "empty": 0
+        },
+        "qk_targeted": {
+          "questions": 765,
+          "parents": 762,
+          "per_question": {
+            "elapsed_ms": {
+              "n": 765,
+              "mean": 639.5875877731181,
+              "median": 521.617941558361,
+              "min": 410.45355796813965,
+              "max": 3977.9982324689627,
+              "p95": 1035.2430369704962,
+              "p99": 1842.5371692329663,
+              "sum": 489284.5046464354
+            },
+            "first_token_ms": {
+              "n": 765,
+              "mean": 366.71050308771385,
+              "median": 365.55963195860386,
+              "min": 222.42200560867786,
+              "max": 524.1159964352846,
+              "p95": 452.9349811375141,
+              "p99": 464.11532059311867,
+              "sum": 280533.5348621011
+            },
+            "first_logits_ms": {
+              "n": 765,
+              "mean": 365.30180722718535,
+              "median": 364.18298818171024,
+              "min": 220.9375873208046,
+              "max": 522.5220527499914,
+              "p95": 451.694355905056,
+              "p99": 462.7340429276228,
+              "sum": 279455.8825287968
+            },
+            "vision_encoder_ms": {
+              "n": 765,
+              "mean": 216.64010697907094,
+              "median": 214.22181701660156,
+              "min": 120.65586853027344,
+              "max": 316.0412292480469,
+              "p95": 274.64598388671874,
+              "p99": 282.86171142578127,
+              "sum": 165729.68183898926
+            },
+            "peak_allocated_bytes": {
+              "n": 765,
+              "mean": 16880688295.320261,
+              "median": 16878394368,
+              "min": 16836334592,
+              "max": 16955231232,
+              "p95": 16919732633.6,
+              "p99": 16925487267.84,
+              "sum": 12913726545920
+            },
+            "generated_tokens": {
+              "n": 765,
+              "mean": 8.142483660130718,
+              "median": 5,
+              "min": 4,
+              "max": 96,
+              "p95": 17.0,
+              "p99": 38.16000000000008,
+              "sum": 6229
+            },
+            "initial_visual_tokens": {
+              "n": 765,
+              "mean": 346.39607843137253,
+              "median": 345,
+              "min": 234,
+              "max": 528,
+              "p95": 432.0,
+              "p99": 432.0,
+              "sum": 264993
+            },
+            "actual_keep_tokens": {
+              "n": 765,
+              "mean": 346.39607843137253,
+              "median": 345,
+              "min": 234,
+              "max": 528,
+              "p95": 432.0,
+              "p99": 432.0,
+              "sum": 264993
+            }
+          },
+          "across_parent_medians": {
+            "elapsed_ms": {
+              "n": 762,
+              "mean": 640.1165843955938,
+              "median": 521.6090157628059,
+              "min": 410.45355796813965,
+              "max": 3977.9982324689627,
+              "p95": 1035.3143077343702,
+              "p99": 1846.3627399131638,
+              "sum": 487768.83730944246
+            },
+            "first_token_ms": {
+              "n": 762,
+              "mean": 366.86358412634826,
+              "median": 365.5722001567483,
+              "min": 222.42200560867786,
+              "max": 524.1159964352846,
+              "p95": 452.96504506841296,
+              "p99": 464.1264659538865,
+              "sum": 279550.0511042774
+            },
+            "first_logits_ms": {
+              "n": 762,
+              "mean": 365.4545061876924,
+              "median": 364.21000212430954,
+              "min": 220.9375873208046,
+              "max": 522.5220527499914,
+              "p95": 451.74289997667074,
+              "p99": 462.73985711857677,
+              "sum": 278476.3337150216
+            },
+            "vision_encoder_ms": {
+              "n": 762,
+              "mean": 216.74837389768265,
+              "median": 214.2161407470703,
+              "min": 120.65586853027344,
+              "max": 316.0412292480469,
+              "p95": 274.65061645507814,
+              "p99": 282.89832885742186,
+              "sum": 165162.26091003418
+            },
+            "peak_allocated_bytes": {
+              "n": 762,
+              "mean": 16880740493.102362,
+              "median": 16878394368.0,
+              "min": 16836334592,
+              "max": 16955231232,
+              "p95": 16919786854.400002,
+              "p99": 16925508956.16,
+              "sum": 12863124255744.0
+            },
+            "generated_tokens": {
+              "n": 762,
+              "mean": 8.152230971128608,
+              "median": 5.0,
+              "min": 4,
+              "max": 96,
+              "p95": 17.0,
+              "p99": 38.33999999999992,
+              "sum": 6212.0
+            },
+            "initial_visual_tokens": {
+              "n": 762,
+              "mean": 346.50787401574803,
+              "median": 345.0,
+              "min": 234,
+              "max": 528,
+              "p95": 432.0,
+              "p99": 432.0,
+              "sum": 264039.0
+            },
+            "actual_keep_tokens": {
+              "n": 762,
+              "mean": 346.50787401574803,
+              "median": 345.0,
+              "min": 234,
+              "max": 528,
+              "p95": 432.0,
+              "p99": 432.0,
+              "sum": 264039.0
+            }
+          },
+          "truncated": 0,
+          "empty": 0
+        }
+      },
+      "paired_question_differences": {
+        "elapsed_ms": {
+          "targeted_minus_rres": {
+            "n": 765,
+            "mean": -14.684730137582697,
+            "median": 3.8220901042222977,
+            "min": -2742.6781207323074,
+            "max": 625.0818520784378,
+            "p95": 33.880951628088894,
+            "p99": 62.81149886548526,
+            "sum": -11233.818555250764
+          },
+          "paired_units": 765,
+          "ratio_of_medians_targeted_over_rres": 1.006775558904841,
+          "per_unit_ratio": {
+            "n": 765,
+            "mean": 1.0017249518310516,
+            "median": 1.0068009722823348,
+            "min": 0.1775608036761646,
+            "max": 1.3292183528479247,
+            "p95": 1.0541412427279666,
+            "p99": 1.1112482800875976,
+            "sum": 766.3195881507544
+          },
+          "targeted_faster": 226,
+          "equal": 0,
+          "targeted_slower": 539
+        },
+        "first_token_ms": {
+          "targeted_minus_rres": {
+            "n": 765,
+            "mean": 4.660705710742988,
+            "median": 3.422791138291359,
+            "min": -71.52195833623409,
+            "max": 87.03882060945034,
+            "p95": 28.741264343261676,
+            "p99": 53.64096336066726,
+            "sum": 3565.4398687183857
+          },
+          "paired_units": 765,
+          "ratio_of_medians_targeted_over_rres": 1.008747637137903,
+          "per_unit_ratio": {
+            "n": 765,
+            "mean": 1.0143770498053692,
+            "median": 1.009828361620656,
+            "min": 0.8263832480552552,
+            "max": 1.474127600590586,
+            "p95": 1.079510042807033,
+            "p99": 1.1701335555805343,
+            "sum": 775.9984431011076
+          },
+          "targeted_faster": 216,
+          "equal": 0,
+          "targeted_slower": 549
+        }
+      },
+      "generated_length": {
+        "delta_targeted_minus_rres": {
+          "n": 765,
+          "mean": -0.5254901960784314,
+          "median": 0,
+          "min": -71,
+          "max": 17,
+          "p95": 0.0,
+          "p99": 0.0,
+          "sum": -402
+        },
+        "shorter": 15,
+        "equal": 743,
+        "longer": 7
+      },
+      "interpretation": "All official questions, natural variable generation; not an independent fixed-length timing panel"
+    }
+  },
+  "resource_counts": [
+    {
+      "kind": "gate",
+      "arm": "qk_targeted",
+      "sampled_no_competition": 4,
+      "zero_resource_samples": 0
+    },
+    {
+      "kind": "gate",
+      "arm": "rres20",
+      "sampled_no_competition": 4,
+      "zero_resource_samples": 0
+    },
+    {
+      "kind": "qa",
+      "arm": "qk_targeted",
+      "sampled_no_competition": 8265,
+      "zero_resource_samples": 0
+    },
+    {
+      "kind": "qa",
+      "arm": "rres20",
+      "sampled_no_competition": 8265,
+      "zero_resource_samples": 0
+    },
+    {
+      "kind": "timing",
+      "arm": "qk_targeted",
+      "sampled_no_competition": 144,
+      "zero_resource_samples": 0
+    },
+    {
+      "kind": "timing",
+      "arm": "rres20",
+      "sampled_no_competition": 144,
+      "zero_resource_samples": 0
+    },
+    {
+      "kind": "warmup",
+      "arm": "qk_targeted",
+      "sampled_no_competition": 1,
+      "zero_resource_samples": 0
+    },
+    {
+      "kind": "warmup",
+      "arm": "rres20",
+      "sampled_no_competition": 1,
+      "zero_resource_samples": 0
+    }
+  ],
+  "resource_flagged": [],
+  "attempts": [
+    {
+      "kind": "gate",
+      "arm": "qk_targeted",
+      "status": "qualified",
+      "count": 4
+    },
+    {
+      "kind": "gate",
+      "arm": "rres20",
+      "status": "qualified",
+      "count": 4
+    },
+    {
+      "kind": "qa",
+      "arm": "qk_targeted",
+      "status": "qualified",
+      "count": 8265
+    },
+    {
+      "kind": "qa",
+      "arm": "rres20",
+      "status": "qualified",
+      "count": 8265
+    },
+    {
+      "kind": "timing",
+      "arm": "qk_targeted",
+      "status": "qualified",
+      "count": 144
+    },
+    {
+      "kind": "timing",
+      "arm": "rres20",
+      "status": "qualified",
+      "count": 144
+    },
+    {
+      "kind": "warmup",
+      "arm": "qk_targeted",
+      "status": "qualified",
+      "count": 1
+    },
+    {
+      "kind": "warmup",
+      "arm": "rres20",
+      "status": "qualified",
+      "count": 1
+    }
+  ],
+  "chronological_blocks": [
+    {
+      "kind": "gate",
+      "arm": "qk_targeted",
+      "first_started_unix": 1795138434.135837,
+      "last_finished_unix": 1795138441.773809,
+      "attempts": 4,
+      "first_started_china": "2026-11-20T09:33:54.135837+08:00",
+      "last_finished_china": "2026-11-20T09:34:01.773809+08:00"
+    },
+    {
+      "kind": "gate",
+      "arm": "rres20",
+      "first_started_unix": 1795138424.831639,
+      "last_finished_unix": 1795138434.1003878,
+      "attempts": 4,
+      "first_started_china": "2026-11-20T09:33:44.831639+08:00",
+      "last_finished_china": "2026-11-20T09:33:54.100388+08:00"
+    },
+    {
+      "kind": "qa",
+      "arm": "qk_targeted",
+      "first_started_unix": 1795146324.1560867,
+      "last_finished_unix": 1795149776.9587367,
+      "attempts": 8265,
+      "first_started_china": "2026-11-20T11:45:24.156087+08:00",
+      "last_finished_china": "2026-11-20T12:42:56.958737+08:00"
+    },
+    {
+      "kind": "qa",
+      "arm": "rres20",
+      "first_started_unix": 1795142779.746989,
+      "last_finished_unix": 1795146238.1411083,
+      "attempts": 8265,
+      "first_started_china": "2026-11-20T10:46:19.746989+08:00",
+      "last_finished_china": "2026-11-20T11:43:58.141108+08:00"
+    },
+    {
+      "kind": "timing",
+      "arm": "qk_targeted",
+      "first_started_unix": 1795146239.0591257,
+      "last_finished_unix": 1795146324.1472187,
+      "attempts": 144,
+      "first_started_china": "2026-11-20T11:43:59.059126+08:00",
+      "last_finished_china": "2026-11-20T11:45:24.147219+08:00"
+    },
+    {
+      "kind": "timing",
+      "arm": "rres20",
+      "first_started_unix": 1795142695.301038,
+      "last_finished_unix": 1795142779.7376199,
+      "attempts": 144,
+      "first_started_china": "2026-11-20T10:44:55.301038+08:00",
+      "last_finished_china": "2026-11-20T10:46:19.737620+08:00"
+    },
+    {
+      "kind": "warmup",
+      "arm": "qk_targeted",
+      "first_started_unix": 1795146238.2118137,
+      "last_finished_unix": 1795146239.0553763,
+      "attempts": 1,
+      "first_started_china": "2026-11-20T11:43:58.211814+08:00",
+      "last_finished_china": "2026-11-20T11:43:59.055376+08:00"
+    },
+    {
+      "kind": "warmup",
+      "arm": "rres20",
+      "first_started_unix": 1795142694.4195561,
+      "last_finished_unix": 1795142695.2960508,
+      "attempts": 1,
+      "first_started_china": "2026-11-20T10:44:54.419556+08:00",
+      "last_finished_china": "2026-11-20T10:44:55.296051+08:00"
+    }
+  ],
+  "limitations": [
+    "Two arms were evaluated in separate sequential time blocks; image pairing and three within-block repeats cannot remove thermal/clock/session drift.",
+    "Fixed timing: eight parent images per dataset, three repeats; paired CIs condition on this small panel and are unadjusted for multiple comparisons.",
+    "Natural latency includes output-length and EOS changes; a faster natural mean is not a compute-speed gain.",
+    "First-token and full-request boundaries are separate; CUDA-event vision stages are not additive to wall time or an independent LLM/prefill measurement.",
+    "Resource telemetry is sampled and cannot prove continuous/graphics isolation; zero flagged competition is a sampled qualification.",
+    "Peak allocated includes resident model and adapter state; it is not incremental adapter memory.",
+    "Public full benchmarks were previously observed; this completed-arm comparison is authorized interim analysis, not final evidence for the still-running five-arm study."
+  ]
+}

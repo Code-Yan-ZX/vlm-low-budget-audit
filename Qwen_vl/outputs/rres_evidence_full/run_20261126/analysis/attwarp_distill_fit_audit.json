@@ -1,0 +1,89 @@
+{
+  "status": "verified",
+  "protocol_sha256": "96822586ff653eb61396d47614b9e668ee0b17527cf37dc1e045560d544f3439",
+  "cache": {
+    "split_counts": {
+      "fit": 512,
+      "val": 64
+    },
+    "cache_hash_in_roster_order": "0b9c7862979b1721a695ed69529b93f160974c73e3108a1e99872cdc99ca89c1",
+    "maximum_independent_axis_abs_error": 2.2351741790771484e-08,
+    "maximum_text_embedding_abs_error": 1.4901161193847656e-08,
+    "maximum_raw_attention_sum_error": 2.384185791015625e-07,
+    "draft_length_counts": {
+      "9": 2,
+      "10": 1,
+      "11": 12,
+      "12": 9,
+      "13": 14,
+      "14": 19,
+      "15": 18,
+      "16": 17,
+      "17": 23,
+      "18": 16,
+      "19": 13,
+      "20": 432
+    }
+  },
+  "sampled_clip_cpu_validation": {
+    "TextVQA_TRAIN_1370": {
+      "cpu_cuda_cosine": 0.9980930685997009,
+      "relative_l2": 0.06107005849480629
+    },
+    "ChartQA_TRAIN_human_e4a3a3754fa4bc2fb78a74d6": {
+      "cpu_cuda_cosine": 0.9989254474639893,
+      "relative_l2": 0.04581497237086296
+    }
+  },
+  "student": {
+    "result_sha256": "dc4cc42431f498e9a41423dadcb7db905ec4e61a08a18165b6633a7deb30578c",
+    "checkpoint_sha256": "6c5dbbf4fb48b535c54853fef014949e65bfe81305ae35578f18efb0b0868831",
+    "history_sha256": "cf10ca8c635f84e8f72fc17a92885a349658b69465549f4bc20ec795ebe9e5d0",
+    "selected_epoch": 6,
+    "validation_scope": "The same 64 parents select the lowest-loss epoch and furnish these teacher-density losses.",
+    "step_evidence": "20 recorded epochs, the frozen 32-step-per-epoch fit loop and result receipt; no optimizer-state file or per-step trace.",
+    "history_first": {
+      "epoch": 1,
+      "fit": 0.22263044770807028,
+      "val": 0.2038092464208603
+    },
+    "history_selected": {
+      "epoch": 6,
+      "fit": 0.15630434453487396,
+      "val": 0.17441053315997124
+    },
+    "history_final": {
+      "epoch": 20,
+      "fit": 0.09309778385795653,
+      "val": 0.19337446987628937
+    },
+    "optimizer_steps_in_receipt_and_frozen_loop": 640,
+    "weights": 18,
+    "parameter_count": 2624002,
+    "changed_from_seed_count": 2624002,
+    "val_losses": {
+      "student": 0.17441026121377945,
+      "uniform": 0.22878971695899963,
+      "fit_mean": 0.2142317108809948
+    },
+    "cpu_vs_recorded_abs": 2.7194619178771973e-07,
+    "domain_losses": {
+      "ChartQA_TRAIN": {
+        "student": 0.17697710171341896,
+        "uniform": 0.23988588247448206,
+        "fit_mean": 0.21608157129958272
+      },
+      "TextVQA_TRAIN": {
+        "student": 0.17184342839755118,
+        "uniform": 0.21769353793933988,
+        "fit_mean": 0.21238183719106019
+      }
+    },
+    "student_relative_loss_reduction_percent": {
+      "uniform": 23.76831287175607,
+      "fit_mean": 18.588027656342653
+    }
+  },
+  "frozen_eval_sha256": "5b39e296944f70e6f8032129571369ac17c6d4d27739043a281409bc4726bcad",
+  "independent_auditor_sha256": "c7d9180c6f3186e14c21a875764223fe26948835bf9b62aaf0b61779d5def747"
+}

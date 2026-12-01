@@ -1,0 +1,50 @@
+{
+  "files": [
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/divt_reference_20261124/snapshot/Qwen_vl/scripts/hawk_full/analyze_full.py",
+      "sha256": "c399a5dd31623dab26cfa721cb0f57ebd465c1d45e902b2ca170720c877f6b7f"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/divt_reference_20261124/snapshot/Qwen_vl/scripts/hawk_full/resources.py",
+      "sha256": "64c5b9237350350fd9fda095dc392c12f71c4b92e394b79c1604b8001709a036"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/divt_reference_20261124/snapshot/Qwen_vl/scripts/rres_breadth_20261124/divt_reference.py",
+      "sha256": "afe97bc5d28b753daf38ae24fe190226a989241b87d51a580091a15dc7d3c914"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/divt_reference_20261124/snapshot/Qwen_vl/scripts/rres_breadth_20261124/divt_sequence.py",
+      "sha256": "6770871b9bc64444eee385d97fbc3c03c8cd2d5151f5dc63249676b458a99cab"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/divt_reference_20261124/snapshot/Qwen_vl/scripts/rres_repair/common.py",
+      "sha256": "8db0d63c3f40de7195f005d5e298b7712fd1cb3bd8e3b9b6995023aba19b1192"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/divt_reference_20261124/plan.json",
+      "sha256": "fa9937a1bb57ca7a05290b42d8b9612e1b836130db9fb0a1ba3c18240f735182"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--openai--clip-vit-large-patch14-336/snapshots/ce19dc912ca5cd21c8a653c79e251e808ccabcd1/config.json",
+      "sha256": "51b1c14aabcdf639c4a0370eeda1010b773bbe1df78319c7d0f5882c22ac0ac0"
+    },
+    {
+      "path": "/home/dell/.cache/huggingface/hub/models--openai--clip-vit-large-patch14-336/snapshots/ce19dc912ca5cd21c8a653c79e251e808ccabcd1/preprocessor_config.json",
+      "sha256": "d253881f65322dc546df59cf925a408e5538b8ecb5a1b496cdd36af9992686d4"
+    }
+  ],
+  "clip": {
+    "path": "/home/dell/.cache/huggingface/hub/models--openai--clip-vit-large-patch14-336/snapshots/ce19dc912ca5cd21c8a653c79e251e808ccabcd1/pytorch_model.bin",
+    "sha256": "c6032c2e0caae3dc2d4fba35535fa6307dbb49df59c7e182b1bc4b3329b81801"
+  },
+  "sources": {
+    "divt": {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/reference_sources/DiVT",
+      "commit": "5ebbb162d5808d8ad3efc2514cc990487ac9296a"
+    },
+    "dense": {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_breadth_20261124/reference_sources/LLaVA_official",
+      "commit": "24fa1d065bbeac8a145a796ab7218c6945a2536e"
+    }
+  }
+}

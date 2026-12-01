@@ -1,0 +1,18 @@
+{
+  "eligible_pairs": 8,
+  "scope": "Localization on previously inspected parents with two disjoint word-field targets. No answer generation.",
+  "mean_own": 0.3433121213587148,
+  "mean_swapped": 0.22179657275352216,
+  "mean_paired_diff": 0.12151554860519262,
+  "bootstrap95_mean_paired_diff": [
+    0.02851089473484407,
+    0.2465281252770975
+  ],
+  "same_final_box": 4,
+  "own_both_half": 1,
+  "swapped_both_half": 1,
+  "positive": 3,
+  "negative": 0,
+  "ties": 5,
+  "exact_two_sided_sign_p": 0.25
+}

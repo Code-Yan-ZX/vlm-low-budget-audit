@@ -1,0 +1,23 @@
+{
+  "supervisor_pid": 1606905,
+  "queued_unix": 1795095457.3629189,
+  "queue_deadline_unix": 1795441057.3629189,
+  "freeze_sha256": "0ae82c49d54f49712866930b2287cffd2e94098c45a86013ca94d5d23925f2e7",
+  "stage": "complete",
+  "resource_policy": "wait for all compute processes to exit and >=38GiB free; never stop others",
+  "automatic_retry": false,
+  "worker_pid": 2622770,
+  "command": [
+    "/media/disk2/YZX/research/envs/hawk_cvpr2026/bin/python",
+    "-B",
+    "-u",
+    "-m",
+    "scripts.rres_repair.worker",
+    "--run",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_repair/run_20261119"
+  ],
+  "started_unix": 1795138343.4177015,
+  "worker_hard_deadline_unix": 1795487543.4177022,
+  "exit_code": 0,
+  "finished_unix": 1795161493.1064608
+}

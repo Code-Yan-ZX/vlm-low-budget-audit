@@ -1,0 +1,49 @@
+{
+  "inputs": {
+    "trim": {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_blank_trim/run_20261122/analysis/scores.jsonl",
+      "sha256": "5334c533a2248dc41470f70057c2fe23c14a8fb8f6150c5e50efb51079d9d785"
+    },
+    "uniform": {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_uniform/run_20261120/analysis/scores.jsonl",
+      "sha256": "06cc556b25bd275945a546ef64a8973dcd2754e405546d7bc6c353bc82a71072"
+    },
+    "high": {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/analysis_20261120T013128_539811Z_2621759/scores.jsonl",
+      "sha256": "145e70f7691876dadb79dac4f6c6950c1a3dabf057976e04f0fd2214bf654947"
+    }
+  },
+  "questions_examined": 5000,
+  "low_conditions": [
+    "uniform85",
+    "rres20",
+    "uniform106",
+    "uniform112"
+  ],
+  "high_conditions": [
+    "hawk20",
+    "full"
+  ],
+  "definition": "All specified low scores exactly zero and both high scores exactly one, or the reverse. Historical cohorts selected using the official outcome for diagnosis. Not independent evaluation or attribution of the difference to source pixels.",
+  "by_group": {
+    "high_only": {
+      "questions": 129,
+      "parents": 125,
+      "distinct_low_grids": {
+        "4": 61,
+        "3": 68
+      },
+      "high_agree_casefold_strip": 129
+    },
+    "low_only": {
+      "questions": 26,
+      "parents": 26,
+      "distinct_low_grids": {
+        "3": 17,
+        "4": 9
+      },
+      "high_agree_casefold_strip": 24
+    }
+  },
+  "cohorts_sha256": "926953784d4a12a1cd18ef94d8ccceea86d2c0c9a41270fee2684a5495117945"
+}

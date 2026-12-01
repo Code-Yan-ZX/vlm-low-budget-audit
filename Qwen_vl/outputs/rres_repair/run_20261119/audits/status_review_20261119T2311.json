@@ -1,0 +1,31 @@
+{
+  "checked_at_china": "2026-11-19T23:11:48+08:00",
+  "hawk_completed_qa": 27823,
+  "hawk_expected_qa": 57855,
+  "complete_domains": [
+    "RealWorldQA",
+    "ChartQA_TEST"
+  ],
+  "textvqa_per_arm_completed_range": [
+    709,
+    710
+  ],
+  "textvqa_per_arm_expected": 5000,
+  "recent_1000_attempt_states": {
+    "qualified": 999,
+    "started": 1
+  },
+  "estimated_remaining_hours_at_recent_rate": [
+    9.81,
+    9.89
+  ],
+  "rres_repair_stage": "waiting_gpu",
+  "queue_supervisor_alive": 1606905,
+  "new_gpu_worker_started": false,
+  "analysis_followup": {
+    "historical_reference_database_actual": "hawk_full/run_20261118/results.sqlite3",
+    "frozen_report_current_lookup": "hawk_full/run_20261118/results.sqlite",
+    "impact": "historical cross-run reference would be absent; new five-arm inference, training and native scoring unaffected",
+    "required_handling": "Preserve frozen inference/report source; create separate CPU analysis version for historical path before final results interpretation."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "RealWorldQA_198": {
+    "route_identity": true,
+    "original_natural_output": true
+  },
+  "ChartQA_TEST_1674": {
+    "route_identity": true,
+    "original_natural_output": true
+  },
+  "TextVQA_VAL_39334": {
+    "route_identity": true,
+    "original_natural_output": true,
+    "uniform_text_natural_output": true
+  },
+  "TextVQA_VAL_35389": {
+    "route_identity": true,
+    "original_natural_output": true,
+    "uniform_text_natural_output": true
+  }
+}

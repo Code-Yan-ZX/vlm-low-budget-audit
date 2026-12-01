@@ -1,0 +1,14 @@
+{
+  "RealWorldQA_198": {
+    "attwarp_teacher": true
+  },
+  "ChartQA_TEST_1674": {
+    "attwarp_teacher": true
+  },
+  "TextVQA_VAL_39334": {
+    "attwarp_teacher": true
+  },
+  "TextVQA_VAL_35389": {
+    "attwarp_teacher": true
+  }
+}

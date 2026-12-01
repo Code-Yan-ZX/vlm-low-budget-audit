@@ -1,0 +1,41 @@
+{
+  "arm": "ordinary_ce",
+  "checkpoint": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_counterfactual_train/run_20261127/training/ordinary_ce/projection_bf16.pt",
+  "checkpoint_sha256": "c4eebc110b883f437d12432865fd5c49bfaad18b35040ddbacb028fa760ae631",
+  "initial_projection_sha256": "63598dde472e99a50c61aa58272d364d2e32510b180c7fc4fa261be1d8a9cc66",
+  "final_projection_sha256": "aa7c0b07453749799bb1ea7fcc24a213e7f1ab54ac3f28a41a28511b98cb47ab",
+  "optimizer_updates": 748,
+  "exposures": {
+    "fit_natural": 512,
+    "fit_edit": 472
+  },
+  "schedule_sha256": "d9d45ab1a4e207e377f943ef688f0776a439e2acee1441c8d17e0b9220b53bf0",
+  "seed": 20261127,
+  "checkpoint_selection": "fixed_final_step",
+  "initial_dev_ce": 0.5646557946411122,
+  "final_dev_ce": 0.31675137938611897,
+  "optimizer": {
+    "name": "AdamW",
+    "learning_rate": 1e-05,
+    "weight_decay": 0.0,
+    "clip_grad_norm": 1.0
+  },
+  "trained_module": {
+    "module": "model.visual.merger",
+    "class": "Qwen2_5_VLPatchMerger",
+    "parameters": 44574464,
+    "tensors": [
+      "model.visual.merger.ln_q.weight",
+      "model.visual.merger.mlp.0.weight",
+      "model.visual.merger.mlp.0.bias",
+      "model.visual.merger.mlp.2.weight",
+      "model.visual.merger.mlp.2.bias"
+    ],
+    "train_dtype": "float32",
+    "train_autocast": "bfloat16",
+    "deployment_dtype": "bfloat16"
+  },
+  "margin": 1.0,
+  "margin_weight": 0.0,
+  "elapsed_seconds": 515.2489367742091
+}

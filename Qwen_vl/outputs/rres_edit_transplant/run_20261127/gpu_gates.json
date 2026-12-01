@@ -1,0 +1,54 @@
+{
+  "TextVQA:image:97c1d830613ee7a9": {
+    "a": {
+      "low_stock_self_identity": true,
+      "high_stock_self_identity": true,
+      "low_target_exact_region": true,
+      "high_target_exact_region": true,
+      "high_coarse_exact_region": true,
+      "high_offtarget_exact_region": true,
+      "low_self_exact_region": true,
+      "high_self_exact_region": true,
+      "every_language_input_matches_hook": true,
+      "every_request_one_visual_encode": true
+    },
+    "b": {
+      "low_stock_self_identity": true,
+      "high_stock_self_identity": true,
+      "low_target_exact_region": true,
+      "high_target_exact_region": true,
+      "high_coarse_exact_region": true,
+      "high_offtarget_exact_region": true,
+      "low_self_exact_region": true,
+      "high_self_exact_region": true,
+      "every_language_input_matches_hook": true,
+      "every_request_one_visual_encode": true
+    }
+  },
+  "TextVQA:image:459255f810bffb49": {
+    "a": {
+      "low_stock_self_identity": true,
+      "high_stock_self_identity": true,
+      "low_target_exact_region": true,
+      "high_target_exact_region": true,
+      "high_coarse_exact_region": true,
+      "high_offtarget_exact_region": true,
+      "low_self_exact_region": true,
+      "high_self_exact_region": true,
+      "every_language_input_matches_hook": true,
+      "every_request_one_visual_encode": true
+    },
+    "b": {
+      "low_stock_self_identity": true,
+      "high_stock_self_identity": true,
+      "low_target_exact_region": true,
+      "high_target_exact_region": true,
+      "high_coarse_exact_region": true,
+      "high_offtarget_exact_region": true,
+      "low_self_exact_region": true,
+      "high_self_exact_region": true,
+      "every_language_input_matches_hook": true,
+      "every_request_one_visual_encode": true
+    }
+  }
+}

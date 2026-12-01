@@ -1,0 +1,133 @@
+{
+  "state": "independent_pass",
+  "ledger_sha256": "a85e9cc2ff5a7e4fbfcf6f11333cdf081752ce8e3a8d4c2d6d2dd4ad00f264c3",
+  "qa_rows": 5408,
+  "holdout_parents": 640,
+  "physical_qa_calls": {
+    "discovery": 288,
+    "holdout": 2336
+  },
+  "holdout_arm_summary": {
+    "native": {
+      "score_pct": 79.90625,
+      "gains": 0,
+      "losses": 0,
+      "zero_to_full": 0,
+      "full_to_zero": 0,
+      "strict_net": 0
+    },
+    "teacher": {
+      "score_pct": 81.21875,
+      "gains": 37,
+      "losses": 30,
+      "zero_to_full": 24,
+      "full_to_zero": 15,
+      "strict_net": 9
+    },
+    "selected_0": {
+      "score_pct": 80.890625,
+      "gains": 9,
+      "losses": 4,
+      "zero_to_full": 7,
+      "full_to_zero": 0,
+      "strict_net": 7
+    },
+    "selected_1": {
+      "score_pct": 80.28125,
+      "gains": 4,
+      "losses": 1,
+      "zero_to_full": 2,
+      "full_to_zero": 0,
+      "strict_net": 2
+    },
+    "selected_2": {
+      "score_pct": 80.40625,
+      "gains": 5,
+      "losses": 1,
+      "zero_to_full": 3,
+      "full_to_zero": 0,
+      "strict_net": 3
+    },
+    "random_0": {
+      "score_pct": 80.90625,
+      "gains": 8,
+      "losses": 1,
+      "zero_to_full": 5,
+      "full_to_zero": 0,
+      "strict_net": 5
+    },
+    "random_1": {
+      "score_pct": 79.96875,
+      "gains": 1,
+      "losses": 1,
+      "zero_to_full": 1,
+      "full_to_zero": 0,
+      "strict_net": 1
+    },
+    "random_2": {
+      "score_pct": 80.046875,
+      "gains": 2,
+      "losses": 2,
+      "zero_to_full": 1,
+      "full_to_zero": 0,
+      "strict_net": 1
+    }
+  },
+  "strict_repair": {
+    "parents": 24,
+    "selected_outcomes": 12,
+    "random_outcomes": 7,
+    "per_arm_counts": {
+      "selected_0": 7,
+      "selected_1": 2,
+      "selected_2": 3,
+      "random_0": 5,
+      "random_1": 1,
+      "random_2": 1
+    },
+    "selected_minus_random_pp": 6.944444444444445,
+    "exact_empirical_parent_bootstrap_ci_pp": [
+      -2.7777777777777777,
+      19.444444444444443
+    ]
+  },
+  "loss_of_native_full": {
+    "parents": 464,
+    "selected_outcomes": 0,
+    "random_outcomes": 1,
+    "per_arm_counts": {
+      "selected_0": 0,
+      "selected_1": 0,
+      "selected_2": 0,
+      "random_0": 0,
+      "random_1": 0,
+      "random_2": 1
+    },
+    "selected_minus_random_pp": -0.07183908045977011,
+    "exact_empirical_parent_bootstrap_ci_pp": [
+      -0.21551724137931033,
+      0.0
+    ]
+  },
+  "reverse_guard": {
+    "parents": 15,
+    "selected_outcomes": 0,
+    "random_outcomes": 1,
+    "per_arm_counts": {
+      "selected_0": 0,
+      "selected_1": 0,
+      "selected_2": 0,
+      "random_0": 0,
+      "random_1": 0,
+      "random_2": 1
+    },
+    "selected_minus_random_pp": -2.2222222222222223,
+    "exact_empirical_parent_bootstrap_ci_pp": [
+      -6.666666666666667,
+      0.0
+    ]
+  },
+  "stage2_decision": "STOP",
+  "scoring": "Pinned official normalization and independent integer leave-one-annotator-out consensus arithmetic",
+  "uncertainty": "Exact empirical parent bootstrap by convolution, independently checking the gate decision"
+}

@@ -1,0 +1,77 @@
+{
+  "description": "historical exposed action cube; all oracle gate results are not deployable",
+  "source_sha256": "53ece437a43b91d0c3d5f6f0ba83f268e7b3e0a63b83eabb5b3dcee2b615b60c",
+  "protocol_sha256": "ec0f74c3d044f037aedcbbff9e26ee009420f2ff1c5b99584ad6a8c6fff3fbb0",
+  "script_sha256": "e10b1e27b24bc44c55b45bf40e4b4fdde5b6fd330d3a469d25e94077d633e73b",
+  "n_parents": 256,
+  "n_any_gain": 28,
+  "n_top_gain": 16,
+  "n_top_harm": 31,
+  "n_top_tie": 209,
+  "top_gain_given_any_gain": 0.5714285714285714,
+  "auc_highest_prediction_gain_vs_non_gain": 0.37552083333333336,
+  "auc_highest_prediction_gain_vs_harm": 0.4657258064516129,
+  "strong_mean_percent": 84.8828125,
+  "delta_vs_strong": {
+    "forced_top": {
+      "mean_pp": -6.171875,
+      "ci95_pp": [
+        -10.664062499999998,
+        -1.7578125
+      ]
+    },
+    "oracle_gate_top": {
+      "mean_pp": 4.296875,
+      "ci95_pp": [
+        2.1484375,
+        6.7578125
+      ]
+    },
+    "oracle_gate_random_one": {
+      "mean_pp": 3.3984374999999996,
+      "ci95_pp": [
+        2.0390625,
+        4.9296875
+      ]
+    },
+    "oracle_five": {
+      "mean_pp": 8.203125,
+      "ci95_pp": [
+        5.15625,
+        11.484375
+      ]
+    },
+    "oracle_five_plus_thumb": {
+      "mean_pp": 8.359375,
+      "ci95_pp": [
+        5.2734375,
+        11.6796875
+      ]
+    },
+    "oracle_gate_top_minus_random": {
+      "mean_pp": 0.8984374999999999,
+      "ci95_pp": [
+        -0.45312500000000006,
+        2.3515625
+      ]
+    },
+    "oracle_five_minus_oracle_gate_top": {
+      "mean_pp": 3.90625,
+      "ci95_pp": [
+        1.7968750000000002,
+        6.289062500000001
+      ]
+    }
+  },
+  "bootstrap": {
+    "n": 20000,
+    "seed": 271127,
+    "unit": "parent",
+    "percentiles": [
+      2.5,
+      97.5
+    ]
+  },
+  "no_new_qa_no_gpu": true,
+  "active_confirmation_answers_accessed": false
+}

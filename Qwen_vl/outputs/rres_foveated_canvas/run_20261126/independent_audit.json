@@ -1,0 +1,152 @@
+{
+  "state": "independent_pass",
+  "decision": "PASS_ROI_LOCALIZATION",
+  "checks": {
+    "net_at_least_2_vs_native": true,
+    "net_at_least_2_vs_control": true,
+    "at_least_3_wrong_repaired": true,
+    "at_most_1_original_correct_broken": true,
+    "target_mean_latency_at_most_3pct_over_native": true
+  },
+  "attempts": {
+    "qualified": 247
+  },
+  "freeze_members": 157,
+  "freeze_verification_modes": {
+    "sha256_recomputed": 152,
+    "weight_stat_with_previous_sha": 5
+  },
+  "qa": 150,
+  "timing": 80,
+  "gates": 12,
+  "warmups": 5,
+  "qualified_payloads_match": 247,
+  "per_request_published_scores_match": 150,
+  "original_stock_answer_token_replay": 30,
+  "arm_summary": {
+    "native": {
+      "exact_correct": 11,
+      "strict_repairs": 0,
+      "protected_breaks": 0,
+      "consensus_pct": 36.666666666666664,
+      "fixed16_mean_ms": 826.4308652142063,
+      "fixed16_median_ms": 827.9331354424357,
+      "ttft_mean_ms": 262.43792520835996
+    },
+    "target_hr": {
+      "exact_correct": 29,
+      "strict_repairs": 18,
+      "protected_breaks": 0,
+      "consensus_pct": 100.0,
+      "fixed16_mean_ms": 819.2880440037698,
+      "fixed16_median_ms": 823.592665605247,
+      "ttft_mean_ms": 255.94465888570994
+    },
+    "control_hr": {
+      "exact_correct": 14,
+      "strict_repairs": 6,
+      "protected_breaks": 3,
+      "consensus_pct": 50.0,
+      "fixed16_mean_ms": 825.8242744486779,
+      "fixed16_median_ms": 824.1388387978077,
+      "ttft_mean_ms": 265.33702621236444
+    },
+    "target_lr": {
+      "exact_correct": 24,
+      "strict_repairs": 13,
+      "protected_breaks": 0,
+      "consensus_pct": 85.33333333333333,
+      "fixed16_mean_ms": 827.4337576003745,
+      "fixed16_median_ms": 829.6195017173886,
+      "ttft_mean_ms": 265.86025580763817
+    },
+    "uniform118": {
+      "exact_correct": 18,
+      "strict_repairs": 12,
+      "protected_breaks": 5,
+      "consensus_pct": 67.66666666666666,
+      "fixed16_mean_ms": 857.7491702744737,
+      "fixed16_median_ms": 856.0115350410342,
+      "ttft_mean_ms": 292.3563012154773
+    }
+  },
+  "target_hr_literal_contrasts": {
+    "native": {
+      "gain_ids": [
+        "TextVQA_TRAIN_15068",
+        "TextVQA_TRAIN_4679",
+        "TextVQA_TRAIN_33599",
+        "TextVQA_TRAIN_21187",
+        "TextVQA_TRAIN_2192",
+        "TextVQA_TRAIN_3988",
+        "TextVQA_TRAIN_25357",
+        "TextVQA_TRAIN_9064",
+        "TextVQA_TRAIN_20132",
+        "TextVQA_TRAIN_12895",
+        "TextVQA_TRAIN_29064",
+        "TextVQA_TRAIN_16330",
+        "TextVQA_TRAIN_33171",
+        "TextVQA_TRAIN_8187",
+        "TextVQA_TRAIN_28595",
+        "TextVQA_VAL_35700",
+        "TextVQA_VAL_36897",
+        "TextVQA_VAL_34766"
+      ],
+      "loss_ids": [],
+      "net": 18
+    },
+    "control_hr": {
+      "gain_ids": [
+        "TextVQA_TRAIN_15068",
+        "TextVQA_TRAIN_4679",
+        "TextVQA_TRAIN_33599",
+        "TextVQA_TRAIN_2192",
+        "TextVQA_TRAIN_3988",
+        "TextVQA_TRAIN_20132",
+        "TextVQA_TRAIN_12895",
+        "TextVQA_TRAIN_33171",
+        "TextVQA_TRAIN_8187",
+        "TextVQA_TRAIN_28595",
+        "TextVQA_TRAIN_23154",
+        "TextVQA_TRAIN_10535",
+        "TextVQA_TRAIN_11385",
+        "TextVQA_VAL_36897",
+        "TextVQA_VAL_34766"
+      ],
+      "loss_ids": [],
+      "net": 15
+    },
+    "target_lr": {
+      "gain_ids": [
+        "TextVQA_TRAIN_15068",
+        "TextVQA_TRAIN_4679",
+        "TextVQA_TRAIN_3988",
+        "TextVQA_VAL_35700",
+        "TextVQA_VAL_36897"
+      ],
+      "loss_ids": [],
+      "net": 5
+    },
+    "uniform118": {
+      "gain_ids": [
+        "TextVQA_TRAIN_15068",
+        "TextVQA_TRAIN_2192",
+        "TextVQA_TRAIN_20132",
+        "TextVQA_TRAIN_29064",
+        "TextVQA_TRAIN_8187",
+        "TextVQA_TRAIN_28595",
+        "TextVQA_TRAIN_23154",
+        "TextVQA_TRAIN_10535",
+        "TextVQA_VAL_36664",
+        "TextVQA_VAL_38505",
+        "TextVQA_VAL_35781"
+      ],
+      "loss_ids": [],
+      "net": 11
+    }
+  },
+  "empty_qa": 0,
+  "truncated_qa": 0,
+  "gpu_competed_qa": 0,
+  "scoring": "Frozen normalization and independent integer leave-one-annotator-out consensus arithmetic"
+}

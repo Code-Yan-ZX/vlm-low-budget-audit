@@ -1,0 +1,9 @@
+{
+  "distinct_rasters": 1664,
+  "planned_qualified_requests": {
+    "qa": 1664,
+    "gate": 31,
+    "warmup": 5,
+    "timing": 160
+  }
+}

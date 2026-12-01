@@ -1,0 +1,38 @@
+{
+  "freeze_sha256": "a8d611245cbcd82576cd7d8faf219f626b2ab832d3bc6d59d83dcd9b8806d712",
+  "file_sha256": {
+    "requests.sqlite": "7ec15bdf2847657d6e82245de8e9bd2d9ea0c32b2d2522c573bd46da3c94facd",
+    "analysis/report.json": "d38eaffff5af8f159ec6c0ed3ac8c6d84fd38261c507e339158713c4af807e59",
+    "cpu_gates.json": "fabcd3b2c7b18ffdb8467e332d78064041ddbd6052a4d8271ae8615df1014bc2",
+    "gpu_gates.json": "c8492b1663b9b8cdb3bd6156a642fb1842372f8c2f2181bd5384f9757cdd3f56",
+    "targets_private.json": "30322d5cd64b4131abe4f784b464d475158565321bb9e0e554f715ec4d6b241c"
+  },
+  "ledger_counts": {
+    "gate": 4,
+    "qa": 177
+  },
+  "attempts": {
+    "qualified": 181
+  },
+  "sqlite_quick_check": "ok",
+  "exact_scores_rechecked": 177,
+  "matched_grid_pairs_with_same_rope_delta": 28,
+  "artificial_erasure_controls": {
+    "controlled_00_opaque": {
+      "answer": "1983",
+      "distractor": "1983",
+      "follows_distractor": true
+    },
+    "controlled_05_opaque": {
+      "answer": "2011",
+      "distractor": "2011",
+      "follows_distractor": true
+    },
+    "controlled_10_opaque": {
+      "answer": "1957",
+      "distractor": "1957",
+      "follows_distractor": true
+    }
+  },
+  "interpretation": "When a target was deliberately absent, all three answers copied the remaining distractor. This is not a bound on errors with present and legible targets."
+}

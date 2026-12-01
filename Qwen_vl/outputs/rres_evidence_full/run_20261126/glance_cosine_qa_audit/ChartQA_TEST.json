@@ -1,0 +1,153 @@
+{
+  "status": "complete",
+  "dataset": "ChartQA_TEST",
+  "groups": {
+    "ChartQA_TEST": {
+      "questions": 2500,
+      "parents": 1509,
+      "score_percent": {
+        "glance_cosine": 53.400000000000006,
+        "rres20": 83.16,
+        "question_uniform118": 83.28
+      },
+      "versus": {
+        "rres20": {
+          "delta_pp": -29.759999999999998,
+          "ci_pp": [
+            -31.79261561339612,
+            -27.693504819203145
+          ],
+          "improved": 52,
+          "degraded": 796,
+          "zero_to_one": 52,
+          "one_to_zero": 796
+        },
+        "question_uniform118": {
+          "delta_pp": -29.880000000000003,
+          "ci_pp": [
+            -31.90413591597268,
+            -27.849597842882435
+          ],
+          "improved": 52,
+          "degraded": 799,
+          "zero_to_one": 52,
+          "one_to_zero": 799
+        }
+      }
+    },
+    "test_human": {
+      "questions": 1250,
+      "parents": 625,
+      "score_percent": {
+        "glance_cosine": 44.4,
+        "rres20": 74.48,
+        "question_uniform118": 74.8
+      },
+      "versus": {
+        "rres20": {
+          "delta_pp": -30.080000000000002,
+          "ci_pp": [
+            -33.040000000000006,
+            -27.04
+          ],
+          "improved": 30,
+          "degraded": 406,
+          "zero_to_one": 30,
+          "one_to_zero": 406
+        },
+        "question_uniform118": {
+          "delta_pp": -30.4,
+          "ci_pp": [
+            -33.36,
+            -27.36
+          ],
+          "improved": 30,
+          "degraded": 410,
+          "zero_to_one": 30,
+          "one_to_zero": 410
+        }
+      }
+    },
+    "test_human_color": {
+      "questions": 232,
+      "parents": 194,
+      "score_percent": {
+        "glance_cosine": 47.41379310344828,
+        "rres20": 72.41379310344827,
+        "question_uniform118": 72.41379310344827
+      },
+      "versus": {
+        "rres20": {
+          "delta_pp": -25.0,
+          "ci_pp": [
+            -31.46551724137931,
+            -18.802765647743826
+          ],
+          "improved": 6,
+          "degraded": 64,
+          "zero_to_one": 6,
+          "one_to_zero": 64
+        },
+        "question_uniform118": {
+          "delta_pp": -25.0,
+          "ci_pp": [
+            -31.55791630716135,
+            -18.64333406706289
+          ],
+          "improved": 7,
+          "degraded": 65,
+          "zero_to_one": 7,
+          "one_to_zero": 65
+        }
+      }
+    },
+    "test_augmented": {
+      "questions": 1250,
+      "parents": 987,
+      "score_percent": {
+        "glance_cosine": 62.4,
+        "rres20": 91.84,
+        "question_uniform118": 91.75999999999999
+      },
+      "versus": {
+        "rres20": {
+          "delta_pp": -29.439999999999998,
+          "ci_pp": [
+            -32.2061191626409,
+            -26.682868449427293
+          ],
+          "improved": 22,
+          "degraded": 390,
+          "zero_to_one": 22,
+          "one_to_zero": 390
+        },
+        "question_uniform118": {
+          "delta_pp": -29.360000000000003,
+          "ci_pp": [
+            -32.10884472235383,
+            -26.618690484505603
+          ],
+          "improved": 22,
+          "degraded": 389,
+          "zero_to_one": 22,
+          "one_to_zero": 389
+        }
+      }
+    }
+  },
+  "outputs": {
+    "changed_ids": 1352,
+    "changed_text": 1352,
+    "truncated": 0,
+    "empty_text": 0,
+    "qa_competition_observed": 0
+  },
+  "mean_K_pass1_pass2_native_patches": [
+    250.2904,
+    1339.6288,
+    1325.1376,
+    5210.8624
+  ],
+  "bootstrap": "5000, paired parent clusters, QA-weighted, seed 20261127",
+  "freeze_sha256": "c5cdefcce40241d76bcd9d83c74fed2a29134fcf2e735c0d2edff8d12b093575"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "verified",
+  "raster_ancestry": {
+    "decoded_rasters": 384,
+    "source_parents": 96,
+    "cohorts": {
+      "prior": 48,
+      "fresh": 48
+    },
+    "prior_source_reference_verified": true,
+    "fresh_history_exact_overlap": 0,
+    "fresh_near_overlap": 0,
+    "changed_rgb_pixels": {
+      "center_a": {
+        "minimum": 15,
+        "maximum": 82,
+        "median": 65.0
+      },
+      "upsample": {
+        "minimum": 147,
+        "maximum": 539,
+        "median": 451.0
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "TextVQA_TRAIN_33364": {
+    "native_tokens": 235,
+    "same_native_grid_and_positions": true,
+    "same_context_patches": true,
+    "roi_pixels_changed": true
+  },
+  "ChartQA_TEST_2030": {
+    "native_tokens": 247,
+    "same_native_grid_and_positions": true,
+    "same_context_patches": true,
+    "roi_pixels_changed": true
+  },
+  "RealWorldQA_390": {
+    "native_tokens": 344,
+    "same_native_grid_and_positions": true,
+    "same_context_patches": true,
+    "roi_pixels_changed": true
+  }
+}

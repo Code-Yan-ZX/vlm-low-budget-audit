@@ -1,0 +1,48 @@
+{
+  "TextVQA_TRAIN_4302": {
+    "selected_action": "rres20",
+    "checks": {
+      "baseline_matches_explicit_geometry": true,
+      "historical_baseline_replay": true,
+      "candidate_matches_explicit_raster": true,
+      "one_vision_encode_per_call": true,
+      "one_image_template_slot_per_call": true,
+      "candidate_fallback_exact": true
+    }
+  },
+  "TextVQA_TRAIN_3976": {
+    "selected_action": "uniform118",
+    "checks": {
+      "baseline_matches_explicit_geometry": true,
+      "historical_baseline_replay": true,
+      "candidate_matches_explicit_raster": true,
+      "one_vision_encode_per_call": true,
+      "one_image_template_slot_per_call": true,
+      "candidate_fallback_exact": true
+    }
+  },
+  "TextVQA_TRAIN_11063": {
+    "selected_action": "uniform118",
+    "checks": {
+      "baseline_matches_explicit_geometry": true,
+      "historical_baseline_replay": true,
+      "candidate_matches_explicit_raster": true,
+      "one_vision_encode_per_call": true,
+      "one_image_template_slot_per_call": true,
+      "candidate_fallback_exact": true
+    }
+  },
+  "TextVQA_TRAIN_29523": {
+    "selected_action": "strip_active",
+    "checks": {
+      "baseline_matches_explicit_geometry": true,
+      "historical_baseline_replay": true,
+      "candidate_matches_explicit_raster": true,
+      "one_vision_encode_per_call": true,
+      "one_image_template_slot_per_call": true,
+      "source_gate_still_activates": true,
+      "exact_native_thumbnail_inside_active_raster": true,
+      "budget_bounded_by_actual_same_question_118": true
+    }
+  }
+}

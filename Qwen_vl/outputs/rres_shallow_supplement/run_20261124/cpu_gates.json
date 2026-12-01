@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "main_questions": 798,
+  "unique_images_all_roles": 786,
+  "all_role_questions": 833,
+  "group_counts": {
+    "text_random": 256,
+    "chart_random": 128,
+    "real_random": 96,
+    "chart_color": 232,
+    "text_native_win": 24,
+    "text_a_win": 24,
+    "chart_native_win": 24,
+    "chart_a_win": 24
+  },
+  "chart_random_color_question_overlap": 10,
+  "diagnostic_availability": {
+    "text_native_win": {
+      "strict_questions_before_exclusions": 472,
+      "strict_parents_before_exclusions": 438,
+      "strict_distinct_parents_available": 407,
+      "requested": 24,
+      "selected": 24
+    },
+    "text_a_win": {
+      "strict_questions_before_exclusions": 77,
+      "strict_parents_before_exclusions": 77,
+      "strict_distinct_parents_available": 72,
+      "requested": 24,
+      "selected": 24
+    },
+    "chart_native_win": {
+      "strict_questions_before_exclusions": 397,
+      "strict_parents_before_exclusions": 348,
+      "strict_distinct_parents_available": 260,
+      "requested": 24,
+      "selected": 24
+    },
+    "chart_a_win": {
+      "strict_questions_before_exclusions": 46,
+      "strict_parents_before_exclusions": 45,
+      "strict_distinct_parents_available": 38,
+      "requested": 24,
+      "selected": 24
+    }
+  },
+  "timing_questions": 36,
+  "raw_prior_replays_verified": {
+    "shallow_dense": 833,
+    "uniform_matched": 316
+  },
+  "source_eligible_populations": {
+    "RealWorldQA": 765,
+    "ChartQA_TEST": 2500,
+    "TextVQA_VAL": 5000
+  },
+  "sampling_salt": "rres-shallow-supplement-20261124"
+}

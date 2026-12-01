@@ -1,0 +1,186 @@
+{
+  "status": "verified",
+  "manifest_sha256": "1322e491820c2f23da3d18392206a3b89714ebd9a256c18877967fda0566f34a",
+  "audit_source_sha256": "0d389c8a69b1e376be13a1cc1b5cba93c79b2c72cc400c3cc622985cebba07dd",
+  "roles": {
+    "dev": 256,
+    "test": 512
+  },
+  "fresh_test_distinct_parents": 512,
+  "exact_and_perceptual_overlap": 0,
+  "earlier_historical_rosters": {
+    "rres_keep_where": 1568,
+    "rres_patch_alignment": 192,
+    "rres_edit_transplant": 96
+  },
+  "preceding_parent_registries": {
+    "rres_effect_distill": 950,
+    "rres_counterfactual_train": 950
+  },
+  "exposed_development_exact_reuse": 256,
+  "gates": {
+    "passed": true,
+    "four_source_gates": 4,
+    "activated_native_geometry_gates": 1
+  },
+  "independent_timing_parents": 32,
+  "official_train_source_shards": 20,
+  "official_parquet_and_source_photo_bytes_verified": true,
+  "freeze_sha256": "fc15a2a49914823d1c87ff398877d5ca5a9ba381cf2b67e00d5d3bf190006bfd",
+  "frozen_files_verified": 1295,
+  "exposed_reference_provenance": {
+    "transport_rule_sha256": "3ee34c6af6e92d9739e8521cf4436f7189ea5e979cdeca98dc63a6cc44c1ee1d",
+    "development_export_protocol_sha256": "60ae7fb447ee059423759a30c5ffd584a0b4d0144f8889636b567a65e76ec2e6",
+    "execution_protocol_sha256": "4f0aa40cdcb26ea801bd453cc212988feeee89f47ab843ab47cf27f32043cea0",
+    "added_source_only_preflight_paragraph_verified": true
+  },
+  "qualified_request_payload_sha256": "1070a95d1397e5b56511613edc4c7d2318c970331204495f3b84bda914ea55a5",
+  "actual_one_vision_encode_count": 1492,
+  "exact_same_source_delivered_rgb_count": 1492,
+  "geometry": {
+    "rerun_unique_cpu_detector_requests": 439,
+    "verified_warped_rasters": 145,
+    "realized_minimum_slope": 0.9168773129514183,
+    "realized_maximum_slope": 1.2500000000000009,
+    "sham_supported_bin_overlap": {
+      "n": 29,
+      "nonzero": 0,
+      "mean": 0.0,
+      "maximum": 0.0
+    }
+  },
+  "results": {
+    "freeze_sha256": "fc15a2a49914823d1c87ff398877d5ca5a9ba381cf2b67e00d5d3bf190006bfd",
+    "counts": {
+      "gate": 20,
+      "historical_replay": 4,
+      "dev_qa": 256,
+      "diagnostic_qa": 58,
+      "warmup": 2,
+      "timing": 128,
+      "qa": 1024
+    },
+    "attempts": {
+      "qualified": 1492
+    },
+    "quality": {
+      "dev": {
+        "n": 256,
+        "left_pct": 81.953125,
+        "right_pct": 81.6796875,
+        "delta_pp": 0.2734375,
+        "ci95_pp": [
+          -0.9375,
+          1.6796875
+        ],
+        "gain": 2,
+        "loss": 2,
+        "ties": 252
+      },
+      "test": {
+        "n": 512,
+        "left_pct": 83.26171875,
+        "right_pct": 83.203125,
+        "delta_pp": 0.058593749999999986,
+        "ci95_pp": [
+          -0.8203125,
+          0.9570312500000001
+        ],
+        "gain": 3,
+        "loss": 3,
+        "ties": 506
+      }
+    },
+    "diagnostic_quality": {
+      "row_shifted": {
+        "n": 29,
+        "left_pct": 85.17241379310346,
+        "right_pct": 85.17241379310346,
+        "delta_pp": 0.0,
+        "ci95_pp": [
+          -10.344827586206897,
+          10.344827586206897
+        ],
+        "gain": 1,
+        "loss": 1,
+        "ties": 27
+      },
+      "row_low_pixels": {
+        "n": 29,
+        "left_pct": 85.17241379310346,
+        "right_pct": 85.17241379310346,
+        "delta_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "gain": 0,
+        "loss": 0,
+        "ties": 29
+      }
+    },
+    "timing": {
+      "question_uniform118": {
+        "n": 64,
+        "mean_ms": 843.6697849538177,
+        "p95_ms": 896.0956248454748,
+        "first_mean_ms": 278.8824260351248,
+        "mean_visual_tokens": 270.1875
+      },
+      "row_transport": {
+        "n": 64,
+        "mean_ms": 846.6698684205767,
+        "p95_ms": 890.8870067447424,
+        "first_mean_ms": 282.24439985933714,
+        "mean_visual_tokens": 266.65625
+      }
+    },
+    "latency_ratio": {
+      "ratio": 1.0035559925462108,
+      "ci95": [
+        0.9966395480961423,
+        1.0103614036114683
+      ]
+    },
+    "actions": {
+      "dev": {
+        "uniform118": 127,
+        "rres20": 100,
+        "row_native": 29
+      },
+      "test": {
+        "uniform118": 231,
+        "rres20": 229,
+        "row_native": 52
+      }
+    },
+    "qualified": false,
+    "empty": 0,
+    "truncated": 0,
+    "qa_competition": 0,
+    "exact_fallback_replays": {
+      "dev": 227,
+      "test": 460,
+      "timing": 60
+    },
+    "measured_front_end": {
+      "question_uniform118": {
+        "mean_ms": 0.05642377072945237,
+        "max_ms": 0.15992671251296997,
+        "timed_action_counts": {
+          "rres20": 34,
+          "uniform118": 30
+        }
+      },
+      "row_transport": {
+        "mean_ms": 14.064827701076865,
+        "max_ms": 44.107381254434586,
+        "timed_action_counts": {
+          "rres20": 34,
+          "uniform118": 26,
+          "row_native": 4
+        }
+      }
+    }
+  }
+}

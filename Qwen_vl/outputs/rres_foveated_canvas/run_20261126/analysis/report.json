@@ -1,0 +1,4287 @@
+{
+  "state": "complete",
+  "decision": "PASS_ROI_LOCALIZATION",
+  "decision_details": {
+    "outcome": "PASS_ROI_LOCALIZATION",
+    "roi_checks": {
+      "net_at_least_2_vs_native": true,
+      "net_at_least_2_vs_control": true,
+      "at_least_3_wrong_repaired": true,
+      "at_most_1_original_correct_broken": true,
+      "target_mean_latency_at_most_3pct_over_native": true
+    },
+    "uniform_priority_checks": {
+      "strictly_more_error_repairs": false,
+      "at_least_as_many_whole_panel_exact": false,
+      "at_most_3pct_slower": false
+    },
+    "historical_errors_still_wrong": 19,
+    "historical_protections_still_correct": 11,
+    "strict_repair_ids": {
+      "native": [],
+      "target_hr": [
+        "TextVQA_TRAIN_15068",
+        "TextVQA_TRAIN_4679",
+        "TextVQA_TRAIN_33599",
+        "TextVQA_TRAIN_21187",
+        "TextVQA_TRAIN_2192",
+        "TextVQA_TRAIN_3988",
+        "TextVQA_TRAIN_25357",
+        "TextVQA_TRAIN_9064",
+        "TextVQA_TRAIN_20132",
+        "TextVQA_TRAIN_12895",
+        "TextVQA_TRAIN_29064",
+        "TextVQA_TRAIN_16330",
+        "TextVQA_TRAIN_33171",
+        "TextVQA_TRAIN_8187",
+        "TextVQA_TRAIN_28595",
+        "TextVQA_VAL_35700",
+        "TextVQA_VAL_36897",
+        "TextVQA_VAL_34766"
+      ],
+      "control_hr": [
+        "TextVQA_TRAIN_21187",
+        "TextVQA_TRAIN_25357",
+        "TextVQA_TRAIN_9064",
+        "TextVQA_TRAIN_29064",
+        "TextVQA_TRAIN_16330",
+        "TextVQA_VAL_35700"
+      ],
+      "target_lr": [
+        "TextVQA_TRAIN_33599",
+        "TextVQA_TRAIN_21187",
+        "TextVQA_TRAIN_2192",
+        "TextVQA_TRAIN_25357",
+        "TextVQA_TRAIN_9064",
+        "TextVQA_TRAIN_20132",
+        "TextVQA_TRAIN_12895",
+        "TextVQA_TRAIN_29064",
+        "TextVQA_TRAIN_16330",
+        "TextVQA_TRAIN_33171",
+        "TextVQA_TRAIN_8187",
+        "TextVQA_TRAIN_28595",
+        "TextVQA_VAL_34766"
+      ],
+      "uniform118": [
+        "TextVQA_TRAIN_4679",
+        "TextVQA_TRAIN_33599",
+        "TextVQA_TRAIN_21187",
+        "TextVQA_TRAIN_3988",
+        "TextVQA_TRAIN_25357",
+        "TextVQA_TRAIN_9064",
+        "TextVQA_TRAIN_12895",
+        "TextVQA_TRAIN_16330",
+        "TextVQA_TRAIN_33171",
+        "TextVQA_VAL_35700",
+        "TextVQA_VAL_36897",
+        "TextVQA_VAL_34766"
+      ]
+    },
+    "break_ids": {
+      "native": [],
+      "target_hr": [],
+      "control_hr": [
+        "TextVQA_TRAIN_23154",
+        "TextVQA_TRAIN_10535",
+        "TextVQA_TRAIN_11385"
+      ],
+      "target_lr": [],
+      "uniform118": [
+        "TextVQA_TRAIN_23154",
+        "TextVQA_TRAIN_10535",
+        "TextVQA_VAL_36664",
+        "TextVQA_VAL_38505",
+        "TextVQA_VAL_35781"
+      ]
+    },
+    "target_repairs_absent_in_displaced_control": [
+      "TextVQA_TRAIN_15068",
+      "TextVQA_TRAIN_4679",
+      "TextVQA_TRAIN_33599",
+      "TextVQA_TRAIN_2192",
+      "TextVQA_TRAIN_3988",
+      "TextVQA_TRAIN_20132",
+      "TextVQA_TRAIN_12895",
+      "TextVQA_TRAIN_33171",
+      "TextVQA_TRAIN_8187",
+      "TextVQA_TRAIN_28595",
+      "TextVQA_VAL_36897",
+      "TextVQA_VAL_34766"
+    ]
+  },
+  "artifact_hashes": {
+    "manifest.json": "4e8ec2882af07d70e15d2c45cd16f7170a86c05e33932fd148808a63f03629a3",
+    "targets_private.json": "9bfd0ebe0a9dfb7a3482c7d57068013d7b8811144b4818d80f39466c60858f76",
+    "views.json": "875e2fd92ad2dc07d626955661398eafda346262f184f3f05e43e0c1d52d4166",
+    "qa.jsonl": "08107f8e3286a72cb695b3c856708f6e02ae4bfd8dbe88dffa9e5d57f1398f81",
+    "timing.jsonl": "60133870f8984d186fe9590d74f019362b0a9063db64dc2ec897a09cef515d88"
+  },
+  "scoring": {
+    "distribution": "ms-vlmeval",
+    "version": "0.0.18",
+    "metadata_sha256": "efd282bf6ebfc49905d45798b07d453e1af0078d7d435404737d964498adb0ea",
+    "sources": {
+      "dataset/utils/vqa_eval.py": {
+        "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/utils/vqa_eval.py",
+        "sha256": "4fd073a60605403d71860f60fee72c41f447e906b16c91135db21a9db5bac465",
+        "ast_functions": [
+          {
+            "function": "_process_digit_article",
+            "start_line": 9,
+            "end_line": 157
+          },
+          {
+            "function": "hit_calculate",
+            "start_line": 160,
+            "end_line": 168
+          },
+          {
+            "function": "relaxed_correctness",
+            "start_line": 172,
+            "end_line": 211
+          },
+          {
+            "function": "levenshtein_distance",
+            "start_line": 214,
+            "end_line": 227
+          },
+          {
+            "function": "anls_compute",
+            "start_line": 230,
+            "end_line": 236
+          },
+          {
+            "function": "process_answer",
+            "start_line": 239,
+            "end_line": 245
+          },
+          {
+            "function": "process_line",
+            "start_line": 248,
+            "end_line": 285
+          }
+        ]
+      },
+      "smp/misc.py": {
+        "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/smp/misc.py",
+        "sha256": "934019395db14064a37c979e272628ed2cbfd08eac5b44ee0b77a40582763bd0",
+        "ast_functions": [
+          {
+            "function": "process_punctuation",
+            "start_line": 31,
+            "end_line": 47
+          },
+          {
+            "function": "istype",
+            "start_line": 65,
+            "end_line": 71
+          },
+          {
+            "function": "listinstr",
+            "start_line": 124,
+            "end_line": 129
+          }
+        ]
+      },
+      "utils/matching_util.py": {
+        "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/utils/matching_util.py",
+        "sha256": "16978f97ce18765dd982115253aa5c8f598ac8120b687089b267ecfbe6a7abd7",
+        "ast_functions": [
+          {
+            "function": "can_infer_option",
+            "start_line": 8,
+            "end_line": 49
+          },
+          {
+            "function": "can_infer_text",
+            "start_line": 97,
+            "end_line": 109
+          },
+          {
+            "function": "can_infer",
+            "start_line": 112,
+            "end_line": 115
+          }
+        ]
+      },
+      "dataset/utils/multiple_choice.py": {
+        "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/utils/multiple_choice.py",
+        "sha256": "8d687d8d9144b2bef99cb3794d5002ce06505171af153e272454fd9eb7a117e6"
+      },
+      "dataset/image_mcq.py": {
+        "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/image_mcq.py",
+        "sha256": "bdf951e14f87ba3aace8dc2d0074beca4a3daa000119b954c0b6ba97f7976d02"
+      },
+      "dataset/image_vqa.py": {
+        "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/image_vqa.py",
+        "sha256": "a5d3ab3c9706e7db74ebedb4be6d591ffaf0a1f6c4c250e6a73be6ce16df80be"
+      }
+    },
+    "external_judge": false,
+    "matching_verbose": 0,
+    "notes": [
+      "ImageVQADataset.evaluate invokes process_line once per original TSV row and then hit_calculate; ten TextVQA votes remain inside that one question.",
+      "TextVQA uses vqa_score leave-one-annotator-out consensus over all ten original votes, including duplicate answers.",
+      "ChartQA uses unmodified process_line(relaxed_accuracy) then hit_calculate; in this fixed version relaxed_correctness receives prediction first and gold second. The original argument order is preserved.",
+      "ChartQA native reporting contains test_human, test_augmented and Overall; Overall is the ordinary mean over all2500 question rows.",
+      "RealWorldQA uses ImageMCQDataset's exact_matching policy: model=None, original can_infer option/text fallback, unresolved/Z scored incorrect, no external judge."
+    ]
+  },
+  "bootstrap": {
+    "draws": 20000,
+    "seed": 20261126,
+    "unit": "parent image",
+    "method": "paired percentile"
+  },
+  "audit": {
+    "qa_rows": 150,
+    "timing_rows": 80,
+    "timing_parent_ids": [
+      "TextVQA_TRAIN_3988",
+      "TextVQA_TRAIN_28595",
+      "TextVQA_TRAIN_2192",
+      "TextVQA_VAL_34766",
+      "TextVQA_TRAIN_7129",
+      "TextVQA_TRAIN_23154",
+      "TextVQA_TRAIN_10837",
+      "TextVQA_TRAIN_11385"
+    ],
+    "historical_native_text_changes": [],
+    "historical_native_token_changes": [],
+    "empty_qa": 0,
+    "truncated_qa": 0,
+    "competed_qa": 0,
+    "visual_k_by_arm": {
+      "native": [
+        234,
+        240,
+        247,
+        252,
+        256,
+        260
+      ],
+      "target_hr": [
+        234,
+        240,
+        247,
+        252,
+        256,
+        260
+      ],
+      "control_hr": [
+        234,
+        240,
+        247,
+        252,
+        256,
+        260
+      ],
+      "target_lr": [
+        234,
+        240,
+        247,
+        252,
+        256,
+        260
+      ],
+      "uniform118": [
+        286,
+        294,
+        300,
+        308,
+        324
+      ]
+    },
+    "target_hr_lr_distinct_rgb": 30
+  },
+  "quality": {
+    "all": {
+      "parents": 30,
+      "arms": {
+        "native": {
+          "literal_count": 11,
+          "consensus_score_pct": 36.666666666666664,
+          "control_field_count": 3
+        },
+        "target_hr": {
+          "literal_count": 29,
+          "consensus_score_pct": 100.0,
+          "control_field_count": 0
+        },
+        "control_hr": {
+          "literal_count": 14,
+          "consensus_score_pct": 50.0,
+          "control_field_count": 4
+        },
+        "target_lr": {
+          "literal_count": 24,
+          "consensus_score_pct": 85.33333333333333,
+          "control_field_count": 1
+        },
+        "uniform118": {
+          "literal_count": 18,
+          "consensus_score_pct": 67.66666666666666,
+          "control_field_count": 1
+        }
+      },
+      "paired": {
+        "target_hr-native": {
+          "literal": {
+            "parents": 30,
+            "delta_pp": 60.0,
+            "ci_pp": [
+              43.333333333333336,
+              76.66666666666667
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_15068",
+              "TextVQA_TRAIN_4679",
+              "TextVQA_TRAIN_33599",
+              "TextVQA_TRAIN_21187",
+              "TextVQA_TRAIN_2192",
+              "TextVQA_TRAIN_3988",
+              "TextVQA_TRAIN_25357",
+              "TextVQA_TRAIN_9064",
+              "TextVQA_TRAIN_20132",
+              "TextVQA_TRAIN_12895",
+              "TextVQA_TRAIN_29064",
+              "TextVQA_TRAIN_16330",
+              "TextVQA_TRAIN_33171",
+              "TextVQA_TRAIN_8187",
+              "TextVQA_TRAIN_28595",
+              "TextVQA_VAL_35700",
+              "TextVQA_VAL_36897",
+              "TextVQA_VAL_34766"
+            ],
+            "loss_ids": [],
+            "net_parents": 18,
+            "paired_exact_two_sided_p": 7.62939453125e-06
+          },
+          "consensus": {
+            "parents": 30,
+            "delta_pp": 63.33333333333333,
+            "ci_pp": [
+              46.666666666666664,
+              80.0
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_15068",
+              "TextVQA_TRAIN_4679",
+              "TextVQA_TRAIN_33599",
+              "TextVQA_TRAIN_21187",
+              "TextVQA_TRAIN_2192",
+              "TextVQA_TRAIN_3988",
+              "TextVQA_TRAIN_25357",
+              "TextVQA_TRAIN_11054",
+              "TextVQA_TRAIN_9064",
+              "TextVQA_TRAIN_20132",
+              "TextVQA_TRAIN_12895",
+              "TextVQA_TRAIN_29064",
+              "TextVQA_TRAIN_16330",
+              "TextVQA_TRAIN_33171",
+              "TextVQA_TRAIN_8187",
+              "TextVQA_TRAIN_28595",
+              "TextVQA_VAL_35700",
+              "TextVQA_VAL_36897",
+              "TextVQA_VAL_34766"
+            ],
+            "loss_ids": []
+          }
+        },
+        "target_hr-control_hr": {
+          "literal": {
+            "parents": 30,
+            "delta_pp": 50.0,
+            "ci_pp": [
+              33.333333333333336,
+              66.66666666666667
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_15068",
+              "TextVQA_TRAIN_4679",
+              "TextVQA_TRAIN_33599",
+              "TextVQA_TRAIN_2192",
+              "TextVQA_TRAIN_3988",
+              "TextVQA_TRAIN_20132",
+              "TextVQA_TRAIN_12895",
+              "TextVQA_TRAIN_33171",
+              "TextVQA_TRAIN_8187",
+              "TextVQA_TRAIN_28595",
+              "TextVQA_TRAIN_23154",
+              "TextVQA_TRAIN_10535",
+              "TextVQA_TRAIN_11385",
+              "TextVQA_VAL_36897",
+              "TextVQA_VAL_34766"
+            ],
+            "loss_ids": [],
+            "net_parents": 15,
+            "paired_exact_two_sided_p": 6.103515625e-05
+          },
+          "consensus": {
+            "parents": 30,
+            "delta_pp": 50.0,
+            "ci_pp": [
+              33.333333333333336,
+              66.66666666666667
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_15068",
+              "TextVQA_TRAIN_4679",
+              "TextVQA_TRAIN_33599",
+              "TextVQA_TRAIN_2192",
+              "TextVQA_TRAIN_3988",
+              "TextVQA_TRAIN_20132",
+              "TextVQA_TRAIN_12895",
+              "TextVQA_TRAIN_33171",
+              "TextVQA_TRAIN_8187",
+              "TextVQA_TRAIN_28595",
+              "TextVQA_TRAIN_23154",
+              "TextVQA_TRAIN_10535",
+              "TextVQA_TRAIN_11385",
+              "TextVQA_VAL_36897",
+              "TextVQA_VAL_34766"
+            ],
+            "loss_ids": []
+          }
+        },
+        "target_hr-target_lr": {
+          "literal": {
+            "parents": 30,
+            "delta_pp": 16.666666666666664,
+            "ci_pp": [
+              3.3333333333333335,
+              30.0
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_15068",
+              "TextVQA_TRAIN_4679",
+              "TextVQA_TRAIN_3988",
+              "TextVQA_VAL_35700",
+              "TextVQA_VAL_36897"
+            ],
+            "loss_ids": [],
+            "net_parents": 5,
+            "paired_exact_two_sided_p": 0.0625
+          },
+          "consensus": {
+            "parents": 30,
+            "delta_pp": 14.666666666666666,
+            "ci_pp": [
+              3.3333333333333335,
+              28.0
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_15068",
+              "TextVQA_TRAIN_4679",
+              "TextVQA_TRAIN_3988",
+              "TextVQA_VAL_35700",
+              "TextVQA_VAL_36897"
+            ],
+            "loss_ids": []
+          }
+        },
+        "target_lr-native": {
+          "literal": {
+            "parents": 30,
+            "delta_pp": 43.333333333333336,
+            "ci_pp": [
+              26.666666666666668,
+              60.0
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_33599",
+              "TextVQA_TRAIN_21187",
+              "TextVQA_TRAIN_2192",
+              "TextVQA_TRAIN_25357",
+              "TextVQA_TRAIN_9064",
+              "TextVQA_TRAIN_20132",
+              "TextVQA_TRAIN_12895",
+              "TextVQA_TRAIN_29064",
+              "TextVQA_TRAIN_16330",
+              "TextVQA_TRAIN_33171",
+              "TextVQA_TRAIN_8187",
+              "TextVQA_TRAIN_28595",
+              "TextVQA_VAL_34766"
+            ],
+            "loss_ids": [],
+            "net_parents": 13,
+            "paired_exact_two_sided_p": 0.000244140625
+          },
+          "consensus": {
+            "parents": 30,
+            "delta_pp": 48.666666666666664,
+            "ci_pp": [
+              32.0,
+              66.66666666666667
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_33599",
+              "TextVQA_TRAIN_21187",
+              "TextVQA_TRAIN_2192",
+              "TextVQA_TRAIN_25357",
+              "TextVQA_TRAIN_11054",
+              "TextVQA_TRAIN_9064",
+              "TextVQA_TRAIN_20132",
+              "TextVQA_TRAIN_12895",
+              "TextVQA_TRAIN_29064",
+              "TextVQA_TRAIN_16330",
+              "TextVQA_TRAIN_33171",
+              "TextVQA_TRAIN_8187",
+              "TextVQA_TRAIN_28595",
+              "TextVQA_VAL_36897",
+              "TextVQA_VAL_34766"
+            ],
+            "loss_ids": []
+          }
+        },
+        "control_hr-native": {
+          "literal": {
+            "parents": 30,
+            "delta_pp": 10.0,
+            "ci_pp": [
+              -10.0,
+              30.0
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_21187",
+              "TextVQA_TRAIN_25357",
+              "TextVQA_TRAIN_9064",
+              "TextVQA_TRAIN_29064",
+              "TextVQA_TRAIN_16330",
+              "TextVQA_VAL_35700"
+            ],
+            "loss_ids": [
+              "TextVQA_TRAIN_23154",
+              "TextVQA_TRAIN_10535",
+              "TextVQA_TRAIN_11385"
+            ],
+            "net_parents": 3,
+            "paired_exact_two_sided_p": 0.5078125
+          },
+          "consensus": {
+            "parents": 30,
+            "delta_pp": 13.333333333333334,
+            "ci_pp": [
+              -6.666666666666667,
+              33.333333333333336
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_21187",
+              "TextVQA_TRAIN_25357",
+              "TextVQA_TRAIN_11054",
+              "TextVQA_TRAIN_9064",
+              "TextVQA_TRAIN_29064",
+              "TextVQA_TRAIN_16330",
+              "TextVQA_VAL_35700"
+            ],
+            "loss_ids": [
+              "TextVQA_TRAIN_23154",
+              "TextVQA_TRAIN_10535",
+              "TextVQA_TRAIN_11385"
+            ]
+          }
+        },
+        "uniform118-native": {
+          "literal": {
+            "parents": 30,
+            "delta_pp": 23.333333333333332,
+            "ci_pp": [
+              -3.3333333333333335,
+              46.666666666666664
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_4679",
+              "TextVQA_TRAIN_33599",
+              "TextVQA_TRAIN_21187",
+              "TextVQA_TRAIN_3988",
+              "TextVQA_TRAIN_25357",
+              "TextVQA_TRAIN_9064",
+              "TextVQA_TRAIN_12895",
+              "TextVQA_TRAIN_16330",
+              "TextVQA_TRAIN_33171",
+              "TextVQA_VAL_35700",
+              "TextVQA_VAL_36897",
+              "TextVQA_VAL_34766"
+            ],
+            "loss_ids": [
+              "TextVQA_TRAIN_23154",
+              "TextVQA_TRAIN_10535",
+              "TextVQA_VAL_36664",
+              "TextVQA_VAL_38505",
+              "TextVQA_VAL_35781"
+            ],
+            "net_parents": 7,
+            "paired_exact_two_sided_p": 0.143463134765625
+          },
+          "consensus": {
+            "parents": 30,
+            "delta_pp": 31.0,
+            "ci_pp": [
+              4.333333333333333,
+              56.666666666666664
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_4679",
+              "TextVQA_TRAIN_33599",
+              "TextVQA_TRAIN_21187",
+              "TextVQA_TRAIN_3988",
+              "TextVQA_TRAIN_25357",
+              "TextVQA_TRAIN_11054",
+              "TextVQA_TRAIN_9064",
+              "TextVQA_TRAIN_12895",
+              "TextVQA_TRAIN_29064",
+              "TextVQA_TRAIN_16330",
+              "TextVQA_TRAIN_33171",
+              "TextVQA_VAL_35700",
+              "TextVQA_VAL_36897",
+              "TextVQA_VAL_34766"
+            ],
+            "loss_ids": [
+              "TextVQA_TRAIN_23154",
+              "TextVQA_TRAIN_10535",
+              "TextVQA_VAL_36664",
+              "TextVQA_VAL_38505",
+              "TextVQA_VAL_35781"
+            ]
+          }
+        },
+        "target_hr-uniform118": {
+          "literal": {
+            "parents": 30,
+            "delta_pp": 36.666666666666664,
+            "ci_pp": [
+              20.0,
+              53.333333333333336
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_15068",
+              "TextVQA_TRAIN_2192",
+              "TextVQA_TRAIN_20132",
+              "TextVQA_TRAIN_29064",
+              "TextVQA_TRAIN_8187",
+              "TextVQA_TRAIN_28595",
+              "TextVQA_TRAIN_23154",
+              "TextVQA_TRAIN_10535",
+              "TextVQA_VAL_36664",
+              "TextVQA_VAL_38505",
+              "TextVQA_VAL_35781"
+            ],
+            "loss_ids": [],
+            "net_parents": 11,
+            "paired_exact_two_sided_p": 0.0009765625
+          },
+          "consensus": {
+            "parents": 30,
+            "delta_pp": 32.33333333333333,
+            "ci_pp": [
+              16.666666666666668,
+              49.0
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_15068",
+              "TextVQA_TRAIN_2192",
+              "TextVQA_TRAIN_20132",
+              "TextVQA_TRAIN_8187",
+              "TextVQA_TRAIN_28595",
+              "TextVQA_TRAIN_23154",
+              "TextVQA_TRAIN_10535",
+              "TextVQA_VAL_36664",
+              "TextVQA_VAL_38505",
+              "TextVQA_VAL_35781"
+            ],
+            "loss_ids": []
+          }
+        }
+      }
+    },
+    "visible_error": {
+      "parents": 19,
+      "arms": {
+        "native": {
+          "literal_count": 0,
+          "consensus_score_pct": 0.0,
+          "control_field_count": 3
+        },
+        "target_hr": {
+          "literal_count": 18,
+          "consensus_score_pct": 100.0,
+          "control_field_count": 0
+        },
+        "control_hr": {
+          "literal_count": 6,
+          "consensus_score_pct": 36.84210526315789,
+          "control_field_count": 2
+        },
+        "target_lr": {
+          "literal_count": 13,
+          "consensus_score_pct": 76.84210526315789,
+          "control_field_count": 1
+        },
+        "uniform118": {
+          "literal_count": 12,
+          "consensus_score_pct": 73.68421052631578,
+          "control_field_count": 0
+        }
+      },
+      "paired": {
+        "target_hr-native": {
+          "literal": {
+            "parents": 19,
+            "delta_pp": 94.73684210526315,
+            "ci_pp": [
+              84.21052631578948,
+              100.0
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_15068",
+              "TextVQA_TRAIN_4679",
+              "TextVQA_TRAIN_33599",
+              "TextVQA_TRAIN_21187",
+              "TextVQA_TRAIN_2192",
+              "TextVQA_TRAIN_3988",
+              "TextVQA_TRAIN_25357",
+              "TextVQA_TRAIN_9064",
+              "TextVQA_TRAIN_20132",
+              "TextVQA_TRAIN_12895",
+              "TextVQA_TRAIN_29064",
+              "TextVQA_TRAIN_16330",
+              "TextVQA_TRAIN_33171",
+              "TextVQA_TRAIN_8187",
+              "TextVQA_TRAIN_28595",
+              "TextVQA_VAL_35700",
+              "TextVQA_VAL_36897",
+              "TextVQA_VAL_34766"
+            ],
+            "loss_ids": [],
+            "net_parents": 18,
+            "paired_exact_two_sided_p": 7.62939453125e-06
+          },
+          "consensus": {
+            "parents": 19,
+            "delta_pp": 100.0,
+            "ci_pp": [
+              100.0,
+              100.0
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_15068",
+              "TextVQA_TRAIN_4679",
+              "TextVQA_TRAIN_33599",
+              "TextVQA_TRAIN_21187",
+              "TextVQA_TRAIN_2192",
+              "TextVQA_TRAIN_3988",
+              "TextVQA_TRAIN_25357",
+              "TextVQA_TRAIN_11054",
+              "TextVQA_TRAIN_9064",
+              "TextVQA_TRAIN_20132",
+              "TextVQA_TRAIN_12895",
+              "TextVQA_TRAIN_29064",
+              "TextVQA_TRAIN_16330",
+              "TextVQA_TRAIN_33171",
+              "TextVQA_TRAIN_8187",
+              "TextVQA_TRAIN_28595",
+              "TextVQA_VAL_35700",
+              "TextVQA_VAL_36897",
+              "TextVQA_VAL_34766"
+            ],
+            "loss_ids": []
+          }
+        },
+        "target_hr-control_hr": {
+          "literal": {
+            "parents": 19,
+            "delta_pp": 63.1578947368421,
+            "ci_pp": [
+              42.10526315789474,
+              84.21052631578948
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_15068",
+              "TextVQA_TRAIN_4679",
+              "TextVQA_TRAIN_33599",
+              "TextVQA_TRAIN_2192",
+              "TextVQA_TRAIN_3988",
+              "TextVQA_TRAIN_20132",
+              "TextVQA_TRAIN_12895",
+              "TextVQA_TRAIN_33171",
+              "TextVQA_TRAIN_8187",
+              "TextVQA_TRAIN_28595",
+              "TextVQA_VAL_36897",
+              "TextVQA_VAL_34766"
+            ],
+            "loss_ids": [],
+            "net_parents": 12,
+            "paired_exact_two_sided_p": 0.00048828125
+          },
+          "consensus": {
+            "parents": 19,
+            "delta_pp": 63.1578947368421,
+            "ci_pp": [
+              42.10526315789474,
+              84.21052631578948
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_15068",
+              "TextVQA_TRAIN_4679",
+              "TextVQA_TRAIN_33599",
+              "TextVQA_TRAIN_2192",
+              "TextVQA_TRAIN_3988",
+              "TextVQA_TRAIN_20132",
+              "TextVQA_TRAIN_12895",
+              "TextVQA_TRAIN_33171",
+              "TextVQA_TRAIN_8187",
+              "TextVQA_TRAIN_28595",
+              "TextVQA_VAL_36897",
+              "TextVQA_VAL_34766"
+            ],
+            "loss_ids": []
+          }
+        },
+        "target_hr-target_lr": {
+          "literal": {
+            "parents": 19,
+            "delta_pp": 26.31578947368421,
+            "ci_pp": [
+              10.526315789473685,
+              47.36842105263158
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_15068",
+              "TextVQA_TRAIN_4679",
+              "TextVQA_TRAIN_3988",
+              "TextVQA_VAL_35700",
+              "TextVQA_VAL_36897"
+            ],
+            "loss_ids": [],
+            "net_parents": 5,
+            "paired_exact_two_sided_p": 0.0625
+          },
+          "consensus": {
+            "parents": 19,
+            "delta_pp": 23.157894736842106,
+            "ci_pp": [
+              5.2631578947368425,
+              42.10526315789474
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_15068",
+              "TextVQA_TRAIN_4679",
+              "TextVQA_TRAIN_3988",
+              "TextVQA_VAL_35700",
+              "TextVQA_VAL_36897"
+            ],
+            "loss_ids": []
+          }
+        },
+        "target_lr-native": {
+          "literal": {
+            "parents": 19,
+            "delta_pp": 68.42105263157895,
+            "ci_pp": [
+              47.36842105263158,
+              89.47368421052632
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_33599",
+              "TextVQA_TRAIN_21187",
+              "TextVQA_TRAIN_2192",
+              "TextVQA_TRAIN_25357",
+              "TextVQA_TRAIN_9064",
+              "TextVQA_TRAIN_20132",
+              "TextVQA_TRAIN_12895",
+              "TextVQA_TRAIN_29064",
+              "TextVQA_TRAIN_16330",
+              "TextVQA_TRAIN_33171",
+              "TextVQA_TRAIN_8187",
+              "TextVQA_TRAIN_28595",
+              "TextVQA_VAL_34766"
+            ],
+            "loss_ids": [],
+            "net_parents": 13,
+            "paired_exact_two_sided_p": 0.000244140625
+          },
+          "consensus": {
+            "parents": 19,
+            "delta_pp": 76.84210526315789,
+            "ci_pp": [
+              57.89473684210526,
+              94.73684210526316
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_33599",
+              "TextVQA_TRAIN_21187",
+              "TextVQA_TRAIN_2192",
+              "TextVQA_TRAIN_25357",
+              "TextVQA_TRAIN_11054",
+              "TextVQA_TRAIN_9064",
+              "TextVQA_TRAIN_20132",
+              "TextVQA_TRAIN_12895",
+              "TextVQA_TRAIN_29064",
+              "TextVQA_TRAIN_16330",
+              "TextVQA_TRAIN_33171",
+              "TextVQA_TRAIN_8187",
+              "TextVQA_TRAIN_28595",
+              "TextVQA_VAL_36897",
+              "TextVQA_VAL_34766"
+            ],
+            "loss_ids": []
+          }
+        },
+        "control_hr-native": {
+          "literal": {
+            "parents": 19,
+            "delta_pp": 31.57894736842105,
+            "ci_pp": [
+              10.526315789473685,
+              52.63157894736842
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_21187",
+              "TextVQA_TRAIN_25357",
+              "TextVQA_TRAIN_9064",
+              "TextVQA_TRAIN_29064",
+              "TextVQA_TRAIN_16330",
+              "TextVQA_VAL_35700"
+            ],
+            "loss_ids": [],
+            "net_parents": 6,
+            "paired_exact_two_sided_p": 0.03125
+          },
+          "consensus": {
+            "parents": 19,
+            "delta_pp": 36.84210526315789,
+            "ci_pp": [
+              15.789473684210526,
+              57.89473684210526
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_21187",
+              "TextVQA_TRAIN_25357",
+              "TextVQA_TRAIN_11054",
+              "TextVQA_TRAIN_9064",
+              "TextVQA_TRAIN_29064",
+              "TextVQA_TRAIN_16330",
+              "TextVQA_VAL_35700"
+            ],
+            "loss_ids": []
+          }
+        },
+        "uniform118-native": {
+          "literal": {
+            "parents": 19,
+            "delta_pp": 63.1578947368421,
+            "ci_pp": [
+              42.10526315789474,
+              84.21052631578948
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_4679",
+              "TextVQA_TRAIN_33599",
+              "TextVQA_TRAIN_21187",
+              "TextVQA_TRAIN_3988",
+              "TextVQA_TRAIN_25357",
+              "TextVQA_TRAIN_9064",
+              "TextVQA_TRAIN_12895",
+              "TextVQA_TRAIN_16330",
+              "TextVQA_TRAIN_33171",
+              "TextVQA_VAL_35700",
+              "TextVQA_VAL_36897",
+              "TextVQA_VAL_34766"
+            ],
+            "loss_ids": [],
+            "net_parents": 12,
+            "paired_exact_two_sided_p": 0.00048828125
+          },
+          "consensus": {
+            "parents": 19,
+            "delta_pp": 73.68421052631578,
+            "ci_pp": [
+              52.63157894736842,
+              89.47368421052632
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_4679",
+              "TextVQA_TRAIN_33599",
+              "TextVQA_TRAIN_21187",
+              "TextVQA_TRAIN_3988",
+              "TextVQA_TRAIN_25357",
+              "TextVQA_TRAIN_11054",
+              "TextVQA_TRAIN_9064",
+              "TextVQA_TRAIN_12895",
+              "TextVQA_TRAIN_29064",
+              "TextVQA_TRAIN_16330",
+              "TextVQA_TRAIN_33171",
+              "TextVQA_VAL_35700",
+              "TextVQA_VAL_36897",
+              "TextVQA_VAL_34766"
+            ],
+            "loss_ids": []
+          }
+        },
+        "target_hr-uniform118": {
+          "literal": {
+            "parents": 19,
+            "delta_pp": 31.57894736842105,
+            "ci_pp": [
+              10.526315789473685,
+              52.63157894736842
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_15068",
+              "TextVQA_TRAIN_2192",
+              "TextVQA_TRAIN_20132",
+              "TextVQA_TRAIN_29064",
+              "TextVQA_TRAIN_8187",
+              "TextVQA_TRAIN_28595"
+            ],
+            "loss_ids": [],
+            "net_parents": 6,
+            "paired_exact_two_sided_p": 0.03125
+          },
+          "consensus": {
+            "parents": 19,
+            "delta_pp": 26.31578947368421,
+            "ci_pp": [
+              10.526315789473685,
+              47.36842105263158
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_15068",
+              "TextVQA_TRAIN_2192",
+              "TextVQA_TRAIN_20132",
+              "TextVQA_TRAIN_8187",
+              "TextVQA_TRAIN_28595"
+            ],
+            "loss_ids": []
+          }
+        }
+      }
+    },
+    "protection": {
+      "parents": 11,
+      "arms": {
+        "native": {
+          "literal_count": 11,
+          "consensus_score_pct": 100.0,
+          "control_field_count": 0
+        },
+        "target_hr": {
+          "literal_count": 11,
+          "consensus_score_pct": 100.0,
+          "control_field_count": 0
+        },
+        "control_hr": {
+          "literal_count": 8,
+          "consensus_score_pct": 72.72727272727273,
+          "control_field_count": 2
+        },
+        "target_lr": {
+          "literal_count": 11,
+          "consensus_score_pct": 100.0,
+          "control_field_count": 0
+        },
+        "uniform118": {
+          "literal_count": 6,
+          "consensus_score_pct": 57.27272727272727,
+          "control_field_count": 1
+        }
+      },
+      "paired": {
+        "target_hr-native": {
+          "literal": {
+            "parents": 11,
+            "delta_pp": 0.0,
+            "ci_pp": [
+              0.0,
+              0.0
+            ],
+            "gain_ids": [],
+            "loss_ids": [],
+            "net_parents": 0,
+            "paired_exact_two_sided_p": 1.0
+          },
+          "consensus": {
+            "parents": 11,
+            "delta_pp": 0.0,
+            "ci_pp": [
+              0.0,
+              0.0
+            ],
+            "gain_ids": [],
+            "loss_ids": []
+          }
+        },
+        "target_hr-control_hr": {
+          "literal": {
+            "parents": 11,
+            "delta_pp": 27.27272727272727,
+            "ci_pp": [
+              0.0,
+              54.54545454545455
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_23154",
+              "TextVQA_TRAIN_10535",
+              "TextVQA_TRAIN_11385"
+            ],
+            "loss_ids": [],
+            "net_parents": 3,
+            "paired_exact_two_sided_p": 0.25
+          },
+          "consensus": {
+            "parents": 11,
+            "delta_pp": 27.27272727272727,
+            "ci_pp": [
+              0.0,
+              54.54545454545455
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_23154",
+              "TextVQA_TRAIN_10535",
+              "TextVQA_TRAIN_11385"
+            ],
+            "loss_ids": []
+          }
+        },
+        "target_hr-target_lr": {
+          "literal": {
+            "parents": 11,
+            "delta_pp": 0.0,
+            "ci_pp": [
+              0.0,
+              0.0
+            ],
+            "gain_ids": [],
+            "loss_ids": [],
+            "net_parents": 0,
+            "paired_exact_two_sided_p": 1.0
+          },
+          "consensus": {
+            "parents": 11,
+            "delta_pp": 0.0,
+            "ci_pp": [
+              0.0,
+              0.0
+            ],
+            "gain_ids": [],
+            "loss_ids": []
+          }
+        },
+        "target_lr-native": {
+          "literal": {
+            "parents": 11,
+            "delta_pp": 0.0,
+            "ci_pp": [
+              0.0,
+              0.0
+            ],
+            "gain_ids": [],
+            "loss_ids": [],
+            "net_parents": 0,
+            "paired_exact_two_sided_p": 1.0
+          },
+          "consensus": {
+            "parents": 11,
+            "delta_pp": 0.0,
+            "ci_pp": [
+              0.0,
+              0.0
+            ],
+            "gain_ids": [],
+            "loss_ids": []
+          }
+        },
+        "control_hr-native": {
+          "literal": {
+            "parents": 11,
+            "delta_pp": -27.27272727272727,
+            "ci_pp": [
+              -54.54545454545455,
+              0.0
+            ],
+            "gain_ids": [],
+            "loss_ids": [
+              "TextVQA_TRAIN_23154",
+              "TextVQA_TRAIN_10535",
+              "TextVQA_TRAIN_11385"
+            ],
+            "net_parents": -3,
+            "paired_exact_two_sided_p": 0.25
+          },
+          "consensus": {
+            "parents": 11,
+            "delta_pp": -27.27272727272727,
+            "ci_pp": [
+              -54.54545454545455,
+              0.0
+            ],
+            "gain_ids": [],
+            "loss_ids": [
+              "TextVQA_TRAIN_23154",
+              "TextVQA_TRAIN_10535",
+              "TextVQA_TRAIN_11385"
+            ]
+          }
+        },
+        "uniform118-native": {
+          "literal": {
+            "parents": 11,
+            "delta_pp": -45.45454545454545,
+            "ci_pp": [
+              -72.72727272727273,
+              -18.181818181818183
+            ],
+            "gain_ids": [],
+            "loss_ids": [
+              "TextVQA_TRAIN_23154",
+              "TextVQA_TRAIN_10535",
+              "TextVQA_VAL_36664",
+              "TextVQA_VAL_38505",
+              "TextVQA_VAL_35781"
+            ],
+            "net_parents": -5,
+            "paired_exact_two_sided_p": 0.0625
+          },
+          "consensus": {
+            "parents": 11,
+            "delta_pp": -42.727272727272734,
+            "ci_pp": [
+              -70.0,
+              -15.454545454545455
+            ],
+            "gain_ids": [],
+            "loss_ids": [
+              "TextVQA_TRAIN_23154",
+              "TextVQA_TRAIN_10535",
+              "TextVQA_VAL_36664",
+              "TextVQA_VAL_38505",
+              "TextVQA_VAL_35781"
+            ]
+          }
+        },
+        "target_hr-uniform118": {
+          "literal": {
+            "parents": 11,
+            "delta_pp": 45.45454545454545,
+            "ci_pp": [
+              18.181818181818183,
+              72.72727272727273
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_23154",
+              "TextVQA_TRAIN_10535",
+              "TextVQA_VAL_36664",
+              "TextVQA_VAL_38505",
+              "TextVQA_VAL_35781"
+            ],
+            "loss_ids": [],
+            "net_parents": 5,
+            "paired_exact_two_sided_p": 0.0625
+          },
+          "consensus": {
+            "parents": 11,
+            "delta_pp": 42.727272727272734,
+            "ci_pp": [
+              15.454545454545455,
+              70.0
+            ],
+            "gain_ids": [
+              "TextVQA_TRAIN_23154",
+              "TextVQA_TRAIN_10535",
+              "TextVQA_VAL_36664",
+              "TextVQA_VAL_38505",
+              "TextVQA_VAL_35781"
+            ],
+            "loss_ids": []
+          }
+        }
+      }
+    }
+  },
+  "timing": {
+    "native": {
+      "requests": 16,
+      "parents": 8,
+      "mean_ms": 826.4308652142063,
+      "median_ms": 827.9331354424357,
+      "ttft_mean_ms": 262.43792520835996,
+      "ttft_median_ms": 262.33138516545296,
+      "relative_to_native_pct": 0.0,
+      "relative_to_native_ci_pct": [
+        0.0,
+        0.0
+      ],
+      "ttft_relative_to_native_pct": 0.0,
+      "ttft_relative_to_native_ci_pct": [
+        0.0,
+        0.0
+      ]
+    },
+    "target_hr": {
+      "requests": 16,
+      "parents": 8,
+      "mean_ms": 819.2880440037698,
+      "median_ms": 823.592665605247,
+      "ttft_mean_ms": 255.94465888570994,
+      "ttft_median_ms": 260.3951981291175,
+      "relative_to_native_pct": -0.8642974882823506,
+      "relative_to_native_ci_pct": [
+        -1.7692097328661838,
+        0.11367442337391531
+      ],
+      "ttft_relative_to_native_pct": -2.4742103556468664,
+      "ttft_relative_to_native_ci_pct": [
+        -5.746770194813843,
+        0.9265125412211583
+      ]
+    },
+    "control_hr": {
+      "requests": 16,
+      "parents": 8,
+      "mean_ms": 825.8242744486779,
+      "median_ms": 824.1388387978077,
+      "ttft_mean_ms": 265.33702621236444,
+      "ttft_median_ms": 264.02839832007885,
+      "relative_to_native_pct": -0.07339885174437732,
+      "relative_to_native_ci_pct": [
+        -0.6552654757345011,
+        0.4474502075063169
+      ],
+      "ttft_relative_to_native_pct": 1.1046806598942416,
+      "ttft_relative_to_native_ci_pct": [
+        0.17567507420781503,
+        2.0446128817655067
+      ]
+    },
+    "target_lr": {
+      "requests": 16,
+      "parents": 8,
+      "mean_ms": 827.4337576003745,
+      "median_ms": 829.6195017173886,
+      "ttft_mean_ms": 265.86025580763817,
+      "ttft_median_ms": 267.7166014909744,
+      "relative_to_native_pct": 0.12135224232074915,
+      "relative_to_native_ci_pct": [
+        -0.5129320489774214,
+        0.6270537459865944
+      ],
+      "ttft_relative_to_native_pct": 1.3040533667384668,
+      "ttft_relative_to_native_ci_pct": [
+        -0.9229262850716347,
+        2.8928828457754463
+      ]
+    },
+    "uniform118": {
+      "requests": 16,
+      "parents": 8,
+      "mean_ms": 857.7491702744737,
+      "median_ms": 856.0115350410342,
+      "ttft_mean_ms": 292.3563012154773,
+      "ttft_median_ms": 290.01033678650856,
+      "relative_to_native_pct": 3.7895855997766903,
+      "relative_to_native_ci_pct": [
+        3.1471154861485595,
+        4.5512077754702664
+      ],
+      "ttft_relative_to_native_pct": 11.400172434439092,
+      "ttft_relative_to_native_ci_pct": [
+        9.551013611749113,
+        13.574263880454263
+      ]
+    }
+  },
+  "cases": {
+    "TextVQA_TRAIN_15068": {
+      "id": "TextVQA_TRAIN_15068",
+      "parent": "pixel_eec983baa203b8c13448a574a24a4c28a4fc0cd20e942e5d235956895bb7a62d",
+      "question": "how many square meters is the middle one, second from the left?",
+      "stratum": "visible_error",
+      "gold_text": "49.5",
+      "answers": [
+        "49.5",
+        "49.5",
+        "49.5",
+        "49.5",
+        "49.5",
+        "49.5",
+        "49.5",
+        "49.5",
+        "49.5",
+        "49.5"
+      ],
+      "control_text": "31.0",
+      "historical_answer": "70.5",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "70.5",
+        "target_hr": "49.5",
+        "control_hr": "26",
+        "target_lr": "69.5",
+        "uniform118": "99.5"
+      },
+      "literal": {
+        "native": false,
+        "target_hr": true,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      },
+      "consensus": {
+        "native": 0.0,
+        "target_hr": 1.0,
+        "control_hr": 0.0,
+        "target_lr": 0.0,
+        "uniform118": 0.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          22,
+          15,
+          13,
+          20,
+          151645
+        ],
+        "target_hr": [
+          19,
+          24,
+          13,
+          20,
+          151645
+        ],
+        "control_hr": [
+          17,
+          21,
+          151645
+        ],
+        "target_lr": [
+          21,
+          24,
+          13,
+          20,
+          151645
+        ],
+        "uniform118": [
+          24,
+          24,
+          13,
+          20,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 234,
+        "target_hr": 234,
+        "control_hr": 234,
+        "target_lr": 234,
+        "uniform118": 300
+      },
+      "rgb_sha256": {
+        "native": "bfaf4f6a937a6253f2e28331e187b097d29c7a446c4326a8bd2cfdc39442dee9",
+        "target_hr": "99c36e2293983a1c056b5350ff897f1282d76d11c0168706c300896085e5cfe1",
+        "control_hr": "467d235d8507444892685b82134edc33880a5508034ac1da38e0aa94e29453fc",
+        "target_lr": "10f89a81c95732602ceb892c7bb90dc9a33fe74e88b4029c2f28654d90c8546d",
+        "uniform118": "335dcbd6057db62623b38b0f4918159c4e7034510ce3028fac471700291218ee"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_TRAIN_4679": {
+      "id": "TextVQA_TRAIN_4679",
+      "parent": "pixel_34a6d36000cb88ea5421aaf4f4158c8becb1c8efba0d205c245c47c5f2b49043",
+      "question": "what is the male author of both books shown?",
+      "stratum": "visible_error",
+      "gold_text": "John Chapman",
+      "answers": [
+        "john chapman",
+        "john chapman",
+        "john chapman",
+        "john chapman",
+        "europcar.nl",
+        "john chapman",
+        "john chapman",
+        "john chapman",
+        "john chapman",
+        "john chapman"
+      ],
+      "control_text": "Monica Chapman",
+      "historical_answer": "MEN CHAPMAN",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "MEN CHAPMAN",
+        "target_hr": "John Chapman",
+        "control_hr": "ron chenoweth",
+        "target_lr": "John Chisholm",
+        "uniform118": "John Chapman"
+      },
+      "literal": {
+        "native": false,
+        "target_hr": true,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": true
+      },
+      "consensus": {
+        "native": 0.0,
+        "target_hr": 1.0,
+        "control_hr": 0.0,
+        "target_lr": 0.0,
+        "uniform118": 1.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          44,
+          953,
+          6826,
+          2537,
+          22310,
+          151645
+        ],
+        "target_hr": [
+          13079,
+          59814,
+          151645
+        ],
+        "control_hr": [
+          2248,
+          521,
+          268,
+          363,
+          769,
+          151645
+        ],
+        "target_lr": [
+          13079,
+          910,
+          812,
+          337,
+          76,
+          151645
+        ],
+        "uniform118": [
+          13079,
+          59814,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 240,
+        "target_hr": 240,
+        "control_hr": 240,
+        "target_lr": 240,
+        "uniform118": 308
+      },
+      "rgb_sha256": {
+        "native": "26ea5dc8c06d7e1a16e2fa6c4f38b42ab370991662f803fe5ae3e9a42174c6d7",
+        "target_hr": "5179baf783b9304d70e3619ea963ad4a7bbc26c0e033de12f2b893190a996e83",
+        "control_hr": "3f81c4f8cdb3adf97f9e3331c23e5dea4db7906e071dfd2f9df2fb503c1261e9",
+        "target_lr": "f9f57681a61a5c6d6554aa9cbce4fea8c4edbb45419b6f7a1051ef600190ed55",
+        "uniform118": "2cf70563ce73a24291c63011d196d205956a7ec5c4978f117536a30c291e24b6"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_TRAIN_33599": {
+      "id": "TextVQA_TRAIN_33599",
+      "parent": "pixel_3085a24711b1fb5d3d51682c47f301c70704a2ab878d7f6e602ffa30bd5c37e4",
+      "question": "what name is written in white on the black and white scary photo?",
+      "stratum": "visible_error",
+      "gold_text": "GOAST",
+      "answers": [
+        "goast",
+        "goast",
+        "goast",
+        "goast",
+        "goast",
+        "goast",
+        "goast",
+        "goast",
+        "goast",
+        "goast"
+      ],
+      "control_text": "OPUS DEI",
+      "historical_answer": "GOAS",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "GOAS",
+        "target_hr": "GOAST",
+        "control_hr": "Opus Dei",
+        "target_lr": "GOAST",
+        "uniform118": "goast"
+      },
+      "literal": {
+        "native": false,
+        "target_hr": true,
+        "control_hr": false,
+        "target_lr": true,
+        "uniform118": true
+      },
+      "consensus": {
+        "native": 0.0,
+        "target_hr": 1.0,
+        "control_hr": 0.0,
+        "target_lr": 1.0,
+        "uniform118": 1.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          15513,
+          1911,
+          151645
+        ],
+        "target_hr": [
+          15513,
+          6349,
+          151645
+        ],
+        "control_hr": [
+          7125,
+          355,
+          1581,
+          72,
+          151645
+        ],
+        "target_lr": [
+          15513,
+          6349,
+          151645
+        ],
+        "uniform118": [
+          3346,
+          559,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 234,
+        "target_hr": 234,
+        "control_hr": 234,
+        "target_lr": 234,
+        "uniform118": 300
+      },
+      "rgb_sha256": {
+        "native": "eaeaee30390e2cbb0c830dd873eaea5da7f6e70036e5175398054e56762e1c92",
+        "target_hr": "365f5f8da5ae1e9ae453037fb6b65138ccaaf344801d7294e26cd99eceffea21",
+        "control_hr": "465b7984a7662e60a059ba519ccd18c73830ee5405b7e626d9800b436a27d74e",
+        "target_lr": "483d027a0015495c64d79a43f334f4b43ece32e862db30b771a405f263644eb0",
+        "uniform118": "8b49d19dafb39c720a922700ee581f5fa233c2f3367c68521279e2f332181898"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": true,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_TRAIN_21187": {
+      "id": "TextVQA_TRAIN_21187",
+      "parent": "pixel_9562f16252534e7ac87519a3764ddf36115c875099e778479d9702ee7858ea20",
+      "question": "what is the name of the man wearing number 3?",
+      "stratum": "visible_error",
+      "gold_text": "SATIN",
+      "answers": [
+        "satin",
+        "satin",
+        "satin",
+        "satin",
+        "satin",
+        "satin",
+        "satin",
+        "satin",
+        "satin",
+        "satin"
+      ],
+      "control_text": "Mets",
+      "historical_answer": "SATKIN",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "SATKIN",
+        "target_hr": "Satin",
+        "control_hr": "Satin",
+        "target_lr": "Satin",
+        "uniform118": "Satin"
+      },
+      "literal": {
+        "native": false,
+        "target_hr": true,
+        "control_hr": true,
+        "target_lr": true,
+        "uniform118": true
+      },
+      "consensus": {
+        "native": 0.0,
+        "target_hr": 1.0,
+        "control_hr": 1.0,
+        "target_lr": 1.0,
+        "uniform118": 1.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          84233,
+          42,
+          687,
+          151645
+        ],
+        "target_hr": [
+          50,
+          14768,
+          151645
+        ],
+        "control_hr": [
+          50,
+          14768,
+          151645
+        ],
+        "target_lr": [
+          50,
+          14768,
+          151645
+        ],
+        "uniform118": [
+          50,
+          14768,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 247,
+        "target_hr": 247,
+        "control_hr": 247,
+        "target_lr": 247,
+        "uniform118": 294
+      },
+      "rgb_sha256": {
+        "native": "4b6ff783466b3949990e2886f213a9e4f155c47f48138d156191dc63761a5110",
+        "target_hr": "2f9bcfded73e83550d30eb9bfbbc51c8aa7084afb2170913ddd608fe8844101f",
+        "control_hr": "a28944daeeaf57edc4fec1650151dada09ca0a2a1c0c8f07489ab897879bd44a",
+        "target_lr": "9ba676fae076650d35eaa7be8af0f1c29480f1b7baf749aaaa1dee15fbdacc94",
+        "uniform118": "64158a5e2a6379b00eae6eb22c3e79c8eb6a8cd0220a010edd01cca21853b4d9"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_TRAIN_2192": {
+      "id": "TextVQA_TRAIN_2192",
+      "parent": "pixel_6b3e4ee844b897bbb75dc6b9dee36068efd6762ba64d5b2a12ef46399f6dd2a3",
+      "question": "what company published the sonatine dvd?",
+      "stratum": "visible_error",
+      "gold_text": "Tokyo Bullet",
+      "answers": [
+        "tokyo bullet",
+        "tokyo bullet",
+        "tokyo bullet",
+        "tokyo bullet",
+        "tokyo bullet",
+        "tokyo bullet",
+        "beat takesh",
+        "tokyo bullet",
+        "tokyo bullet",
+        "tokyo bullet"
+      ],
+      "control_text": "Artificial Eye",
+      "historical_answer": "BMG",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "BMG",
+        "target_hr": "TOKYO BULLET",
+        "control_hr": "20th century fox",
+        "target_lr": "tokyo bullet",
+        "uniform118": "beat takeshi"
+      },
+      "literal": {
+        "native": false,
+        "target_hr": true,
+        "control_hr": false,
+        "target_lr": true,
+        "uniform118": false
+      },
+      "consensus": {
+        "native": 0.0,
+        "target_hr": 1.0,
+        "control_hr": 0.0,
+        "target_lr": 1.0,
+        "uniform118": 0.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          28942,
+          38,
+          151645
+        ],
+        "target_hr": [
+          51,
+          3925,
+          56644,
+          425,
+          92334,
+          151645
+        ],
+        "control_hr": [
+          17,
+          15,
+          339,
+          9294,
+          38835,
+          151645
+        ],
+        "target_lr": [
+          29594,
+          16032,
+          17432,
+          151645
+        ],
+        "uniform118": [
+          22227,
+          4990,
+          6023,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 234,
+        "target_hr": 234,
+        "control_hr": 234,
+        "target_lr": 234,
+        "uniform118": 300
+      },
+      "rgb_sha256": {
+        "native": "271ce27956a100add02144c0eb39d1990e65f00557d78fb1ff7038ebc0c7c342",
+        "target_hr": "a743b6d6a649b2f69ac95f271a7507048989f5685534561f660700d81b3eb2cd",
+        "control_hr": "f172055be3e3009108f2c762f458f53ae51792cf9bd5a53e9c1329c416244797",
+        "target_lr": "539565b778715d567d5c5d4b66955251db00e508960fee640404abb7cf107a67",
+        "uniform118": "1a14aa772d610797fdd66244b6c2fc68a995c1623c8d6deec020385844bee5eb"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_TRAIN_3988": {
+      "id": "TextVQA_TRAIN_3988",
+      "parent": "pixel_08abd29478525c8bd15c6e6cc15f615769ddabad2ba1aa4032d5cf13d32efe84",
+      "question": "whats the logo about?",
+      "stratum": "visible_error",
+      "gold_text": "Maldon Grammar School",
+      "answers": [
+        "maldon grammar school",
+        "maldon grammar school",
+        "maldon grammar school",
+        "maldon grammar school",
+        "maldon grammar school",
+        "maldon grammer school",
+        "maldon grammar school",
+        "grammar",
+        "maldon crammar",
+        "maldon grammar school"
+      ],
+      "control_text": "Nicholas Nickleby",
+      "historical_answer": "malton chambers",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "malton chambers",
+        "target_hr": "MALDON GRAMMAR SCHOOL",
+        "control_hr": "maldon",
+        "target_lr": "MALDON CHURCH SCHOOL",
+        "uniform118": "MALDON GRAMMAR SCHOOL"
+      },
+      "literal": {
+        "native": false,
+        "target_hr": true,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": true
+      },
+      "consensus": {
+        "native": 0.0,
+        "target_hr": 1.0,
+        "control_hr": 0.0,
+        "target_lr": 0.0,
+        "uniform118": 1.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          14649,
+          777,
+          52179,
+          151645
+        ],
+        "target_hr": [
+          88799,
+          84641,
+          14773,
+          1402,
+          60661,
+          70401,
+          151645
+        ],
+        "control_hr": [
+          76,
+          4747,
+          263,
+          151645
+        ],
+        "target_lr": [
+          88799,
+          84641,
+          6826,
+          1511,
+          2149,
+          70401,
+          151645
+        ],
+        "uniform118": [
+          88799,
+          84641,
+          14773,
+          1402,
+          60661,
+          70401,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 234,
+        "target_hr": 234,
+        "control_hr": 234,
+        "target_lr": 234,
+        "uniform118": 300
+      },
+      "rgb_sha256": {
+        "native": "8cea40c8a8be26aadc38a909f847c73b23546b61f0699f2d4ad80abbcdbc3404",
+        "target_hr": "2238920e392444d56f238235cfa79d78b3995c0906d40ef7302e058bb945f711",
+        "control_hr": "f1044565ebfaadb9c7361776fa2a2197ced09b898881a553ded43f41b9e76809",
+        "target_lr": "184dbc27d33ab431737e0f32e8aa39aaf1b951feb8801af70c0296868fd094e4",
+        "uniform118": "707cc90816b05f5d8f25f5727c0b9b268f59c70f943e66817c25393348a98bfe"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_TRAIN_25357": {
+      "id": "TextVQA_TRAIN_25357",
+      "parent": "pixel_eda089634737022e93280045a047946a1bf925b96bee6eadde6240d26593f128",
+      "question": "where should people eat at?",
+      "stratum": "visible_error",
+      "gold_text": "Joe's",
+      "answers": [
+        "joe's ",
+        "joe's",
+        "joe's",
+        "joe's",
+        "joe's",
+        "joe's",
+        "joe's",
+        "joe's",
+        "joe's",
+        "joe's"
+      ],
+      "control_text": "FORTES",
+      "historical_answer": "Joel",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "Joel",
+        "target_hr": "joe's",
+        "control_hr": "joe's",
+        "target_lr": "joe's",
+        "uniform118": "joe's"
+      },
+      "literal": {
+        "native": false,
+        "target_hr": true,
+        "control_hr": true,
+        "target_lr": true,
+        "uniform118": true
+      },
+      "consensus": {
+        "native": 0.0,
+        "target_hr": 1.0,
+        "control_hr": 1.0,
+        "target_lr": 1.0,
+        "uniform118": 1.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          22493,
+          301,
+          151645
+        ],
+        "target_hr": [
+          73,
+          4644,
+          594,
+          151645
+        ],
+        "control_hr": [
+          73,
+          4644,
+          594,
+          151645
+        ],
+        "target_lr": [
+          73,
+          4644,
+          594,
+          151645
+        ],
+        "uniform118": [
+          73,
+          4644,
+          594,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 247,
+        "target_hr": 247,
+        "control_hr": 247,
+        "target_lr": 247,
+        "uniform118": 294
+      },
+      "rgb_sha256": {
+        "native": "e01e6229b1f7daa5d7dc356c811f02b01ef2b151cbff6dc2a527015f1996adf1",
+        "target_hr": "a566c3208a48a4fb7506aa677a096ad759acb324183968e74862fb48cefe84b6",
+        "control_hr": "86381e47dca2f46f2ce393cdaa8724496070ee9313357c62e8c1313f15d8696c",
+        "target_lr": "7a43c785f8c26aa4f6497298f6191c33247202a012678b9be20e9d16d71563ed",
+        "uniform118": "c8be8225c913655869481f908fded6f7575a989fd6bbf0f2a72871e37cc031fb"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_TRAIN_11054": {
+      "id": "TextVQA_TRAIN_11054",
+      "parent": "pixel_13a4d125d01b96b809cef256a16c12dcee1702cd13e4250a4574b54c2707aa9e",
+      "question": "how much does the device weigh?",
+      "stratum": "visible_error",
+      "gold_text": "169 g",
+      "answers": [
+        "169g",
+        "169g",
+        "169 g",
+        "169g",
+        "169g",
+        "169 grams",
+        "169g",
+        "169 g",
+        "169g",
+        "16.9 g"
+      ],
+      "control_text": "TANITA",
+      "historical_answer": "16.9g",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "16.9g",
+        "target_hr": "169g",
+        "control_hr": "169g",
+        "target_lr": "169g",
+        "uniform118": "169g"
+      },
+      "literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      },
+      "consensus": {
+        "native": 0.0,
+        "target_hr": 1.0,
+        "control_hr": 1.0,
+        "target_lr": 1.0,
+        "uniform118": 1.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          16,
+          21,
+          13,
+          24,
+          70,
+          151645
+        ],
+        "target_hr": [
+          16,
+          21,
+          24,
+          70,
+          151645
+        ],
+        "control_hr": [
+          16,
+          21,
+          24,
+          70,
+          151645
+        ],
+        "target_lr": [
+          16,
+          21,
+          24,
+          70,
+          151645
+        ],
+        "uniform118": [
+          16,
+          21,
+          24,
+          70,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 247,
+        "target_hr": 247,
+        "control_hr": 247,
+        "target_lr": 247,
+        "uniform118": 294
+      },
+      "rgb_sha256": {
+        "native": "d12599e5f84d58158e24f7e7c521e6251a472fc52b9cbea390f000fbfbdd344e",
+        "target_hr": "4ee86ad1912f2b262a2cf938efb23a44142dbc4091be7afa0df41d6113e5482d",
+        "control_hr": "72c302b4006664e9538ef56e004bb5fe904494265569e1d7d6fb1ccd6df8d799",
+        "target_lr": "4fa1feb6e702697522df59e0766dcf2f84853236f884f849c6885faa5742b88d",
+        "uniform118": "b8d5b15238a24c15b7c4b1c9f7f1f4891cd3139018f3a913cf64236700428c91"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_TRAIN_9064": {
+      "id": "TextVQA_TRAIN_9064",
+      "parent": "pixel_c328426f2e18eb9f90b51951862b7c121f8a34769868b947151ef4807e59bde6",
+      "question": "what word is to the right of lincoln?",
+      "stratum": "visible_error",
+      "gold_text": "2012",
+      "answers": [
+        "2012",
+        "liberty",
+        "2012",
+        "2012",
+        "liberty",
+        "2012",
+        "liberty",
+        "improving the world means improving me. i want a better world. i want a better me.",
+        "2012",
+        "2012"
+      ],
+      "control_text": "LIBERTY",
+      "historical_answer": "2015",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "2015",
+        "target_hr": "2012",
+        "control_hr": "2012",
+        "target_lr": "2012",
+        "uniform118": "2012"
+      },
+      "literal": {
+        "native": false,
+        "target_hr": true,
+        "control_hr": true,
+        "target_lr": true,
+        "uniform118": true
+      },
+      "consensus": {
+        "native": 0.0,
+        "target_hr": 1.0,
+        "control_hr": 1.0,
+        "target_lr": 1.0,
+        "uniform118": 1.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          17,
+          15,
+          16,
+          20,
+          151645
+        ],
+        "target_hr": [
+          17,
+          15,
+          16,
+          17,
+          151645
+        ],
+        "control_hr": [
+          17,
+          15,
+          16,
+          17,
+          151645
+        ],
+        "target_lr": [
+          17,
+          15,
+          16,
+          17,
+          151645
+        ],
+        "uniform118": [
+          17,
+          15,
+          16,
+          17,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 234,
+        "target_hr": 234,
+        "control_hr": 234,
+        "target_lr": 234,
+        "uniform118": 300
+      },
+      "rgb_sha256": {
+        "native": "3a4be05a5ce1bd4b5bbb1ff78063e2dbee39efb7a77edb56b7d6d7e35be2395d",
+        "target_hr": "719dd5a41f4740156019f627ee85270bcab49a66fa610fb70f64ae7db0b21373",
+        "control_hr": "2f8927e524d3542c62c9e6fd2d0b1c9737c2d8c6e771a0deb0d670d573a212c6",
+        "target_lr": "41b2b5a165cab437d857494435049fb9d5bae6d8f8baa018b3d4830214f6d530",
+        "uniform118": "c2beb86ef396aa3e8e9ba49ffbc76889da6f157322beb17422beb93f45f269d5"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_TRAIN_20132": {
+      "id": "TextVQA_TRAIN_20132",
+      "parent": "pixel_26bbcae8e1e517547c14618244c14174c1be3919e8349f11ccd71bc9c0ecab26",
+      "question": "what is the number of the red player near the referee?",
+      "stratum": "visible_error",
+      "gold_text": "27",
+      "answers": [
+        "27",
+        "27",
+        "27",
+        "27",
+        "27",
+        "27",
+        "27",
+        "27",
+        "27",
+        "27"
+      ],
+      "control_text": "18",
+      "historical_answer": "17",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "17",
+        "target_hr": "27",
+        "control_hr": "11",
+        "target_lr": "27",
+        "uniform118": "17"
+      },
+      "literal": {
+        "native": false,
+        "target_hr": true,
+        "control_hr": false,
+        "target_lr": true,
+        "uniform118": false
+      },
+      "consensus": {
+        "native": 0.0,
+        "target_hr": 1.0,
+        "control_hr": 0.0,
+        "target_lr": 1.0,
+        "uniform118": 0.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          16,
+          22,
+          151645
+        ],
+        "target_hr": [
+          17,
+          22,
+          151645
+        ],
+        "control_hr": [
+          16,
+          16,
+          151645
+        ],
+        "target_lr": [
+          17,
+          22,
+          151645
+        ],
+        "uniform118": [
+          16,
+          22,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 247,
+        "target_hr": 247,
+        "control_hr": 247,
+        "target_lr": 247,
+        "uniform118": 294
+      },
+      "rgb_sha256": {
+        "native": "7dd4ea3df7b6ab602ac4c025920173b74332b9122dec77a3012618623d23a4a3",
+        "target_hr": "dd37fb9f93a79dac6882bf9d9a2b8904f66ea5a7e3de1e5fabb708d436f405a9",
+        "control_hr": "0df795460fd4d7da3d99cecd3cd14d1272f63fade8779e46710bea5d0236d368",
+        "target_lr": "2654ea4319d0d5ab69731b26dab34d98bb9398c7f2ca8cf83365a17b4b70500c",
+        "uniform118": "e10719b6369fb3f02564e42b4160178e966d451472f05dccef56f0776f4fc247"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_TRAIN_12895": {
+      "id": "TextVQA_TRAIN_12895",
+      "parent": "pixel_37f09e42885933846fd3499ad10e2f04af6ed17eb3060424f9528f9bfe5846d9",
+      "question": "what letters are on the 2 button?",
+      "stratum": "visible_error",
+      "gold_text": "abc",
+      "answers": [
+        "unanswerable",
+        "abc",
+        "abc",
+        "abc",
+        " os palhacos brincalhoes",
+        "abc",
+        "abc",
+        "abc",
+        "c",
+        "abc"
+      ],
+      "control_text": "def",
+      "historical_answer": "def",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "def",
+        "target_hr": "abc",
+        "control_hr": "def",
+        "target_lr": "abc",
+        "uniform118": "abc"
+      },
+      "literal": {
+        "native": false,
+        "target_hr": true,
+        "control_hr": false,
+        "target_lr": true,
+        "uniform118": true
+      },
+      "consensus": {
+        "native": 0.0,
+        "target_hr": 1.0,
+        "control_hr": 0.0,
+        "target_lr": 1.0,
+        "uniform118": 1.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          750,
+          151645
+        ],
+        "target_hr": [
+          13683,
+          151645
+        ],
+        "control_hr": [
+          750,
+          151645
+        ],
+        "target_lr": [
+          13683,
+          151645
+        ],
+        "uniform118": [
+          13683,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 234,
+        "target_hr": 234,
+        "control_hr": 234,
+        "target_lr": 234,
+        "uniform118": 300
+      },
+      "rgb_sha256": {
+        "native": "147555bee8e57bcf6a20f72e681e2d70507a68e6efe95774f4f6ef5c8e78203f",
+        "target_hr": "47b0ad6b67d18723abfce4ce5dddc94a6b4853affc550aee9f401a4873feb796",
+        "control_hr": "83e5eddeb4128b2f1e8d80a6c6b6e14a3f41ae71b4483801d25100abe1ac9795",
+        "target_lr": "cf409dcfbbe80c2e8b40834f74524326ea5bfe93d5bed6e8e2d1d4c9b9b14b71",
+        "uniform118": "9a9640d2a323c9023a065d77a72cf443feb460aa069df3c7d1c2d77404d38653"
+      },
+      "control_field_literal": {
+        "native": true,
+        "target_hr": false,
+        "control_hr": true,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_TRAIN_29064": {
+      "id": "TextVQA_TRAIN_29064",
+      "parent": "pixel_ea61d218ea64055fc321d906b81ccbd31a2007a7d388003c2510ddfa40265c49",
+      "question": "what it the top left number?",
+      "stratum": "visible_error",
+      "gold_text": "VI",
+      "answers": [
+        "vi",
+        "6",
+        "vi",
+        "6",
+        "vi",
+        "6",
+        "6",
+        "6",
+        "7",
+        "vi"
+      ],
+      "control_text": "VII",
+      "historical_answer": "VII",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "VII",
+        "target_hr": "VI",
+        "control_hr": "VI",
+        "target_lr": "VI",
+        "uniform118": "6"
+      },
+      "literal": {
+        "native": false,
+        "target_hr": true,
+        "control_hr": true,
+        "target_lr": true,
+        "uniform118": false
+      },
+      "consensus": {
+        "native": 0.0,
+        "target_hr": 1.0,
+        "control_hr": 1.0,
+        "target_lr": 1.0,
+        "uniform118": 1.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          53,
+          5543,
+          151645
+        ],
+        "target_hr": [
+          25308,
+          151645
+        ],
+        "control_hr": [
+          25308,
+          151645
+        ],
+        "target_lr": [
+          25308,
+          151645
+        ],
+        "uniform118": [
+          21,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 234,
+        "target_hr": 234,
+        "control_hr": 234,
+        "target_lr": 234,
+        "uniform118": 300
+      },
+      "rgb_sha256": {
+        "native": "6e2f114a0ce7326eecdfc47803d5329a3daf6cca3f7a0fb844c79d788b10a0c0",
+        "target_hr": "6e57443becd12bc23c1e9e6d9ffeae34b58c4c5a7c4bc8a4a88cf322c1362a56",
+        "control_hr": "1487dfeca134801020eebfdbf55219b19ad7f8ea7da69422cff86d5645e03d40",
+        "target_lr": "facb3ca846a0e81014779c1cc3cbd228f550a9029c263f0303662af9a41417b6",
+        "uniform118": "925c41a18c6a582381d827649fffe9cf7877ee9643ec49a89454f6c164133ba0"
+      },
+      "control_field_literal": {
+        "native": true,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_TRAIN_16330": {
+      "id": "TextVQA_TRAIN_16330",
+      "parent": "pixel_b8b598481c386a7be9c4b995444e9e7e2648824aee70f7f45af532e4bdd21f9f",
+      "question": "what poker card is shown in the bottom left corner of this picture?",
+      "stratum": "visible_error",
+      "gold_text": "ace of hearts",
+      "answers": [
+        "ace of hearts",
+        "ace of hearts",
+        "ace",
+        "ace of hearts",
+        "ace of hearts",
+        "a of hearts",
+        "ace",
+        "a",
+        "a",
+        "ace of hearts"
+      ],
+      "control_text": null,
+      "historical_answer": "ace of spades",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "ace of spades",
+        "target_hr": "ace of hearts",
+        "control_hr": "ace of hearts",
+        "target_lr": "ace of hearts",
+        "uniform118": "ace of hearts"
+      },
+      "literal": {
+        "native": false,
+        "target_hr": true,
+        "control_hr": true,
+        "target_lr": true,
+        "uniform118": true
+      },
+      "consensus": {
+        "native": 0.0,
+        "target_hr": 1.0,
+        "control_hr": 1.0,
+        "target_lr": 1.0,
+        "uniform118": 1.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          578,
+          315,
+          978,
+          3452,
+          151645
+        ],
+        "target_hr": [
+          578,
+          315,
+          22662,
+          151645
+        ],
+        "control_hr": [
+          578,
+          315,
+          22662,
+          151645
+        ],
+        "target_lr": [
+          578,
+          315,
+          22662,
+          151645
+        ],
+        "uniform118": [
+          578,
+          315,
+          22662,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 252,
+        "target_hr": 252,
+        "control_hr": 252,
+        "target_lr": 252,
+        "uniform118": 300
+      },
+      "rgb_sha256": {
+        "native": "9abc2b20e2e6b0ccbbc9268bd0826c35e2898b1d03d861cbae74fc21c08b2436",
+        "target_hr": "e93ba8ca466665b4d6711b10f12c0ca51093a7be9cc8fb767790190e71feaaed",
+        "control_hr": "1a867e3a530c913b6820d0f52e1f121b526f2b0a1e37c71b8903e0875565877b",
+        "target_lr": "c12130916e9ac2869eaca6f9b61a69451648a3a83c8f46964574f31520df663d",
+        "uniform118": "70346b0923998ea50581d1efbd86487d1b5afbdaacde18c13f5b94b215e51fa0"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_TRAIN_33171": {
+      "id": "TextVQA_TRAIN_33171",
+      "parent": "pixel_ad7e8f82d12ef1efe6d04c25c9b0a2f3c5e72c00bc5ed95b699633f6c6e9c1f9",
+      "question": "what is the red letter in the center?",
+      "stratum": "visible_error",
+      "gold_text": "M",
+      "answers": [
+        "m",
+        "m",
+        "m",
+        "m",
+        "m",
+        "marlyland",
+        "m",
+        "m",
+        "m",
+        "m"
+      ],
+      "control_text": "Maryland",
+      "historical_answer": "W",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "W",
+        "target_hr": "M",
+        "control_hr": "A",
+        "target_lr": "M",
+        "uniform118": "M"
+      },
+      "literal": {
+        "native": false,
+        "target_hr": true,
+        "control_hr": false,
+        "target_lr": true,
+        "uniform118": true
+      },
+      "consensus": {
+        "native": 0.0,
+        "target_hr": 1.0,
+        "control_hr": 0.0,
+        "target_lr": 1.0,
+        "uniform118": 1.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          54,
+          151645
+        ],
+        "target_hr": [
+          44,
+          151645
+        ],
+        "control_hr": [
+          32,
+          151645
+        ],
+        "target_lr": [
+          44,
+          151645
+        ],
+        "uniform118": [
+          44,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 234,
+        "target_hr": 234,
+        "control_hr": 234,
+        "target_lr": 234,
+        "uniform118": 300
+      },
+      "rgb_sha256": {
+        "native": "df492b98da4d8b3d7bf3310c6887b996f9d5aa871554f1c0e3b5c87056fae185",
+        "target_hr": "d6815d3ac1cba77446d2669fb28a75c3161ba9c687ebe64aa0c1b7e2041639bd",
+        "control_hr": "9b6a787665bcb22a7b3b0c3747c859739c885bc9feb05507c5a20a9147e92783",
+        "target_lr": "accac29ff99d610e5c27b91c7009d5cee89ad550b342612e88d08698d544094a",
+        "uniform118": "59d53673d494b05285353243cf94e0ce62fd38204c21c99a7940ce17ae9eda9f"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_TRAIN_8187": {
+      "id": "TextVQA_TRAIN_8187",
+      "parent": "pixel_9dccddffa000209a6da44c19a1d03cc0d05c5a382a157ef9c537669e2b01f500",
+      "question": "what does it say on the blue sign?",
+      "stratum": "visible_error",
+      "gold_text": "LOTTERY FUNDED",
+      "answers": [
+        "lottery funded",
+        "heritage lottery fund - lottery funded",
+        "heritage lottery fund lottery funded",
+        "lottery funded",
+        "lottery funded",
+        "west",
+        "lottery funded",
+        "lottery funded",
+        "lottery funded",
+        "lottery funded"
+      ],
+      "control_text": null,
+      "historical_answer": "united kingdom",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "united kingdom",
+        "target_hr": "LOTTERY FUNDED",
+        "control_hr": "LOTTERY FUNDING",
+        "target_lr": "LOTTERY FUNDED",
+        "uniform118": "Lottery Funds"
+      },
+      "literal": {
+        "native": false,
+        "target_hr": true,
+        "control_hr": false,
+        "target_lr": true,
+        "uniform118": false
+      },
+      "consensus": {
+        "native": 0.0,
+        "target_hr": 1.0,
+        "control_hr": 0.0,
+        "target_lr": 1.0,
+        "uniform118": 0.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          359,
+          1608,
+          25079,
+          151645
+        ],
+        "target_hr": [
+          15745,
+          4198,
+          56,
+          35449,
+          11490,
+          151645
+        ],
+        "control_hr": [
+          15745,
+          4198,
+          56,
+          434,
+          13205,
+          1718,
+          151645
+        ],
+        "target_lr": [
+          15745,
+          4198,
+          56,
+          35449,
+          11490,
+          151645
+        ],
+        "uniform118": [
+          54666,
+          17615,
+          60188,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 234,
+        "target_hr": 234,
+        "control_hr": 234,
+        "target_lr": 234,
+        "uniform118": 300
+      },
+      "rgb_sha256": {
+        "native": "0b478d571987c8dc86031f8978c91a432b69c8cae65e04620736e9a388e7975d",
+        "target_hr": "aa44e08e65c577b15456ee14a61d6fb6fbb3f7461ded365ee2d8626aafffff7f",
+        "control_hr": "317fe5df6b9de1b4c80528486a77fdf489045d9e3798b4f27e26357008ab0bb0",
+        "target_lr": "36d490c8f249984d7d89f81489c8d1d290db1c6260e6e8e90526a6fdc18f2494",
+        "uniform118": "cb587d1f193717ea644c42915e10b37ae6c3cf993f778b184983f7c4f5f9d73e"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_TRAIN_28595": {
+      "id": "TextVQA_TRAIN_28595",
+      "parent": "pixel_185a147ddfdbfaaf3b0bda1c4923f6e233100fc22e52a6dcfa7c15f18ca97716",
+      "question": "what is first letter on the grounded buoy?",
+      "stratum": "visible_error",
+      "gold_text": "S",
+      "answers": [
+        "s",
+        "s",
+        "s",
+        "s",
+        "s",
+        "s",
+        "sm",
+        "s",
+        "s",
+        "s"
+      ],
+      "control_text": null,
+      "historical_answer": "a",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "a",
+        "target_hr": "s",
+        "control_hr": "p",
+        "target_lr": "s",
+        "uniform118": "E"
+      },
+      "literal": {
+        "native": false,
+        "target_hr": true,
+        "control_hr": false,
+        "target_lr": true,
+        "uniform118": false
+      },
+      "consensus": {
+        "native": 0.0,
+        "target_hr": 1.0,
+        "control_hr": 0.0,
+        "target_lr": 1.0,
+        "uniform118": 0.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          64,
+          151645
+        ],
+        "target_hr": [
+          82,
+          151645
+        ],
+        "control_hr": [
+          79,
+          151645
+        ],
+        "target_lr": [
+          82,
+          151645
+        ],
+        "uniform118": [
+          36,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 234,
+        "target_hr": 234,
+        "control_hr": 234,
+        "target_lr": 234,
+        "uniform118": 300
+      },
+      "rgb_sha256": {
+        "native": "40be13d52d7c6ba82d5667a70106b0956a16a5f1a7baac5f1a93b3ae6f7f5c6c",
+        "target_hr": "180c9dcb9a4987fe3870ab047df6aa6fa0ac9d37c1e073eec0b894310df575f2",
+        "control_hr": "2eca845870fa4d6978d8879a09b09260da7be8a70b1ab685d8c752f78b10837f",
+        "target_lr": "3b5e94d1b9ee32b011e1a95498f986c07b058e9ca300e86523144d619bf07697",
+        "uniform118": "b7a024a9bfb21762a1269c8513768bcb89ceebdc31a196a9356fa77b98d5e0cf"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_TRAIN_15296": {
+      "id": "TextVQA_TRAIN_15296",
+      "parent": "pixel_b0984305bb5fae3d59accdf8a2ffb9230879b18f136faf7a4b59c89da553114e",
+      "question": "what does it say in the star?",
+      "stratum": "protection",
+      "gold_text": "EZLN",
+      "answers": [
+        "ezln",
+        "ezl",
+        "ezln",
+        "ezln",
+        "ezln",
+        "ezin",
+        "ezln",
+        "ezln",
+        "ezln",
+        "ezin"
+      ],
+      "control_text": null,
+      "historical_answer": "ezln",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "ezln",
+        "target_hr": "ezln",
+        "control_hr": "ezln",
+        "target_lr": "ezln",
+        "uniform118": "ezln"
+      },
+      "literal": {
+        "native": true,
+        "target_hr": true,
+        "control_hr": true,
+        "target_lr": true,
+        "uniform118": true
+      },
+      "consensus": {
+        "native": 1.0,
+        "target_hr": 1.0,
+        "control_hr": 1.0,
+        "target_lr": 1.0,
+        "uniform118": 1.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          10125,
+          2261,
+          151645
+        ],
+        "target_hr": [
+          10125,
+          2261,
+          151645
+        ],
+        "control_hr": [
+          10125,
+          2261,
+          151645
+        ],
+        "target_lr": [
+          10125,
+          2261,
+          151645
+        ],
+        "uniform118": [
+          10125,
+          2261,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 247,
+        "target_hr": 247,
+        "control_hr": 247,
+        "target_lr": 247,
+        "uniform118": 294
+      },
+      "rgb_sha256": {
+        "native": "d1c696df8262a33b9cfa9ad99591100957a8fafe0287a6c256bb016171e46142",
+        "target_hr": "55220ba73849e7e61b55c2df5ddbd5a2b625ceffd20fb861ab000b71e555b6d9",
+        "control_hr": "6315982ea96c4397a306caaab2ece7f08eccf36bc2def1f39cc935b8f1c739c6",
+        "target_lr": "a35308e3c0c0bba98e69a0f782e7ebdcbe070cebd1effae8e8c72f95f7bcd769",
+        "uniform118": "f38dc9e28b91ac8d54e5fbc5cf16b6ce1f5b74d9939c5684a88ecdeecb37a369"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_TRAIN_23154": {
+      "id": "TextVQA_TRAIN_23154",
+      "parent": "pixel_c76213431d80edd3586a59288214f0bc6a1bc0dd1ce85885483f34a9292edbf2",
+      "question": "what is the jersey number of the girl on the left?",
+      "stratum": "protection",
+      "gold_text": "15",
+      "answers": [
+        "15",
+        "15",
+        "15",
+        "15",
+        "15",
+        "15",
+        "15",
+        "15",
+        "15",
+        "5"
+      ],
+      "control_text": null,
+      "historical_answer": "15",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "15",
+        "target_hr": "15",
+        "control_hr": "10",
+        "target_lr": "15",
+        "uniform118": "5"
+      },
+      "literal": {
+        "native": true,
+        "target_hr": true,
+        "control_hr": false,
+        "target_lr": true,
+        "uniform118": false
+      },
+      "consensus": {
+        "native": 1.0,
+        "target_hr": 1.0,
+        "control_hr": 0.0,
+        "target_lr": 1.0,
+        "uniform118": 0.3
+      },
+      "tokens_by_arm": {
+        "native": [
+          16,
+          20,
+          151645
+        ],
+        "target_hr": [
+          16,
+          20,
+          151645
+        ],
+        "control_hr": [
+          16,
+          15,
+          151645
+        ],
+        "target_lr": [
+          16,
+          20,
+          151645
+        ],
+        "uniform118": [
+          20,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 247,
+        "target_hr": 247,
+        "control_hr": 247,
+        "target_lr": 247,
+        "uniform118": 294
+      },
+      "rgb_sha256": {
+        "native": "47d27ab58edcc1d4d8f1f07a0b73f573a4de8ab6852d88fa911afb3ab2447875",
+        "target_hr": "d59fa7123552836936a1fd025ac30ec91f14c23160f4b05929f65cca43e3fbee",
+        "control_hr": "aa76167929db5017a3b6920b9d6a9fde486daf83749b95b43b9611238ac831d6",
+        "target_lr": "934041d12a33f8abd71dc5f752521622ee6c3dd94d24b6034f27edb6e433f940",
+        "uniform118": "5308c997e523cfe101ec6098373659a066f5a448ad58f53c9e6be3a5e3653570"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_TRAIN_7129": {
+      "id": "TextVQA_TRAIN_7129",
+      "parent": "pixel_2df7e7bea8906d5a0beef53ccee6c7f91a9246ccd7a8c48e91bff2915f252bc9",
+      "question": "how many liters is this bottle?",
+      "stratum": "protection",
+      "gold_text": "1",
+      "answers": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "control_text": "Onola",
+      "historical_answer": "1",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "1",
+        "target_hr": "1",
+        "control_hr": "1",
+        "target_lr": "1",
+        "uniform118": "1"
+      },
+      "literal": {
+        "native": true,
+        "target_hr": true,
+        "control_hr": true,
+        "target_lr": true,
+        "uniform118": true
+      },
+      "consensus": {
+        "native": 1.0,
+        "target_hr": 1.0,
+        "control_hr": 1.0,
+        "target_lr": 1.0,
+        "uniform118": 1.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          16,
+          151645
+        ],
+        "target_hr": [
+          16,
+          151645
+        ],
+        "control_hr": [
+          16,
+          151645
+        ],
+        "target_lr": [
+          16,
+          151645
+        ],
+        "uniform118": [
+          16,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 234,
+        "target_hr": 234,
+        "control_hr": 234,
+        "target_lr": 234,
+        "uniform118": 300
+      },
+      "rgb_sha256": {
+        "native": "c2ebf70a529382b86f0e7b4f408182fa83e61b6dad1f08397548ea99d7ea25f5",
+        "target_hr": "78b8d90ad255bf6769288030fa51d2885f6bcd90e605d4cac0c9f00a02e8697a",
+        "control_hr": "ce51ede0ca416fbb578c336ab25b12a0bfb0caa9e835ce52399450b4fa124402",
+        "target_lr": "920dd5c8d6af718c571cabffb4defbb4ec6fb31624fc8f076c0874d4e547c467",
+        "uniform118": "0cb74ea6df04a426307633d8054225f387052843f4dcd6ade20710b593792abd"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_TRAIN_13272": {
+      "id": "TextVQA_TRAIN_13272",
+      "parent": "pixel_a220981d7c240f00bdf68e18dc82c2967bdfbb0d4f611246f69424bdafcd0f16",
+      "question": "what brand of phone is this?",
+      "stratum": "protection",
+      "gold_text": "Samsung",
+      "answers": [
+        "samsung",
+        "samsung",
+        "samsung",
+        "samsung",
+        "samsung ",
+        "samsung",
+        "samsung",
+        "samsung",
+        "samsung",
+        "samsung"
+      ],
+      "control_text": null,
+      "historical_answer": "Samsung",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "Samsung",
+        "target_hr": "Samsung",
+        "control_hr": "Samsung",
+        "target_lr": "Samsung",
+        "uniform118": "Samsung"
+      },
+      "literal": {
+        "native": true,
+        "target_hr": true,
+        "control_hr": true,
+        "target_lr": true,
+        "uniform118": true
+      },
+      "consensus": {
+        "native": 1.0,
+        "target_hr": 1.0,
+        "control_hr": 1.0,
+        "target_lr": 1.0,
+        "uniform118": 1.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          50890,
+          151645
+        ],
+        "target_hr": [
+          50890,
+          151645
+        ],
+        "control_hr": [
+          50890,
+          151645
+        ],
+        "target_lr": [
+          50890,
+          151645
+        ],
+        "uniform118": [
+          50890,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 247,
+        "target_hr": 247,
+        "control_hr": 247,
+        "target_lr": 247,
+        "uniform118": 294
+      },
+      "rgb_sha256": {
+        "native": "8976501591b02d9926034d2b44f3d29f8fff38482b1d94a04100b299284de162",
+        "target_hr": "75159839cac2484776d30f943ca6f190f07dbc072271f7e72434a875b429be79",
+        "control_hr": "7f5807aeb703b4a85eb0c8a97ebe761d7fc057cd6b133a4a7d54163508a851ed",
+        "target_lr": "c1fdd8208333d81d7ce282c35d79bc739764abee68eb1eea61645ce3b02a207c",
+        "uniform118": "fee574a967b0dcfec9d23e9dd60e9547c327c3aa5ae472357f042f864e6e6522"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_TRAIN_10535": {
+      "id": "TextVQA_TRAIN_10535",
+      "parent": "pixel_4fa2c0d97ee1e9803a9a733070535a7f21f883d06750e6b66e5fb3b6b50b96bf",
+      "question": "what movie is the toy name on the bottom?",
+      "stratum": "protection",
+      "gold_text": "Star Wars",
+      "answers": [
+        "star wars",
+        "furtrama",
+        "star wars",
+        "star wars",
+        "star wars",
+        "tutur",
+        "star wars",
+        "star wars",
+        "starwars",
+        "star wars"
+      ],
+      "control_text": "Futurama",
+      "historical_answer": "Star Wars",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "Star Wars",
+        "target_hr": "Star Wars",
+        "control_hr": "futurama",
+        "target_lr": "Star Wars",
+        "uniform118": "Futurama"
+      },
+      "literal": {
+        "native": true,
+        "target_hr": true,
+        "control_hr": false,
+        "target_lr": true,
+        "uniform118": false
+      },
+      "consensus": {
+        "native": 1.0,
+        "target_hr": 1.0,
+        "control_hr": 0.0,
+        "target_lr": 1.0,
+        "uniform118": 0.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          12699,
+          14968,
+          151645
+        ],
+        "target_hr": [
+          12699,
+          14968,
+          151645
+        ],
+        "control_hr": [
+          69,
+          332,
+          324,
+          3029,
+          151645
+        ],
+        "target_lr": [
+          12699,
+          14968,
+          151645
+        ],
+        "uniform118": [
+          37,
+          332,
+          324,
+          3029,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 247,
+        "target_hr": 247,
+        "control_hr": 247,
+        "target_lr": 247,
+        "uniform118": 294
+      },
+      "rgb_sha256": {
+        "native": "909146e65a383e3c5fc9c9573dd87edc997a5e6ac3b82b16dc2b206fa44adddf",
+        "target_hr": "d166f3219bf899de2ea99173e318fe43c6170cf956720bf05cc5e2081b9582ed",
+        "control_hr": "6506ea08ca028816ccfb8f4e9cb1e9a9bef804ba981757482c9a14fb4a1accb8",
+        "target_lr": "71e485d3fdeeaf5bfa928984fa7d903ac15f1ca7f657141b0ff2d0ad33aaa05a",
+        "uniform118": "6e68fa23de5ffa4aa600df89664e434d250d21551de190b73bbb31fe8eaa4856"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": true,
+        "target_lr": false,
+        "uniform118": true
+      }
+    },
+    "TextVQA_TRAIN_26065": {
+      "id": "TextVQA_TRAIN_26065",
+      "parent": "pixel_c9c041eb454dca0755914cae2df4f9348f7fa354ff04e339e9168920f61a72a2",
+      "question": "what does the background say?",
+      "stratum": "protection",
+      "gold_text": "ANA Happy Holidays",
+      "answers": [
+        "ana happy holidays",
+        "ana happy holidays ",
+        "ana happy holidays",
+        "ana happy holidays",
+        "ana happy holidays",
+        "ana happy holidays",
+        "ana happy holidays",
+        "ana happy holidays",
+        "ana happy holidays",
+        "ana happy holidays"
+      ],
+      "control_text": null,
+      "historical_answer": "ANA Happy Holidays",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "ANA Happy Holidays",
+        "target_hr": "ANA Happy Holidays",
+        "control_hr": "ANA Happy Holidays",
+        "target_lr": "ANA Happy Holidays",
+        "uniform118": "ana happy holidays"
+      },
+      "literal": {
+        "native": true,
+        "target_hr": true,
+        "control_hr": true,
+        "target_lr": true,
+        "uniform118": true
+      },
+      "consensus": {
+        "native": 1.0,
+        "target_hr": 1.0,
+        "control_hr": 1.0,
+        "target_lr": 1.0,
+        "uniform118": 1.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          38774,
+          23355,
+          67003,
+          151645
+        ],
+        "target_hr": [
+          38774,
+          23355,
+          67003,
+          151645
+        ],
+        "control_hr": [
+          38774,
+          23355,
+          67003,
+          151645
+        ],
+        "target_lr": [
+          38774,
+          23355,
+          67003,
+          151645
+        ],
+        "uniform118": [
+          3362,
+          6247,
+          24421,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 256,
+        "target_hr": 256,
+        "control_hr": 256,
+        "target_lr": 256,
+        "uniform118": 324
+      },
+      "rgb_sha256": {
+        "native": "c2aede50730ac8466390feb5d8d342ef94d5af70d2d28f1b8ec7f4a9f4abb1d5",
+        "target_hr": "3483cc157a780cf6dc4118d57089d6b074a85d4f9727994948bd9359a9edc4c2",
+        "control_hr": "75d0dd15b3d12ad043ae08bb456b4092f4ee15ae825ccebf9e9c8bc381008ca6",
+        "target_lr": "fe39c47e9bea701ba446dd989703117c4162d6d00e7dae406af37504d9098f37",
+        "uniform118": "c12156168638cdd45d37a331677e1cba527f73a1c04331268a1e98ad5df35711"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_TRAIN_10837": {
+      "id": "TextVQA_TRAIN_10837",
+      "parent": "pixel_ba59e70061203890f12e0b735359911b02f31332424f2fce9a0e3ffa04e90219",
+      "question": "what section of the store is this?",
+      "stratum": "protection",
+      "gold_text": "Pharmacy",
+      "answers": [
+        "pharmacy",
+        "624",
+        "pharmacy",
+        "pharmacy",
+        "pharmacy",
+        "pharmacy",
+        "pharmacy",
+        "pharmacy",
+        "pharmacy",
+        "pharmacy"
+      ],
+      "control_text": "Pick Up",
+      "historical_answer": "Pharmacy",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "Pharmacy",
+        "target_hr": "Pharmacy",
+        "control_hr": "Pharmacy",
+        "target_lr": "Pharmacy",
+        "uniform118": "Pharmacy"
+      },
+      "literal": {
+        "native": true,
+        "target_hr": true,
+        "control_hr": true,
+        "target_lr": true,
+        "uniform118": true
+      },
+      "consensus": {
+        "native": 1.0,
+        "target_hr": 1.0,
+        "control_hr": 1.0,
+        "target_lr": 1.0,
+        "uniform118": 1.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          3357,
+          75242,
+          151645
+        ],
+        "target_hr": [
+          3357,
+          75242,
+          151645
+        ],
+        "control_hr": [
+          3357,
+          75242,
+          151645
+        ],
+        "target_lr": [
+          3357,
+          75242,
+          151645
+        ],
+        "uniform118": [
+          3357,
+          75242,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 234,
+        "target_hr": 234,
+        "control_hr": 234,
+        "target_lr": 234,
+        "uniform118": 300
+      },
+      "rgb_sha256": {
+        "native": "30a78a8b8d292fa282ba1e7c9a1cb7c8ce967a5e8cb7f5f013396904571599a1",
+        "target_hr": "4b0767f610b6e8f231dd3ef2a1324aef04fc74ceed20ad16e5272318afe6a1b4",
+        "control_hr": "20854f891a3534ee50f78ba9b718189a4eabaf2fb3ab9b6f3f34372ea81abb39",
+        "target_lr": "4fbdf5c9deaee24a9c1155f39369292ff617cd37aa264d1f9aaf84492bfb1b05",
+        "uniform118": "24bcb9686c41d17ed7b3fc685836a160f3ae4229b4f33c696f79922ace65d970"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_TRAIN_11385": {
+      "id": "TextVQA_TRAIN_11385",
+      "parent": "pixel_4346708a9ec63299820af1dcefe472d5bafe67f119b3104e9df8ad370bb59fb2",
+      "question": "what variation is the yellow drink?",
+      "stratum": "protection",
+      "gold_text": "RIPPER",
+      "answers": [
+        "ripper",
+        "ripper",
+        "ripper",
+        "ripper",
+        "ripper",
+        "ripper",
+        "ripper",
+        "ripper",
+        "ripper",
+        "ripper"
+      ],
+      "control_text": "KHAOS",
+      "historical_answer": "ripper",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "ripper",
+        "target_hr": "Ripper",
+        "control_hr": "Khaos",
+        "target_lr": "ripper",
+        "uniform118": "Ripper"
+      },
+      "literal": {
+        "native": true,
+        "target_hr": true,
+        "control_hr": false,
+        "target_lr": true,
+        "uniform118": true
+      },
+      "consensus": {
+        "native": 1.0,
+        "target_hr": 1.0,
+        "control_hr": 0.0,
+        "target_lr": 1.0,
+        "uniform118": 1.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          4561,
+          712,
+          151645
+        ],
+        "target_hr": [
+          49,
+          573,
+          712,
+          151645
+        ],
+        "control_hr": [
+          42,
+          4223,
+          436,
+          151645
+        ],
+        "target_lr": [
+          4561,
+          712,
+          151645
+        ],
+        "uniform118": [
+          49,
+          573,
+          712,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 260,
+        "target_hr": 260,
+        "control_hr": 260,
+        "target_lr": 260,
+        "uniform118": 294
+      },
+      "rgb_sha256": {
+        "native": "9d1b9ad037c2c53208a5b8c6a5d143cc56ced07da765dc018f47af886235a7a5",
+        "target_hr": "89234e5c0966233c88994bcc312b0362a65697891f7f368ae2fa569f0f71f232",
+        "control_hr": "41536eb111f0ed2d87969b43ce841defa1fb30ba0c94b4c257064a4bcfe13a5f",
+        "target_lr": "3500fde701527790ebcc1bf331fefb37cce2e75ae9ba724bf9cc7ba62c8a0352",
+        "uniform118": "ef6a036dbd5547b950700935bc2469d4d94bde82950d3bf365a5c7d00760f94e"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": true,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_VAL_36664": {
+      "id": "TextVQA_VAL_36664",
+      "parent": "pixel_88a42875b2c863f899e8f69a6ef1388c845ade7d4caa063819270735ab5c9281",
+      "question": "who edited this book?",
+      "stratum": "protection",
+      "gold_text": "Martha Foley and David Burnett",
+      "answers": [
+        "martha foley",
+        "martha foley, david burnett",
+        "martha foley",
+        "martha foley",
+        "foley and burnett",
+        "martha foley and david burnett",
+        "martha foley and david burnett",
+        "martha foley and david burnett",
+        "martha foley and david burnett",
+        "matthew foley david burnett"
+      ],
+      "control_text": null,
+      "historical_answer": "martha foley and david burnett",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "martha foley and david burnett",
+        "target_hr": "martha foley and david burnett",
+        "control_hr": "martha foley and david burnett",
+        "target_lr": "martha foley and david burnett",
+        "uniform118": "martha foely and david burnett"
+      },
+      "literal": {
+        "native": true,
+        "target_hr": true,
+        "control_hr": true,
+        "target_lr": true,
+        "uniform118": false
+      },
+      "consensus": {
+        "native": 1.0,
+        "target_hr": 1.0,
+        "control_hr": 1.0,
+        "target_lr": 1.0,
+        "uniform118": 0.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          5612,
+          22410,
+          282,
+          48999,
+          323,
+          53946,
+          8231,
+          7066,
+          151645
+        ],
+        "target_hr": [
+          5612,
+          22410,
+          282,
+          48999,
+          323,
+          53946,
+          8231,
+          7066,
+          151645
+        ],
+        "control_hr": [
+          5612,
+          22410,
+          282,
+          48999,
+          323,
+          53946,
+          8231,
+          7066,
+          151645
+        ],
+        "target_lr": [
+          5612,
+          22410,
+          282,
+          48999,
+          323,
+          53946,
+          8231,
+          7066,
+          151645
+        ],
+        "uniform118": [
+          5612,
+          22410,
+          11756,
+          974,
+          323,
+          53946,
+          8231,
+          7066,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 240,
+        "target_hr": 240,
+        "control_hr": 240,
+        "target_lr": 240,
+        "uniform118": 286
+      },
+      "rgb_sha256": {
+        "native": "5599ec167fc89945930254dd7a65faab78058d18960a7cce9928323f22411962",
+        "target_hr": "89e489ce15570019e00e7e4db6b9d30bb0ffa493df70a299eb6bccad1cd8b3fe",
+        "control_hr": "155e4c5a737829a08c60e8cc18ddedfac48cb6dc6da515597427dec111e1b1d4",
+        "target_lr": "48391ebb4f54859379ce80b04becc6ee46cbdaa7442a126bedf09e0f48529410",
+        "uniform118": "5afee7005e667af1a68776af99430ab2c7f28110053143408d136674e159d60f"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_VAL_38505": {
+      "id": "TextVQA_VAL_38505",
+      "parent": "pixel_374b6fd0e57be5b833182bb16adbec320f7bb3168afcb8361c88252feaa35d8f",
+      "question": "who is wanted?",
+      "stratum": "protection",
+      "gold_text": "Jaime Albarran",
+      "answers": [
+        "jaime albarran",
+        "jaime albarran",
+        "jaime albarran",
+        "jaime albarran",
+        "jaime albarran",
+        "jaime albarran",
+        "jaime albarran",
+        "jaime albarran",
+        "jaime albarran",
+        "jaime albarran"
+      ],
+      "control_text": "(775) 751-7000",
+      "historical_answer": "jaime albarran",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "jaime albarran",
+        "target_hr": "jaime albarran",
+        "control_hr": "Jaime Albarran",
+        "target_lr": "jaime albarran",
+        "uniform118": "jaime al barran"
+      },
+      "literal": {
+        "native": true,
+        "target_hr": true,
+        "control_hr": true,
+        "target_lr": true,
+        "uniform118": false
+      },
+      "consensus": {
+        "native": 1.0,
+        "target_hr": 1.0,
+        "control_hr": 1.0,
+        "target_lr": 1.0,
+        "uniform118": 0.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          5580,
+          545,
+          452,
+          2257,
+          6576,
+          151645
+        ],
+        "target_hr": [
+          5580,
+          545,
+          81598,
+          1118,
+          276,
+          151645
+        ],
+        "control_hr": [
+          52445,
+          545,
+          31572,
+          1118,
+          276,
+          151645
+        ],
+        "target_lr": [
+          5580,
+          545,
+          81598,
+          1118,
+          276,
+          151645
+        ],
+        "uniform118": [
+          5580,
+          545,
+          452,
+          30939,
+          276,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 234,
+        "target_hr": 234,
+        "control_hr": 234,
+        "target_lr": 234,
+        "uniform118": 300
+      },
+      "rgb_sha256": {
+        "native": "903ab463099f6aa45273811122627d625b112cd4c4f7509c7e3bb7c03ffebe7f",
+        "target_hr": "4a19dcd9d1c1bf2dd7b319763fc839d928d717e65908d419ad62ec04aeec74dc",
+        "control_hr": "459fc8f033473897a4d0c679bc3d5d4bf434301eee1689573d0ca84a8d480728",
+        "target_lr": "8fe2ad0dce8a53a0f0d285573c0a2f974d11dc4d0c973936c6593d85b1229178",
+        "uniform118": "2a500033cf47992c11303310888286dfec165e7f204eb3b458b85c1c92d8fea0"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_VAL_35700": {
+      "id": "TextVQA_VAL_35700",
+      "parent": "pixel_ff0e5e82fc9f2ddc1ef419e8f6083eaae3ccf23f9b0721138155fbb02ccda265",
+      "question": "what is the first letter on the bottom?",
+      "stratum": "visible_error",
+      "gold_text": "S",
+      "answers": [
+        "s",
+        "s",
+        "s",
+        "s",
+        "s",
+        "s",
+        "s",
+        "s",
+        "s",
+        "s"
+      ],
+      "control_text": "L",
+      "historical_answer": "l",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "l",
+        "target_hr": "s",
+        "control_hr": "s",
+        "target_lr": "l",
+        "uniform118": "s"
+      },
+      "literal": {
+        "native": false,
+        "target_hr": true,
+        "control_hr": true,
+        "target_lr": false,
+        "uniform118": true
+      },
+      "consensus": {
+        "native": 0.0,
+        "target_hr": 1.0,
+        "control_hr": 1.0,
+        "target_lr": 0.0,
+        "uniform118": 1.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          75,
+          151645
+        ],
+        "target_hr": [
+          82,
+          151645
+        ],
+        "control_hr": [
+          82,
+          151645
+        ],
+        "target_lr": [
+          75,
+          151645
+        ],
+        "uniform118": [
+          82,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 234,
+        "target_hr": 234,
+        "control_hr": 234,
+        "target_lr": 234,
+        "uniform118": 300
+      },
+      "rgb_sha256": {
+        "native": "b5930bb19e67215a491985df11d5c7274e3357c88e317c2b967d6d9663762bba",
+        "target_hr": "1c97f52513ea98765b20fe4fc67be1a10f2dd7433898cbb0d285f8ab4f2f8099",
+        "control_hr": "239d5d17f6f46394f3a89f0b4da47dde0d224763b17d3c70567e314a330cd088",
+        "target_lr": "342d52cf640a2aed377ce18d4201a167bc6d3ce53d0e9d777e87c06b5a98f66b",
+        "uniform118": "fd60e2db096f553e3fa9d17b4ab98a85ab11aebe6534138a7fd2ae54dd0cccca"
+      },
+      "control_field_literal": {
+        "native": true,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": true,
+        "uniform118": false
+      }
+    },
+    "TextVQA_VAL_36897": {
+      "id": "TextVQA_VAL_36897",
+      "parent": "pixel_4071bd3b564edd29ffe3ba1ad2a4cb3111128defbedaa71408388d75cba09195",
+      "question": "what is the time on the phone?",
+      "stratum": "visible_error",
+      "gold_text": "11:05 PM",
+      "answers": [
+        "11:05pm",
+        "11:05 pm",
+        "11:05 pm",
+        "11:05pm",
+        "11:45 pm",
+        "11:05",
+        "11:05 pm",
+        "11:05",
+        "11:05 pm",
+        "11:05 pm"
+      ],
+      "control_text": null,
+      "historical_answer": "11:09 PM",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "11:09 PM",
+        "target_hr": "11:05 PM",
+        "control_hr": "11:55",
+        "target_lr": "11:05",
+        "uniform118": "11:05 PM"
+      },
+      "literal": {
+        "native": false,
+        "target_hr": true,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": true
+      },
+      "consensus": {
+        "native": 0.0,
+        "target_hr": 1.0,
+        "control_hr": 0.0,
+        "target_lr": 0.6,
+        "uniform118": 1.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          16,
+          16,
+          25,
+          15,
+          24,
+          5851,
+          151645
+        ],
+        "target_hr": [
+          16,
+          16,
+          25,
+          15,
+          20,
+          5851,
+          151645
+        ],
+        "control_hr": [
+          16,
+          16,
+          25,
+          20,
+          20,
+          151645
+        ],
+        "target_lr": [
+          16,
+          16,
+          25,
+          15,
+          20,
+          151645
+        ],
+        "uniform118": [
+          16,
+          16,
+          25,
+          15,
+          20,
+          5851,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 252,
+        "target_hr": 252,
+        "control_hr": 252,
+        "target_lr": 252,
+        "uniform118": 300
+      },
+      "rgb_sha256": {
+        "native": "b2481de4117d636af403c94160f44eebefd60b2fc9cc5eee79bcbc281c56ae8a",
+        "target_hr": "1e618f8004ae4bc7a7f811080c40d231e7231369dc02d24523c5af651e6bb08f",
+        "control_hr": "a1d6f43d52f8a0330ef6862ecc7b09615aecdcce909c394ec887fb7b02ade069",
+        "target_lr": "91f148ead15b8ca06e740dd35f0cc6d57a7f2e0a5e629880737289ab6ec96693",
+        "uniform118": "999febd7c42541a7b0d1687eee12e8f6a4f6731e27c84d141ea046df660417c7"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_VAL_35781": {
+      "id": "TextVQA_VAL_35781",
+      "parent": "pixel_b0df4d539fd4e76c30a66801e8a623b6f4c842eb7d3f5cf20be76ccd06e0ed9a",
+      "question": "what page number is the book opened up to?",
+      "stratum": "protection",
+      "gold_text": "160",
+      "answers": [
+        "160",
+        "160",
+        "160",
+        "160",
+        "160",
+        "160",
+        "160",
+        "160",
+        "160",
+        "160"
+      ],
+      "control_text": null,
+      "historical_answer": "160",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "160",
+        "target_hr": "160",
+        "control_hr": "160",
+        "target_lr": "160",
+        "uniform118": "169"
+      },
+      "literal": {
+        "native": true,
+        "target_hr": true,
+        "control_hr": true,
+        "target_lr": true,
+        "uniform118": false
+      },
+      "consensus": {
+        "native": 1.0,
+        "target_hr": 1.0,
+        "control_hr": 1.0,
+        "target_lr": 1.0,
+        "uniform118": 0.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          16,
+          21,
+          15,
+          151645
+        ],
+        "target_hr": [
+          16,
+          21,
+          15,
+          151645
+        ],
+        "control_hr": [
+          16,
+          21,
+          15,
+          151645
+        ],
+        "target_lr": [
+          16,
+          21,
+          15,
+          151645
+        ],
+        "uniform118": [
+          16,
+          21,
+          24,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 234,
+        "target_hr": 234,
+        "control_hr": 234,
+        "target_lr": 234,
+        "uniform118": 300
+      },
+      "rgb_sha256": {
+        "native": "123b2183199cdf25530f14b8c8a369fd09dda73f69b6fe116678844cbdf4fdf3",
+        "target_hr": "a9cb98e4bd1a53b9623c16d5b6c15fa84b1f8b2cd2f6ee20666c9f479791a438",
+        "control_hr": "f86c10978e49874cced91435d6b7c34dcd7d254662aed31c152ccb173a055845",
+        "target_lr": "a356d0e4aed1a2d517b96aa121f9cde1f81598bcb05f646b749bb3978740fe15",
+        "uniform118": "7d2ea302761520368f4aeda783ca28cfcb0094bdb3f058693dddd31c015326a6"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      }
+    },
+    "TextVQA_VAL_34766": {
+      "id": "TextVQA_VAL_34766",
+      "parent": "pixel_9527b83af77f08f8b0b459f0a01278b59e7cec37c41148e4b227c0e519154a8e",
+      "question": "what brand of matches are in the box?",
+      "stratum": "visible_error",
+      "gold_text": "ROSEBUD",
+      "answers": [
+        "rosebud",
+        "rosebud",
+        "rosebud",
+        "rosebud matches",
+        "rosebud",
+        "rosebud",
+        "rosebud",
+        "rosebud",
+        "rosebud",
+        "rosebud"
+      ],
+      "control_text": null,
+      "historical_answer": "rosedale",
+      "native_replay_text_matches": true,
+      "native_replay_tokens_match": true,
+      "predictions": {
+        "native": "rosedale",
+        "target_hr": "rosebud",
+        "control_hr": "rosiebud",
+        "target_lr": "rosebud",
+        "uniform118": "rosebud"
+      },
+      "literal": {
+        "native": false,
+        "target_hr": true,
+        "control_hr": false,
+        "target_lr": true,
+        "uniform118": true
+      },
+      "consensus": {
+        "native": 0.0,
+        "target_hr": 1.0,
+        "control_hr": 0.0,
+        "target_lr": 1.0,
+        "uniform118": 1.0
+      },
+      "tokens_by_arm": {
+        "native": [
+          3630,
+          291,
+          1574,
+          151645
+        ],
+        "target_hr": [
+          24847,
+          69927,
+          151645
+        ],
+        "control_hr": [
+          3630,
+          645,
+          69927,
+          151645
+        ],
+        "target_lr": [
+          24847,
+          69927,
+          151645
+        ],
+        "uniform118": [
+          24847,
+          69927,
+          151645
+        ]
+      },
+      "visual_k": {
+        "native": 234,
+        "target_hr": 234,
+        "control_hr": 234,
+        "target_lr": 234,
+        "uniform118": 300
+      },
+      "rgb_sha256": {
+        "native": "a21e16e3ec8fe6f768bbf34cd87f50c0596f3022842c4ca3ab8f47be0fb65b1d",
+        "target_hr": "ffd9a36005b8d1f13acafb8935b9ef05857f7c3207933da42605155ef6a54797",
+        "control_hr": "109fc4474248cd59fb5cbc21b78bf311ce401cfef66659829253be365ddfd5c1",
+        "target_lr": "fd63379011d194ab15746c6a1b4086b144a05c685da26f2571f07f02f968d4d4",
+        "uniform118": "6f3df7782ca3dc733ad87ab4a6b2bd6cde7aa66b287d6038e6b065148621d881"
+      },
+      "control_field_literal": {
+        "native": false,
+        "target_hr": false,
+        "control_hr": false,
+        "target_lr": false,
+        "uniform118": false
+      }
+    }
+  }
+}

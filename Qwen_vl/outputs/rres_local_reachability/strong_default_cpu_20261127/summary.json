@@ -1,0 +1,480 @@
+{
+  "source_scope": "completed historical Keep-Where, never active axis confirmation",
+  "method_sha256": "dd91284cec0760092b27672d5746aa9d29167b7699d9e3b85310ced782503fd8",
+  "source_hashes": {
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_keep_where/run_20261127/data/manifest.json": "d0715eadf4249fb2a86b3d6a7d51b2ea168e4498b61b9f1c50de0d00e0265a7a",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_keep_where/run_20261127/data/fit_dev_targets_private.json": "77e6c4b096d4fda98dfcaf4a5be857dac3799db5a2470144515becb8ccfaa2a7",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_keep_where/run_20261127/fit_dev_scores.json": "c7f91c18347ab16e352d3d58da3fc91d913b9036f9fe521dfa8e2218174700a4",
+    "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_keep_where/run_20261127/requests.sqlite": "5a8fcce74e471c77de7339d45d57e5769171e274e2ef29dc908eedea4de4327b"
+  },
+  "fit_parents": 640,
+  "dev_parents": 160,
+  "fit_valid_action_labels": 3564,
+  "dev_valid_action_labels": 885,
+  "fit_positive_labels": 189,
+  "dev_positive_labels": 44,
+  "target": "actual action score minus actual same-question strong baseline",
+  "default_candidate": "question_uniform118",
+  "candidate_actions": [
+    "nw",
+    "ne",
+    "sw",
+    "se",
+    "center",
+    "thumbnail"
+  ],
+  "fit_feature_names": [
+    "source_log_pixels",
+    "source_log_aspect",
+    "center_x",
+    "center_y",
+    "off_center",
+    "hint_x_present",
+    "hint_y_present",
+    "hint_x_overlap",
+    "hint_y_overlap",
+    "text_readout",
+    "numeric_field",
+    "short_text_field",
+    "log_question_length",
+    "appearance_question",
+    "quantity_question",
+    "relational_question",
+    "character_question",
+    "yes_no_question",
+    "one_named_color",
+    "image_luma",
+    "image_horizontal_gradient",
+    "image_vertical_gradient",
+    "image_edge_density",
+    "image_strong_edge_density",
+    "image_half_scale_residual",
+    "image_chroma",
+    "image_ocr_probability",
+    "image_ocr_support",
+    "image_question_color_support",
+    "box_luma",
+    "box_horizontal_gradient",
+    "box_vertical_gradient",
+    "box_edge_density",
+    "box_strong_edge_density",
+    "box_half_scale_residual",
+    "box_chroma",
+    "box_ocr_probability",
+    "box_ocr_support",
+    "box_question_color_support",
+    "relative_luma",
+    "relative_horizontal_gradient",
+    "relative_vertical_gradient",
+    "relative_edge_density",
+    "relative_strong_edge_density",
+    "relative_half_scale_residual",
+    "relative_chroma",
+    "relative_ocr_probability",
+    "relative_ocr_support",
+    "relative_question_color_support",
+    "readout_x_local_residual",
+    "readout_x_relative_residual",
+    "readout_x_relative_edges",
+    "numeric_x_local_ocr",
+    "short_text_x_local_ocr",
+    "characters_x_local_ocr",
+    "hint_x_relative_ocr",
+    "appearance_x_relative_chroma",
+    "relation_x_relative_edges",
+    "is_unwarped_thumbnail"
+  ],
+  "model": {
+    "weights": [
+      -0.05142052133930149,
+      -0.027896414429797362,
+      -0.0009164574045711672,
+      -0.03044404593191987,
+      -0.09573969609555891,
+      -0.0952152716534156,
+      -0.04833392583493204,
+      0.12439756300919548,
+      0.052684254932866284,
+      -0.02961301681955844,
+      0.014477618975246697,
+      -0.00289432299826216,
+      -0.010001667859863304,
+      0.08046814907964792,
+      0.0027370974742746716,
+      -0.04173861584405659,
+      -0.04024147279125002,
+      0.03635889543213756,
+      -0.15199462689582716,
+      -0.05429488848502085,
+      -1.1784074994300333,
+      -0.32577593497943885,
+      0.05505991843717694,
+      0.145163675060825,
+      0.6489775978220894,
+      -0.048477905691001244,
+      -0.14046065227566257,
+      -0.1736478600620805,
+      0.5373949205494319,
+      -0.03871726347256767,
+      -0.8190088534418182,
+      -0.3553246048856038,
+      0.08061530166811874,
+      0.17821491138810205,
+      0.5222497497059594,
+      -0.029416468715657163,
+      0.0060462869974690775,
+      0.03078172152387618,
+      0.35682918025578214,
+      0.009948154064980251,
+      0.0839456895652344,
+      -0.4536771039147913,
+      0.14564795376908793,
+      0.29353549551685915,
+      0.19968722901126962,
+      0.05099969293401019,
+      0.2735337197670419,
+      0.41620745826209926,
+      -0.24085522429841602,
+      0.17268861756304335,
+      0.6410785159572817,
+      -0.1956178679917558,
+      0.21431680482528534,
+      0.31737675979573343,
+      0.0020347042026730056,
+      -2.8828392096355606,
+      -0.015897836964878148,
+      0.6589402410711457,
+      0.08018548626725537
+    ],
+    "intercept": 0.7271757861334361
+  },
+  "extractor": {
+    "backend": "CPUExecutionProvider",
+    "onnxruntime": "1.22.0",
+    "cv2": "5.0.0",
+    "cpu_threads": 3,
+    "model_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_auto_roi/locator_assets/en_PP-OCRv3_det_mobile.onnx",
+    "model_sha256": "ea07c15d38ac40cd69da3c493444ec75b44ff23840553ff8ba102c1219ed39c2",
+    "model_url": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv4/det/en_PP-OCRv3_det_mobile.onnx",
+    "model_source": "https://github.com/RapidAI/RapidOCR/blob/v3.10.0/python/rapidocr/default_models.yaml",
+    "uses_text_recognition": false,
+    "thumbnail_edge": 192,
+    "ocr_condition": "frozen question_hints.text_readout",
+    "uses_full_probability_map": true,
+    "ocr_support_threshold": 0.3,
+    "features": [
+      "source_log_pixels",
+      "source_log_aspect",
+      "center_x",
+      "center_y",
+      "off_center",
+      "hint_x_present",
+      "hint_y_present",
+      "hint_x_overlap",
+      "hint_y_overlap",
+      "text_readout",
+      "numeric_field",
+      "short_text_field",
+      "log_question_length",
+      "appearance_question",
+      "quantity_question",
+      "relational_question",
+      "character_question",
+      "yes_no_question",
+      "one_named_color",
+      "image_luma",
+      "image_horizontal_gradient",
+      "image_vertical_gradient",
+      "image_edge_density",
+      "image_strong_edge_density",
+      "image_half_scale_residual",
+      "image_chroma",
+      "image_ocr_probability",
+      "image_ocr_support",
+      "image_question_color_support",
+      "box_luma",
+      "box_horizontal_gradient",
+      "box_vertical_gradient",
+      "box_edge_density",
+      "box_strong_edge_density",
+      "box_half_scale_residual",
+      "box_chroma",
+      "box_ocr_probability",
+      "box_ocr_support",
+      "box_question_color_support",
+      "relative_luma",
+      "relative_horizontal_gradient",
+      "relative_vertical_gradient",
+      "relative_edge_density",
+      "relative_strong_edge_density",
+      "relative_half_scale_residual",
+      "relative_chroma",
+      "relative_ocr_probability",
+      "relative_ocr_support",
+      "relative_question_color_support",
+      "readout_x_local_residual",
+      "readout_x_relative_residual",
+      "readout_x_relative_edges",
+      "numeric_x_local_ocr",
+      "short_text_x_local_ocr",
+      "characters_x_local_ocr",
+      "hint_x_relative_ocr",
+      "appearance_x_relative_chroma",
+      "relation_x_relative_edges"
+    ]
+  },
+  "threshold_sweep_dev_only": [
+    {
+      "threshold": 0.0,
+      "quality": {
+        "n": 160,
+        "left_pct": 83.6875,
+        "right_pct": 84.6875,
+        "delta_pp": -1.0,
+        "ci95_pp": [
+          -2.6250000000000004,
+          0.0
+        ],
+        "gain": 0,
+        "loss": 2,
+        "ties": 158
+      },
+      "switched": 45,
+      "chosen_counts": {
+        "thumbnail": 33,
+        "question_uniform118": 115,
+        "center": 9,
+        "nw": 3
+      },
+      "mean_actual_k": 259.9125,
+      "mean_strong_k": 272.35625,
+      "score_delta_round": -0.01
+    },
+    {
+      "threshold": 0.005,
+      "quality": {
+        "n": 160,
+        "left_pct": 83.6875,
+        "right_pct": 84.6875,
+        "delta_pp": -1.0,
+        "ci95_pp": [
+          -2.6250000000000004,
+          0.0
+        ],
+        "gain": 0,
+        "loss": 2,
+        "ties": 158
+      },
+      "switched": 38,
+      "chosen_counts": {
+        "thumbnail": 27,
+        "question_uniform118": 122,
+        "nw": 3,
+        "center": 8
+      },
+      "mean_actual_k": 261.95,
+      "mean_strong_k": 272.35625,
+      "score_delta_round": -0.01
+    },
+    {
+      "threshold": 0.01,
+      "quality": {
+        "n": 160,
+        "left_pct": 83.6875,
+        "right_pct": 84.6875,
+        "delta_pp": -1.0,
+        "ci95_pp": [
+          -2.6250000000000004,
+          0.0
+        ],
+        "gain": 0,
+        "loss": 2,
+        "ties": 158
+      },
+      "switched": 34,
+      "chosen_counts": {
+        "thumbnail": 24,
+        "question_uniform118": 126,
+        "nw": 3,
+        "center": 7
+      },
+      "mean_actual_k": 263.175,
+      "mean_strong_k": 272.35625,
+      "score_delta_round": -0.01
+    },
+    {
+      "threshold": 0.02,
+      "quality": {
+        "n": 160,
+        "left_pct": 84.0625,
+        "right_pct": 84.6875,
+        "delta_pp": -0.625,
+        "ci95_pp": [
+          -1.875,
+          0.0
+        ],
+        "gain": 0,
+        "loss": 1,
+        "ties": 159
+      },
+      "switched": 20,
+      "chosen_counts": {
+        "thumbnail": 13,
+        "question_uniform118": 140,
+        "nw": 1,
+        "center": 6
+      },
+      "mean_actual_k": 267.38125,
+      "mean_strong_k": 272.35625,
+      "score_delta_round": -0.00625
+    },
+    {
+      "threshold": 0.04,
+      "quality": {
+        "n": 160,
+        "left_pct": 84.6875,
+        "right_pct": 84.6875,
+        "delta_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "gain": 0,
+        "loss": 0,
+        "ties": 160
+      },
+      "switched": 10,
+      "chosen_counts": {
+        "thumbnail": 6,
+        "question_uniform118": 150,
+        "nw": 1,
+        "center": 3
+      },
+      "mean_actual_k": 269.35625,
+      "mean_strong_k": 272.35625,
+      "score_delta_round": 0.0
+    },
+    {
+      "threshold": 0.06,
+      "quality": {
+        "n": 160,
+        "left_pct": 84.6875,
+        "right_pct": 84.6875,
+        "delta_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "gain": 0,
+        "loss": 0,
+        "ties": 160
+      },
+      "switched": 6,
+      "chosen_counts": {
+        "question_uniform118": 154,
+        "nw": 1,
+        "thumbnail": 3,
+        "center": 2
+      },
+      "mean_actual_k": 270.65,
+      "mean_strong_k": 272.35625,
+      "score_delta_round": 0.0
+    },
+    {
+      "threshold": 0.1,
+      "quality": {
+        "n": 160,
+        "left_pct": 84.6875,
+        "right_pct": 84.6875,
+        "delta_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "gain": 0,
+        "loss": 0,
+        "ties": 160
+      },
+      "switched": 4,
+      "chosen_counts": {
+        "question_uniform118": 156,
+        "nw": 1,
+        "thumbnail": 1,
+        "center": 2
+      },
+      "mean_actual_k": 271.2375,
+      "mean_strong_k": 272.35625,
+      "score_delta_round": 0.0
+    },
+    {
+      "threshold": null,
+      "quality": {
+        "n": 160,
+        "left_pct": 84.6875,
+        "right_pct": 84.6875,
+        "delta_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "gain": 0,
+        "loss": 0,
+        "ties": 160
+      },
+      "switched": 0,
+      "chosen_counts": {
+        "question_uniform118": 160
+      },
+      "mean_actual_k": 272.35625,
+      "mean_strong_k": 272.35625,
+      "score_delta_round": 0.0
+    }
+  ],
+  "locked_dev_choice": {
+    "threshold": null,
+    "quality": {
+      "n": 160,
+      "left_pct": 84.6875,
+      "right_pct": 84.6875,
+      "delta_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "gain": 0,
+      "loss": 0,
+      "ties": 160
+    },
+    "switched": 0,
+    "chosen_counts": {
+      "question_uniform118": 160
+    },
+    "mean_actual_k": 272.35625,
+    "mean_strong_k": 272.35625,
+    "score_delta_round": 0.0
+  },
+  "one_historical_test_after_lock": null,
+  "dev_cpu_frontend": {
+    "all": {
+      "n": 160,
+      "mean_ms": 27.026724244933575,
+      "median_ms": 26.3657383620739,
+      "p95_ms": 41.5235741995275
+    },
+    "strong_high": {
+      "n": 85,
+      "mean_ms": 29.8626270802582,
+      "median_ms": 28.306633234024048,
+      "p95_ms": 43.11243556439876
+    },
+    "strong_native": {
+      "n": 75,
+      "mean_ms": 23.812701031565666,
+      "median_ms": 22.822322323918343,
+      "p95_ms": 39.54926952719688
+    }
+  },
+  "true_fixed_generation_cost_measured_for_switched_actions": false,
+  "new_gpu_calls": 0,
+  "historical_test_selection_note": "Use only one after lock if development selects an override. These old QA rows informed prior reachability analysis, so an untouched parent panel would still be required."
+}

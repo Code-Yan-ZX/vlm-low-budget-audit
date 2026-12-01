@@ -1,0 +1,20 @@
+{
+  "passed": false,
+  "items": {
+    "TextVQA_TRAIN_13160": {
+      "checks": {
+        "same_pixel_position_and_cache_interface": true,
+        "identity_embeddings_logits_and_output_exact": false,
+        "hook_restoration_exact": true,
+        "four_full_attention_blocks_unchanged": true,
+        "equal_window_count_lengths_and_allowed_pairs": true,
+        "both_axes_change_real_embeddings": true,
+        "real_attention_preserves_each_patch_rope": true
+      },
+      "identity_max_abs_diff": {
+        "embeddings": 5.49609375,
+        "first_logits": 0.125
+      }
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "passed": true,
+  "case_count": 4,
+  "cases": [
+    {
+      "id": "TextVQA_VAL_36138",
+      "arm": "trim106",
+      "bbox": [
+        0,
+        105,
+        1024,
+        921
+      ],
+      "source_wh": [
+        1024,
+        1024
+      ],
+      "crop_wh": [
+        1024,
+        816
+      ],
+      "native_wh": [
+        532,
+        420
+      ],
+      "image_grid_thw": [
+        1,
+        30,
+        38
+      ],
+      "actual_visual_tokens": 285,
+      "cropped_source_rgb_sha256": "e4ca23de4f64f62a4883242a1cd463aaffabefee8b57ae720465cfdb1b5fe7e5",
+      "lossless_png_sha256": "08bd51162c3e354df592c634560f9dca35e57bd18384e6c672632e1402c88345",
+      "native_resized_rgb_sha256": "7cc3f6cab8721b8a6ab01b2d4b19d3060d3ce7970658f52d938e051a46c7af09",
+      "rendered_prompt_sha256": "45c3d42a3549f6bab8ec6562f42b08186d9e315ef07dd31541a96cf90051acbf",
+      "processor_packet_sha256": {
+        "input_ids": "8d3f64b242084046d889185b4801b6d7b66ddcf9e27cb6e1ae9de5be7860d2de",
+        "attention_mask": "561537e9e2f53180543391003025fe0cffe2483444da6e07fdb638ec0abb4b36",
+        "pixel_values": "dd0391b98ffcb5d7680b00a47d3dc37152b9ded8651c7217bbf7e7711d96b298",
+        "image_grid_thw": "aa64e00f48a5f177015e6611b86c353ab5cd8d9ae1d3ea7781175db81f8046d2"
+      }
+    },
+    {
+      "id": "TextVQA_VAL_35406",
+      "arm": "trim85",
+      "bbox": [
+        100,
+        31,
+        904,
+        884
+      ],
+      "source_wh": [
+        1024,
+        884
+      ],
+      "crop_wh": [
+        804,
+        853
+      ],
+      "native_wh": [
+        392,
+        420
+      ],
+      "image_grid_thw": [
+        1,
+        30,
+        28
+      ],
+      "actual_visual_tokens": 210,
+      "cropped_source_rgb_sha256": "0a422e9527bf9a8343eefec0c4a7a0c671ea8cc8868806ed41d9ad6d044e3c8c",
+      "lossless_png_sha256": "47af0cc71b523ef1ef4a87ee784085b6647c4af09a1d7e03c93f39bedb4953f4",
+      "native_resized_rgb_sha256": "2d3219e5066c81c1537897c963491f437ac643067f97a7156769be202de3b98f",
+      "rendered_prompt_sha256": "7181bb1516ec9115eee4c864e190a7a7adc51f078391c0074d947ad968b47d72",
+      "processor_packet_sha256": {
+        "input_ids": "7a8c061b8c7f8c58a994860a0417491f1848adc5d95eb70c335860bc70ad2f9d",
+        "attention_mask": "5772cc13dfa52a6436735810cb716e07c836d807b5bedd759987c17ae4d83e1b",
+        "pixel_values": "7e3d2c566d9f8ba8698cbcb606f1e67c96a6cc399f5b54cf98ba3d31bb31abf0",
+        "image_grid_thw": "3945b4f5fc06093ae2143b2c910babfc8a0ae0082b541550cc72dc91ef7df2f5"
+      }
+    },
+    {
+      "id": "ChartQA_TEST_15",
+      "arm": "trim106",
+      "bbox": [
+        8,
+        17,
+        402,
+        295
+      ],
+      "source_wh": [
+        460,
+        310
+      ],
+      "crop_wh": [
+        394,
+        278
+      ],
+      "native_wh": [
+        560,
+        420
+      ],
+      "image_grid_thw": [
+        1,
+        30,
+        40
+      ],
+      "actual_visual_tokens": 300,
+      "cropped_source_rgb_sha256": "d9cc014719370fb3c8101aec46a749201dac287e3ffbfed8b41d9f8328c1fbc6",
+      "lossless_png_sha256": "71152c118bf22cebc74c0d96d383bbec0cea11f2823a4132a22d1671e661aa90",
+      "native_resized_rgb_sha256": "19a3f3e4bdd3d7db90009f9a8df5531b2273fc320950e8bbdadb6d1bb3c379fe",
+      "rendered_prompt_sha256": "7d4478b35c4eaef90e42f9595132bd99c88182ce8b7dbef48e53ec75b81ebeb5",
+      "processor_packet_sha256": {
+        "input_ids": "087c542a1fa355ac195164f7e2173e2194ad601c8d782283dc5ff3551c908cd5",
+        "attention_mask": "b0b5f0e86a1155e3d0ab5a2aa30514fb56694347858c68e066730033b6b2691f",
+        "pixel_values": "5d6a96744c4dd758ea3166220e6aa366d0ef28f2e208c1f764007a8cf3f15e54",
+        "image_grid_thw": "d57d75cd100b84d70668fa90c17881ed8d1fcb7bb199a216e050a284b48dfe0e"
+      }
+    },
+    {
+      "id": "ChartQA_TEST_16",
+      "arm": "trim85",
+      "bbox": [
+        8,
+        17,
+        402,
+        295
+      ],
+      "source_wh": [
+        460,
+        310
+      ],
+      "crop_wh": [
+        394,
+        278
+      ],
+      "native_wh": [
+        532,
+        364
+      ],
+      "image_grid_thw": [
+        1,
+        26,
+        38
+      ],
+      "actual_visual_tokens": 247,
+      "cropped_source_rgb_sha256": "d9cc014719370fb3c8101aec46a749201dac287e3ffbfed8b41d9f8328c1fbc6",
+      "lossless_png_sha256": "71152c118bf22cebc74c0d96d383bbec0cea11f2823a4132a22d1671e661aa90",
+      "native_resized_rgb_sha256": "e893de5d100f5731c16ebde32e0c57039ab01aba991ccf1d65856cc934869675",
+      "rendered_prompt_sha256": "e88d9cbf3d02249a481b5540b448eef8ffad60bc14207acf4e182d925ea9f5ff",
+      "processor_packet_sha256": {
+        "input_ids": "73d71d8c1bcf8afd5c5b3a5ea19c2a873b5596e190cb86158cb03d095c717a92",
+        "attention_mask": "04e6909d603067ab715a078e4f1db05d56bd33a0364c50cdfb62dc36146f989f",
+        "pixel_values": "7fda2e9d99600218c7ade7bf52f2839964ea13ad470547f69e9b68abea3e601d",
+        "image_grid_thw": "a79282ec8f6f928421c3d31b52404fdc166f3edf328face8bd4a21d1c27094d4"
+      }
+    }
+  ],
+  "cuda_initialized": false,
+  "processor_class": "Qwen2_5_VLProcessor",
+  "model": "/home/dell/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-7B-Instruct/snapshots/cc594898137f460bfe9f0759e9844b3ce807cfb5",
+  "transformers_origin": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/transformers/__init__.py",
+  "vision_loader_origin": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/upstream/HAWK/.runtime/python/qwen_vl_utils/__init__.py"
+}

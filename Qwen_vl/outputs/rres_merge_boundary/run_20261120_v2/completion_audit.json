@@ -1,0 +1,31 @@
+{
+  "complete": true,
+  "freeze_sha256": "7e3c9735937e79c2aa892f6d1f8a20785e4f661572a46dac1624a837b50bc080",
+  "records_sha256": "fe433f6391a145a99a6961ff877f5e3f3b231af22085ecce7b39348501a0b2d7",
+  "counts": {
+    "gate": 10,
+    "warmup": 5,
+    "timing": 120,
+    "qa": 663
+  },
+  "qa_score_mismatches": 0,
+  "timing_median_mismatches": 0,
+  "one_shared_vision_patch_sha_per_main_image": 123,
+  "native_visual_token_range": {
+    "train": [
+      234,
+      256
+    ],
+    "numeric": [
+      256,
+      256
+    ],
+    "roi": [
+      234,
+      256
+    ]
+  },
+  "truncated": {},
+  "empty": {},
+  "timing_externally_contaminated": 0
+}

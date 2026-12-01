@@ -1,0 +1,635 @@
+{
+  "decision": "stop_this_selector",
+  "freeze_sha256": "920dc158a32bf9d4f4b775a3b0578b3319bcd36f6c6dd7c83cce954288296f10",
+  "selector_sha256": "46045d60b884e376f3ce3e0c1a9e9b74ccd921c5eb3f8cb0182d64a2f5b8b0ab",
+  "requests": {
+    "dev_qa": 1120,
+    "fit_qa": 4480,
+    "gate": 36,
+    "heldout_qa": 1536,
+    "historical_replay": 4,
+    "oracle_qa": 1536,
+    "selector_gate": 4,
+    "timing": 288,
+    "warmup": 3
+  },
+  "selector_model": {
+    "model": "shared_ridge_signed_thumbnail_score_delta",
+    "feature_names": [
+      "source_log_pixels",
+      "source_log_aspect",
+      "center_x",
+      "center_y",
+      "off_center",
+      "hint_x_present",
+      "hint_y_present",
+      "hint_x_overlap",
+      "hint_y_overlap",
+      "text_readout",
+      "numeric_field",
+      "short_text_field",
+      "log_question_length",
+      "appearance_question",
+      "quantity_question",
+      "relational_question",
+      "character_question",
+      "yes_no_question",
+      "one_named_color",
+      "image_luma",
+      "image_horizontal_gradient",
+      "image_vertical_gradient",
+      "image_edge_density",
+      "image_strong_edge_density",
+      "image_half_scale_residual",
+      "image_chroma",
+      "image_ocr_probability",
+      "image_ocr_support",
+      "image_question_color_support",
+      "box_luma",
+      "box_horizontal_gradient",
+      "box_vertical_gradient",
+      "box_edge_density",
+      "box_strong_edge_density",
+      "box_half_scale_residual",
+      "box_chroma",
+      "box_ocr_probability",
+      "box_ocr_support",
+      "box_question_color_support",
+      "relative_luma",
+      "relative_horizontal_gradient",
+      "relative_vertical_gradient",
+      "relative_edge_density",
+      "relative_strong_edge_density",
+      "relative_half_scale_residual",
+      "relative_chroma",
+      "relative_ocr_probability",
+      "relative_ocr_support",
+      "relative_question_color_support",
+      "readout_x_local_residual",
+      "readout_x_relative_residual",
+      "readout_x_relative_edges",
+      "numeric_x_local_ocr",
+      "short_text_x_local_ocr",
+      "characters_x_local_ocr",
+      "hint_x_relative_ocr",
+      "appearance_x_relative_chroma",
+      "relation_x_relative_edges"
+    ],
+    "feature_count": 58,
+    "parameter_count": 59,
+    "local_action_count": 5,
+    "ridge_penalty_per_fit_parent": 0.25,
+    "fit_parent_count": 640,
+    "dev_parent_count": 160,
+    "fit_delta_counts": {
+      "positive": 186,
+      "negative": 568,
+      "tied": 2446
+    },
+    "weights": [
+      -0.059313848180199094,
+      -0.046726991102845054,
+      -9.77035186090401e-05,
+      -0.030449268041721298,
+      -0.09770326978867593,
+      -0.10101147769958584,
+      -0.09703381593975743,
+      0.13558976865424113,
+      0.04439041762161993,
+      0.012893803677690696,
+      -0.04680936272722609,
+      -0.003853821437205363,
+      -0.03444060565534227,
+      0.0855305949923912,
+      0.03501641127320162,
+      -0.06339418320475701,
+      -0.14219599481762002,
+      0.03117357767225517,
+      -0.02322239120638296,
+      -0.03813000864818628,
+      -0.8398857411976781,
+      -0.6265315450629777,
+      0.062545448677128,
+      0.2843209737368815,
+      0.03732804153694655,
+      0.06907923523612478,
+      -0.1712241868322603,
+      -0.11887328468753927,
+      0.013565088315076437,
+      -0.03475804166153139,
+      -0.6160021108747684,
+      -0.5912102143428523,
+      0.08618917720177836,
+      0.255406968487549,
+      0.2933841358237614,
+      0.04309355860470759,
+      -0.018049046155735354,
+      0.05479356191965755,
+      0.04154056609729859,
+      -0.01615968518238066,
+      -0.1052197950287302,
+      -0.541044188604871,
+      0.1410854579676359,
+      0.23262380244389338,
+      0.933322238194918,
+      -0.05497716196803424,
+      0.20392564584854914,
+      0.34400107342723407,
+      0.11871597262386588,
+      0.14489135011943488,
+      1.0224891294455383,
+      -0.2671639129558108,
+      0.20880593821562562,
+      0.4374597997230754,
+      -0.45792653825940627,
+      -2.9986390985668363,
+      0.04857329082537227,
+      0.3662269147862188
+    ],
+    "intercept": 0.8648973990431797,
+    "threshold": null,
+    "dev_threshold_audit": [
+      {
+        "threshold": 0.0,
+        "mean_delta": -0.00625,
+        "local_selected": 24,
+        "gain_count": 1,
+        "loss_count": 3
+      },
+      {
+        "threshold": 0.005,
+        "mean_delta": -0.00625,
+        "local_selected": 23,
+        "gain_count": 1,
+        "loss_count": 3
+      },
+      {
+        "threshold": 0.01,
+        "mean_delta": -0.0125,
+        "local_selected": 20,
+        "gain_count": 0,
+        "loss_count": 3
+      },
+      {
+        "threshold": 0.02,
+        "mean_delta": -0.01,
+        "local_selected": 17,
+        "gain_count": 0,
+        "loss_count": 2
+      },
+      {
+        "threshold": 0.04,
+        "mean_delta": -0.01,
+        "local_selected": 12,
+        "gain_count": 0,
+        "loss_count": 2
+      },
+      {
+        "threshold": 0.06,
+        "mean_delta": -0.00375,
+        "local_selected": 5,
+        "gain_count": 0,
+        "loss_count": 1
+      },
+      {
+        "threshold": 0.1,
+        "mean_delta": 0.0,
+        "local_selected": 1,
+        "gain_count": 0,
+        "loss_count": 0
+      },
+      {
+        "threshold": null,
+        "mean_delta": 0.0,
+        "local_selected": 0,
+        "gain_count": 0,
+        "loss_count": 0
+      }
+    ]
+  },
+  "selector_extractor": {
+    "backend": "CPUExecutionProvider",
+    "onnxruntime": "1.22.0",
+    "cv2": "5.0.0",
+    "cpu_threads": 3,
+    "model_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_auto_roi/locator_assets/en_PP-OCRv3_det_mobile.onnx",
+    "model_sha256": "ea07c15d38ac40cd69da3c493444ec75b44ff23840553ff8ba102c1219ed39c2",
+    "model_url": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv4/det/en_PP-OCRv3_det_mobile.onnx",
+    "model_source": "https://github.com/RapidAI/RapidOCR/blob/v3.10.0/python/rapidocr/default_models.yaml",
+    "uses_text_recognition": false,
+    "thumbnail_edge": 192,
+    "ocr_condition": "frozen question_hints.text_readout",
+    "uses_full_probability_map": true,
+    "ocr_support_threshold": 0.3,
+    "features": [
+      "source_log_pixels",
+      "source_log_aspect",
+      "center_x",
+      "center_y",
+      "off_center",
+      "hint_x_present",
+      "hint_y_present",
+      "hint_x_overlap",
+      "hint_y_overlap",
+      "text_readout",
+      "numeric_field",
+      "short_text_field",
+      "log_question_length",
+      "appearance_question",
+      "quantity_question",
+      "relational_question",
+      "character_question",
+      "yes_no_question",
+      "one_named_color",
+      "image_luma",
+      "image_horizontal_gradient",
+      "image_vertical_gradient",
+      "image_edge_density",
+      "image_strong_edge_density",
+      "image_half_scale_residual",
+      "image_chroma",
+      "image_ocr_probability",
+      "image_ocr_support",
+      "image_question_color_support",
+      "box_luma",
+      "box_horizontal_gradient",
+      "box_vertical_gradient",
+      "box_edge_density",
+      "box_strong_edge_density",
+      "box_half_scale_residual",
+      "box_chroma",
+      "box_ocr_probability",
+      "box_ocr_support",
+      "box_question_color_support",
+      "relative_luma",
+      "relative_horizontal_gradient",
+      "relative_vertical_gradient",
+      "relative_edge_density",
+      "relative_strong_edge_density",
+      "relative_half_scale_residual",
+      "relative_chroma",
+      "relative_ocr_probability",
+      "relative_ocr_support",
+      "relative_question_color_support",
+      "readout_x_local_residual",
+      "readout_x_relative_residual",
+      "readout_x_relative_edges",
+      "numeric_x_local_ocr",
+      "short_text_x_local_ocr",
+      "characters_x_local_ocr",
+      "hint_x_relative_ocr",
+      "appearance_x_relative_chroma",
+      "relation_x_relative_edges"
+    ]
+  },
+  "attempt_outcomes": {
+    "qualified": 9007
+  },
+  "natural_flags": {
+    "fit_qa": {
+      "empty": 0,
+      "truncated": 0,
+      "resource_competed": 0
+    },
+    "dev_qa": {
+      "empty": 0,
+      "truncated": 0,
+      "resource_competed": 0
+    },
+    "heldout_qa": {
+      "empty": 0,
+      "truncated": 0,
+      "resource_competed": 0
+    },
+    "oracle_qa": {
+      "empty": 0,
+      "truncated": 0,
+      "resource_competed": 0
+    }
+  },
+  "registered_fresh_parents": 1568,
+  "deployment_vs_question_rule": {
+    "n": 768,
+    "score_pct": 81.640625,
+    "reference_pct": 82.43489583333333,
+    "delta_pp": -0.7942708333333335,
+    "gain": 30,
+    "loss": 40,
+    "tie": 698,
+    "zero_to_full": 18,
+    "full_to_zero": 24,
+    "ci95_pp": [
+      -2.708333333333333,
+      1.09375
+    ]
+  },
+  "deployment_by_question_rule_action_exploratory": {
+    "rres20": {
+      "n": 323,
+      "score_pct": 83.18885448916409,
+      "reference_pct": 83.18885448916409,
+      "delta_pp": 0.0,
+      "gain": 0,
+      "loss": 0,
+      "tie": 323,
+      "zero_to_full": 0,
+      "full_to_zero": 0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "uniform118": {
+      "n": 445,
+      "score_pct": 80.51685393258427,
+      "reference_pct": 81.8876404494382,
+      "delta_pp": -1.3707865168539324,
+      "gain": 30,
+      "loss": 40,
+      "tie": 375,
+      "zero_to_full": 18,
+      "full_to_zero": 24,
+      "ci95_pp": [
+        -4.629213483146068,
+        1.9101123595505618
+      ]
+    }
+  },
+  "heldout_action_counts": {
+    "selector": {
+      "thumbnail": 768
+    },
+    "question_uniform118": {
+      "uniform118": 445,
+      "rres20": 323
+    }
+  },
+  "timing": {
+    "thumbnail": {
+      "n": 96,
+      "mean_ms": 822.1638364290508,
+      "p95_ms": 840.8578257076442,
+      "first_mean_ms": 259.8057700476299,
+      "first_p95_ms": 274.30590335279703,
+      "mean_visual_tokens": 246.45833333333334,
+      "mean_projected_patches": 985.8333333333334,
+      "min_visual_tokens": 234,
+      "max_visual_tokens": 256,
+      "peak_allocated_gib": 15.613084316253662,
+      "peak_reserved_gib": 16.3671875,
+      "mean_selection_ms": 0.0
+    },
+    "question_uniform118": {
+      "n": 96,
+      "mean_ms": 841.5988121220531,
+      "p95_ms": 880.5978470481932,
+      "first_mean_ms": 278.9015357072155,
+      "first_p95_ms": 317.7813342772424,
+      "mean_visual_tokens": 272.8541666666667,
+      "mean_projected_patches": 1091.4166666666667,
+      "min_visual_tokens": 234,
+      "max_visual_tokens": 324,
+      "peak_allocated_gib": 15.637024402618408,
+      "peak_reserved_gib": 16.3671875,
+      "mean_selection_ms": 0.026767821206400793
+    },
+    "selector": {
+      "n": 96,
+      "mean_ms": 830.5928452755325,
+      "p95_ms": 847.5882490165532,
+      "first_mean_ms": 267.7242702920921,
+      "first_p95_ms": 282.48306969180703,
+      "mean_visual_tokens": 246.45833333333334,
+      "mean_projected_patches": 985.8333333333334,
+      "min_visual_tokens": 234,
+      "max_visual_tokens": 256,
+      "peak_allocated_gib": 15.613084316253662,
+      "peak_reserved_gib": 16.3671875,
+      "mean_selection_ms": 8.138942629254112
+    }
+  },
+  "selector_vs_question_timing": {
+    "end_to_end_ratio": 0.9869225494523102,
+    "end_to_end_ci95": [
+      0.980226749160365,
+      0.9935667250802309
+    ],
+    "end_to_end_difference_ms": -11.005966846520664,
+    "first_token_ratio": 0.9599239732159202,
+    "first_token_ci95": [
+      0.9395394802501509,
+      0.9807289286611454
+    ],
+    "first_token_difference_ms": -11.177265415123372
+  },
+  "oracle_vs_question_rule": {
+    "n": 256,
+    "score_pct": 92.5,
+    "reference_pct": 84.8828125,
+    "delta_pp": 7.6171875,
+    "gain": 28,
+    "loss": 4,
+    "tie": 224,
+    "zero_to_full": 17,
+    "full_to_zero": 1,
+    "ci95_pp": [
+      4.4140625,
+      11.0546875
+    ]
+  },
+  "oracle_vs_thumbnail": {
+    "n": 256,
+    "score_pct": 92.5,
+    "reference_pct": 84.1015625,
+    "delta_pp": 8.3984375,
+    "gain": 30,
+    "loss": 0,
+    "tie": 226,
+    "zero_to_full": 15,
+    "full_to_zero": 0,
+    "ci95_pp": [
+      5.4677734375,
+      11.6796875
+    ]
+  },
+  "oracle_vs_selector": {
+    "n": 256,
+    "score_pct": 92.5,
+    "reference_pct": 84.1015625,
+    "delta_pp": 8.3984375,
+    "gain": 30,
+    "loss": 0,
+    "tie": 226,
+    "zero_to_full": 15,
+    "full_to_zero": 0,
+    "ci95_pp": [
+      5.4677734375,
+      11.6796875
+    ]
+  },
+  "selector_vs_thumbnail_oracle_panel": {
+    "n": 256,
+    "score_pct": 84.1015625,
+    "reference_pct": 84.1015625,
+    "delta_pp": 0.0,
+    "gain": 0,
+    "loss": 0,
+    "tie": 256,
+    "zero_to_full": 0,
+    "full_to_zero": 0,
+    "ci95_pp": [
+      0.0,
+      0.0
+    ]
+  },
+  "fixed_action_scores_on_oracle_panel_pct": {
+    "thumbnail": 84.1015625,
+    "nw": 74.609375,
+    "ne": 70.8203125,
+    "sw": 73.828125,
+    "se": 68.78906250000001,
+    "center": 80.1171875
+  },
+  "uniform_random_local_expected_score_pct": 73.6328125,
+  "oracle_opportunities": {
+    "some_local_gains": 30,
+    "some_local_losses": 97,
+    "all_local_lose": 3,
+    "any_difference_across_locations": 117
+  },
+  "selector_actions_on_oracle_panel": {
+    "thumbnail": 256,
+    "missed_available_gain": 30
+  },
+  "fit_arm_score_pct": {
+    "thumbnail": 80.59375,
+    "nw": 69.90624999999999,
+    "ne": 70.546875,
+    "sw": 69.203125,
+    "se": 68.3125,
+    "center": 74.640625,
+    "question_uniform118": 81.09375,
+    "oracle": 91.71875
+  },
+  "dev_arm_score_pct": {
+    "thumbnail": 84.00000000000001,
+    "nw": 72.93749999999999,
+    "ne": 70.5625,
+    "sw": 75.3125,
+    "se": 74.875,
+    "center": 75.37499999999999,
+    "question_uniform118": 84.6875,
+    "oracle": 92.56249999999999
+  },
+  "official_metric_sources": {
+    "distribution": "ms-vlmeval",
+    "version": "0.0.18",
+    "metadata_sha256": "efd282bf6ebfc49905d45798b07d453e1af0078d7d435404737d964498adb0ea",
+    "sources": {
+      "dataset/utils/vqa_eval.py": {
+        "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/utils/vqa_eval.py",
+        "sha256": "4fd073a60605403d71860f60fee72c41f447e906b16c91135db21a9db5bac465",
+        "ast_functions": [
+          {
+            "function": "_process_digit_article",
+            "start_line": 9,
+            "end_line": 157
+          },
+          {
+            "function": "hit_calculate",
+            "start_line": 160,
+            "end_line": 168
+          },
+          {
+            "function": "relaxed_correctness",
+            "start_line": 172,
+            "end_line": 211
+          },
+          {
+            "function": "levenshtein_distance",
+            "start_line": 214,
+            "end_line": 227
+          },
+          {
+            "function": "anls_compute",
+            "start_line": 230,
+            "end_line": 236
+          },
+          {
+            "function": "process_answer",
+            "start_line": 239,
+            "end_line": 245
+          },
+          {
+            "function": "process_line",
+            "start_line": 248,
+            "end_line": 285
+          }
+        ]
+      },
+      "smp/misc.py": {
+        "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/smp/misc.py",
+        "sha256": "934019395db14064a37c979e272628ed2cbfd08eac5b44ee0b77a40582763bd0",
+        "ast_functions": [
+          {
+            "function": "process_punctuation",
+            "start_line": 31,
+            "end_line": 47
+          },
+          {
+            "function": "istype",
+            "start_line": 65,
+            "end_line": 71
+          },
+          {
+            "function": "listinstr",
+            "start_line": 124,
+            "end_line": 129
+          }
+        ]
+      },
+      "utils/matching_util.py": {
+        "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/utils/matching_util.py",
+        "sha256": "16978f97ce18765dd982115253aa5c8f598ac8120b687089b267ecfbe6a7abd7",
+        "ast_functions": [
+          {
+            "function": "can_infer_option",
+            "start_line": 8,
+            "end_line": 49
+          },
+          {
+            "function": "can_infer_text",
+            "start_line": 97,
+            "end_line": 109
+          },
+          {
+            "function": "can_infer",
+            "start_line": 112,
+            "end_line": 115
+          }
+        ]
+      },
+      "dataset/utils/multiple_choice.py": {
+        "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/utils/multiple_choice.py",
+        "sha256": "8d687d8d9144b2bef99cb3794d5002ce06505171af153e272454fd9eb7a117e6"
+      },
+      "dataset/image_mcq.py": {
+        "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/image_mcq.py",
+        "sha256": "bdf951e14f87ba3aace8dc2d0074beca4a3daa000119b954c0b6ba97f7976d02"
+      },
+      "dataset/image_vqa.py": {
+        "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/image_vqa.py",
+        "sha256": "a5d3ab3c9706e7db74ebedb4be6d591ffaf0a1f6c4c250e6a73be6ce16df80be"
+      }
+    },
+    "external_judge": false,
+    "matching_verbose": 0,
+    "notes": [
+      "ImageVQADataset.evaluate invokes process_line once per original TSV row and then hit_calculate; ten TextVQA votes remain inside that one question.",
+      "TextVQA uses vqa_score leave-one-annotator-out consensus over all ten original votes, including duplicate answers.",
+      "ChartQA uses unmodified process_line(relaxed_accuracy) then hit_calculate; in this fixed version relaxed_correctness receives prediction first and gold second. The original argument order is preserved.",
+      "ChartQA native reporting contains test_human, test_augmented and Overall; Overall is the ordinary mean over all2500 question rows.",
+      "RealWorldQA uses ImageMCQDataset's exact_matching policy: model=None, original can_infer option/text fallback, unresolved/Z scored incorrect, no external judge."
+    ]
+  }
+}

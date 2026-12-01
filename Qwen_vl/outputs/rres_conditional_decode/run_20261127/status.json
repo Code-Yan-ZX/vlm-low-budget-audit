@@ -1,0 +1,11 @@
+{
+  "stage": "inference_complete",
+  "pid": 1066272,
+  "updated_unix": 1795769650.4102085,
+  "counts": {
+    "gate": 4,
+    "probe": 128
+  },
+  "elapsed_post_load_s": 65.6330345608294,
+  "freeze_sha256": "f016ff63f3f184e543bf8875f5f32b63f724514901a74fe1fdace05ee27b8e0e"
+}

@@ -1,0 +1,16 @@
+{
+  "TextVQA_VAL_34766": {
+    "all_finite": true,
+    "equal_canvas_io": true,
+    "equal_canvas_positions_and_cache": true,
+    "identity_exact": true,
+    "edited_embeddings": true
+  },
+  "TextVQA_TRAIN_15296": {
+    "all_finite": true,
+    "equal_canvas_io": true,
+    "equal_canvas_positions_and_cache": true,
+    "identity_exact": true,
+    "edited_embeddings": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "verified",
+  "manifest_sha256": "d0715eadf4249fb2a86b3d6a7d51b2ea168e4498b61b9f1c50de0d00e0265a7a",
+  "roles": {
+    "fit": 640,
+    "dev": 160,
+    "test": 768
+  },
+  "encoded_source_images_rehashed": 1572,
+  "geometries_independently_recomputed": 1572,
+  "all_heldout_label_contents_unread": true,
+  "official_val_parent_zero_overlap": 3166,
+  "reserved_identity_zero_overlap": 240,
+  "cross_role_near_collision_count": 0,
+  "gate_count": 4,
+  "timing_count": 48,
+  "historical_replays": [
+    "TextVQA_VAL_39420",
+    "TextVQA_VAL_38600",
+    "TextVQA_VAL_35341",
+    "TextVQA_VAL_38068"
+  ],
+  "label_free_candidate_rejections": {
+    "dhash_suspect": 4
+  }
+}

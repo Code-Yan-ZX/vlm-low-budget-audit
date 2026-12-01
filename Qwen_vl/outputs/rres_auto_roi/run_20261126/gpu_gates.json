@@ -1,0 +1,30 @@
+{
+  "TextVQA_TRAIN_27715": {
+    "finite": true,
+    "native_ids_positions_cache": true,
+    "identity_same_pixels_logits_generation": true,
+    "auto_fallback_identity": true,
+    "known_box_alters_embedding": true
+  },
+  "TextVQA_TRAIN_27923": {
+    "finite": true,
+    "native_ids_positions_cache": true,
+    "identity_same_pixels_logits_generation": true,
+    "auto_fallback_identity": true,
+    "known_box_alters_embedding": true
+  },
+  "TextVQA_VAL_37936": {
+    "finite": true,
+    "native_ids_positions_cache": true,
+    "identity_same_pixels_logits_generation": true,
+    "auto_fallback_identity": true,
+    "known_box_alters_embedding": true
+  },
+  "TextVQA_VAL_38976": {
+    "finite": true,
+    "native_ids_positions_cache": true,
+    "identity_same_pixels_logits_generation": true,
+    "auto_fallback_identity": true,
+    "known_box_alters_embedding": true
+  }
+}

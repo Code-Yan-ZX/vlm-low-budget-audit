@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "items": [
+    {
+      "id": "TextVQA_TRAIN_31574",
+      "passed": true,
+      "visual_encodings_in_sweep": 1,
+      "shared_features_sha256": "ff7b57fdfa03f11d22431b65ac3a7dea0beab2ce4ca2fdaf0f82b27f9cb9fe86"
+    },
+    {
+      "id": "numeric_00_0",
+      "passed": true,
+      "visual_encodings_in_sweep": 1,
+      "shared_features_sha256": "d87c3cc6ab77c01180273ff033c4f4e6e2efd7bfdffb373622a87a5d0a1ce61b"
+    }
+  ]
+}

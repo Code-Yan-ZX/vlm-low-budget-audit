@@ -1,0 +1,44 @@
+{
+  "TextVQA_TRAIN_23341": {
+    "selected_action": "axis_x",
+    "checks": {
+      "baseline_matches_exact_stock_arm": true,
+      "historical_question_rule_replay": true,
+      "candidate_matches_explicit_raster": true,
+      "one_vision_encode_and_one_image_slot": true,
+      "source_gate_still_activates": true,
+      "whole_image_horizontal_grid": true,
+      "matched_actual_token_budget": true
+    }
+  },
+  "TextVQA_TRAIN_21613": {
+    "selected_action": "uniform118",
+    "checks": {
+      "baseline_matches_exact_stock_arm": true,
+      "historical_question_rule_replay": true,
+      "candidate_matches_explicit_raster": true,
+      "one_vision_encode_and_one_image_slot": true,
+      "candidate_fallback_exact": true
+    }
+  },
+  "TextVQA_TRAIN_28455": {
+    "selected_action": "uniform118",
+    "checks": {
+      "baseline_matches_exact_stock_arm": true,
+      "historical_question_rule_replay": true,
+      "candidate_matches_explicit_raster": true,
+      "one_vision_encode_and_one_image_slot": true,
+      "candidate_fallback_exact": true
+    }
+  },
+  "TextVQA_TRAIN_10690": {
+    "selected_action": "rres20",
+    "checks": {
+      "baseline_matches_exact_stock_arm": true,
+      "historical_question_rule_replay": true,
+      "candidate_matches_explicit_raster": true,
+      "one_vision_encode_and_one_image_slot": true,
+      "candidate_fallback_exact": true
+    }
+  }
+}

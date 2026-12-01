@@ -1,0 +1,32 @@
+{
+  "status": "verified",
+  "stage": "main",
+  "qa": 24795,
+  "timing": 432,
+  "gates": 16,
+  "score_rows": 8265,
+  "same_cell_natural_by_domain": {
+    "TextVQA_VAL": 1571,
+    "ChartQA_TEST": 1371,
+    "RealWorldQA": 509
+  },
+  "domains_and_groups": [
+    "TextVQA_VAL",
+    "ChartQA_TEST",
+    "test_human",
+    "test_human_color",
+    "test_augmented",
+    "RealWorldQA"
+  ],
+  "sorted_raw_by_domain": {
+    "TextVQA_VAL": "19dccda804ad02fbf8f70b4ca10fd2aaf85b0f92de3384d7e8acac5750c9fe3b",
+    "ChartQA_TEST": "17e26700db32b71a7f894a4637068a0643605c43afd315e866d864729f4f3b6d",
+    "RealWorldQA": "fba8e70aaf66b1338785e1c889a007a30c21f9c1e8b371b4ff7050cec2bb8dd1"
+  },
+  "hashes": {
+    "eval.complete.json": "ec46a887ca237b1d697b0395ba73e9eb19e7a099f3f8a49a862f83755ecb0a79",
+    "scores.jsonl": "9273eae4c598fe707bc87cfc677a269be4f5c3fdeb10bcdf496bcfd9b8ef41f2",
+    "report.json": "48ab6964c25552983c5b2bddaca9fed4333cf9347a0bff8a614d555659ff0c73"
+  },
+  "independent_auditor_sha256": "ad2e3790b186fb6177a7e56b28c3ccab043e2cbdadcfe440ecee9b0f623d785a"
+}

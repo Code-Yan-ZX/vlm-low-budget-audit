@@ -1,0 +1,25 @@
+{
+  "status": "verified",
+  "manifest_sha256": "1322e491820c2f23da3d18392206a3b89714ebd9a256c18877967fda0566f34a",
+  "audit_source_sha256": "5683c480a331ef0334e6a2b69d4bbff9327eebb13468b6a3241fd9cab058b938",
+  "roles": {
+    "dev": 256,
+    "test": 512
+  },
+  "fresh_test_distinct_parents": 512,
+  "exact_and_perceptual_overlap": 0,
+  "earlier_historical_rosters": {
+    "rres_keep_where": 1568,
+    "rres_patch_alignment": 192,
+    "rres_edit_transplant": 96
+  },
+  "preceding_parent_registries": {
+    "rres_effect_distill": 950,
+    "rres_counterfactual_train": 950
+  },
+  "exposed_development_exact_reuse": 256,
+  "gates": 4,
+  "independent_timing_parents": 32,
+  "official_train_source_shards": 20,
+  "official_parquet_and_source_photo_bytes_verified": false
+}

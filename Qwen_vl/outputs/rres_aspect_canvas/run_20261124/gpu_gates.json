@@ -1,0 +1,37 @@
+[
+  {
+    "id": "TextVQA_VAL_34675",
+    "checks": {
+      "same_positions_and_cache": true,
+      "distinct_rgb_expected": true,
+      "finite_first_logits": true,
+      "stock_replays_history": true
+    }
+  },
+  {
+    "id": "TextVQA_VAL_34774",
+    "checks": {
+      "same_positions_and_cache": true,
+      "distinct_rgb_expected": true,
+      "finite_first_logits": true,
+      "stock_replays_history": true
+    }
+  },
+  {
+    "id": "RealWorldQA_284",
+    "checks": {
+      "same_positions_and_cache": true,
+      "distinct_rgb_expected": true,
+      "finite_first_logits": true,
+      "stock_replays_history": true
+    }
+  },
+  {
+    "id": "TextVQA_TRAIN_26568",
+    "checks": {
+      "same_positions_and_cache": true,
+      "distinct_rgb_expected": true,
+      "finite_first_logits": true
+    }
+  }
+]

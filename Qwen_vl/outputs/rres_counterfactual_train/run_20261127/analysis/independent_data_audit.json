@@ -1,0 +1,30 @@
+{
+  "status": "verified",
+  "manifest_sha256": "a37d64a002f12794edf2c8e5a0ce852fba8373bc3f2a113088ae186d97f7099c",
+  "data": {
+    "roles": {
+      "fit_edit": 236,
+      "fit_natural": 256,
+      "dev_natural": 64,
+      "test_natural": 512
+    },
+    "distinct_source_parents": 950,
+    "edited_families": 118,
+    "verified_official_source_shards": 20,
+    "checked_historical_rosters": {
+      "rres_keep_where": 1568,
+      "rres_patch_alignment": 192,
+      "rres_edit_transplant": 96
+    },
+    "official_shard_and_photo_bytes_verified": false,
+    "cross_role_or_project_exact_overlap": 0,
+    "cross_role_or_project_dhash_overlap": 0,
+    "timing_parents": 32,
+    "edited_changed_rgb_pixels": {
+      "minimum": 18,
+      "maximum": 83,
+      "median": 66.0
+    }
+  },
+  "audit_source_sha256": "9a76ec7cc519a7be236865b10cc3a36b24731a60152bba9b7c7a52138cee6a14"
+}

@@ -1,0 +1,2127 @@
+[
+  {
+    "case_id": "TextVQA_TRAIN_15068",
+    "question": "how many square meters is the middle one, second from the left?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/5f5a12a6217f747ef2d3dd16576a93f6c025e84bc616346c7b28dc3fb1876cfa.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V003/B.png",
+    "target_box": [
+      0.346,
+      0.408,
+      0.404,
+      0.443
+    ],
+    "control_box": [
+      0.1,
+      0.405,
+      0.151,
+      0.44
+    ],
+    "gold_text": "49.5",
+    "control_text": "31.0",
+    "baseline_answer": "70.5",
+    "baseline_output_token_ids": [
+      22,
+      15,
+      13,
+      20,
+      151645
+    ],
+    "stratum": "visible_error",
+    "answers": [
+      "49.5",
+      "49.5",
+      "49.5",
+      "49.5",
+      "49.5",
+      "49.5",
+      "49.5",
+      "49.5",
+      "49.5",
+      "49.5"
+    ],
+    "baseline_score": 0.0,
+    "source_image_sha256": "5f5a12a6217f747ef2d3dd16576a93f6c025e84bc616346c7b28dc3fb1876cfa",
+    "parent": "pixel_eec983baa203b8c13448a574a24a4c28a4fc0cd20e942e5d235956895bb7a62d",
+    "rres_rgb_sha256": "bfaf4f6a937a6253f2e28331e187b097d29c7a446c4326a8bd2cfdc39442dee9",
+    "rres_rgb_wh": [
+      504,
+      364
+    ],
+    "min_pixels": 204624,
+    "max_pixels": 204624,
+    "visual_tokens": 234,
+    "image_grid_thw": [
+      [
+        1,
+        26,
+        36
+      ]
+    ],
+    "baseline_input_ids_sha256": "c82d1f54e30baf0a0a7b38ffbdbba398a7fbcfe17c1d4f90cf80d71b71688636",
+    "baseline_generation_cap": 2048,
+    "prompt": "how many square meters is the middle one, second from the left?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "V003",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/analysis/report.json",
+      "reviewed_reading": "49.5",
+      "review_category": "readable_field_wrong_answer",
+      "source_panel": "field",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120_v3/requests.sqlite",
+      "record_id": 1685,
+      "visual_note": "Area on the second property card of the middle row, contrasted with the first card's area."
+    }
+  },
+  {
+    "case_id": "TextVQA_TRAIN_4679",
+    "question": "what is the male author of both books shown?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_routing/run_20261120/data/train_images/d8aeca6001807a7b2341da396d6d0c215df081a8b57397b96454f7f1f54ed8bd.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V008/A.png",
+    "target_box": [
+      0.564,
+      0.751,
+      0.66,
+      0.788
+    ],
+    "control_box": [
+      0.68,
+      0.748,
+      0.772,
+      0.782
+    ],
+    "gold_text": "John Chapman",
+    "control_text": "Monica Chapman",
+    "baseline_answer": "MEN CHAPMAN",
+    "baseline_output_token_ids": [
+      44,
+      953,
+      6826,
+      2537,
+      22310,
+      151645
+    ],
+    "stratum": "visible_error",
+    "answers": [
+      "john chapman",
+      "john chapman",
+      "john chapman",
+      "john chapman",
+      "europcar.nl",
+      "john chapman",
+      "john chapman",
+      "john chapman",
+      "john chapman",
+      "john chapman"
+    ],
+    "baseline_score": 0.0,
+    "source_image_sha256": "d8aeca6001807a7b2341da396d6d0c215df081a8b57397b96454f7f1f54ed8bd",
+    "parent": "pixel_34a6d36000cb88ea5421aaf4f4158c8becb1c8efba0d205c245c47c5f2b49043",
+    "rres_rgb_sha256": "26ea5dc8c06d7e1a16e2fa6c4f38b42ab370991662f803fe5ae3e9a42174c6d7",
+    "rres_rgb_wh": [
+      560,
+      336
+    ],
+    "min_pixels": 209328,
+    "max_pixels": 209328,
+    "visual_tokens": 240,
+    "image_grid_thw": [
+      [
+        1,
+        24,
+        40
+      ]
+    ],
+    "baseline_input_ids_sha256": "8864b8cbdaa5543099607c5393ff82d64877cce940a316a12bd4e83d48af6178",
+    "baseline_generation_cap": 2048,
+    "prompt": "what is the male author of both books shown?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "V008",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/analysis/report.json",
+      "reviewed_reading": "John Chapman",
+      "review_category": "literal_transcription_error",
+      "source_panel": "routing",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_routing/run_20261120/requests.sqlite",
+      "record_id": 30,
+      "visual_note": "The male author credit near the bottom of the right book, contrasted with the adjacent coauthor credit."
+    }
+  },
+  {
+    "case_id": "TextVQA_TRAIN_33599",
+    "question": "what name is written in white on the black and white scary photo?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/603383dbbfccee396c98c80a13f672d47cf27ef2631e5d0bc562e106f58eb6a9.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V011/B.png",
+    "target_box": [
+      0.105,
+      0.431,
+      0.386,
+      0.612
+    ],
+    "control_box": [
+      0.295,
+      0.137,
+      0.419,
+      0.23
+    ],
+    "gold_text": "GOAST",
+    "control_text": "OPUS DEI",
+    "baseline_answer": "GOAS",
+    "baseline_output_token_ids": [
+      15513,
+      1911,
+      151645
+    ],
+    "stratum": "visible_error",
+    "answers": [
+      "goast",
+      "goast",
+      "goast",
+      "goast",
+      "goast",
+      "goast",
+      "goast",
+      "goast",
+      "goast",
+      "goast"
+    ],
+    "baseline_score": 0.0,
+    "source_image_sha256": "603383dbbfccee396c98c80a13f672d47cf27ef2631e5d0bc562e106f58eb6a9",
+    "parent": "pixel_3085a24711b1fb5d3d51682c47f301c70704a2ab878d7f6e602ffa30bd5c37e4",
+    "rres_rgb_sha256": "eaeaee30390e2cbb0c830dd873eaea5da7f6e70036e5175398054e56762e1c92",
+    "rres_rgb_wh": [
+      364,
+      504
+    ],
+    "min_pixels": 204624,
+    "max_pixels": 204624,
+    "visual_tokens": 234,
+    "image_grid_thw": [
+      [
+        1,
+        36,
+        26
+      ]
+    ],
+    "baseline_input_ids_sha256": "ffb9f60902d5f3a1eac44355b7b7fa53a29df1939830b007a5e2209c5425ad30",
+    "baseline_generation_cap": 2048,
+    "prompt": "what name is written in white on the black and white scary photo?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "V011",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/analysis/report.json",
+      "reviewed_reading": "GOAST",
+      "review_category": "literal_transcription_error",
+      "source_panel": "field",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120_v3/requests.sqlite",
+      "record_id": 2200,
+      "visual_note": "Chalk lettering on the portrait at left, contrasted with the separately typeset white sticker."
+    }
+  },
+  {
+    "case_id": "TextVQA_TRAIN_21187",
+    "question": "what is the name of the man wearing number 3?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/888c51c7cb80bca18a5887361b07123b7c6feb28fa5efabe612ff731f1cd7b26.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V013/A.png",
+    "target_box": [
+      0.22,
+      0.608,
+      0.345,
+      0.687
+    ],
+    "control_box": [
+      0.486,
+      0.7,
+      0.623,
+      0.841
+    ],
+    "gold_text": "SATIN",
+    "control_text": "Mets",
+    "baseline_answer": "SATKIN",
+    "baseline_output_token_ids": [
+      84233,
+      42,
+      687,
+      151645
+    ],
+    "stratum": "visible_error",
+    "answers": [
+      "satin",
+      "satin",
+      "satin",
+      "satin",
+      "satin",
+      "satin",
+      "satin",
+      "satin",
+      "satin",
+      "satin"
+    ],
+    "baseline_score": 0.0,
+    "source_image_sha256": "888c51c7cb80bca18a5887361b07123b7c6feb28fa5efabe612ff731f1cd7b26",
+    "parent": "pixel_9562f16252534e7ac87519a3764ddf36115c875099e778479d9702ee7858ea20",
+    "rres_rgb_sha256": "4b6ff783466b3949990e2886f213a9e4f155c47f48138d156191dc63761a5110",
+    "rres_rgb_wh": [
+      532,
+      364
+    ],
+    "min_pixels": 206976,
+    "max_pixels": 206976,
+    "visual_tokens": 247,
+    "image_grid_thw": [
+      [
+        1,
+        26,
+        38
+      ]
+    ],
+    "baseline_input_ids_sha256": "7534daa844f5a35482fa8426ed4a224ae93a060c0f767f734db6201c4a47d38e",
+    "baseline_generation_cap": 2048,
+    "prompt": "what is the name of the man wearing number 3?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "V013",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/analysis/report.json",
+      "reviewed_reading": "Satin",
+      "review_category": "literal_transcription_error",
+      "source_panel": "field",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120_v3/requests.sqlite",
+      "record_id": 1609,
+      "visual_note": "Name above the large number 3, contrasted with the next man's chest lettering."
+    }
+  },
+  {
+    "case_id": "TextVQA_TRAIN_2192",
+    "question": "what company published the sonatine dvd?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_routing/run_20261120/data/train_images/03acfc909450f255fe05186208a40c01912c005db6a4e3caaa39379e7a5aa3ec.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V017/B.png",
+    "target_box": [
+      0.201,
+      0.735,
+      0.286,
+      0.853
+    ],
+    "control_box": [
+      0.52,
+      0.398,
+      0.659,
+      0.64
+    ],
+    "gold_text": "Tokyo Bullet",
+    "control_text": "Artificial Eye",
+    "baseline_answer": "BMG",
+    "baseline_output_token_ids": [
+      28942,
+      38,
+      151645
+    ],
+    "stratum": "visible_error",
+    "answers": [
+      "tokyo bullet",
+      "tokyo bullet",
+      "tokyo bullet",
+      "tokyo bullet",
+      "tokyo bullet",
+      "tokyo bullet",
+      "beat takesh",
+      "tokyo bullet",
+      "tokyo bullet",
+      "tokyo bullet"
+    ],
+    "baseline_score": 0.0,
+    "source_image_sha256": "03acfc909450f255fe05186208a40c01912c005db6a4e3caaa39379e7a5aa3ec",
+    "parent": "pixel_6b3e4ee844b897bbb75dc6b9dee36068efd6762ba64d5b2a12ef46399f6dd2a3",
+    "rres_rgb_sha256": "271ce27956a100add02144c0eb39d1990e65f00557d78fb1ff7038ebc0c7c342",
+    "rres_rgb_wh": [
+      504,
+      364
+    ],
+    "min_pixels": 204624,
+    "max_pixels": 204624,
+    "visual_tokens": 234,
+    "image_grid_thw": [
+      [
+        1,
+        26,
+        36
+      ]
+    ],
+    "baseline_input_ids_sha256": "98706b132ad34961cf7062a15b881a799de402fe696423593bed2ce1de6e598a",
+    "baseline_generation_cap": 2048,
+    "prompt": "what company published the sonatine dvd?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "V017",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/analysis/report.json",
+      "reviewed_reading": "Tokyo Bullet",
+      "review_category": "readable_field_wrong_answer",
+      "source_panel": "routing",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_routing/run_20261120/requests.sqlite",
+      "record_id": 934,
+      "visual_note": "Green publisher mark on the Sonatine spine, contrasted with the publisher on the Dolls spine."
+    }
+  },
+  {
+    "case_id": "TextVQA_TRAIN_3988",
+    "question": "whats the logo about?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_routing/run_20261120/data/train_images/dd4b23a3099cc6e97997a2997ba525d487c6d316f0cace20c7a6f1918585f197.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V019/A.png",
+    "target_box": [
+      0.589,
+      0.287,
+      0.745,
+      0.5
+    ],
+    "control_box": [
+      0.151,
+      0.526,
+      0.26,
+      0.742
+    ],
+    "gold_text": "Maldon Grammar School",
+    "control_text": "Nicholas Nickleby",
+    "baseline_answer": "malton chambers",
+    "baseline_output_token_ids": [
+      14649,
+      777,
+      52179,
+      151645
+    ],
+    "stratum": "visible_error",
+    "answers": [
+      "maldon grammar school",
+      "maldon grammar school",
+      "maldon grammar school",
+      "maldon grammar school",
+      "maldon grammar school",
+      "maldon grammer school",
+      "maldon grammar school",
+      "grammar",
+      "maldon crammar",
+      "maldon grammar school"
+    ],
+    "baseline_score": 0.0,
+    "source_image_sha256": "dd4b23a3099cc6e97997a2997ba525d487c6d316f0cace20c7a6f1918585f197",
+    "parent": "pixel_08abd29478525c8bd15c6e6cc15f615769ddabad2ba1aa4032d5cf13d32efe84",
+    "rres_rgb_sha256": "8cea40c8a8be26aadc38a909f847c73b23546b61f0699f2d4ad80abbcdbc3404",
+    "rres_rgb_wh": [
+      504,
+      364
+    ],
+    "min_pixels": 204624,
+    "max_pixels": 204624,
+    "visual_tokens": 234,
+    "image_grid_thw": [
+      [
+        1,
+        26,
+        36
+      ]
+    ],
+    "baseline_input_ids_sha256": "430ce08773df278138aa886e98bd83c08c2a7530a24d320ae214bd0141f92353",
+    "baseline_generation_cap": 2048,
+    "prompt": "whats the logo about?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "V019",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/analysis/report.json",
+      "reviewed_reading": "Maldon Grammar School",
+      "review_category": "readable_field_wrong_answer",
+      "source_panel": "routing",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_routing/run_20261120/requests.sqlite",
+      "record_id": 828,
+      "visual_note": "Motto ribbon on the cover shield, contrasted with the spine lettering."
+    }
+  },
+  {
+    "case_id": "TextVQA_TRAIN_25357",
+    "question": "where should people eat at?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/abeb23a6bbd33acc6b55b0ff4d9fa19448ea1405a0846b1c09d95ec1cf7e0ff8.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V028/B.png",
+    "target_box": [
+      0.635,
+      0.472,
+      0.701,
+      0.532
+    ],
+    "control_box": [
+      0.397,
+      0.823,
+      0.526,
+      0.921
+    ],
+    "gold_text": "Joe's",
+    "control_text": "FORTES",
+    "baseline_answer": "Joel",
+    "baseline_output_token_ids": [
+      22493,
+      301,
+      151645
+    ],
+    "stratum": "visible_error",
+    "answers": [
+      "joe's ",
+      "joe's",
+      "joe's",
+      "joe's",
+      "joe's",
+      "joe's",
+      "joe's",
+      "joe's",
+      "joe's",
+      "joe's"
+    ],
+    "baseline_score": 0.0,
+    "source_image_sha256": "abeb23a6bbd33acc6b55b0ff4d9fa19448ea1405a0846b1c09d95ec1cf7e0ff8",
+    "parent": "pixel_eda089634737022e93280045a047946a1bf925b96bee6eadde6240d26593f128",
+    "rres_rgb_sha256": "e01e6229b1f7daa5d7dc356c811f02b01ef2b151cbff6dc2a527015f1996adf1",
+    "rres_rgb_wh": [
+      532,
+      364
+    ],
+    "min_pixels": 206976,
+    "max_pixels": 206976,
+    "visual_tokens": 247,
+    "image_grid_thw": [
+      [
+        1,
+        26,
+        38
+      ]
+    ],
+    "baseline_input_ids_sha256": "49082af6092f2d7f24f68d0350073fcbb4653fef736c73fd7a1748b9b328e794",
+    "baseline_generation_cap": 2048,
+    "prompt": "where should people eat at?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "V028",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/analysis/report.json",
+      "reviewed_reading": "Joe's",
+      "review_category": "literal_transcription_error",
+      "source_panel": "field",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120_v3/requests.sqlite",
+      "record_id": 1865,
+      "visual_note": "Script after EAT AT on the hood, contrasted with the license plate."
+    }
+  },
+  {
+    "case_id": "TextVQA_TRAIN_11054",
+    "question": "how much does the device weigh?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_routing/run_20261120/data/train_images/2988bbde51c53bcfa9135edb1da9a962767543afdcc46d94940b55eb0b3bcfb2.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V030/A.png",
+    "target_box": [
+      0.476,
+      0.731,
+      0.589,
+      0.849
+    ],
+    "control_box": [
+      0.323,
+      0.704,
+      0.389,
+      0.756
+    ],
+    "gold_text": "169 g",
+    "control_text": "TANITA",
+    "baseline_answer": "16.9g",
+    "baseline_output_token_ids": [
+      16,
+      21,
+      13,
+      24,
+      70,
+      151645
+    ],
+    "stratum": "visible_error",
+    "answers": [
+      "169g",
+      "169g",
+      "169 g",
+      "169g",
+      "169g",
+      "169 grams",
+      "169g",
+      "169 g",
+      "169g",
+      "16.9 g"
+    ],
+    "baseline_score": 0.0,
+    "source_image_sha256": "2988bbde51c53bcfa9135edb1da9a962767543afdcc46d94940b55eb0b3bcfb2",
+    "parent": "pixel_13a4d125d01b96b809cef256a16c12dcee1702cd13e4250a4574b54c2707aa9e",
+    "rres_rgb_sha256": "d12599e5f84d58158e24f7e7c521e6251a472fc52b9cbea390f000fbfbdd344e",
+    "rres_rgb_wh": [
+      532,
+      364
+    ],
+    "min_pixels": 206976,
+    "max_pixels": 206976,
+    "visual_tokens": 247,
+    "image_grid_thw": [
+      [
+        1,
+        26,
+        38
+      ]
+    ],
+    "baseline_input_ids_sha256": "d2e6564ffe93a63852e3add1b20a991665d85eca3e843dbd2ee1de49d7b4f332",
+    "baseline_generation_cap": 2048,
+    "prompt": "how much does the device weigh?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "V030",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/analysis/report.json",
+      "reviewed_reading": "169 g",
+      "review_category": "literal_transcription_error",
+      "source_panel": "routing",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_routing/run_20261120/requests.sqlite",
+      "record_id": 369,
+      "visual_note": "Scale LCD mass in grams, contrasted with the manufacturer's marking."
+    }
+  },
+  {
+    "case_id": "TextVQA_TRAIN_9064",
+    "question": "what word is to the right of lincoln?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/1613aaa0799b729dd1da94e894941112438be6bc2af4b1455923ab69777b5a15.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V036/B.png",
+    "target_box": [
+      0.613,
+      0.494,
+      0.739,
+      0.585
+    ],
+    "control_box": [
+      0.286,
+      0.338,
+      0.432,
+      0.421
+    ],
+    "gold_text": "2012",
+    "control_text": "LIBERTY",
+    "baseline_answer": "2015",
+    "baseline_output_token_ids": [
+      17,
+      15,
+      16,
+      20,
+      151645
+    ],
+    "stratum": "visible_error",
+    "answers": [
+      "2012",
+      "liberty",
+      "2012",
+      "2012",
+      "liberty",
+      "2012",
+      "liberty",
+      "improving the world means improving me. i want a better world. i want a better me.",
+      "2012",
+      "2012"
+    ],
+    "baseline_score": 0.0,
+    "source_image_sha256": "1613aaa0799b729dd1da94e894941112438be6bc2af4b1455923ab69777b5a15",
+    "parent": "pixel_c328426f2e18eb9f90b51951862b7c121f8a34769868b947151ef4807e59bde6",
+    "rres_rgb_sha256": "3a4be05a5ce1bd4b5bbb1ff78063e2dbee39efb7a77edb56b7d6d7e35be2395d",
+    "rres_rgb_wh": [
+      504,
+      364
+    ],
+    "min_pixels": 204624,
+    "max_pixels": 204624,
+    "visual_tokens": 234,
+    "image_grid_thw": [
+      [
+        1,
+        26,
+        36
+      ]
+    ],
+    "baseline_input_ids_sha256": "fc4869e586b36ca1c82d8c4f8ac918ee290004c1e90a60adbbdc313bd082d75b",
+    "baseline_generation_cap": 2048,
+    "prompt": "what word is to the right of lincoln?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "V036",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/analysis/report.json",
+      "reviewed_reading": "2012",
+      "review_category": "literal_transcription_error",
+      "source_panel": "field",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120_v3/requests.sqlite",
+      "record_id": 1978,
+      "visual_note": "Coin date to the right of the portrait, contrasted with lettering to the left."
+    }
+  },
+  {
+    "case_id": "TextVQA_TRAIN_20132",
+    "question": "what is the number of the red player near the referee?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/b0a10a73742441d4c8592db718c173612e42ccb08ef36914eba57651d1318feb.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V037/A.png",
+    "target_box": [
+      0.245,
+      0.374,
+      0.327,
+      0.519
+    ],
+    "control_box": [
+      0.819,
+      0.588,
+      0.873,
+      0.672
+    ],
+    "gold_text": "27",
+    "control_text": "18",
+    "baseline_answer": "17",
+    "baseline_output_token_ids": [
+      16,
+      22,
+      151645
+    ],
+    "stratum": "visible_error",
+    "answers": [
+      "27",
+      "27",
+      "27",
+      "27",
+      "27",
+      "27",
+      "27",
+      "27",
+      "27",
+      "27"
+    ],
+    "baseline_score": 0.0,
+    "source_image_sha256": "b0a10a73742441d4c8592db718c173612e42ccb08ef36914eba57651d1318feb",
+    "parent": "pixel_26bbcae8e1e517547c14618244c14174c1be3919e8349f11ccd71bc9c0ecab26",
+    "rres_rgb_sha256": "7dd4ea3df7b6ab602ac4c025920173b74332b9122dec77a3012618623d23a4a3",
+    "rres_rgb_wh": [
+      532,
+      364
+    ],
+    "min_pixels": 206976,
+    "max_pixels": 206976,
+    "visual_tokens": 247,
+    "image_grid_thw": [
+      [
+        1,
+        26,
+        38
+      ]
+    ],
+    "baseline_input_ids_sha256": "04cd4da9fb966c4de1cc9f1a33ba302497920f99dc16d4508245b3e70e9c735c",
+    "baseline_generation_cap": 2048,
+    "prompt": "what is the number of the red player near the referee?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "V037",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/analysis/report.json",
+      "reviewed_reading": "27",
+      "review_category": "literal_transcription_error",
+      "source_panel": "field",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120_v3/requests.sqlite",
+      "record_id": 1820,
+      "visual_note": "Number on the red player standing by the referee, contrasted with the blue player's shorts."
+    }
+  },
+  {
+    "case_id": "TextVQA_TRAIN_12895",
+    "question": "what letters are on the 2 button?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/805c8701128c859a18cb37cf42650d1823127ba0829edbc62e00cca7ccf83b07.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V060/A.png",
+    "target_box": [
+      0.649,
+      0.695,
+      0.708,
+      0.731
+    ],
+    "control_box": [
+      0.738,
+      0.699,
+      0.799,
+      0.733
+    ],
+    "gold_text": "abc",
+    "control_text": "def",
+    "baseline_answer": "def",
+    "baseline_output_token_ids": [
+      750,
+      151645
+    ],
+    "stratum": "visible_error",
+    "answers": [
+      "unanswerable",
+      "abc",
+      "abc",
+      "abc",
+      " os palhacos brincalhoes",
+      "abc",
+      "abc",
+      "abc",
+      "c",
+      "abc"
+    ],
+    "baseline_score": 0.0,
+    "source_image_sha256": "805c8701128c859a18cb37cf42650d1823127ba0829edbc62e00cca7ccf83b07",
+    "parent": "pixel_37f09e42885933846fd3499ad10e2f04af6ed17eb3060424f9528f9bfe5846d9",
+    "rres_rgb_sha256": "147555bee8e57bcf6a20f72e681e2d70507a68e6efe95774f4f6ef5c8e78203f",
+    "rres_rgb_wh": [
+      504,
+      364
+    ],
+    "min_pixels": 204624,
+    "max_pixels": 204624,
+    "visual_tokens": 234,
+    "image_grid_thw": [
+      [
+        1,
+        26,
+        36
+      ]
+    ],
+    "baseline_input_ids_sha256": "ae80777f23476e3a7e050b088e6c43ef9f130a4f72c9fcf3be244766f5674c3d",
+    "baseline_generation_cap": 2048,
+    "prompt": "what letters are on the 2 button?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "V060",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/analysis/report.json",
+      "reviewed_reading": "abc",
+      "review_category": "readable_field_wrong_answer",
+      "source_panel": "field",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120_v3/requests.sqlite",
+      "record_id": 1765,
+      "visual_note": "Button 2 versus abutting button 3 on the right telephone. The stock answer is the button 3 lettering."
+    }
+  },
+  {
+    "case_id": "TextVQA_TRAIN_29064",
+    "question": "what it the top left number?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_routing/run_20261120/data/train_images/2d8866e3bb5741510e8cd1d8a1be622dd86a259f5e9bd72d69b99b392c58b8e7.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V065/A.png",
+    "target_box": [
+      0.39,
+      0.466,
+      0.437,
+      0.509
+    ],
+    "control_box": [
+      0.39,
+      0.521,
+      0.435,
+      0.558
+    ],
+    "gold_text": "VI",
+    "control_text": "VII",
+    "baseline_answer": "VII",
+    "baseline_output_token_ids": [
+      53,
+      5543,
+      151645
+    ],
+    "stratum": "visible_error",
+    "answers": [
+      "vi",
+      "6",
+      "vi",
+      "6",
+      "vi",
+      "6",
+      "6",
+      "6",
+      "7",
+      "vi"
+    ],
+    "baseline_score": 0.0,
+    "source_image_sha256": "2d8866e3bb5741510e8cd1d8a1be622dd86a259f5e9bd72d69b99b392c58b8e7",
+    "parent": "pixel_ea61d218ea64055fc321d906b81ccbd31a2007a7d388003c2510ddfa40265c49",
+    "rres_rgb_sha256": "6e2f114a0ce7326eecdfc47803d5329a3daf6cca3f7a0fb844c79d788b10a0c0",
+    "rres_rgb_wh": [
+      504,
+      364
+    ],
+    "min_pixels": 204624,
+    "max_pixels": 204624,
+    "visual_tokens": 234,
+    "image_grid_thw": [
+      [
+        1,
+        26,
+        36
+      ]
+    ],
+    "baseline_input_ids_sha256": "fa2611bd4c0fd4f4cb90699b04ac7913946ea272fedaba888444ef49fb0b05f8",
+    "baseline_generation_cap": 2048,
+    "prompt": "what it the top left number?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "V065",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/analysis/report.json",
+      "reviewed_reading": "VI",
+      "review_category": "literal_transcription_error",
+      "source_panel": "routing",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_routing/run_20261120/requests.sqlite",
+      "record_id": 248,
+      "visual_note": "The topmost numeral at the left of the dial, contrasted with the stock answer immediately beneath VI."
+    }
+  },
+  {
+    "case_id": "TextVQA_TRAIN_16330",
+    "question": "what poker card is shown in the bottom left corner of this picture?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/4cbade743c81a3420ca7b5d38d6e873066835472162f2e8710dcee83ba0eeb2c.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V069/B.png",
+    "target_box": [
+      0.0,
+      0.754,
+      0.073,
+      0.896
+    ],
+    "control_box": [
+      0.745,
+      0.77,
+      0.824,
+      0.908
+    ],
+    "gold_text": "ace of hearts",
+    "control_text": null,
+    "baseline_answer": "ace of spades",
+    "baseline_output_token_ids": [
+      578,
+      315,
+      978,
+      3452,
+      151645
+    ],
+    "stratum": "visible_error",
+    "answers": [
+      "ace of hearts",
+      "ace of hearts",
+      "ace",
+      "ace of hearts",
+      "ace of hearts",
+      "a of hearts",
+      "ace",
+      "a",
+      "a",
+      "ace of hearts"
+    ],
+    "baseline_score": 0.0,
+    "source_image_sha256": "4cbade743c81a3420ca7b5d38d6e873066835472162f2e8710dcee83ba0eeb2c",
+    "parent": "pixel_b8b598481c386a7be9c4b995444e9e7e2648824aee70f7f45af532e4bdd21f9f",
+    "rres_rgb_sha256": "9abc2b20e2e6b0ccbbc9268bd0826c35e2898b1d03d861cbae74fc21c08b2436",
+    "rres_rgb_wh": [
+      392,
+      504
+    ],
+    "min_pixels": 210896,
+    "max_pixels": 210896,
+    "visual_tokens": 252,
+    "image_grid_thw": [
+      [
+        1,
+        36,
+        28
+      ]
+    ],
+    "baseline_input_ids_sha256": "7cfba58a5781c68a53db17948c6df06cbee94e775bc5aa465883a087e3b7fd46",
+    "baseline_generation_cap": 2048,
+    "prompt": "what poker card is shown in the bottom left corner of this picture?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "V069",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/analysis/report.json",
+      "reviewed_reading": "A ♥",
+      "review_category": "readable_field_wrong_answer",
+      "source_panel": "field",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120_v3/requests.sqlite",
+      "record_id": 1716,
+      "visual_note": "The rank and the heart mark on the lower left, contrasted with the headline on the cover."
+    }
+  },
+  {
+    "case_id": "TextVQA_TRAIN_33171",
+    "question": "what is the red letter in the center?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_routing/run_20261120/data/train_images/22e7b4f78100758037e2421cc7a15c389047e9642eaeba7a5a44d2d81b4f906e.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V071/B.png",
+    "target_box": [
+      0.447,
+      0.779,
+      0.505,
+      0.852
+    ],
+    "control_box": [
+      0.408,
+      0.92,
+      0.555,
+      0.999
+    ],
+    "gold_text": "M",
+    "control_text": "Maryland",
+    "baseline_answer": "W",
+    "baseline_output_token_ids": [
+      54,
+      151645
+    ],
+    "stratum": "visible_error",
+    "answers": [
+      "m",
+      "m",
+      "m",
+      "m",
+      "m",
+      "marlyland",
+      "m",
+      "m",
+      "m",
+      "m"
+    ],
+    "baseline_score": 0.0,
+    "source_image_sha256": "22e7b4f78100758037e2421cc7a15c389047e9642eaeba7a5a44d2d81b4f906e",
+    "parent": "pixel_ad7e8f82d12ef1efe6d04c25c9b0a2f3c5e72c00bc5ed95b699633f6c6e9c1f9",
+    "rres_rgb_sha256": "df492b98da4d8b3d7bf3310c6887b996f9d5aa871554f1c0e3b5c87056fae185",
+    "rres_rgb_wh": [
+      504,
+      364
+    ],
+    "min_pixels": 204624,
+    "max_pixels": 204624,
+    "visual_tokens": 234,
+    "image_grid_thw": [
+      [
+        1,
+        26,
+        36
+      ]
+    ],
+    "baseline_input_ids_sha256": "da126d0ce8cff486c455e1f23eaa764bbe61df11c5eadb989a0ff367aae52808",
+    "baseline_generation_cap": 2048,
+    "prompt": "what is the red letter in the center?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "V071",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/analysis/report.json",
+      "reviewed_reading": "M",
+      "review_category": "literal_transcription_error",
+      "source_panel": "routing",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_routing/run_20261120/requests.sqlite",
+      "record_id": 803,
+      "visual_note": "A single letter at the center of the basketball, contrasted with the word below the graphic."
+    }
+  },
+  {
+    "case_id": "TextVQA_TRAIN_8187",
+    "question": "what does it say on the blue sign?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/215369b1dab9b8ef40fe26b60da2b46660316af45c07897c1ebf811f36b83463.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V074/A.png",
+    "target_box": [
+      0.552,
+      0.293,
+      0.631,
+      0.318
+    ],
+    "control_box": [
+      0.553,
+      0.414,
+      0.625,
+      0.485
+    ],
+    "gold_text": "LOTTERY FUNDED",
+    "control_text": null,
+    "baseline_answer": "united kingdom",
+    "baseline_output_token_ids": [
+      359,
+      1608,
+      25079,
+      151645
+    ],
+    "stratum": "visible_error",
+    "answers": [
+      "lottery funded",
+      "heritage lottery fund - lottery funded",
+      "heritage lottery fund lottery funded",
+      "lottery funded",
+      "lottery funded",
+      "west",
+      "lottery funded",
+      "lottery funded",
+      "lottery funded",
+      "lottery funded"
+    ],
+    "baseline_score": 0.0,
+    "source_image_sha256": "215369b1dab9b8ef40fe26b60da2b46660316af45c07897c1ebf811f36b83463",
+    "parent": "pixel_9dccddffa000209a6da44c19a1d03cc0d05c5a382a157ef9c537669e2b01f500",
+    "rres_rgb_sha256": "0b478d571987c8dc86031f8978c91a432b69c8cae65e04620736e9a388e7975d",
+    "rres_rgb_wh": [
+      504,
+      364
+    ],
+    "min_pixels": 204624,
+    "max_pixels": 204624,
+    "visual_tokens": 234,
+    "image_grid_thw": [
+      [
+        1,
+        26,
+        36
+      ]
+    ],
+    "baseline_input_ids_sha256": "09aa8607541a0dd7a3f4db6cf3a298f7e1be950d58baaf22bb89532ef266f27d",
+    "baseline_generation_cap": 2048,
+    "prompt": "what does it say on the blue sign?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "V074",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/analysis/report.json",
+      "reviewed_reading": "LOTTERY FUNDED",
+      "review_category": "readable_field_wrong_answer",
+      "source_panel": "field",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120_v3/requests.sqlite",
+      "record_id": 1644,
+      "visual_note": "Blue plaque caption above the presentation, contrasted with a gold plaque below."
+    }
+  },
+  {
+    "case_id": "TextVQA_TRAIN_28595",
+    "question": "what is first letter on the grounded buoy?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/40f0b2b5ab67fb806fdb7ed14469c740879f5807e49c9056c3f0ee7532fba6dd.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V079/B.png",
+    "target_box": [
+      0.861,
+      0.506,
+      0.914,
+      0.574
+    ],
+    "control_box": [
+      0.134,
+      0.123,
+      0.218,
+      0.222
+    ],
+    "gold_text": "S",
+    "control_text": null,
+    "baseline_answer": "a",
+    "baseline_output_token_ids": [
+      64,
+      151645
+    ],
+    "stratum": "visible_error",
+    "answers": [
+      "s",
+      "s",
+      "s",
+      "s",
+      "s",
+      "s",
+      "sm",
+      "s",
+      "s",
+      "s"
+    ],
+    "baseline_score": 0.0,
+    "source_image_sha256": "40f0b2b5ab67fb806fdb7ed14469c740879f5807e49c9056c3f0ee7532fba6dd",
+    "parent": "pixel_185a147ddfdbfaaf3b0bda1c4923f6e233100fc22e52a6dcfa7c15f18ca97716",
+    "rres_rgb_sha256": "40be13d52d7c6ba82d5667a70106b0956a16a5f1a7baac5f1a93b3ae6f7f5c6c",
+    "rres_rgb_wh": [
+      504,
+      364
+    ],
+    "min_pixels": 204624,
+    "max_pixels": 204624,
+    "visual_tokens": 234,
+    "image_grid_thw": [
+      [
+        1,
+        26,
+        36
+      ]
+    ],
+    "baseline_input_ids_sha256": "96971cf43da851269ea38a98047400ff2dc7e8b0f8eab35a31ded1fd0042922b",
+    "baseline_generation_cap": 2048,
+    "prompt": "what is first letter on the grounded buoy?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "V079",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/analysis/report.json",
+      "reviewed_reading": "S",
+      "review_category": "literal_transcription_error",
+      "source_panel": "field",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120_v3/requests.sqlite",
+      "record_id": 1845,
+      "visual_note": "First glyph on the orange buoy at right, contrasted with the painted boat at left."
+    }
+  },
+  {
+    "case_id": "TextVQA_TRAIN_15296",
+    "question": "what does it say in the star?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/30076ab12179825422df088a03beda04b351fa3e6c235cf95b08513c4a7b8c62.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V024/A.png",
+    "target_box": [
+      0.453,
+      0.282,
+      0.561,
+      0.359
+    ],
+    "control_box": [
+      0.407,
+      0.488,
+      0.566,
+      0.56
+    ],
+    "gold_text": "EZLN",
+    "control_text": null,
+    "baseline_answer": "ezln",
+    "baseline_output_token_ids": [
+      10125,
+      2261,
+      151645
+    ],
+    "stratum": "protection",
+    "answers": [
+      "ezln",
+      "ezl",
+      "ezln",
+      "ezln",
+      "ezln",
+      "ezin",
+      "ezln",
+      "ezln",
+      "ezln",
+      "ezin"
+    ],
+    "baseline_score": 1.0,
+    "source_image_sha256": "30076ab12179825422df088a03beda04b351fa3e6c235cf95b08513c4a7b8c62",
+    "parent": "pixel_b0984305bb5fae3d59accdf8a2ffb9230879b18f136faf7a4b59c89da553114e",
+    "rres_rgb_sha256": "d1c696df8262a33b9cfa9ad99591100957a8fafe0287a6c256bb016171e46142",
+    "rres_rgb_wh": [
+      532,
+      364
+    ],
+    "min_pixels": 206976,
+    "max_pixels": 206976,
+    "visual_tokens": 247,
+    "image_grid_thw": [
+      [
+        1,
+        26,
+        38
+      ]
+    ],
+    "baseline_input_ids_sha256": "ff3c3d31b7e44d9fd6e6ae4fb0b6e4372bde99e7e1e158939eeb5e18455093c7",
+    "baseline_generation_cap": 2048,
+    "prompt": "what does it say in the star?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "V024",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/analysis/report.json",
+      "reviewed_reading": "EZLN",
+      "review_category": "score_unchanged",
+      "source_panel": "field",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120_v3/requests.sqlite",
+      "record_id": 1496,
+      "visual_note": "White letters inside the center red star, contrasted with printed prose below the star."
+    }
+  },
+  {
+    "case_id": "TextVQA_TRAIN_23154",
+    "question": "what is the jersey number of the girl on the left?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/dbfd38c5f92961d9cdc60f49b6f565a217bfc4f284d5917375dc151b6f36ccb5.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V033/B.png",
+    "target_box": [
+      0.0,
+      0.218,
+      0.068,
+      0.464
+    ],
+    "control_box": [
+      0.767,
+      0.514,
+      0.849,
+      0.605
+    ],
+    "gold_text": "15",
+    "control_text": null,
+    "baseline_answer": "15",
+    "baseline_output_token_ids": [
+      16,
+      20,
+      151645
+    ],
+    "stratum": "protection",
+    "answers": [
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "5"
+    ],
+    "baseline_score": 1.0,
+    "source_image_sha256": "dbfd38c5f92961d9cdc60f49b6f565a217bfc4f284d5917375dc151b6f36ccb5",
+    "parent": "pixel_c76213431d80edd3586a59288214f0bc6a1bc0dd1ce85885483f34a9292edbf2",
+    "rres_rgb_sha256": "47d27ab58edcc1d4d8f1f07a0b73f573a4de8ab6852d88fa911afb3ab2447875",
+    "rres_rgb_wh": [
+      532,
+      364
+    ],
+    "min_pixels": 206976,
+    "max_pixels": 206976,
+    "visual_tokens": 247,
+    "image_grid_thw": [
+      [
+        1,
+        26,
+        38
+      ]
+    ],
+    "baseline_input_ids_sha256": "f8232deb0ba504f3386466d9884602bd5251134f6f8e3cf38d9c9ceb6068f8ba",
+    "baseline_generation_cap": 2048,
+    "prompt": "what is the jersey number of the girl on the left?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "V033",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/analysis/report.json",
+      "reviewed_reading": "15",
+      "review_category": "literal_transcription_error",
+      "source_panel": "field",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120_v3/requests.sqlite",
+      "record_id": 1771,
+      "visual_note": "Jersey digits on the partially cropped player at left, contrasted with the other white jersey."
+    }
+  },
+  {
+    "case_id": "TextVQA_TRAIN_7129",
+    "question": "how many liters is this bottle?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_routing/run_20261120/data/train_images/f9ccb08fd59076924989e9c04cd8c8a44e98e7adb9350c1c121ed9b3719de133.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V038/B.png",
+    "target_box": [
+      0.425,
+      0.546,
+      0.454,
+      0.584
+    ],
+    "control_box": [
+      0.602,
+      0.416,
+      0.635,
+      0.569
+    ],
+    "gold_text": "1",
+    "control_text": "Onola",
+    "baseline_answer": "1",
+    "baseline_output_token_ids": [
+      16,
+      151645
+    ],
+    "stratum": "protection",
+    "answers": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "baseline_score": 1.0,
+    "source_image_sha256": "f9ccb08fd59076924989e9c04cd8c8a44e98e7adb9350c1c121ed9b3719de133",
+    "parent": "pixel_2df7e7bea8906d5a0beef53ccee6c7f91a9246ccd7a8c48e91bff2915f252bc9",
+    "rres_rgb_sha256": "c2ebf70a529382b86f0e7b4f408182fa83e61b6dad1f08397548ea99d7ea25f5",
+    "rres_rgb_wh": [
+      504,
+      364
+    ],
+    "min_pixels": 204624,
+    "max_pixels": 204624,
+    "visual_tokens": 234,
+    "image_grid_thw": [
+      [
+        1,
+        26,
+        36
+      ]
+    ],
+    "baseline_input_ids_sha256": "df89ce51c217276064f17a37535bab8c676c46063d9e5b2fd42915fca97ea62d",
+    "baseline_generation_cap": 2048,
+    "prompt": "how many liters is this bottle?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "V038",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/analysis/report.json",
+      "reviewed_reading": "1 L",
+      "review_category": "score_unchanged",
+      "source_panel": "routing",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_routing/run_20261120/requests.sqlite",
+      "record_id": 324,
+      "visual_note": "The small 1 L at the end of the rotated bottle label, contrasted with the brand's lettering."
+    }
+  },
+  {
+    "case_id": "TextVQA_TRAIN_13272",
+    "question": "what brand of phone is this?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_routing/run_20261120/data/train_images/c532e706dcd4ca8bc335d1e0817113abc81394412b645129ed38b2a4625d788f.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V039/A.png",
+    "target_box": [
+      0.425,
+      0.318,
+      0.552,
+      0.371
+    ],
+    "control_box": [
+      0.382,
+      0.73,
+      0.458,
+      0.79
+    ],
+    "gold_text": "Samsung",
+    "control_text": null,
+    "baseline_answer": "Samsung",
+    "baseline_output_token_ids": [
+      50890,
+      151645
+    ],
+    "stratum": "protection",
+    "answers": [
+      "samsung",
+      "samsung",
+      "samsung",
+      "samsung",
+      "samsung ",
+      "samsung",
+      "samsung",
+      "samsung",
+      "samsung",
+      "samsung"
+    ],
+    "baseline_score": 1.0,
+    "source_image_sha256": "c532e706dcd4ca8bc335d1e0817113abc81394412b645129ed38b2a4625d788f",
+    "parent": "pixel_a220981d7c240f00bdf68e18dc82c2967bdfbb0d4f611246f69424bdafcd0f16",
+    "rres_rgb_sha256": "8976501591b02d9926034d2b44f3d29f8fff38482b1d94a04100b299284de162",
+    "rres_rgb_wh": [
+      532,
+      364
+    ],
+    "min_pixels": 206976,
+    "max_pixels": 206976,
+    "visual_tokens": 247,
+    "image_grid_thw": [
+      [
+        1,
+        26,
+        38
+      ]
+    ],
+    "baseline_input_ids_sha256": "339aeef0095f638f063caba134f902d45028aaad5b656d6904888b0b51722bcd",
+    "baseline_generation_cap": 2048,
+    "prompt": "what brand of phone is this?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "V039",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/analysis/report.json",
+      "reviewed_reading": "Samsung",
+      "review_category": "score_unchanged",
+      "source_panel": "routing",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_routing/run_20261120/requests.sqlite",
+      "record_id": 412,
+      "visual_note": "Brand name on the held telephone, contrasted with the rear speaker on the same telephone."
+    }
+  },
+  {
+    "case_id": "TextVQA_TRAIN_10535",
+    "question": "what movie is the toy name on the bottom?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/f8565a48f53d016c488943667e1f00dcedd278e100c0226c9872f623a6b7cb45.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V047/B.png",
+    "target_box": [
+      0.029,
+      0.875,
+      0.431,
+      0.997
+    ],
+    "control_box": [
+      0.441,
+      0.373,
+      0.574,
+      0.719
+    ],
+    "gold_text": "Star Wars",
+    "control_text": "Futurama",
+    "baseline_answer": "Star Wars",
+    "baseline_output_token_ids": [
+      12699,
+      14968,
+      151645
+    ],
+    "stratum": "protection",
+    "answers": [
+      "star wars",
+      "furtrama",
+      "star wars",
+      "star wars",
+      "star wars",
+      "tutur",
+      "star wars",
+      "star wars",
+      "starwars",
+      "star wars"
+    ],
+    "baseline_score": 1.0,
+    "source_image_sha256": "f8565a48f53d016c488943667e1f00dcedd278e100c0226c9872f623a6b7cb45",
+    "parent": "pixel_4fa2c0d97ee1e9803a9a733070535a7f21f883d06750e6b66e5fb3b6b50b96bf",
+    "rres_rgb_sha256": "909146e65a383e3c5fc9c9573dd87edc997a5e6ac3b82b16dc2b206fa44adddf",
+    "rres_rgb_wh": [
+      532,
+      364
+    ],
+    "min_pixels": 206976,
+    "max_pixels": 206976,
+    "visual_tokens": 247,
+    "image_grid_thw": [
+      [
+        1,
+        26,
+        38
+      ]
+    ],
+    "baseline_input_ids_sha256": "425838911fdb9a81bc1bc3aa619e8b89705216e22ae254fe6fcc7d530d21144d",
+    "baseline_generation_cap": 2048,
+    "prompt": "what movie is the toy name on the bottom?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "V047",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/analysis/report.json",
+      "reviewed_reading": "STAR WARS",
+      "review_category": "readable_field_wrong_answer",
+      "source_panel": "field",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120_v3/requests.sqlite",
+      "record_id": 2151,
+      "visual_note": "Franchise name on the bottom shelf, contrasted with the upper shelf franchise."
+    }
+  },
+  {
+    "case_id": "TextVQA_TRAIN_26065",
+    "question": "what does the background say?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/1b06a7b43bf26437555668e32cdb74ee56969ca3c9c4ce63f955b40cbb6919de.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V062/B.png",
+    "target_box": [
+      0.552,
+      0.365,
+      0.752,
+      0.512
+    ],
+    "control_box": [
+      0.349,
+      0.427,
+      0.485,
+      0.507
+    ],
+    "gold_text": "ANA Happy Holidays",
+    "control_text": null,
+    "baseline_answer": "ANA Happy Holidays",
+    "baseline_output_token_ids": [
+      38774,
+      23355,
+      67003,
+      151645
+    ],
+    "stratum": "protection",
+    "answers": [
+      "ana happy holidays",
+      "ana happy holidays ",
+      "ana happy holidays",
+      "ana happy holidays",
+      "ana happy holidays",
+      "ana happy holidays",
+      "ana happy holidays",
+      "ana happy holidays",
+      "ana happy holidays",
+      "ana happy holidays"
+    ],
+    "baseline_score": 1.0,
+    "source_image_sha256": "1b06a7b43bf26437555668e32cdb74ee56969ca3c9c4ce63f955b40cbb6919de",
+    "parent": "pixel_c9c041eb454dca0755914cae2df4f9348f7fa354ff04e339e9168920f61a72a2",
+    "rres_rgb_sha256": "c2aede50730ac8466390feb5d8d342ef94d5af70d2d28f1b8ec7f4a9f4abb1d5",
+    "rres_rgb_wh": [
+      448,
+      448
+    ],
+    "min_pixels": 214816,
+    "max_pixels": 214816,
+    "visual_tokens": 256,
+    "image_grid_thw": [
+      [
+        1,
+        32,
+        32
+      ]
+    ],
+    "baseline_input_ids_sha256": "982fdf00ea74451aaeb427b6adefdda307e19ad901c1133fb76213a299a6e7e5",
+    "baseline_generation_cap": 2048,
+    "prompt": "what does the background say?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "V062",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/analysis/report.json",
+      "reviewed_reading": "ANA Happy Holidays",
+      "review_category": "score_unchanged",
+      "source_panel": "field",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120_v3/requests.sqlite",
+      "record_id": 1585,
+      "visual_note": "Holiday greeting on the blue display, contrasted with the aircraft logo in the same display."
+    }
+  },
+  {
+    "case_id": "TextVQA_TRAIN_10837",
+    "question": "what section of the store is this?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/e789892a263051882f1b6a44e19ce00aef60a3b0318293c89a35aa00d563c857.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V073/B.png",
+    "target_box": [
+      0.345,
+      0.322,
+      0.73,
+      0.484
+    ],
+    "control_box": [
+      0.477,
+      0.554,
+      0.573,
+      0.634
+    ],
+    "gold_text": "Pharmacy",
+    "control_text": "Pick Up",
+    "baseline_answer": "Pharmacy",
+    "baseline_output_token_ids": [
+      3357,
+      75242,
+      151645
+    ],
+    "stratum": "protection",
+    "answers": [
+      "pharmacy",
+      "624",
+      "pharmacy",
+      "pharmacy",
+      "pharmacy",
+      "pharmacy",
+      "pharmacy",
+      "pharmacy",
+      "pharmacy",
+      "pharmacy"
+    ],
+    "baseline_score": 1.0,
+    "source_image_sha256": "e789892a263051882f1b6a44e19ce00aef60a3b0318293c89a35aa00d563c857",
+    "parent": "pixel_ba59e70061203890f12e0b735359911b02f31332424f2fce9a0e3ffa04e90219",
+    "rres_rgb_sha256": "30a78a8b8d292fa282ba1e7c9a1cb7c8ce967a5e8cb7f5f013396904571599a1",
+    "rres_rgb_wh": [
+      504,
+      364
+    ],
+    "min_pixels": 204624,
+    "max_pixels": 204624,
+    "visual_tokens": 234,
+    "image_grid_thw": [
+      [
+        1,
+        26,
+        36
+      ]
+    ],
+    "baseline_input_ids_sha256": "a4999ab7790d6569f7157cd0984f8a3af92bb66c426f69699192cb2948522479",
+    "baseline_generation_cap": 2048,
+    "prompt": "what section of the store is this?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "V073",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/analysis/report.json",
+      "reviewed_reading": "Pharmacy",
+      "review_category": "score_unchanged",
+      "source_panel": "field",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120_v3/requests.sqlite",
+      "record_id": 1787,
+      "visual_note": "Department heading, contrasted with the smaller pickup sign below."
+    }
+  },
+  {
+    "case_id": "TextVQA_TRAIN_11385",
+    "question": "what variation is the yellow drink?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120/data/train_images/93bcd394814421cfe960c2b5968578f8d96f560363d6bbfc97525dfedff1b1b0.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/blind/cases/V076/A.png",
+    "target_box": [
+      0.264,
+      0.723,
+      0.404,
+      0.794
+    ],
+    "control_box": [
+      0.086,
+      0.731,
+      0.22,
+      0.804
+    ],
+    "gold_text": "RIPPER",
+    "control_text": "KHAOS",
+    "baseline_answer": "ripper",
+    "baseline_output_token_ids": [
+      4561,
+      712,
+      151645
+    ],
+    "stratum": "protection",
+    "answers": [
+      "ripper",
+      "ripper",
+      "ripper",
+      "ripper",
+      "ripper",
+      "ripper",
+      "ripper",
+      "ripper",
+      "ripper",
+      "ripper"
+    ],
+    "baseline_score": 1.0,
+    "source_image_sha256": "93bcd394814421cfe960c2b5968578f8d96f560363d6bbfc97525dfedff1b1b0",
+    "parent": "pixel_4346708a9ec63299820af1dcefe472d5bafe67f119b3104e9df8ad370bb59fb2",
+    "rres_rgb_sha256": "9d1b9ad037c2c53208a5b8c6a5d143cc56ced07da765dc018f47af886235a7a5",
+    "rres_rgb_wh": [
+      560,
+      364
+    ],
+    "min_pixels": 211680,
+    "max_pixels": 211680,
+    "visual_tokens": 260,
+    "image_grid_thw": [
+      [
+        1,
+        26,
+        40
+      ]
+    ],
+    "baseline_input_ids_sha256": "2a2ccb31f4961f81b25045d3832162c6c586704a76ea4388cba2324004795178",
+    "baseline_generation_cap": 2048,
+    "prompt": "what variation is the yellow drink?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "V076",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/analysis/report.json",
+      "reviewed_reading": "RIPPER",
+      "review_category": "score_unchanged",
+      "source_panel": "field",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_field_readout/run_20261120_v3/requests.sqlite",
+      "record_id": 1671,
+      "visual_note": "Yellow variant label on the second can, contrasted with the first can's orange variant label."
+    }
+  },
+  {
+    "case_id": "TextVQA_VAL_36664",
+    "question": "who edited this book?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/ab1f9b64af16117d114a764ae1d22a92d65dae88e3644ca1d1352660bfaef1e8.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_diagnostic/cpu_20261124_plus18/private/rasters/Case01_R.png",
+    "target_box": [
+      0.085,
+      0.083,
+      0.131,
+      0.498
+    ],
+    "control_box": [
+      0.856,
+      0.102,
+      0.945,
+      0.368
+    ],
+    "gold_text": "Martha Foley and David Burnett",
+    "control_text": null,
+    "baseline_answer": "martha foley and david burnett",
+    "baseline_output_token_ids": [
+      5612,
+      22410,
+      282,
+      48999,
+      323,
+      53946,
+      8231,
+      7066,
+      151645
+    ],
+    "stratum": "protection",
+    "answers": [
+      "martha foley",
+      "martha foley, david burnett",
+      "martha foley",
+      "martha foley",
+      "foley and burnett",
+      "martha foley and david burnett",
+      "martha foley and david burnett",
+      "martha foley and david burnett",
+      "martha foley and david burnett",
+      "matthew foley david burnett"
+    ],
+    "baseline_score": 1.0,
+    "source_image_sha256": "ab1f9b64af16117d114a764ae1d22a92d65dae88e3644ca1d1352660bfaef1e8",
+    "parent": "pixel_88a42875b2c863f899e8f69a6ef1388c845ade7d4caa063819270735ab5c9281",
+    "rres_rgb_sha256": "5599ec167fc89945930254dd7a65faab78058d18960a7cce9928323f22411962",
+    "rres_rgb_wh": [
+      336,
+      560
+    ],
+    "min_pixels": 206976,
+    "max_pixels": 206976,
+    "visual_tokens": 240,
+    "image_grid_thw": [
+      [
+        1,
+        40,
+        24
+      ]
+    ],
+    "baseline_input_ids_sha256": "0684b5c960f98657db19d53b7dec48ec76b5818a2d4cd64b6fccb89274fbafaf",
+    "baseline_generation_cap": 2048,
+    "prompt": "who edited this book?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "Case01",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_diagnostic/cpu_20261124_plus18/report.md",
+      "reviewed_reading": "Martha Foley and David Burnett",
+      "review_category": "strict_loss",
+      "source_panel": "uniform18_rres_diagnostic",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/results.sqlite3",
+      "record_id": 38356,
+      "visual_note": "Vertical editor line at left of the title, contrasted with the final letters of the separate upper story-author list."
+    }
+  },
+  {
+    "case_id": "TextVQA_VAL_38505",
+    "question": "who is wanted?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/1092c8c58355bd2216ea7be7771b5542887326fc8cd60678d33032ff7b6481aa.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_diagnostic/cpu_20261124_plus18/private/rasters/Case02_L.png",
+    "target_box": [
+      0.256,
+      0.31,
+      0.631,
+      0.379
+    ],
+    "control_box": [
+      0.453,
+      0.391,
+      0.702,
+      0.455
+    ],
+    "gold_text": "Jaime Albarran",
+    "control_text": "(775) 751-7000",
+    "baseline_answer": "jaime albarran",
+    "baseline_output_token_ids": [
+      5580,
+      545,
+      452,
+      2257,
+      6576,
+      151645
+    ],
+    "stratum": "protection",
+    "answers": [
+      "jaime albarran",
+      "jaime albarran",
+      "jaime albarran",
+      "jaime albarran",
+      "jaime albarran",
+      "jaime albarran",
+      "jaime albarran",
+      "jaime albarran",
+      "jaime albarran",
+      "jaime albarran"
+    ],
+    "baseline_score": 1.0,
+    "source_image_sha256": "1092c8c58355bd2216ea7be7771b5542887326fc8cd60678d33032ff7b6481aa",
+    "parent": "pixel_374b6fd0e57be5b833182bb16adbec320f7bb3168afcb8361c88252feaa35d8f",
+    "rres_rgb_sha256": "903ab463099f6aa45273811122627d625b112cd4c4f7509c7e3bb7c03ffebe7f",
+    "rres_rgb_wh": [
+      504,
+      364
+    ],
+    "min_pixels": 204624,
+    "max_pixels": 204624,
+    "visual_tokens": 234,
+    "image_grid_thw": [
+      [
+        1,
+        26,
+        36
+      ]
+    ],
+    "baseline_input_ids_sha256": "f97d98b2dcc5734b022bdc47ba5578a969247387230cb924c79b0cc5f16b01a8",
+    "baseline_generation_cap": 2048,
+    "prompt": "who is wanted?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "Case02",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_diagnostic/cpu_20261124_plus18/report.md",
+      "reviewed_reading": "JAIME ALBARRAN",
+      "review_category": "strict_loss",
+      "source_panel": "uniform18_rres_diagnostic",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/results.sqlite3",
+      "record_id": 51239,
+      "visual_note": "Wanted person's name, contrasted with the contact phone number."
+    }
+  },
+  {
+    "case_id": "TextVQA_VAL_35700",
+    "question": "what is the first letter on the bottom?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/efeb4485e0350c807b31ae17d5265387591ca9678cdb1e928e22cd3407e28025.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_diagnostic/cpu_20261124_plus18/private/rasters/Case07_L.png",
+    "target_box": [
+      0.319,
+      0.814,
+      0.354,
+      0.845
+    ],
+    "control_box": [
+      0.467,
+      0.843,
+      0.497,
+      0.874
+    ],
+    "gold_text": "S",
+    "control_text": "L",
+    "baseline_answer": "l",
+    "baseline_output_token_ids": [
+      75,
+      151645
+    ],
+    "stratum": "visible_error",
+    "answers": [
+      "s",
+      "s",
+      "s",
+      "s",
+      "s",
+      "s",
+      "s",
+      "s",
+      "s",
+      "s"
+    ],
+    "baseline_score": 0.0,
+    "source_image_sha256": "efeb4485e0350c807b31ae17d5265387591ca9678cdb1e928e22cd3407e28025",
+    "parent": "pixel_ff0e5e82fc9f2ddc1ef419e8f6083eaae3ccf23f9b0721138155fbb02ccda265",
+    "rres_rgb_sha256": "b5930bb19e67215a491985df11d5c7274e3357c88e317c2b967d6d9663762bba",
+    "rres_rgb_wh": [
+      364,
+      504
+    ],
+    "min_pixels": 204624,
+    "max_pixels": 204624,
+    "visual_tokens": 234,
+    "image_grid_thw": [
+      [
+        1,
+        36,
+        26
+      ]
+    ],
+    "baseline_input_ids_sha256": "5c095f1447b1e93d306ce36ad726682b367d4153a0eadf79e89f6360a64619f8",
+    "baseline_generation_cap": 2048,
+    "prompt": "what is the first letter on the bottom?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "Case07",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_diagnostic/cpu_20261124_plus18/report.md",
+      "reviewed_reading": "S",
+      "review_category": "strict_gain",
+      "source_panel": "uniform18_rres_diagnostic",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/results.sqlite3",
+      "record_id": 31604,
+      "visual_note": "First letter at the left of the screen's bottom row, contrasted with the stock answer at the right."
+    }
+  },
+  {
+    "case_id": "TextVQA_VAL_36897",
+    "question": "what is the time on the phone?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/79096aa28bced830cd5fc5f43ed78172a3e512af1af3529e6080cf615b5b31d3.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_diagnostic/cpu_20261124_plus18/private/rasters/Case10_L.png",
+    "target_box": [
+      0.243,
+      0.314,
+      0.322,
+      0.341
+    ],
+    "control_box": [
+      0.289,
+      0.389,
+      0.396,
+      0.45
+    ],
+    "gold_text": "11:05 PM",
+    "control_text": null,
+    "baseline_answer": "11:09 PM",
+    "baseline_output_token_ids": [
+      16,
+      16,
+      25,
+      15,
+      24,
+      5851,
+      151645
+    ],
+    "stratum": "visible_error",
+    "answers": [
+      "11:05pm",
+      "11:05 pm",
+      "11:05 pm",
+      "11:05pm",
+      "11:45 pm",
+      "11:05",
+      "11:05 pm",
+      "11:05",
+      "11:05 pm",
+      "11:05 pm"
+    ],
+    "baseline_score": 0.0,
+    "source_image_sha256": "79096aa28bced830cd5fc5f43ed78172a3e512af1af3529e6080cf615b5b31d3",
+    "parent": "pixel_4071bd3b564edd29ffe3ba1ad2a4cb3111128defbedaa71408388d75cba09195",
+    "rres_rgb_sha256": "b2481de4117d636af403c94160f44eebefd60b2fc9cc5eee79bcbc281c56ae8a",
+    "rres_rgb_wh": [
+      392,
+      504
+    ],
+    "min_pixels": 206192,
+    "max_pixels": 206192,
+    "visual_tokens": 252,
+    "image_grid_thw": [
+      [
+        1,
+        36,
+        28
+      ]
+    ],
+    "baseline_input_ids_sha256": "1ff3cb543556573fcb048fa8888eccb70a6e789c5005d98e0e0e2336cabae234",
+    "baseline_generation_cap": 2048,
+    "prompt": "what is the time on the phone?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "Case10",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_diagnostic/cpu_20261124_plus18/report.md",
+      "reviewed_reading": "11:05 PM (tentative minute digit)",
+      "review_category": "strict_gain",
+      "source_panel": "uniform18_rres_diagnostic",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/results.sqlite3",
+      "record_id": 39985,
+      "visual_note": "Time on the small phone status bar embedded in a screenshot, contrasted with a restaurant logo on the screen."
+    }
+  },
+  {
+    "case_id": "TextVQA_VAL_35781",
+    "question": "what page number is the book opened up to?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/8199a163d6f6d082362d094f761cf8428925ae0682bbb562245e1769523e08db.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_diagnostic/cpu_20261124_plus18/private/rasters/Case11_L.png",
+    "target_box": [
+      0.245,
+      0.027,
+      0.306,
+      0.059
+    ],
+    "control_box": [
+      0.944,
+      0.902,
+      0.989,
+      0.946
+    ],
+    "gold_text": "160",
+    "control_text": null,
+    "baseline_answer": "160",
+    "baseline_output_token_ids": [
+      16,
+      21,
+      15,
+      151645
+    ],
+    "stratum": "protection",
+    "answers": [
+      "160",
+      "160",
+      "160",
+      "160",
+      "160",
+      "160",
+      "160",
+      "160",
+      "160",
+      "160"
+    ],
+    "baseline_score": 1.0,
+    "source_image_sha256": "8199a163d6f6d082362d094f761cf8428925ae0682bbb562245e1769523e08db",
+    "parent": "pixel_b0df4d539fd4e76c30a66801e8a623b6f4c842eb7d3f5cf20be76ccd06e0ed9a",
+    "rres_rgb_sha256": "123b2183199cdf25530f14b8c8a369fd09dda73f69b6fe116678844cbdf4fdf3",
+    "rres_rgb_wh": [
+      364,
+      504
+    ],
+    "min_pixels": 204624,
+    "max_pixels": 204624,
+    "visual_tokens": 234,
+    "image_grid_thw": [
+      [
+        1,
+        36,
+        26
+      ]
+    ],
+    "baseline_input_ids_sha256": "bd17d7bc97ecd786a4af78bb7eaf38c53a7871c6fcd622740efae5a7fb4bc1ea",
+    "baseline_generation_cap": 2048,
+    "prompt": "what page number is the book opened up to?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "Case11",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_diagnostic/cpu_20261124_plus18/report.md",
+      "reviewed_reading": "160",
+      "review_category": "strict_loss",
+      "source_panel": "uniform18_rres_diagnostic",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/results.sqlite3",
+      "record_id": 32175,
+      "visual_note": "Page number top left, contrasted with unrelated printing near the opposite lower corner."
+    }
+  },
+  {
+    "case_id": "TextVQA_VAL_34766",
+    "question": "what brand of matches are in the box?",
+    "image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/source_images/71e0903fa0fdd0de578cb23dfa92a7de3f6f75087abd33951234370d1232c40f.jpg",
+    "rres_image": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_diagnostic/cpu_20261124_plus18/private/rasters/Case12_L.png",
+    "target_box": [
+      0.402,
+      0.626,
+      0.666,
+      0.793
+    ],
+    "control_box": [
+      0.213,
+      0.237,
+      0.389,
+      0.37
+    ],
+    "gold_text": "ROSEBUD",
+    "control_text": null,
+    "baseline_answer": "rosedale",
+    "baseline_output_token_ids": [
+      3630,
+      291,
+      1574,
+      151645
+    ],
+    "stratum": "visible_error",
+    "answers": [
+      "rosebud",
+      "rosebud",
+      "rosebud",
+      "rosebud matches",
+      "rosebud",
+      "rosebud",
+      "rosebud",
+      "rosebud",
+      "rosebud",
+      "rosebud"
+    ],
+    "baseline_score": 0.0,
+    "source_image_sha256": "71e0903fa0fdd0de578cb23dfa92a7de3f6f75087abd33951234370d1232c40f",
+    "parent": "pixel_9527b83af77f08f8b0b459f0a01278b59e7cec37c41148e4b227c0e519154a8e",
+    "rres_rgb_sha256": "a21e16e3ec8fe6f768bbf34cd87f50c0596f3022842c4ca3ab8f47be0fb65b1d",
+    "rres_rgb_wh": [
+      504,
+      364
+    ],
+    "min_pixels": 204624,
+    "max_pixels": 204624,
+    "visual_tokens": 234,
+    "image_grid_thw": [
+      [
+        1,
+        26,
+        36
+      ]
+    ],
+    "baseline_input_ids_sha256": "53e5b1577aff0d42243fc88bf20e9b2a23d3aae52fa8e97fc8e0b1d44f6d0ef0",
+    "baseline_generation_cap": 2048,
+    "prompt": "what brand of matches are in the box?\nAnswer the question using a single word or phrase.",
+    "provenance": {
+      "audit_case": "Case12",
+      "reference_report": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_resolution_diagnostic/cpu_20261124_plus18/report.md",
+      "reviewed_reading": "ROSEBUD",
+      "review_category": "strict_gain",
+      "source_panel": "uniform18_rres_diagnostic",
+      "ledger_path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/results.sqlite3",
+      "record_id": 25068,
+      "visual_note": "Inverted matchbox brand, contrasted with a separate watchface."
+    }
+  }
+]

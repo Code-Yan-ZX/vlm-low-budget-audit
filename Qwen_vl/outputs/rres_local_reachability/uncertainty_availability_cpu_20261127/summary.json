@@ -1,0 +1,66 @@
+{
+  "scope": "completed action ledger and conditional manifest only; no answer scores",
+  "ledger_sha256": "5a8fcce74e471c77de7339d45d57e5769171e274e2ef29dc908eedea4de4327b",
+  "conditional_manifest_sha256": "28dc566d099c7d15e31a5be1612776a147db1ab4828892716476509e7b92d91d",
+  "conditional_parent_count": 128,
+  "row_counts": {
+    "dev_qa": 1120,
+    "fit_qa": 4480,
+    "heldout_qa": 1536,
+    "oracle_qa": 1536
+  },
+  "non_null_fields": {
+    "fit_qa": {
+      "logits": 0,
+      "first_logits": 0,
+      "first_logits_sha256": 0,
+      "logprobs": 0,
+      "confidence": 0,
+      "entropy": 0,
+      "margin": 0,
+      "output_token_ids": 4480
+    },
+    "dev_qa": {
+      "logits": 0,
+      "first_logits": 0,
+      "first_logits_sha256": 0,
+      "logprobs": 0,
+      "confidence": 0,
+      "entropy": 0,
+      "margin": 0,
+      "output_token_ids": 1120
+    },
+    "oracle_qa": {
+      "logits": 0,
+      "first_logits": 0,
+      "first_logits_sha256": 0,
+      "logprobs": 0,
+      "confidence": 0,
+      "entropy": 0,
+      "margin": 0,
+      "output_token_ids": 1536
+    },
+    "heldout_qa": {
+      "logits": 0,
+      "first_logits": 0,
+      "first_logits_sha256": 0,
+      "logprobs": 0,
+      "confidence": 0,
+      "entropy": 0,
+      "margin": 0,
+      "output_token_ids": 1536
+    }
+  },
+  "parent_counts": {
+    "fit_qa": 640,
+    "dev_qa": 160,
+    "oracle_qa": 256,
+    "heldout_qa": 768
+  },
+  "conditional_parent_intersection": {
+    "fit_qa": 0,
+    "dev_qa": 0,
+    "oracle_qa": 0,
+    "heldout_qa": 0
+  }
+}

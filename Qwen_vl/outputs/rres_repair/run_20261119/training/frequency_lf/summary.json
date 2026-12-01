@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "arm": "frequency_lf",
+  "optimizer_updates": 1536,
+  "checkpoint": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_repair/run_20261119/training/frequency_lf/checkpoint_001024.pt",
+  "checkpoint_sha256": "9e1ede61f42891fa91d762bd0bfd29997648f80e9558beff669edff2c85b4a43",
+  "selection": "minimum held-out TRAIN-val mean answer CE, evaluated with merged QK",
+  "seed": 20261119,
+  "validation_loss": 0.32189477876022465,
+  "initial_validation_loss": 0.37126145479305706,
+  "adapter_metadata": {
+    "parameters": 76928
+  },
+  "elapsed_seconds": 1237.8512141183019,
+  "frozen_base_gradients_none": true,
+  "unselected_base_versions_unchanged": true,
+  "qk_merge_restore_bitwise": false,
+  "test_used_for_training_or_selection": false,
+  "single_seed_exploratory": true
+}

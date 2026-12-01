@@ -1,0 +1,14 @@
+{
+  "stage": "complete",
+  "pid": 878711,
+  "updated_unix": 1795418128.821241,
+  "worker_pid": 878734,
+  "count": {
+    "gate": 24,
+    "qa": 6152,
+    "timing": 492,
+    "warmup": 11
+  },
+  "post_load_seconds": 2943.1433588005602,
+  "exit_code": 0
+}

@@ -1,0 +1,5226 @@
+{
+  "analysis": "complete_domain_summary_v1",
+  "created_utc": "2026-11-19T08:11:57.876451+00:00",
+  "run_state": "partial",
+  "completion": {
+    "TextVQA_VAL": {
+      "full": 0,
+      "hawk20": 0,
+      "hawk_entropy20": 0,
+      "hawk_facility20": 0,
+      "hawk_entropy_facility20": 0,
+      "eadp20": 0,
+      "rres20": 0
+    },
+    "ChartQA_TEST": {
+      "full": 249,
+      "hawk20": 249,
+      "hawk_entropy20": 249,
+      "hawk_facility20": 250,
+      "hawk_entropy_facility20": 249,
+      "eadp20": 249,
+      "rres20": 249
+    },
+    "RealWorldQA": {
+      "full": 765,
+      "hawk20": 765,
+      "hawk_entropy20": 765,
+      "hawk_facility20": 765,
+      "hawk_entropy_facility20": 765,
+      "eadp20": 765,
+      "rres20": 765
+    }
+  },
+  "complete_quality_domain": "RealWorldQA",
+  "quality": {
+    "full": {
+      "n_expected": 765,
+      "n_observed": 765,
+      "correct": 527,
+      "accuracy_percent": 68.88888888888889,
+      "record_status_counts": {
+        "complete": 765
+      },
+      "empty": 0,
+      "truncated": 0,
+      "stopped_on_eos": 765,
+      "paired": {
+        "hawk20": {
+          "n": 765,
+          "repairs": 59,
+          "harms": 31,
+          "ties": 675,
+          "delta_pp": 3.6601307189542482
+        }
+      },
+      "source_report_key": "quality.quality_by_dataset_arm.RealWorldQA.full.observed_only_score_percent",
+      "paper_Table3_percent": 67.7,
+      "descriptive_delta_to_paper_pp": 1.1888888888888829
+    },
+    "hawk20": {
+      "n_expected": 765,
+      "n_observed": 765,
+      "correct": 499,
+      "accuracy_percent": 65.22875816993464,
+      "record_status_counts": {
+        "complete": 765
+      },
+      "empty": 0,
+      "truncated": 0,
+      "stopped_on_eos": 765,
+      "paired": {
+        "full": {
+          "n": 765,
+          "repairs": 31,
+          "harms": 59,
+          "ties": 675,
+          "delta_pp": -3.6601307189542482
+        }
+      },
+      "source_report_key": "quality.quality_by_dataset_arm.RealWorldQA.hawk20.observed_only_score_percent",
+      "paper_Table3_percent": 65.0,
+      "descriptive_delta_to_paper_pp": 0.22875816993463616
+    },
+    "hawk_entropy20": {
+      "n_expected": 765,
+      "n_observed": 765,
+      "correct": 497,
+      "accuracy_percent": 64.9673202614379,
+      "record_status_counts": {
+        "complete": 765
+      },
+      "empty": 0,
+      "truncated": 0,
+      "stopped_on_eos": 765,
+      "paired": {
+        "full": {
+          "n": 765,
+          "repairs": 33,
+          "harms": 63,
+          "ties": 669,
+          "delta_pp": -3.9215686274509802
+        },
+        "hawk20": {
+          "n": 765,
+          "repairs": 13,
+          "harms": 15,
+          "ties": 737,
+          "delta_pp": -0.26143790849673204
+        }
+      },
+      "source_report_key": "quality.quality_by_dataset_arm.RealWorldQA.hawk_entropy20.observed_only_score_percent"
+    },
+    "hawk_facility20": {
+      "n_expected": 765,
+      "n_observed": 765,
+      "correct": 500,
+      "accuracy_percent": 65.359477124183,
+      "record_status_counts": {
+        "complete": 765
+      },
+      "empty": 0,
+      "truncated": 0,
+      "stopped_on_eos": 765,
+      "paired": {
+        "full": {
+          "n": 765,
+          "repairs": 26,
+          "harms": 53,
+          "ties": 686,
+          "delta_pp": -3.5294117647058822
+        },
+        "hawk20": {
+          "n": 765,
+          "repairs": 49,
+          "harms": 48,
+          "ties": 668,
+          "delta_pp": 0.13071895424836602
+        }
+      },
+      "source_report_key": "quality.quality_by_dataset_arm.RealWorldQA.hawk_facility20.observed_only_score_percent"
+    },
+    "hawk_entropy_facility20": {
+      "n_expected": 765,
+      "n_observed": 765,
+      "correct": 493,
+      "accuracy_percent": 64.44444444444444,
+      "record_status_counts": {
+        "complete": 765
+      },
+      "empty": 0,
+      "truncated": 0,
+      "stopped_on_eos": 765,
+      "paired": {
+        "full": {
+          "n": 765,
+          "repairs": 26,
+          "harms": 60,
+          "ties": 679,
+          "delta_pp": -4.444444444444445
+        },
+        "hawk20": {
+          "n": 765,
+          "repairs": 46,
+          "harms": 52,
+          "ties": 667,
+          "delta_pp": -0.7843137254901961
+        }
+      },
+      "source_report_key": "quality.quality_by_dataset_arm.RealWorldQA.hawk_entropy_facility20.observed_only_score_percent"
+    },
+    "eadp20": {
+      "n_expected": 765,
+      "n_observed": 765,
+      "correct": 469,
+      "accuracy_percent": 61.30718954248366,
+      "record_status_counts": {
+        "complete": 765
+      },
+      "empty": 0,
+      "truncated": 0,
+      "stopped_on_eos": 765,
+      "paired": {
+        "full": {
+          "n": 765,
+          "repairs": 31,
+          "harms": 89,
+          "ties": 645,
+          "delta_pp": -7.5816993464052285
+        },
+        "hawk20": {
+          "n": 765,
+          "repairs": 56,
+          "harms": 86,
+          "ties": 623,
+          "delta_pp": -3.9215686274509802
+        }
+      },
+      "source_report_key": "quality.quality_by_dataset_arm.RealWorldQA.eadp20.observed_only_score_percent"
+    },
+    "rres20": {
+      "n_expected": 765,
+      "n_observed": 765,
+      "correct": 496,
+      "accuracy_percent": 64.83660130718954,
+      "record_status_counts": {
+        "complete": 765
+      },
+      "empty": 0,
+      "truncated": 0,
+      "stopped_on_eos": 765,
+      "paired": {
+        "full": {
+          "n": 765,
+          "repairs": 35,
+          "harms": 66,
+          "ties": 664,
+          "delta_pp": -4.052287581699346
+        },
+        "hawk20": {
+          "n": 765,
+          "repairs": 63,
+          "harms": 66,
+          "ties": 636,
+          "delta_pp": -0.39215686274509803
+        }
+      },
+      "source_report_key": "quality.quality_by_dataset_arm.RealWorldQA.rres20.observed_only_score_percent"
+    }
+  },
+  "fixed_costs": {
+    "TextVQA_VAL": {
+      "full": {
+        "1": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1283.152461051941,
+            "first_token_ms": 1282.6252933591604,
+            "generated_tokens": 1.0,
+            "actual_keep_tokens": 1315.5,
+            "stage_ms:vision_encoder": 912.2237548828125,
+            "peak_allocated_bytes": 17116470784.0,
+            "stage_ms:pruning_total": 0.4052640050649643,
+            "outer_wall_ms": 1291.3315761834383,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1281.3527584075928,
+            "initial_visual_tokens": 1315.5
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1283.152461051941,
+              "min": 1261.3818161189556,
+              "max": 1309.042114764452
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1282.6252933591604,
+              "min": 1261.0416393727064,
+              "max": 1308.4050584584475
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 1.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 1315.5,
+              "min": 1302.0,
+              "max": 1344.0
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 912.2237548828125,
+              "min": 886.42236328125,
+              "max": 938.8165283203125
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 17116470784.0,
+              "min": 17111421952.0,
+              "max": 17126960128.0
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 0.4052640050649643,
+              "min": 0.4007999897003174,
+              "max": 0.4373120069503784
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1291.3315761834383,
+              "min": 1271.110763773322,
+              "max": 1312.3335428535938
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1281.3527584075928,
+              "min": 1259.8941586911678,
+              "max": 1306.4601719379425
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1315.5,
+              "min": 1302.0,
+              "max": 1344.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.TextVQA_VAL.full.1.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts."
+        },
+        "16": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1891.374034807086,
+            "first_token_ms": 1292.9354906082153,
+            "generated_tokens": 16.0,
+            "actual_keep_tokens": 1315.5,
+            "stage_ms:vision_encoder": 922.4089660644531,
+            "peak_allocated_bytes": 17116470784.0,
+            "stage_ms:pruning_total": 0.4047679901123047,
+            "outer_wall_ms": 1894.772594794631,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1291.5777629241347,
+            "initial_visual_tokens": 1315.5
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1891.374034807086,
+              "min": 1864.3332999199629,
+              "max": 1912.0605885982513
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1292.9354906082153,
+              "min": 1268.1468594819307,
+              "max": 1316.7891167104244
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 16.0,
+              "min": 16.0,
+              "max": 16.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 1315.5,
+              "min": 1302.0,
+              "max": 1344.0
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 922.4089660644531,
+              "min": 905.1320190429688,
+              "max": 949.5081176757812
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 17116470784.0,
+              "min": 17111421952.0,
+              "max": 17126960128.0
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 0.4047679901123047,
+              "min": 0.3900800049304962,
+              "max": 0.6991360187530518
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1894.772594794631,
+              "min": 1867.7009642124176,
+              "max": 1915.5368395149708
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1291.5777629241347,
+              "min": 1267.0751363039017,
+              "max": 1315.5658151954412
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1315.5,
+              "min": 1302.0,
+              "max": 1344.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.TextVQA_VAL.full.16.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts."
+        }
+      },
+      "hawk20": {
+        "1": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1107.0902924984694,
+            "first_token_ms": 1106.5224958583713,
+            "generated_tokens": 1.0,
+            "actual_keep_tokens": 263.5,
+            "stage_ms:topk_selection": 0.7737120091915131,
+            "stage_ms:vision_encoder": 907.7191772460938,
+            "peak_allocated_bytes": 16875630592.0,
+            "stage_ms:hawk_score": 0.9983999729156494,
+            "stage_ms:pruning_total": 4.5328638553619385,
+            "outer_wall_ms": 1110.5980901047587,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1105.1757000386715,
+            "initial_visual_tokens": 1315.5
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1107.0902924984694,
+              "min": 1063.2104240357876,
+              "max": 1127.230266109109
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1106.5224958583713,
+              "min": 1062.6994017511606,
+              "max": 1126.6890186816454
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 1.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 263.5,
+              "min": 261.0,
+              "max": 269.0
+            },
+            "stage_ms:topk_selection": {
+              "n": 8,
+              "median": 0.7737120091915131,
+              "min": 0.7720959782600403,
+              "max": 0.9768959879875183
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 907.7191772460938,
+              "min": 865.3086547851562,
+              "max": 938.5135498046875
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16875630592.0,
+              "min": 16871774720.0,
+              "max": 16884090368.0
+            },
+            "stage_ms:hawk_score": {
+              "n": 8,
+              "median": 0.9983999729156494,
+              "min": 0.7628800272941589,
+              "max": 1.0024960041046143
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 4.5328638553619385,
+              "min": 4.200255870819092,
+              "max": 4.996319770812988
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1110.5980901047587,
+              "min": 1066.8049026280642,
+              "max": 1130.1445476710796
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1105.1757000386715,
+              "min": 1061.308404430747,
+              "max": 1125.3257896751165
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1315.5,
+              "min": 1302.0,
+              "max": 1344.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.TextVQA_VAL.hawk20.1.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.1597494834717654,
+            "min": 1.1237447143260446,
+            "max": 1.219723444055278
+          }
+        },
+        "16": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1650.2784797921777,
+            "first_token_ms": 1092.9736783728004,
+            "generated_tokens": 16.0,
+            "actual_keep_tokens": 263.5,
+            "stage_ms:topk_selection": 0.7731199860572815,
+            "stage_ms:vision_encoder": 908.1692199707031,
+            "peak_allocated_bytes": 16875630592.0,
+            "stage_ms:hawk_score": 0.9965119957923889,
+            "stage_ms:pruning_total": 4.3097920417785645,
+            "outer_wall_ms": 1654.0097203105688,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1091.6791204363108,
+            "initial_visual_tokens": 1315.5
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1650.2784797921777,
+              "min": 1609.2669013887644,
+              "max": 1703.9120476692915
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1092.9736783728004,
+              "min": 1046.3999770581722,
+              "max": 1138.9009337872267
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 16.0,
+              "min": 16.0,
+              "max": 16.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 263.5,
+              "min": 261.0,
+              "max": 269.0
+            },
+            "stage_ms:topk_selection": {
+              "n": 8,
+              "median": 0.7731199860572815,
+              "min": 0.6297600269317627,
+              "max": 0.7741439938545227
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 908.1692199707031,
+              "min": 857.9205322265625,
+              "max": 945.6455688476562
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16875630592.0,
+              "min": 16871774720.0,
+              "max": 16884090368.0
+            },
+            "stage_ms:hawk_score": {
+              "n": 8,
+              "median": 0.9965119957923889,
+              "min": 0.7557119727134705,
+              "max": 1.0014079809188843
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 4.3097920417785645,
+              "min": 4.177216053009033,
+              "max": 4.485983848571777
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1654.0097203105688,
+              "min": 1612.7697918564081,
+              "max": 1707.6380047947168
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1091.6791204363108,
+              "min": 1045.1665986329317,
+              "max": 1137.4304462224245
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1315.5,
+              "min": 1302.0,
+              "max": 1344.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.TextVQA_VAL.hawk20.16.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.1390828651396134,
+            "min": 1.1087927450686643,
+            "max": 1.1791299706614682
+          }
+        }
+      },
+      "hawk_entropy20": {
+        "1": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1114.5689357072115,
+            "stage_ms:entropy_auxiliary": 0.9770559966564178,
+            "generated_tokens": 1.0,
+            "first_token_ms": 1114.2404954880476,
+            "actual_keep_tokens": 263.5,
+            "stage_ms:topk_selection": 0.7731199860572815,
+            "stage_ms:vision_encoder": 922.3956604003906,
+            "peak_allocated_bytes": 16875630592.0,
+            "stage_ms:hawk_score": 1.0153759717941284,
+            "stage_ms:pruning_total": 6.8572001457214355,
+            "outer_wall_ms": 1119.459355250001,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1113.0803301930428,
+            "initial_visual_tokens": 1315.5
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1114.5689357072115,
+              "min": 1098.4528791159391,
+              "max": 1135.6172058731318
+            },
+            "stage_ms:entropy_auxiliary": {
+              "n": 8,
+              "median": 0.9770559966564178,
+              "min": 0.8563519716262817,
+              "max": 0.9958720207214355
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 1.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1114.2404954880476,
+              "min": 1097.973421216011,
+              "max": 1135.0161097943783
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 263.5,
+              "min": 261.0,
+              "max": 269.0
+            },
+            "stage_ms:topk_selection": {
+              "n": 8,
+              "median": 0.7731199860572815,
+              "min": 0.7720959782600403,
+              "max": 1.0024960041046143
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 922.3956604003906,
+              "min": 905.1627807617188,
+              "max": 948.242431640625
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16875630592.0,
+              "min": 16871774720.0,
+              "max": 16884090368.0
+            },
+            "stage_ms:hawk_score": {
+              "n": 8,
+              "median": 1.0153759717941284,
+              "min": 1.0096640586853027,
+              "max": 1.106943964958191
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 6.8572001457214355,
+              "min": 6.628511905670166,
+              "max": 7.324831962585449
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1119.459355250001,
+              "min": 1101.7625220119953,
+              "max": 1140.7054960727692
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1113.0803301930428,
+              "min": 1096.819695085287,
+              "max": 1132.7884383499622
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1315.5,
+              "min": 1302.0,
+              "max": 1344.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.TextVQA_VAL.hawk_entropy20.1.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.1541330094573317,
+            "min": 1.1272818113250898,
+            "max": 1.170868888186082
+          }
+        },
+        "16": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1683.7261132895947,
+            "stage_ms:entropy_auxiliary": 0.9764319956302643,
+            "generated_tokens": 16.0,
+            "first_token_ms": 1129.6809427440166,
+            "actual_keep_tokens": 263.5,
+            "stage_ms:topk_selection": 0.7721119821071625,
+            "stage_ms:vision_encoder": 933.3529663085938,
+            "peak_allocated_bytes": 16875630592.0,
+            "stage_ms:hawk_score": 1.0147839784622192,
+            "stage_ms:pruning_total": 6.82697606086731,
+            "outer_wall_ms": 1688.9718435704708,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1128.2963221892715,
+            "initial_visual_tokens": 1315.5
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1683.7261132895947,
+              "min": 1666.4192769676447,
+              "max": 1712.0776232331991
+            },
+            "stage_ms:entropy_auxiliary": {
+              "n": 8,
+              "median": 0.9764319956302643,
+              "min": 0.9647039771080017,
+              "max": 1.195680022239685
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 16.0,
+              "min": 16.0,
+              "max": 16.0
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1129.6809427440166,
+              "min": 1099.8304318636656,
+              "max": 1152.3464247584343
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 263.5,
+              "min": 261.0,
+              "max": 269.0
+            },
+            "stage_ms:topk_selection": {
+              "n": 8,
+              "median": 0.7721119821071625,
+              "min": 0.7659519910812378,
+              "max": 0.8857600092887878
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 933.3529663085938,
+              "min": 904.4879150390625,
+              "max": 958.9055786132812
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16875630592.0,
+              "min": 16871774720.0,
+              "max": 16884090368.0
+            },
+            "stage_ms:hawk_score": {
+              "n": 8,
+              "median": 1.0147839784622192,
+              "min": 1.0004479885101318,
+              "max": 1.0178560018539429
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 6.82697606086731,
+              "min": 6.61187219619751,
+              "max": 7.130879878997803
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1688.9718435704708,
+              "min": 1670.2278964221478,
+              "max": 1715.5534997582436
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1128.2963221892715,
+              "min": 1098.0135258287191,
+              "max": 1151.1599514633417
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1315.5,
+              "min": 1302.0,
+              "max": 1344.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.TextVQA_VAL.hawk_entropy20.16.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.1204408071846976,
+            "min": 1.1105865257495888,
+            "max": 1.133915815744073
+          }
+        }
+      },
+      "hawk_facility20": {
+        "1": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1183.5664315149188,
+            "first_token_ms": 1182.985331863165,
+            "generated_tokens": 1.0,
+            "actual_keep_tokens": 263.5,
+            "stage_ms:facility_selection": 88.3947525024414,
+            "stage_ms:vision_encoder": 905.2933044433594,
+            "peak_allocated_bytes": 16875630592.0,
+            "stage_ms:hawk_score": 0.9954720139503479,
+            "stage_ms:facility_weight_transform": 1.1273760199546814,
+            "stage_ms:pruning_total": 95.08939361572266,
+            "stage_ms:visual_similarity": 1.0070880055427551,
+            "outer_wall_ms": 1186.6508731618524,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1181.686614640057,
+            "initial_visual_tokens": 1315.5
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1183.5664315149188,
+              "min": 1153.1227603554726,
+              "max": 1224.5478481054306
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1182.985331863165,
+              "min": 1152.6363603770733,
+              "max": 1223.9496428519487
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 1.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 263.5,
+              "min": 261.0,
+              "max": 269.0
+            },
+            "stage_ms:facility_selection": {
+              "n": 8,
+              "median": 88.3947525024414,
+              "min": 86.00064086914062,
+              "max": 91.14521789550781
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 905.2933044433594,
+              "min": 873.4351196289062,
+              "max": 947.736572265625
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16875630592.0,
+              "min": 16871774720.0,
+              "max": 16884090368.0
+            },
+            "stage_ms:hawk_score": {
+              "n": 8,
+              "median": 0.9954720139503479,
+              "min": 0.9932799935340881,
+              "max": 1.001471996307373
+            },
+            "stage_ms:facility_weight_transform": {
+              "n": 8,
+              "median": 1.1273760199546814,
+              "min": 1.125216007232666,
+              "max": 1.3321280479431152
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 95.08939361572266,
+              "min": 93.36003112792969,
+              "max": 98.6883544921875
+            },
+            "stage_ms:visual_similarity": {
+              "n": 8,
+              "median": 1.0070880055427551,
+              "min": 1.0041600465774536,
+              "max": 1.0611519813537598
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1186.6508731618524,
+              "min": 1156.4916446805,
+              "max": 1227.9102187603712
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1181.686614640057,
+              "min": 1151.4895390719175,
+              "max": 1222.7965462952852
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1315.5,
+              "min": 1302.0,
+              "max": 1344.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.TextVQA_VAL.hawk_facility20.1.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.0789108166368364,
+            "min": 1.0306964846514912,
+            "max": 1.133248123106756
+          }
+        },
+        "16": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1754.3302224949002,
+            "first_token_ms": 1193.959280848503,
+            "generated_tokens": 16.0,
+            "actual_keep_tokens": 263.5,
+            "stage_ms:facility_selection": 87.0462875366211,
+            "stage_ms:vision_encoder": 909.138427734375,
+            "peak_allocated_bytes": 16875630592.0,
+            "stage_ms:hawk_score": 0.9983999729156494,
+            "stage_ms:facility_weight_transform": 1.1280480027198792,
+            "stage_ms:pruning_total": 94.57155227661133,
+            "stage_ms:visual_similarity": 1.007311999797821,
+            "outer_wall_ms": 1758.1850048154593,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1192.6877778023481,
+            "initial_visual_tokens": 1315.5
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1754.3302224949002,
+              "min": 1712.8436509519815,
+              "max": 1779.3262917548418
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1193.959280848503,
+              "min": 1149.0330900996923,
+              "max": 1221.370778977871
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 16.0,
+              "min": 16.0,
+              "max": 16.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 263.5,
+              "min": 261.0,
+              "max": 269.0
+            },
+            "stage_ms:facility_selection": {
+              "n": 8,
+              "median": 87.0462875366211,
+              "min": 85.10566711425781,
+              "max": 88.83097839355469
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 909.138427734375,
+              "min": 868.5895385742188,
+              "max": 941.8639526367188
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16875630592.0,
+              "min": 16871774720.0,
+              "max": 16884090368.0
+            },
+            "stage_ms:hawk_score": {
+              "n": 8,
+              "median": 0.9983999729156494,
+              "min": 0.9953280091285706,
+              "max": 1.1847679615020752
+            },
+            "stage_ms:facility_weight_transform": {
+              "n": 8,
+              "median": 1.1280480027198792,
+              "min": 1.1218880414962769,
+              "max": 1.322975993156433
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 94.57155227661133,
+              "min": 92.24713897705078,
+              "max": 96.68077087402344
+            },
+            "stage_ms:visual_similarity": {
+              "n": 8,
+              "median": 1.007311999797821,
+              "min": 0.9971519708633423,
+              "max": 1.1037119626998901
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1758.1850048154593,
+              "min": 1716.272858902812,
+              "max": 1782.9473167657852
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1192.6877778023481,
+              "min": 1147.8949673473835,
+              "max": 1219.9897430837154
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1315.5,
+              "min": 1302.0,
+              "max": 1344.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.TextVQA_VAL.hawk_facility20.16.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.0716267476230041,
+            "min": 1.066697119872248,
+            "max": 1.0995175414187357
+          }
+        }
+      },
+      "hawk_entropy_facility20": {
+        "1": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1195.984902791679,
+            "stage_ms:entropy_auxiliary": 0.9764959812164307,
+            "generated_tokens": 1.0,
+            "first_token_ms": 1195.456050336361,
+            "actual_keep_tokens": 263.5,
+            "stage_ms:facility_selection": 88.38912200927734,
+            "stage_ms:vision_encoder": 908.6889038085938,
+            "peak_allocated_bytes": 16875630592.0,
+            "stage_ms:hawk_score": 1.0132479667663574,
+            "stage_ms:facility_weight_transform": 1.1275039911270142,
+            "stage_ms:pruning_total": 97.59760284423828,
+            "stage_ms:visual_similarity": 1.0067359805107117,
+            "outer_wall_ms": 1199.6868420392275,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1194.026179611683,
+            "initial_visual_tokens": 1315.5
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1195.984902791679,
+              "min": 1170.95678858459,
+              "max": 1228.6628987640142
+            },
+            "stage_ms:entropy_auxiliary": {
+              "n": 8,
+              "median": 0.9764959812164307,
+              "min": 0.7837439775466919,
+              "max": 0.9924799799919128
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 1.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1195.456050336361,
+              "min": 1170.4674307256937,
+              "max": 1228.1805705279112
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 263.5,
+              "min": 261.0,
+              "max": 269.0
+            },
+            "stage_ms:facility_selection": {
+              "n": 8,
+              "median": 88.38912200927734,
+              "min": 86.88742065429688,
+              "max": 90.93939208984375
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 908.6889038085938,
+              "min": 889.7259521484375,
+              "max": 941.8189086914062
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16875630592.0,
+              "min": 16871774720.0,
+              "max": 16884090368.0
+            },
+            "stage_ms:hawk_score": {
+              "n": 8,
+              "median": 1.0132479667663574,
+              "min": 1.0086400508880615,
+              "max": 1.026047945022583
+            },
+            "stage_ms:facility_weight_transform": {
+              "n": 8,
+              "median": 1.1275039911270142,
+              "min": 1.1230720281600952,
+              "max": 1.1308480501174927
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 97.59760284423828,
+              "min": 93.65206146240234,
+              "max": 100.7212142944336
+            },
+            "stage_ms:visual_similarity": {
+              "n": 8,
+              "median": 1.0067359805107117,
+              "min": 0.8748480081558228,
+              "max": 1.0705920457839966
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1199.6868420392275,
+              "min": 1174.1815898567438,
+              "max": 1232.8435592353344
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1194.026179611683,
+              "min": 1169.351415708661,
+              "max": 1227.0514592528343
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1315.5,
+              "min": 1302.0,
+              "max": 1344.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.TextVQA_VAL.hawk_entropy_facility20.1.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.072882919919799,
+            "min": 1.0281556940968806,
+            "max": 1.0914916012809004
+          }
+        },
+        "16": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1759.3035865575075,
+            "stage_ms:entropy_auxiliary": 0.9735040068626404,
+            "generated_tokens": 16.0,
+            "first_token_ms": 1198.3106695115566,
+            "actual_keep_tokens": 263.5,
+            "stage_ms:facility_selection": 87.03283309936523,
+            "stage_ms:vision_encoder": 909.4256591796875,
+            "peak_allocated_bytes": 16875630592.0,
+            "stage_ms:hawk_score": 1.0096640586853027,
+            "stage_ms:facility_weight_transform": 1.1253600120544434,
+            "stage_ms:pruning_total": 95.3775863647461,
+            "stage_ms:visual_similarity": 1.0149760246276855,
+            "outer_wall_ms": 1763.0050852894783,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1197.0407767221332,
+            "initial_visual_tokens": 1315.5
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1759.3035865575075,
+              "min": 1740.2830496430397,
+              "max": 1779.2948707938194
+            },
+            "stage_ms:entropy_auxiliary": {
+              "n": 8,
+              "median": 0.9735040068626404,
+              "min": 0.9683840274810791,
+              "max": 0.9927999973297119
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 16.0,
+              "min": 16.0,
+              "max": 16.0
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1198.3106695115566,
+              "min": 1173.5037006437778,
+              "max": 1209.807612001896
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 263.5,
+              "min": 261.0,
+              "max": 269.0
+            },
+            "stage_ms:facility_selection": {
+              "n": 8,
+              "median": 87.03283309936523,
+              "min": 82.28761291503906,
+              "max": 90.3219223022461
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 909.4256591796875,
+              "min": 891.3602294921875,
+              "max": 923.7288818359375
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16875630592.0,
+              "min": 16871774720.0,
+              "max": 16884090368.0
+            },
+            "stage_ms:hawk_score": {
+              "n": 8,
+              "median": 1.0096640586853027,
+              "min": 0.7854080200195312,
+              "max": 1.0158079862594604
+            },
+            "stage_ms:facility_weight_transform": {
+              "n": 8,
+              "median": 1.1253600120544434,
+              "min": 1.1189759969711304,
+              "max": 1.129696011543274
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 95.3775863647461,
+              "min": 91.54300689697266,
+              "max": 99.65023803710938
+            },
+            "stage_ms:visual_similarity": {
+              "n": 8,
+              "median": 1.0149760246276855,
+              "min": 0.9987840056419373,
+              "max": 1.0694400072097778
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1763.0050852894783,
+              "min": 1743.5466591268778,
+              "max": 1782.8136924654245
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1197.0407767221332,
+              "min": 1170.5666854977608,
+              "max": 1208.417447283864
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1315.5,
+              "min": 1302.0,
+              "max": 1344.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.TextVQA_VAL.hawk_entropy_facility20.16.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.0744130744204832,
+            "min": 1.0681971033470536,
+            "max": 1.0783144227943369
+          }
+        }
+      },
+      "eadp20": {
+        "1": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1199.7282281517982,
+            "first_token_ms": 1199.1835795342922,
+            "generated_tokens": 1.0,
+            "actual_keep_tokens": 263.5,
+            "stage_ms:eadp_text_embeddings": 0.6056959927082062,
+            "stage_ms:facility_selection": 88.54681777954102,
+            "stage_ms:vision_encoder": 922.9219360351562,
+            "peak_allocated_bytes": 16875756544.0,
+            "stage_ms:eadp_importance": 1.328656017780304,
+            "stage_ms:pruning_total": 92.34048080444336,
+            "stage_ms:visual_similarity": 0.8760319948196411,
+            "outer_wall_ms": 1203.5066913813353,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1197.6945018395782,
+            "initial_visual_tokens": 1315.5
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1199.7282281517982,
+              "min": 1179.7631178051233,
+              "max": 1223.2595272362232
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1199.1835795342922,
+              "min": 1179.2612951248884,
+              "max": 1222.7572705596685
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 1.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 263.5,
+              "min": 261.0,
+              "max": 269.0
+            },
+            "stage_ms:eadp_text_embeddings": {
+              "n": 8,
+              "median": 0.6056959927082062,
+              "min": 0.5928959846496582,
+              "max": 0.6705920100212097
+            },
+            "stage_ms:facility_selection": {
+              "n": 8,
+              "median": 88.54681777954102,
+              "min": 68.8373794555664,
+              "max": 92.17842864990234
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 922.9219360351562,
+              "min": 903.0021362304688,
+              "max": 942.0718383789062
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16875756544.0,
+              "min": 16871897088.0,
+              "max": 16884198400.0
+            },
+            "stage_ms:eadp_importance": {
+              "n": 8,
+              "median": 1.328656017780304,
+              "min": 1.2906559705734253,
+              "max": 1.5462720394134521
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 92.34048080444336,
+              "min": 72.15430450439453,
+              "max": 95.90707397460938
+            },
+            "stage_ms:visual_similarity": {
+              "n": 8,
+              "median": 0.8760319948196411,
+              "min": 0.8447999954223633,
+              "max": 1.0721280574798584
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1203.5066913813353,
+              "min": 1183.251639828086,
+              "max": 1226.6920637339354
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1197.6945018395782,
+              "min": 1178.113454952836,
+              "max": 1221.6053437441587
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1315.5,
+              "min": 1302.0,
+              "max": 1344.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.TextVQA_VAL.eadp20.1.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.0695345033886798,
+            "min": 1.0554984757388677,
+            "max": 1.0804459701502185
+          }
+        },
+        "16": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1756.9481618702412,
+            "first_token_ms": 1194.097589701414,
+            "generated_tokens": 16.0,
+            "actual_keep_tokens": 263.5,
+            "stage_ms:eadp_text_embeddings": 0.6517760157585144,
+            "stage_ms:facility_selection": 86.59097671508789,
+            "stage_ms:vision_encoder": 911.705078125,
+            "peak_allocated_bytes": 16875756544.0,
+            "stage_ms:eadp_importance": 1.3250880241394043,
+            "stage_ms:pruning_total": 90.20412826538086,
+            "stage_ms:visual_similarity": 0.8469760119915009,
+            "outer_wall_ms": 1760.4720871895552,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1192.9555740207434,
+            "initial_visual_tokens": 1315.5
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1756.9481618702412,
+              "min": 1691.6294749826193,
+              "max": 1778.4602995961905
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1194.097589701414,
+              "min": 1130.4186675697565,
+              "max": 1215.7939225435257
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 16.0,
+              "min": 16.0,
+              "max": 16.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 263.5,
+              "min": 261.0,
+              "max": 269.0
+            },
+            "stage_ms:eadp_text_embeddings": {
+              "n": 8,
+              "median": 0.6517760157585144,
+              "min": 0.5703679919242859,
+              "max": 1.1079679727554321
+            },
+            "stage_ms:facility_selection": {
+              "n": 8,
+              "median": 86.59097671508789,
+              "min": 83.18156433105469,
+              "max": 89.57545471191406
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 911.705078125,
+              "min": 851.7232666015625,
+              "max": 941.4840698242188
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16875756544.0,
+              "min": 16871897088.0,
+              "max": 16884198400.0
+            },
+            "stage_ms:eadp_importance": {
+              "n": 8,
+              "median": 1.3250880241394043,
+              "min": 1.234879970550537,
+              "max": 1.3525760173797607
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 90.20412826538086,
+              "min": 86.40259552001953,
+              "max": 93.16960144042969
+            },
+            "stage_ms:visual_similarity": {
+              "n": 8,
+              "median": 0.8469760119915009,
+              "min": 0.8427519798278809,
+              "max": 0.9379839897155762
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1760.4720871895552,
+              "min": 1695.2007804065943,
+              "max": 1781.7782517522573
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1192.9555740207434,
+              "min": 1129.19195368886,
+              "max": 1214.6516982465982
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1315.5,
+              "min": 1302.0,
+              "max": 1344.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.TextVQA_VAL.eadp20.16.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.0825515085045718,
+            "min": 1.057649391845876,
+            "max": 1.1133062338895248
+          }
+        }
+      },
+      "rres20": {
+        "1": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 269.3055681884289,
+            "first_token_ms": 268.88801250606775,
+            "generated_tokens": 1.0,
+            "actual_keep_tokens": 247.0,
+            "stage_ms:vision_encoder": 167.0154266357422,
+            "peak_allocated_bytes": 16706717696.0,
+            "stage_ms:pruning_total": 0.40667200088500977,
+            "outer_wall_ms": 272.76705019176006,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 267.76724588125944,
+            "initial_visual_tokens": 247.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 269.3055681884289,
+              "min": 264.95250687003136,
+              "max": 271.40079252421856
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 268.88801250606775,
+              "min": 264.43410106003284,
+              "max": 270.80705016851425
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 1.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 247.0,
+              "min": 234.0,
+              "max": 252.0
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 167.0154266357422,
+              "min": 165.5715789794922,
+              "max": 173.3765106201172
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16706717696.0,
+              "min": 16701773824.0,
+              "max": 16708257280.0
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 0.40667200088500977,
+              "min": 0.39561599493026733,
+              "max": 0.41228801012039185
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 272.76705019176006,
+              "min": 268.6534970998764,
+              "max": 274.501983076334
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 267.76724588125944,
+              "min": 263.07008415460587,
+              "max": 269.80309188365936
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 247.0,
+              "min": 234.0,
+              "max": 252.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.TextVQA_VAL.rres20.1.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 4.76031562191528,
+            "min": 4.655396972221677,
+            "max": 4.894547688867654
+          }
+        },
+        "16": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 830.042933113873,
+            "first_token_ms": 267.4257215112448,
+            "generated_tokens": 16.0,
+            "actual_keep_tokens": 247.0,
+            "stage_ms:vision_encoder": 166.99844360351562,
+            "peak_allocated_bytes": 16706717696.0,
+            "stage_ms:pruning_total": 0.4076479971408844,
+            "outer_wall_ms": 833.5707867518067,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 266.35625027120113,
+            "initial_visual_tokens": 247.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 830.042933113873,
+              "min": 818.6030853539705,
+              "max": 835.2943565696478
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 267.4257215112448,
+              "min": 262.4714635312557,
+              "max": 271.6548126190901
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 16.0,
+              "min": 16.0,
+              "max": 16.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 247.0,
+              "min": 234.0,
+              "max": 252.0
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 166.99844360351562,
+              "min": 164.52505493164062,
+              "max": 171.325439453125
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16706717696.0,
+              "min": 16701773824.0,
+              "max": 16708257280.0
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 0.4076479971408844,
+              "min": 0.3986879885196686,
+              "max": 0.4582720100879669
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 833.5707867518067,
+              "min": 821.7805195599794,
+              "max": 838.8074226677418
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 266.35625027120113,
+              "min": 261.46839559078217,
+              "max": 270.51141299307346
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 247.0,
+              "min": 234.0,
+              "max": 252.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.TextVQA_VAL.rres20.16.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 2.284078267621971,
+            "min": 2.2556691188806046,
+            "max": 2.2890859653962257
+          }
+        }
+      }
+    },
+    "ChartQA_TEST": {
+      "full": {
+        "1": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1252.5184014812112,
+            "first_token_ms": 1252.0928820595145,
+            "generated_tokens": 1.0,
+            "actual_keep_tokens": 1290.0,
+            "stage_ms:vision_encoder": 894.8284912109375,
+            "peak_allocated_bytes": 17108984320.0,
+            "stage_ms:pruning_total": 0.4098080098628998,
+            "outer_wall_ms": 1255.781488493085,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1250.8662631735206,
+            "initial_visual_tokens": 1290.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1252.5184014812112,
+              "min": 1201.0468933731318,
+              "max": 1290.01772031188
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1252.0928820595145,
+              "min": 1200.577300041914,
+              "max": 1289.4976362586021
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 1.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 1290.0,
+              "min": 1290.0,
+              "max": 1290.0
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 894.8284912109375,
+              "min": 837.7507934570312,
+              "max": 931.8101806640625
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 17108984320.0,
+              "min": 17107141120.0,
+              "max": 17111564800.0
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 0.4098080098628998,
+              "min": 0.39900800585746765,
+              "max": 0.5070080161094666
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1255.781488493085,
+              "min": 1205.4191939532757,
+              "max": 1293.2481616735458
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1250.8662631735206,
+              "min": 1198.8472416996956,
+              "max": 1288.217319175601
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1290.0,
+              "min": 1290.0,
+              "max": 1290.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.ChartQA_TEST.full.1.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts."
+        },
+        "16": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1865.6620271503925,
+            "first_token_ms": 1267.411783337593,
+            "generated_tokens": 16.0,
+            "actual_keep_tokens": 1290.0,
+            "stage_ms:vision_encoder": 909.6161499023438,
+            "peak_allocated_bytes": 17108984320.0,
+            "stage_ms:pruning_total": 0.4043840020895004,
+            "outer_wall_ms": 1868.8814518973231,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1266.2735115736723,
+            "initial_visual_tokens": 1290.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1865.6620271503925,
+              "min": 1824.6937207877636,
+              "max": 1876.1127088218927
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1267.411783337593,
+              "min": 1235.6060557067394,
+              "max": 1280.9297777712345
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 16.0,
+              "min": 16.0,
+              "max": 16.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 1290.0,
+              "min": 1290.0,
+              "max": 1290.0
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 909.6161499023438,
+              "min": 885.0677490234375,
+              "max": 919.6400756835938
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 17108984320.0,
+              "min": 17107141120.0,
+              "max": 17111564800.0
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 0.4043840020895004,
+              "min": 0.39897599816322327,
+              "max": 0.4525440037250519
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1868.8814518973231,
+              "min": 1828.1768821179867,
+              "max": 1879.3149422854185
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1266.2735115736723,
+              "min": 1234.374174848199,
+              "max": 1279.7078229486942
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1290.0,
+              "min": 1290.0,
+              "max": 1290.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.ChartQA_TEST.full.16.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts."
+        }
+      },
+      "hawk20": {
+        "1": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1078.4674743190408,
+            "first_token_ms": 1077.9450284317136,
+            "generated_tokens": 1.0,
+            "actual_keep_tokens": 258.0,
+            "stage_ms:topk_selection": 0.7731199860572815,
+            "stage_ms:vision_encoder": 893.1235961914062,
+            "peak_allocated_bytes": 16869250048.0,
+            "stage_ms:hawk_score": 0.9974880218505859,
+            "stage_ms:pruning_total": 4.43780779838562,
+            "outer_wall_ms": 1082.4992386624217,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1076.5079036355019,
+            "initial_visual_tokens": 1290.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1078.4674743190408,
+              "min": 1048.810500651598,
+              "max": 1116.2630263715982
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1077.9450284317136,
+              "min": 1048.3167003840208,
+              "max": 1115.7401483505964
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 1.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 258.0,
+              "min": 258.0,
+              "max": 258.0
+            },
+            "stage_ms:topk_selection": {
+              "n": 8,
+              "median": 0.7731199860572815,
+              "min": 0.7710719704627991,
+              "max": 1.092736005783081
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 893.1235961914062,
+              "min": 868.6171875,
+              "max": 928.62158203125
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16869250048.0,
+              "min": 16869214208.0,
+              "max": 16869300224.0
+            },
+            "stage_ms:hawk_score": {
+              "n": 8,
+              "median": 0.9974880218505859,
+              "min": 0.7689599990844727,
+              "max": 1.082368016242981
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 4.43780779838562,
+              "min": 4.162720203399658,
+              "max": 4.674272060394287
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1082.4992386624217,
+              "min": 1052.6738800108433,
+              "max": 1119.8772434145212
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1076.5079036355019,
+              "min": 1047.0901168882847,
+              "max": 1114.2548080533743
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1290.0,
+              "min": 1290.0,
+              "max": 1290.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.ChartQA_TEST.hawk20.1.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.1647317303672198,
+            "min": 1.0987984375102484,
+            "max": 1.2136664589681834
+          }
+        },
+        "16": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1643.2128949090838,
+            "first_token_ms": 1083.5473090410233,
+            "generated_tokens": 16.0,
+            "actual_keep_tokens": 258.0,
+            "stage_ms:topk_selection": 0.7720959782600403,
+            "stage_ms:vision_encoder": 896.3276672363281,
+            "peak_allocated_bytes": 16869250048.0,
+            "stage_ms:hawk_score": 0.9958400130271912,
+            "stage_ms:pruning_total": 4.419008016586304,
+            "outer_wall_ms": 1646.8107588589191,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1082.2747182101011,
+            "initial_visual_tokens": 1290.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1643.2128949090838,
+              "min": 1623.0735145509243,
+              "max": 1662.053469568491
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1083.5473090410233,
+              "min": 1059.2345427721739,
+              "max": 1100.9606570005417
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 16.0,
+              "min": 16.0,
+              "max": 16.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 258.0,
+              "min": 258.0,
+              "max": 258.0
+            },
+            "stage_ms:topk_selection": {
+              "n": 8,
+              "median": 0.7720959782600403,
+              "min": 0.7710719704627991,
+              "max": 0.7741439938545227
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 896.3276672363281,
+              "min": 871.9779663085938,
+              "max": 921.46484375
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16869250048.0,
+              "min": 16869214208.0,
+              "max": 16869300224.0
+            },
+            "stage_ms:hawk_score": {
+              "n": 8,
+              "median": 0.9958400130271912,
+              "min": 0.8837119936943054,
+              "max": 1.001471996307373
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 4.419008016586304,
+              "min": 4.160863876342773,
+              "max": 4.4852800369262695
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1646.8107588589191,
+              "min": 1626.8947273492813,
+              "max": 1665.7780595123768
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1082.2747182101011,
+              "min": 1058.0875165760517,
+              "max": 1099.614417180419
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1290.0,
+              "min": 1290.0,
+              "max": 1290.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.ChartQA_TEST.hawk20.16.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.1314727847987884,
+            "min": 1.1105484607999085,
+            "max": 1.151175432272873
+          }
+        }
+      },
+      "hawk_entropy20": {
+        "1": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1082.2780635207891,
+            "stage_ms:entropy_auxiliary": 0.9896160066127777,
+            "generated_tokens": 1.0,
+            "first_token_ms": 1081.682269461453,
+            "actual_keep_tokens": 258.0,
+            "stage_ms:topk_selection": 0.7720959782600403,
+            "stage_ms:vision_encoder": 886.9063720703125,
+            "peak_allocated_bytes": 16869250048.0,
+            "stage_ms:hawk_score": 1.018880009651184,
+            "stage_ms:pruning_total": 6.7495200634002686,
+            "outer_wall_ms": 1087.5848261639476,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1080.1328141242266,
+            "initial_visual_tokens": 1290.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1082.2780635207891,
+              "min": 1030.7710319757462,
+              "max": 1098.7866539508104
+            },
+            "stage_ms:entropy_auxiliary": {
+              "n": 8,
+              "median": 0.9896160066127777,
+              "min": 0.9762560129165649,
+              "max": 1.206015944480896
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 1.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1081.682269461453,
+              "min": 1030.2056074142456,
+              "max": 1098.1908701360226
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 258.0,
+              "min": 258.0,
+              "max": 258.0
+            },
+            "stage_ms:topk_selection": {
+              "n": 8,
+              "median": 0.7720959782600403,
+              "min": 0.711679995059967,
+              "max": 0.9666560292243958
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 886.9063720703125,
+              "min": 852.2239990234375,
+              "max": 911.1080932617188
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16869250048.0,
+              "min": 16869214208.0,
+              "max": 16869300224.0
+            },
+            "stage_ms:hawk_score": {
+              "n": 8,
+              "median": 1.018880009651184,
+              "min": 1.0086400508880615,
+              "max": 1.0321919918060303
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 6.7495200634002686,
+              "min": 6.1763200759887695,
+              "max": 6.824480056762695
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1087.5848261639476,
+              "min": 1034.1547392308712,
+              "max": 1102.4096831679344
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1080.1328141242266,
+              "min": 1029.1504319757223,
+              "max": 1097.049418836832
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1290.0,
+              "min": 1290.0,
+              "max": 1290.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.ChartQA_TEST.hawk_entropy20.1.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.1589247605000441,
+            "min": 1.126327254990183,
+            "max": 1.204771816978519
+          }
+        },
+        "16": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1654.1880434378982,
+            "stage_ms:entropy_auxiliary": 0.9887199997901917,
+            "generated_tokens": 16.0,
+            "first_token_ms": 1091.1870542913675,
+            "actual_keep_tokens": 258.0,
+            "stage_ms:topk_selection": 0.7722239792346954,
+            "stage_ms:vision_encoder": 901.0406494140625,
+            "peak_allocated_bytes": 16869250048.0,
+            "stage_ms:hawk_score": 1.013759970664978,
+            "stage_ms:pruning_total": 6.800832033157349,
+            "outer_wall_ms": 1657.5530488044024,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1090.0474581867456,
+            "initial_visual_tokens": 1290.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1654.1880434378982,
+              "min": 1641.5606420487165,
+              "max": 1667.0873742550611
+            },
+            "stage_ms:entropy_auxiliary": {
+              "n": 8,
+              "median": 0.9887199997901917,
+              "min": 0.9678400158882141,
+              "max": 1.1862080097198486
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 16.0,
+              "min": 16.0,
+              "max": 16.0
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1091.1870542913675,
+              "min": 1079.3447252362967,
+              "max": 1104.256795719266
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 258.0,
+              "min": 258.0,
+              "max": 258.0
+            },
+            "stage_ms:topk_selection": {
+              "n": 8,
+              "median": 0.7722239792346954,
+              "min": 0.7703359723091125,
+              "max": 1.0035200119018555
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 901.0406494140625,
+              "min": 892.1354370117188,
+              "max": 923.7603759765625
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16869250048.0,
+              "min": 16869214208.0,
+              "max": 16869300224.0
+            },
+            "stage_ms:hawk_score": {
+              "n": 8,
+              "median": 1.013759970664978,
+              "min": 0.7802240252494812,
+              "max": 1.031167984008789
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 6.800832033157349,
+              "min": 6.572703838348389,
+              "max": 7.040832042694092
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1657.5530488044024,
+              "min": 1645.116202533245,
+              "max": 1670.128345489502
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1090.0474581867456,
+              "min": 1078.1993605196476,
+              "max": 1103.1359154731035
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1290.0,
+              "min": 1290.0,
+              "max": 1290.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.ChartQA_TEST.hawk_entropy20.16.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.1236265263167227,
+            "min": 1.1041111751819639,
+            "max": 1.1408732358113942
+          }
+        }
+      },
+      "hawk_facility20": {
+        "1": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1190.5831806361675,
+            "first_token_ms": 1190.0340467691422,
+            "generated_tokens": 1.0,
+            "actual_keep_tokens": 258.0,
+            "stage_ms:facility_selection": 84.86656188964844,
+            "stage_ms:vision_encoder": 917.4737854003906,
+            "peak_allocated_bytes": 16869250048.0,
+            "stage_ms:hawk_score": 0.998879998922348,
+            "stage_ms:facility_weight_transform": 1.1266559958457947,
+            "stage_ms:pruning_total": 92.35236740112305,
+            "stage_ms:visual_similarity": 1.0023840069770813,
+            "outer_wall_ms": 1193.9926221966743,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1188.7995218858123,
+            "initial_visual_tokens": 1290.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1190.5831806361675,
+              "min": 1136.8116214871407,
+              "max": 1224.2663633078337
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1190.0340467691422,
+              "min": 1136.279221624136,
+              "max": 1223.7391229718924
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 1.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 258.0,
+              "min": 258.0,
+              "max": 258.0
+            },
+            "stage_ms:facility_selection": {
+              "n": 8,
+              "median": 84.86656188964844,
+              "min": 80.69120025634766,
+              "max": 85.570556640625
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 917.4737854003906,
+              "min": 860.1937866210938,
+              "max": 940.4856567382812
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16869250048.0,
+              "min": 16869214208.0,
+              "max": 16869300224.0
+            },
+            "stage_ms:hawk_score": {
+              "n": 8,
+              "median": 0.998879998922348,
+              "min": 0.9953280091285706,
+              "max": 1.0004479885101318
+            },
+            "stage_ms:facility_weight_transform": {
+              "n": 8,
+              "median": 1.1266559958457947,
+              "min": 1.1215360164642334,
+              "max": 1.1325119733810425
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 92.35236740112305,
+              "min": 88.00895690917969,
+              "max": 93.05142211914062
+            },
+            "stage_ms:visual_similarity": {
+              "n": 8,
+              "median": 1.0023840069770813,
+              "min": 0.9953600168228149,
+              "max": 1.0090240240097046
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1193.9926221966743,
+              "min": 1141.3303539156914,
+              "max": 1228.0951496213675
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1188.7995218858123,
+              "min": 1134.8167285323143,
+              "max": 1222.0230158418417
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1290.0,
+              "min": 1290.0,
+              "max": 1290.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.ChartQA_TEST.hawk_facility20.1.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.0531598870174417,
+            "min": 1.0186872327440923,
+            "max": 1.0939185598389904
+          }
+        },
+        "16": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1749.2434792220592,
+            "first_token_ms": 1186.3110987469554,
+            "generated_tokens": 16.0,
+            "actual_keep_tokens": 258.0,
+            "stage_ms:facility_selection": 85.1676139831543,
+            "stage_ms:vision_encoder": 914.26611328125,
+            "peak_allocated_bytes": 16869250048.0,
+            "stage_ms:hawk_score": 0.9963520169258118,
+            "stage_ms:facility_weight_transform": 1.1272640228271484,
+            "stage_ms:pruning_total": 92.51728057861328,
+            "stage_ms:visual_similarity": 1.001695990562439,
+            "outer_wall_ms": 1752.7149319648743,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1185.0631749257445,
+            "initial_visual_tokens": 1290.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1749.2434792220592,
+              "min": 1684.2119861394167,
+              "max": 1772.1470687538385
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1186.3110987469554,
+              "min": 1123.8909624516964,
+              "max": 1209.0902216732502
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 16.0,
+              "min": 16.0,
+              "max": 16.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 258.0,
+              "min": 258.0,
+              "max": 258.0
+            },
+            "stage_ms:facility_selection": {
+              "n": 8,
+              "median": 85.1676139831543,
+              "min": 82.66342163085938,
+              "max": 87.404541015625
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 914.26611328125,
+              "min": 860.7579956054688,
+              "max": 933.7835693359375
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16869250048.0,
+              "min": 16869214208.0,
+              "max": 16869300224.0
+            },
+            "stage_ms:hawk_score": {
+              "n": 8,
+              "median": 0.9963520169258118,
+              "min": 0.4136959910392761,
+              "max": 0.9983999729156494
+            },
+            "stage_ms:facility_weight_transform": {
+              "n": 8,
+              "median": 1.1272640228271484,
+              "min": 0.5131199955940247,
+              "max": 1.13046395778656
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 92.51728057861328,
+              "min": 89.76544189453125,
+              "max": 93.8135986328125
+            },
+            "stage_ms:visual_similarity": {
+              "n": 8,
+              "median": 1.001695990562439,
+              "min": 0.9926400184631348,
+              "max": 1.0037120580673218
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1752.7149319648743,
+              "min": 1687.889227643609,
+              "max": 1775.6447028368711
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1185.0631749257445,
+              "min": 1122.8029243648052,
+              "max": 1207.923924550414
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1290.0,
+              "min": 1290.0,
+              "max": 1290.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.ChartQA_TEST.hawk_facility20.16.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.0681886741336308,
+            "min": 1.0442386720885504,
+            "max": 1.1060850504021809
+          }
+        }
+      },
+      "hawk_entropy_facility20": {
+        "1": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1169.5305835455656,
+            "stage_ms:entropy_auxiliary": 0.9879359900951385,
+            "generated_tokens": 1.0,
+            "first_token_ms": 1169.0249489620328,
+            "actual_keep_tokens": 258.0,
+            "stage_ms:facility_selection": 85.86444854736328,
+            "stage_ms:vision_encoder": 896.9983825683594,
+            "peak_allocated_bytes": 16869250048.0,
+            "stage_ms:hawk_score": 0.8115200102329254,
+            "stage_ms:facility_weight_transform": 1.1231040358543396,
+            "stage_ms:pruning_total": 95.12088012695312,
+            "stage_ms:visual_similarity": 0.9974400103092194,
+            "outer_wall_ms": 1173.1227422133088,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1167.8599882870913,
+            "initial_visual_tokens": 1290.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1169.5305835455656,
+              "min": 1156.6129215061665,
+              "max": 1199.562855064869
+            },
+            "stage_ms:entropy_auxiliary": {
+              "n": 8,
+              "median": 0.9879359900951385,
+              "min": 0.962943971157074,
+              "max": 1.1824640035629272
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 1.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1169.0249489620328,
+              "min": 1156.0911890119314,
+              "max": 1199.0795247256756
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 258.0,
+              "min": 258.0,
+              "max": 258.0
+            },
+            "stage_ms:facility_selection": {
+              "n": 8,
+              "median": 85.86444854736328,
+              "min": 82.2138900756836,
+              "max": 89.31839752197266
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 896.9983825683594,
+              "min": 874.6281127929688,
+              "max": 925.6803588867188
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16869250048.0,
+              "min": 16869214208.0,
+              "max": 16869300224.0
+            },
+            "stage_ms:hawk_score": {
+              "n": 8,
+              "median": 0.8115200102329254,
+              "min": 0.436352014541626,
+              "max": 1.018880009651184
+            },
+            "stage_ms:facility_weight_transform": {
+              "n": 8,
+              "median": 1.1231040358543396,
+              "min": 0.47936001420021057,
+              "max": 1.1291840076446533
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 95.12088012695312,
+              "min": 91.97727966308594,
+              "max": 97.93971252441406
+            },
+            "stage_ms:visual_similarity": {
+              "n": 8,
+              "median": 0.9974400103092194,
+              "min": 0.8688639998435974,
+              "max": 1.00547194480896
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1173.1227422133088,
+              "min": 1160.1598355919123,
+              "max": 1203.1709272414446
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1167.8599882870913,
+              "min": 1154.9646146595478,
+              "max": 1197.741761803627
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1290.0,
+              "min": 1290.0,
+              "max": 1290.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.ChartQA_TEST.hawk_entropy_facility20.1.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.0709563304190546,
+            "min": 1.0012371492681662,
+            "max": 1.104114045533765
+          }
+        },
+        "16": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1738.0378786474466,
+            "stage_ms:entropy_auxiliary": 0.9887199997901917,
+            "generated_tokens": 16.0,
+            "first_token_ms": 1176.0483449324965,
+            "actual_keep_tokens": 258.0,
+            "stage_ms:facility_selection": 84.49433898925781,
+            "stage_ms:vision_encoder": 904.1751098632812,
+            "peak_allocated_bytes": 16869250048.0,
+            "stage_ms:hawk_score": 1.0173439979553223,
+            "stage_ms:facility_weight_transform": 1.1255840063095093,
+            "stage_ms:pruning_total": 94.10675430297852,
+            "stage_ms:visual_similarity": 1.0018560290336609,
+            "outer_wall_ms": 1741.3919866085052,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1174.5601622387767,
+            "initial_visual_tokens": 1290.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1738.0378786474466,
+              "min": 1715.5352793633938,
+              "max": 1757.029727101326
+            },
+            "stage_ms:entropy_auxiliary": {
+              "n": 8,
+              "median": 0.9887199997901917,
+              "min": 0.9698879718780518,
+              "max": 1.0756479501724243
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 16.0,
+              "min": 16.0,
+              "max": 16.0
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1176.0483449324965,
+              "min": 1152.7001596987247,
+              "max": 1194.9795819818974
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 258.0,
+              "min": 258.0,
+              "max": 258.0
+            },
+            "stage_ms:facility_selection": {
+              "n": 8,
+              "median": 84.49433898925781,
+              "min": 82.03376007080078,
+              "max": 86.2586898803711
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 904.1751098632812,
+              "min": 873.5836181640625,
+              "max": 911.552490234375
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16869250048.0,
+              "min": 16869214208.0,
+              "max": 16869300224.0
+            },
+            "stage_ms:hawk_score": {
+              "n": 8,
+              "median": 1.0173439979553223,
+              "min": 1.0127359628677368,
+              "max": 1.1079679727554321
+            },
+            "stage_ms:facility_weight_transform": {
+              "n": 8,
+              "median": 1.1255840063095093,
+              "min": 1.1112639904022217,
+              "max": 1.1315840482711792
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 94.10675430297852,
+              "min": 91.34931182861328,
+              "max": 95.88953399658203
+            },
+            "stage_ms:visual_similarity": {
+              "n": 8,
+              "median": 1.0018560290336609,
+              "min": 0.9940800070762634,
+              "max": 1.004256010055542
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1741.3919866085052,
+              "min": 1719.0045770257711,
+              "max": 1760.724537074566
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1174.5601622387767,
+              "min": 1151.536988094449,
+              "max": 1193.2541374117136
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1290.0,
+              "min": 1290.0,
+              "max": 1290.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.ChartQA_TEST.hawk_entropy_facility20.16.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.068800417602458,
+            "min": 1.0541767058697655,
+            "max": 1.086044566032807
+          }
+        }
+      },
+      "eadp20": {
+        "1": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1166.7910311371088,
+            "first_token_ms": 1166.3009896874428,
+            "generated_tokens": 1.0,
+            "actual_keep_tokens": 258.0,
+            "stage_ms:eadp_text_embeddings": 0.6593120098114014,
+            "stage_ms:facility_selection": 84.88396835327148,
+            "stage_ms:vision_encoder": 900.1697387695312,
+            "peak_allocated_bytes": 16869415424.0,
+            "stage_ms:eadp_importance": 1.333568036556244,
+            "stage_ms:pruning_total": 88.512451171875,
+            "stage_ms:visual_similarity": 0.8401920199394226,
+            "outer_wall_ms": 1169.7529489174485,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1165.172758512199,
+            "initial_visual_tokens": 1290.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1166.7910311371088,
+              "min": 1130.5139493197203,
+              "max": 1195.9003675729036
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1166.3009896874428,
+              "min": 1130.021020770073,
+              "max": 1195.3992545604706
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 1.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 258.0,
+              "min": 258.0,
+              "max": 258.0
+            },
+            "stage_ms:eadp_text_embeddings": {
+              "n": 8,
+              "median": 0.6593120098114014,
+              "min": 0.6383680105209351,
+              "max": 0.7423999905586243
+            },
+            "stage_ms:facility_selection": {
+              "n": 8,
+              "median": 84.88396835327148,
+              "min": 82.8590087890625,
+              "max": 87.36768341064453
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 900.1697387695312,
+              "min": 889.692138671875,
+              "max": 913.8052978515625
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16869415424.0,
+              "min": 16869343744.0,
+              "max": 16869515776.0
+            },
+            "stage_ms:eadp_importance": {
+              "n": 8,
+              "median": 1.333568036556244,
+              "min": 1.3175040483474731,
+              "max": 1.3665599822998047
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 88.512451171875,
+              "min": 86.8571548461914,
+              "max": 91.2215347290039
+            },
+            "stage_ms:visual_similarity": {
+              "n": 8,
+              "median": 0.8401920199394226,
+              "min": 0.8355839848518372,
+              "max": 1.0721280574798584
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1169.7529489174485,
+              "min": 1136.2006440758705,
+              "max": 1199.5426006615162
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1165.172758512199,
+              "min": 1128.9071049541235,
+              "max": 1194.0085478127003
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1290.0,
+              "min": 1290.0,
+              "max": 1290.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.ChartQA_TEST.eadp20.1.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.0745363031577346,
+            "min": 1.0159000653031542,
+            "max": 1.1410896089235698
+          }
+        },
+        "16": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1742.4510000273585,
+            "first_token_ms": 1176.0280188173056,
+            "generated_tokens": 16.0,
+            "actual_keep_tokens": 258.0,
+            "stage_ms:eadp_text_embeddings": 0.6287360191345215,
+            "stage_ms:facility_selection": 84.77747344970703,
+            "stage_ms:vision_encoder": 898.9711303710938,
+            "peak_allocated_bytes": 16869415424.0,
+            "stage_ms:eadp_importance": 1.331279993057251,
+            "stage_ms:pruning_total": 88.54764938354492,
+            "stage_ms:visual_similarity": 0.8391680121421814,
+            "outer_wall_ms": 1746.344712562859,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1174.6542211622,
+            "initial_visual_tokens": 1290.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1742.4510000273585,
+              "min": 1713.1190281361341,
+              "max": 1769.9482385069132
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1176.0280188173056,
+              "min": 1155.7362079620361,
+              "max": 1208.0689147114754
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 16.0,
+              "min": 16.0,
+              "max": 16.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 258.0,
+              "min": 258.0,
+              "max": 258.0
+            },
+            "stage_ms:eadp_text_embeddings": {
+              "n": 8,
+              "median": 0.6287360191345215,
+              "min": 0.6072319746017456,
+              "max": 0.680832028388977
+            },
+            "stage_ms:facility_selection": {
+              "n": 8,
+              "median": 84.77747344970703,
+              "min": 81.99065399169922,
+              "max": 85.77945709228516
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 898.9711303710938,
+              "min": 861.1604614257812,
+              "max": 918.3387451171875
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16869415424.0,
+              "min": 16869343744.0,
+              "max": 16869515776.0
+            },
+            "stage_ms:eadp_importance": {
+              "n": 8,
+              "median": 1.331279993057251,
+              "min": 1.3131200075149536,
+              "max": 1.3462079763412476
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 88.54764938354492,
+              "min": 85.52758026123047,
+              "max": 89.71100616455078
+            },
+            "stage_ms:visual_similarity": {
+              "n": 8,
+              "median": 0.8391680121421814,
+              "min": 0.8355839848518372,
+              "max": 0.8427519798278809
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1746.344712562859,
+              "min": 1716.8640978634357,
+              "max": 1774.9981172382832
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1174.6542211622,
+              "min": 1154.591504484415,
+              "max": 1206.7035231739283
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1290.0,
+              "min": 1290.0,
+              "max": 1290.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.ChartQA_TEST.eadp20.16.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.0704774715796366,
+            "min": 1.0493705025883484,
+            "max": 1.0859008358243212
+          }
+        }
+      },
+      "rres20": {
+        "1": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 264.5481154322624,
+            "first_token_ms": 264.0564013272524,
+            "generated_tokens": 1.0,
+            "actual_keep_tokens": 247.0,
+            "stage_ms:vision_encoder": 168.07936096191406,
+            "peak_allocated_bytes": 16708886528.0,
+            "stage_ms:pruning_total": 0.40729600191116333,
+            "outer_wall_ms": 267.9172055795789,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 262.8476982936263,
+            "initial_visual_tokens": 247.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 264.5481154322624,
+              "min": 261.594008654356,
+              "max": 268.0233623832464
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 264.0564013272524,
+              "min": 261.1235398799181,
+              "max": 267.53986068069935
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 1.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 247.0,
+              "min": 247.0,
+              "max": 247.0
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 168.07936096191406,
+              "min": 163.02490234375,
+              "max": 169.70034790039062
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16708886528.0,
+              "min": 16707079168.0,
+              "max": 16711416832.0
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 0.40729600191116333,
+              "min": 0.400736004114151,
+              "max": 0.4140799939632416
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 267.9172055795789,
+              "min": 264.85576294362545,
+              "max": 273.5882829874754
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 262.8476982936263,
+              "min": 260.03696769475937,
+              "max": 266.4040941745043
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 247.0,
+              "min": 247.0,
+              "max": 247.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.ChartQA_TEST.rres20.1.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 4.746723922056596,
+            "min": 4.589936732110149,
+            "max": 4.856718756940132
+          }
+        },
+        "16": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 825.6085570901632,
+            "first_token_ms": 261.9648864492774,
+            "generated_tokens": 16.0,
+            "actual_keep_tokens": 247.0,
+            "stage_ms:vision_encoder": 164.8599090576172,
+            "peak_allocated_bytes": 16708886528.0,
+            "stage_ms:pruning_total": 0.4047999978065491,
+            "outer_wall_ms": 828.9961908012629,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 260.71772538125515,
+            "initial_visual_tokens": 247.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 825.6085570901632,
+              "min": 805.1271717995405,
+              "max": 834.6139155328274
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 261.9648864492774,
+              "min": 247.66211211681366,
+              "max": 266.8804209679365
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 16.0,
+              "min": 16.0,
+              "max": 16.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 247.0,
+              "min": 247.0,
+              "max": 247.0
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 164.8599090576172,
+              "min": 153.68191528320312,
+              "max": 169.43206787109375
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16708886528.0,
+              "min": 16707079168.0,
+              "max": 16711416832.0
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 0.4047999978065491,
+              "min": 0.32528001070022583,
+              "max": 0.44467198848724365
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 828.9961908012629,
+              "min": 808.6243160068989,
+              "max": 839.3845856189728
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 260.71772538125515,
+              "min": 246.57168053090572,
+              "max": 265.8763900399208
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 247.0,
+              "min": 247.0,
+              "max": 247.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.ChartQA_TEST.rres20.16.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 2.2517003706758167,
+            "min": 2.2117126281060147,
+            "max": 2.3105385703995918
+          }
+        }
+      }
+    },
+    "RealWorldQA": {
+      "full": {
+        "1": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1721.3828237727284,
+            "first_token_ms": 1720.8610465750098,
+            "generated_tokens": 1.0,
+            "actual_keep_tokens": 1768.0,
+            "stage_ms:vision_encoder": 1200.79052734375,
+            "peak_allocated_bytes": 17300106752.0,
+            "stage_ms:pruning_total": 0.44096000492572784,
+            "outer_wall_ms": 1727.721631526947,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1719.4701414555311,
+            "initial_visual_tokens": 1768.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1721.3828237727284,
+              "min": 1252.7816966176033,
+              "max": 2616.7723704129457
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1720.8610465750098,
+              "min": 1252.443339675665,
+              "max": 2616.389261558652
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 1.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 1768.0,
+              "min": 1302.0,
+              "max": 2255.0
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 1200.79052734375,
+              "min": 895.2238159179688,
+              "max": 1722.4049072265625
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 17300106752.0,
+              "min": 17124326912.0,
+              "max": 17492505088.0
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 0.44096000492572784,
+              "min": 0.3038400113582611,
+              "max": 0.6384320259094238
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1727.721631526947,
+              "min": 1255.9334859251976,
+              "max": 2620.514268055558
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1719.4701414555311,
+              "min": 1251.3405550271273,
+              "max": 2615.00527523458
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1768.0,
+              "min": 1302.0,
+              "max": 2255.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.RealWorldQA.full.1.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts."
+        },
+        "16": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 2338.1638852879405,
+            "first_token_ms": 1727.8764238581061,
+            "generated_tokens": 16.0,
+            "actual_keep_tokens": 1768.0,
+            "stage_ms:vision_encoder": 1204.4917602539062,
+            "peak_allocated_bytes": 17300106752.0,
+            "stage_ms:pruning_total": 0.40617600083351135,
+            "outer_wall_ms": 2341.7340526357293,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1726.7294693738222,
+            "initial_visual_tokens": 1768.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 2338.1638852879405,
+              "min": 1868.0441193282604,
+              "max": 3163.553699851036
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1727.8764238581061,
+              "min": 1268.0781614035368,
+              "max": 2534.806717187166
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 16.0,
+              "min": 16.0,
+              "max": 16.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 1768.0,
+              "min": 1302.0,
+              "max": 2255.0
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 1204.4917602539062,
+              "min": 902.4317626953125,
+              "max": 1739.3970947265625
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 17300106752.0,
+              "min": 17124326912.0,
+              "max": 17492505088.0
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 0.40617600083351135,
+              "min": 0.4002560079097748,
+              "max": 0.4827840030193329
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 2341.7340526357293,
+              "min": 1871.7408198863268,
+              "max": 3168.191147968173
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1726.7294693738222,
+              "min": 1266.6118256747723,
+              "max": 2533.41200761497
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1768.0,
+              "min": 1302.0,
+              "max": 2255.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.RealWorldQA.full.16.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts."
+        }
+      },
+      "hawk20": {
+        "1": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1482.5830683112144,
+            "first_token_ms": 1482.0348853245378,
+            "generated_tokens": 1.0,
+            "actual_keep_tokens": 354.0,
+            "stage_ms:topk_selection": 0.7751680016517639,
+            "stage_ms:vision_encoder": 1204.1712646484375,
+            "peak_allocated_bytes": 16990660096.0,
+            "stage_ms:hawk_score": 1.0121279954910278,
+            "stage_ms:pruning_total": 4.76691198348999,
+            "outer_wall_ms": 1486.1207464709878,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1480.7417541742325,
+            "initial_visual_tokens": 1768.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1482.5830683112144,
+              "min": 1081.3433695584536,
+              "max": 2148.459816351533
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1482.0348853245378,
+              "min": 1081.0350570827723,
+              "max": 2147.961748763919
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 1.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 354.0,
+              "min": 261.0,
+              "max": 451.0
+            },
+            "stage_ms:topk_selection": {
+              "n": 8,
+              "median": 0.7751680016517639,
+              "min": 0.7680000066757202,
+              "max": 0.7802879810333252
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 1204.1712646484375,
+              "min": 895.1213989257812,
+              "max": 1728.8519287109375
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16990660096.0,
+              "min": 16872027648.0,
+              "max": 17251897344.0
+            },
+            "stage_ms:hawk_score": {
+              "n": 8,
+              "median": 1.0121279954910278,
+              "min": 0.881663978099823,
+              "max": 1.0485759973526
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 4.76691198348999,
+              "min": 4.584512233734131,
+              "max": 4.847360134124756
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1486.1207464709878,
+              "min": 1084.7031772136688,
+              "max": 2151.373179629445
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1480.7417541742325,
+              "min": 1079.9916628748178,
+              "max": 2146.559940651059
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1768.0,
+              "min": 1302.0,
+              "max": 2255.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.RealWorldQA.hawk20.1.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.1684189139126477,
+            "min": 1.1448583898206772,
+            "max": 1.2179759428112977
+          }
+        },
+        "16": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 2059.830562211573,
+            "first_token_ms": 1491.891491226852,
+            "generated_tokens": 16.0,
+            "actual_keep_tokens": 354.0,
+            "stage_ms:topk_selection": 0.7756800055503845,
+            "stage_ms:vision_encoder": 1204.12060546875,
+            "peak_allocated_bytes": 16990660096.0,
+            "stage_ms:hawk_score": 1.0132479667663574,
+            "stage_ms:pruning_total": 4.67903995513916,
+            "outer_wall_ms": 2063.357401639223,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1490.6060500070453,
+            "initial_visual_tokens": 1768.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 2059.830562211573,
+              "min": 1649.9359011650085,
+              "max": 2741.5592055767775
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1491.891491226852,
+              "min": 1088.522395119071,
+              "max": 2166.145885363221
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 16.0,
+              "min": 16.0,
+              "max": 16.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 354.0,
+              "min": 261.0,
+              "max": 451.0
+            },
+            "stage_ms:topk_selection": {
+              "n": 8,
+              "median": 0.7756800055503845,
+              "min": 0.7731199860572815,
+              "max": 0.9707520008087158
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 1204.12060546875,
+              "min": 898.5022583007812,
+              "max": 1723.1002197265625
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16990660096.0,
+              "min": 16872027648.0,
+              "max": 17251897344.0
+            },
+            "stage_ms:hawk_score": {
+              "n": 8,
+              "median": 1.0132479667663574,
+              "min": 0.7784000039100647,
+              "max": 1.0508160591125488
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 4.67903995513916,
+              "min": 4.471583843231201,
+              "max": 5.0214080810546875
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 2063.357401639223,
+              "min": 1653.9798639714718,
+              "max": 2745.3641518950462
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1490.6060500070453,
+              "min": 1087.3685590922832,
+              "max": 2164.6524760872126
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1768.0,
+              "min": 1302.0,
+              "max": 2255.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.RealWorldQA.hawk20.16.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.1357491230390508,
+            "min": 1.1190325866397868,
+            "max": 1.1561371205799962
+          }
+        }
+      },
+      "hawk_entropy20": {
+        "1": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1475.2751272171736,
+            "stage_ms:entropy_auxiliary": 1.0619360208511353,
+            "generated_tokens": 1.0,
+            "first_token_ms": 1474.7269907966256,
+            "actual_keep_tokens": 354.0,
+            "stage_ms:topk_selection": 0.7741439938545227,
+            "stage_ms:vision_encoder": 1188.5988159179688,
+            "peak_allocated_bytes": 16990660096.0,
+            "stage_ms:hawk_score": 0.8755199909210205,
+            "stage_ms:pruning_total": 7.155152082443237,
+            "outer_wall_ms": 1478.6987556144595,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1473.4096247702837,
+            "initial_visual_tokens": 1768.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1475.2751272171736,
+              "min": 1086.8414044380188,
+              "max": 2367.9653722792864
+            },
+            "stage_ms:entropy_auxiliary": {
+              "n": 8,
+              "median": 1.0619360208511353,
+              "min": 0.9005119800567627,
+              "max": 1.510591983795166
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 1.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1474.7269907966256,
+              "min": 1086.4751506596804,
+              "max": 2367.34433285892
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 354.0,
+              "min": 261.0,
+              "max": 451.0
+            },
+            "stage_ms:topk_selection": {
+              "n": 8,
+              "median": 0.7741439938545227,
+              "min": 0.7641919851303101,
+              "max": 0.7772160172462463
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 1188.5988159179688,
+              "min": 890.2697143554688,
+              "max": 1743.06201171875
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16990660096.0,
+              "min": 16872027648.0,
+              "max": 17251897344.0
+            },
+            "stage_ms:hawk_score": {
+              "n": 8,
+              "median": 0.8755199909210205,
+              "min": 0.8407040238380432,
+              "max": 1.1519999504089355
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 7.155152082443237,
+              "min": 6.0728960037231445,
+              "max": 7.395296096801758
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1478.6987556144595,
+              "min": 1090.4873590916395,
+              "max": 2371.350657194853
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1473.4096247702837,
+              "min": 1085.119677707553,
+              "max": 2365.985816344619
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1768.0,
+              "min": 1302.0,
+              "max": 2255.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.RealWorldQA.hawk_entropy20.1.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.1543505923895603,
+            "min": 1.105072059349487,
+            "max": 1.2051772604563629
+          }
+        },
+        "16": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 2042.83994063735,
+            "stage_ms:entropy_auxiliary": 0.913343995809555,
+            "generated_tokens": 16.0,
+            "first_token_ms": 1476.6136249527335,
+            "actual_keep_tokens": 354.0,
+            "stage_ms:topk_selection": 0.7747839987277985,
+            "stage_ms:vision_encoder": 1192.7357788085938,
+            "peak_allocated_bytes": 16990660096.0,
+            "stage_ms:hawk_score": 0.8529919981956482,
+            "stage_ms:pruning_total": 7.1316001415252686,
+            "outer_wall_ms": 2046.4062988758087,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1475.3829231485724,
+            "initial_visual_tokens": 1768.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 2042.83994063735,
+              "min": 1630.8752316981554,
+              "max": 2792.7760425955057
+            },
+            "stage_ms:entropy_auxiliary": {
+              "n": 8,
+              "median": 0.913343995809555,
+              "min": 0.8891199827194214,
+              "max": 1.49344003200531
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 16.0,
+              "min": 16.0,
+              "max": 16.0
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1476.6136249527335,
+              "min": 1067.698359489441,
+              "max": 2217.289287596941
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 354.0,
+              "min": 261.0,
+              "max": 451.0
+            },
+            "stage_ms:topk_selection": {
+              "n": 8,
+              "median": 0.7747839987277985,
+              "min": 0.7731199860572815,
+              "max": 1.006592035293579
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 1192.7357788085938,
+              "min": 882.7955322265625,
+              "max": 1724.811279296875
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16990660096.0,
+              "min": 16872027648.0,
+              "max": 17251897344.0
+            },
+            "stage_ms:hawk_score": {
+              "n": 8,
+              "median": 0.8529919981956482,
+              "min": 0.8427199721336365,
+              "max": 1.035264015197754
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 7.1316001415252686,
+              "min": 6.690432071685791,
+              "max": 7.558623790740967
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 2046.4062988758087,
+              "min": 1634.4064883887768,
+              "max": 2796.765372157097
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1475.3829231485724,
+              "min": 1066.388776525855,
+              "max": 2215.6609185039997
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1768.0,
+              "min": 1302.0,
+              "max": 2255.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.RealWorldQA.hawk_entropy20.16.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.1430411746810734,
+            "min": 1.1265055937264892,
+            "max": 1.1701889678211552
+          }
+        }
+      },
+      "hawk_facility20": {
+        "1": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1621.4350126683712,
+            "first_token_ms": 1620.9331350401044,
+            "generated_tokens": 1.0,
+            "actual_keep_tokens": 354.0,
+            "stage_ms:facility_selection": 146.03058624267578,
+            "stage_ms:vision_encoder": 1194.6378173828125,
+            "peak_allocated_bytes": 16990660096.0,
+            "stage_ms:hawk_score": 1.013759970664978,
+            "stage_ms:facility_weight_transform": 1.1314560174942017,
+            "stage_ms:pruning_total": 154.1444320678711,
+            "stage_ms:visual_similarity": 1.6151359677314758,
+            "outer_wall_ms": 1624.8570904135704,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1619.6155287325382,
+            "initial_visual_tokens": 1768.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1621.4350126683712,
+              "min": 1147.6352643221617,
+              "max": 2480.019938200712
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1620.9331350401044,
+              "min": 1147.130485624075,
+              "max": 2479.5428309589624
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 1.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 354.0,
+              "min": 261.0,
+              "max": 451.0
+            },
+            "stage_ms:facility_selection": {
+              "n": 8,
+              "median": 146.03058624267578,
+              "min": 83.33004760742188,
+              "max": 238.4312286376953
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 1194.6378173828125,
+              "min": 878.7742919921875,
+              "max": 1716.7421875
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16990660096.0,
+              "min": 16872027648.0,
+              "max": 17251897344.0
+            },
+            "stage_ms:hawk_score": {
+              "n": 8,
+              "median": 1.013759970664978,
+              "min": 0.7814720273017883,
+              "max": 1.026047945022583
+            },
+            "stage_ms:facility_weight_transform": {
+              "n": 8,
+              "median": 1.1314560174942017,
+              "min": 0.6425279974937439,
+              "max": 1.248128056526184
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 154.1444320678711,
+              "min": 90.77999877929688,
+              "max": 247.6661834716797
+            },
+            "stage_ms:visual_similarity": {
+              "n": 8,
+              "median": 1.6151359677314758,
+              "min": 0.877888023853302,
+              "max": 2.7292160987854004
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1624.8570904135704,
+              "min": 1151.1637587100267,
+              "max": 2483.444245532155
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1619.6155287325382,
+              "min": 1145.990937948227,
+              "max": 2478.437077254057
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1768.0,
+              "min": 1302.0,
+              "max": 2255.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.RealWorldQA.hawk_facility20.1.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.0627480698168845,
+            "min": 1.0340743688813048,
+            "max": 1.1100329231240973
+          }
+        },
+        "16": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 2201.042080298066,
+            "first_token_ms": 1635.2466009557247,
+            "generated_tokens": 16.0,
+            "actual_keep_tokens": 354.0,
+            "stage_ms:facility_selection": 148.0258560180664,
+            "stage_ms:vision_encoder": 1193.947509765625,
+            "peak_allocated_bytes": 16990660096.0,
+            "stage_ms:hawk_score": 1.0112000107765198,
+            "stage_ms:facility_weight_transform": 1.1288639903068542,
+            "stage_ms:pruning_total": 156.54265594482422,
+            "stage_ms:visual_similarity": 1.6180960536003113,
+            "outer_wall_ms": 2205.396090634167,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1634.0377246960998,
+            "initial_visual_tokens": 1768.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 2201.042080298066,
+              "min": 1743.7413204461336,
+              "max": 2999.718066304922
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1635.2466009557247,
+              "min": 1180.419797077775,
+              "max": 2429.250469431281
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 16.0,
+              "min": 16.0,
+              "max": 16.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 354.0,
+              "min": 261.0,
+              "max": 451.0
+            },
+            "stage_ms:facility_selection": {
+              "n": 8,
+              "median": 148.0258560180664,
+              "min": 87.03282928466797,
+              "max": 237.59974670410156
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 1193.947509765625,
+              "min": 898.4545288085938,
+              "max": 1747.67919921875
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16990660096.0,
+              "min": 16872027648.0,
+              "max": 17251897344.0
+            },
+            "stage_ms:hawk_score": {
+              "n": 8,
+              "median": 1.0112000107765198,
+              "min": 0.8028159737586975,
+              "max": 1.043455958366394
+            },
+            "stage_ms:facility_weight_transform": {
+              "n": 8,
+              "median": 1.1288639903068542,
+              "min": 1.124608039855957,
+              "max": 1.1333760023117065
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 156.54265594482422,
+              "min": 94.51702117919922,
+              "max": 246.16835021972656
+            },
+            "stage_ms:visual_similarity": {
+              "n": 8,
+              "median": 1.6180960536003113,
+              "min": 1.0035200119018555,
+              "max": 3.0230400562286377
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 2205.396090634167,
+              "min": 1747.3730947822332,
+              "max": 3003.435827791691
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1634.0377246960998,
+              "min": 1179.2738251388073,
+              "max": 2428.017783910036
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1768.0,
+              "min": 1302.0,
+              "max": 2255.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.RealWorldQA.hawk_facility20.16.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.06487988808315,
+            "min": 1.0519094915837326,
+            "max": 1.0769498096362975
+          }
+        }
+      },
+      "hawk_entropy_facility20": {
+        "1": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1652.8460578992963,
+            "stage_ms:entropy_auxiliary": 0.9048160016536713,
+            "generated_tokens": 1.0,
+            "first_token_ms": 1652.3457430303097,
+            "actual_keep_tokens": 354.0,
+            "stage_ms:facility_selection": 147.64492797851562,
+            "stage_ms:vision_encoder": 1206.3012084960938,
+            "peak_allocated_bytes": 16990660096.0,
+            "stage_ms:hawk_score": 0.8531680107116699,
+            "stage_ms:facility_weight_transform": 1.1292799711227417,
+            "stage_ms:pruning_total": 157.57083892822266,
+            "stage_ms:visual_similarity": 1.614128053188324,
+            "outer_wall_ms": 1656.253157183528,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1651.2006567791104,
+            "initial_visual_tokens": 1768.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1652.8460578992963,
+              "min": 1196.8271918594837,
+              "max": 2338.768493384123
+            },
+            "stage_ms:entropy_auxiliary": {
+              "n": 8,
+              "median": 0.9048160016536713,
+              "min": 0.8884479999542236,
+              "max": 1.5876799821853638
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 1.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1652.3457430303097,
+              "min": 1196.343444287777,
+              "max": 2338.1759580224752
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 354.0,
+              "min": 261.0,
+              "max": 451.0
+            },
+            "stage_ms:facility_selection": {
+              "n": 8,
+              "median": 147.64492797851562,
+              "min": 85.62175750732422,
+              "max": 238.18138122558594
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 1206.3012084960938,
+              "min": 918.58935546875,
+              "max": 1734.11328125
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16990660096.0,
+              "min": 16872027648.0,
+              "max": 17251897344.0
+            },
+            "stage_ms:hawk_score": {
+              "n": 8,
+              "median": 0.8531680107116699,
+              "min": 0.8447999954223633,
+              "max": 0.9512320160865784
+            },
+            "stage_ms:facility_weight_transform": {
+              "n": 8,
+              "median": 1.1292799711227417,
+              "min": 1.1231679916381836,
+              "max": 1.139840006828308
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 157.57083892822266,
+              "min": 95.8458251953125,
+              "max": 249.07180786132812
+            },
+            "stage_ms:visual_similarity": {
+              "n": 8,
+              "median": 1.614128053188324,
+              "min": 1.0059839487075806,
+              "max": 2.728543996810913
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1656.253157183528,
+              "min": 1200.1024205237627,
+              "max": 2342.245876789093
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1651.2006567791104,
+              "min": 1195.177860558033,
+              "max": 2336.959822103381
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1768.0,
+              "min": 1302.0,
+              "max": 2255.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.RealWorldQA.hawk_entropy_facility20.1.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.0470095261397856,
+            "min": 0.9958187481815308,
+            "max": 1.1188676338916128
+          }
+        },
+        "16": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 2186.34064309299,
+            "stage_ms:entropy_auxiliary": 0.9600639939308167,
+            "generated_tokens": 16.0,
+            "first_token_ms": 1619.4340586662292,
+            "actual_keep_tokens": 354.0,
+            "stage_ms:facility_selection": 146.43917083740234,
+            "stage_ms:vision_encoder": 1184.7808227539062,
+            "peak_allocated_bytes": 16990660096.0,
+            "stage_ms:hawk_score": 0.8540160059928894,
+            "stage_ms:facility_weight_transform": 1.1275519728660583,
+            "stage_ms:pruning_total": 155.7930450439453,
+            "stage_ms:visual_similarity": 1.6158080101013184,
+            "outer_wall_ms": 2190.0055706501007,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1618.2256825268269,
+            "initial_visual_tokens": 1768.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 2186.34064309299,
+              "min": 1730.3442880511284,
+              "max": 3018.0939696729183
+            },
+            "stage_ms:entropy_auxiliary": {
+              "n": 8,
+              "median": 0.9600639939308167,
+              "min": 0.8852800130844116,
+              "max": 1.5005439519882202
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 16.0,
+              "min": 16.0,
+              "max": 16.0
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1619.4340586662292,
+              "min": 1165.5291598290205,
+              "max": 2448.2005424797535
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 354.0,
+              "min": 261.0,
+              "max": 451.0
+            },
+            "stage_ms:facility_selection": {
+              "n": 8,
+              "median": 146.43917083740234,
+              "min": 85.49375915527344,
+              "max": 235.92959594726562
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 1184.7808227539062,
+              "min": 894.9053344726562,
+              "max": 1742.9046630859375
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16990660096.0,
+              "min": 16872027648.0,
+              "max": 17251897344.0
+            },
+            "stage_ms:hawk_score": {
+              "n": 8,
+              "median": 0.8540160059928894,
+              "min": 0.8407040238380432,
+              "max": 1.0711040496826172
+            },
+            "stage_ms:facility_weight_transform": {
+              "n": 8,
+              "median": 1.1275519728660583,
+              "min": 1.1219199895858765,
+              "max": 1.1359039545059204
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 155.7930450439453,
+              "min": 94.885986328125,
+              "max": 247.8372802734375
+            },
+            "stage_ms:visual_similarity": {
+              "n": 8,
+              "median": 1.6158080101013184,
+              "min": 1.003648042678833,
+              "max": 2.722208023071289
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 2190.0055706501007,
+              "min": 1734.0781092643738,
+              "max": 3021.7861961573362
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1618.2256825268269,
+              "min": 1164.4017212092876,
+              "max": 2446.955595165491
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1768.0,
+              "min": 1302.0,
+              "max": 2255.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.RealWorldQA.hawk_entropy_facility20.16.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.070126624210783,
+            "min": 1.0481958917249623,
+            "max": 1.0795794410557578
+          }
+        }
+      },
+      "eadp20": {
+        "1": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 1635.7031241059303,
+            "first_token_ms": 1635.2000553160906,
+            "generated_tokens": 1.0,
+            "actual_keep_tokens": 354.0,
+            "stage_ms:eadp_text_embeddings": 0.6991040110588074,
+            "stage_ms:facility_selection": 148.09091186523438,
+            "stage_ms:vision_encoder": 1198.50341796875,
+            "peak_allocated_bytes": 16990940160.0,
+            "stage_ms:eadp_importance": 1.3505600094795227,
+            "stage_ms:pruning_total": 152.2647705078125,
+            "stage_ms:visual_similarity": 1.4566400051116943,
+            "outer_wall_ms": 1639.2904641106725,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1633.9803906157613,
+            "initial_visual_tokens": 1768.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 1635.7031241059303,
+              "min": 1158.4949735552073,
+              "max": 2416.531542316079
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1635.2000553160906,
+              "min": 1157.9535622149706,
+              "max": 2416.063943877816
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 1.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 354.0,
+              "min": 261.0,
+              "max": 451.0
+            },
+            "stage_ms:eadp_text_embeddings": {
+              "n": 8,
+              "median": 0.6991040110588074,
+              "min": 0.6543359756469727,
+              "max": 0.7680000066757202
+            },
+            "stage_ms:facility_selection": {
+              "n": 8,
+              "median": 148.09091186523438,
+              "min": 85.4988784790039,
+              "max": 235.35308837890625
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 1198.50341796875,
+              "min": 876.6617431640625,
+              "max": 1741.486083984375
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16990940160.0,
+              "min": 16872400896.0,
+              "max": 17252249088.0
+            },
+            "stage_ms:eadp_importance": {
+              "n": 8,
+              "median": 1.3505600094795227,
+              "min": 1.263584017753601,
+              "max": 1.465791940689087
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 152.2647705078125,
+              "min": 89.18915557861328,
+              "max": 240.58834838867188
+            },
+            "stage_ms:visual_similarity": {
+              "n": 8,
+              "median": 1.4566400051116943,
+              "min": 0.8417279720306396,
+              "max": 2.515968084335327
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 1639.2904641106725,
+              "min": 1162.6621577888727,
+              "max": 2419.971987605095
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1633.9803906157613,
+              "min": 1156.3861016184092,
+              "max": 2414.931435137987
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1768.0,
+              "min": 1302.0,
+              "max": 2255.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.RealWorldQA.eadp20.1.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.061637695409892,
+            "min": 1.036299005329195,
+            "max": 1.0996274962043395
+          }
+        },
+        "16": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 2208.6580162867904,
+            "first_token_ms": 1640.5299128964543,
+            "generated_tokens": 16.0,
+            "actual_keep_tokens": 354.0,
+            "stage_ms:eadp_text_embeddings": 0.7029919922351837,
+            "stage_ms:facility_selection": 148.24703979492188,
+            "stage_ms:vision_encoder": 1198.9171142578125,
+            "peak_allocated_bytes": 16990940160.0,
+            "stage_ms:eadp_importance": 1.3164160251617432,
+            "stage_ms:pruning_total": 152.5797119140625,
+            "stage_ms:visual_similarity": 1.4551039934158325,
+            "outer_wall_ms": 2212.1848687529564,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 1639.2753683030605,
+            "initial_visual_tokens": 1768.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 2208.6580162867904,
+              "min": 1718.1277815252542,
+              "max": 3050.422850996256
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 1640.5299128964543,
+              "min": 1155.1920864731073,
+              "max": 2477.1828930824995
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 16.0,
+              "min": 16.0,
+              "max": 16.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 354.0,
+              "min": 261.0,
+              "max": 451.0
+            },
+            "stage_ms:eadp_text_embeddings": {
+              "n": 8,
+              "median": 0.7029919922351837,
+              "min": 0.6307839751243591,
+              "max": 0.8458240032196045
+            },
+            "stage_ms:facility_selection": {
+              "n": 8,
+              "median": 148.24703979492188,
+              "min": 84.76979064941406,
+              "max": 235.08685302734375
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 1198.9171142578125,
+              "min": 890.2901611328125,
+              "max": 1723.429931640625
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16990940160.0,
+              "min": 16872400896.0,
+              "max": 17252249088.0
+            },
+            "stage_ms:eadp_importance": {
+              "n": 8,
+              "median": 1.3164160251617432,
+              "min": 1.240928053855896,
+              "max": 1.4402879476547241
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 152.5797119140625,
+              "min": 88.48461151123047,
+              "max": 240.6727752685547
+            },
+            "stage_ms:visual_similarity": {
+              "n": 8,
+              "median": 1.4551039934158325,
+              "min": 0.8437759876251221,
+              "max": 2.861056089401245
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 2212.1848687529564,
+              "min": 1723.1190241873264,
+              "max": 3054.129270836711
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 1639.2753683030605,
+              "min": 1154.0411207824945,
+              "max": 2475.8548960089684
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 1768.0,
+              "min": 1302.0,
+              "max": 2255.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.RealWorldQA.eadp20.16.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 1.0610478944368658,
+            "min": 1.0370869398705926,
+            "max": 1.0872556391992678
+          }
+        }
+      },
+      "rres20": {
+        "1": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 360.23550666868687,
+            "first_token_ms": 359.7570778802037,
+            "generated_tokens": 1.0,
+            "actual_keep_tokens": 345.0,
+            "stage_ms:vision_encoder": 212.10579681396484,
+            "peak_allocated_bytes": 16751944192.0,
+            "stage_ms:pruning_total": 0.40798400342464447,
+            "outer_wall_ms": 363.4831216186285,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 358.6791390553117,
+            "initial_visual_tokens": 345.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 360.23550666868687,
+              "min": 263.7968845665455,
+              "max": 449.4691863656044
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 359.7570778802037,
+              "min": 263.32213915884495,
+              "max": 448.943542316556
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 1.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 345.0,
+              "min": 234.0,
+              "max": 432.0
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 212.10579681396484,
+              "min": 159.72674560546875,
+              "max": 273.0906066894531
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16751944192.0,
+              "min": 16714425344.0,
+              "max": 16788646912.0
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 0.40798400342464447,
+              "min": 0.4039359986782074,
+              "max": 0.4148479998111725
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 363.4831216186285,
+              "min": 267.2302443534136,
+              "max": 453.1174171715975
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 358.6791390553117,
+              "min": 262.1872443705797,
+              "max": 447.538984939456
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 345.0,
+              "min": 234.0,
+              "max": 432.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.RealWorldQA.rres20.1.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 4.808545671574491,
+            "min": 4.696708301729565,
+            "max": 5.821917163158827
+          }
+        },
+        "16": {
+          "n_parents": 8,
+          "repeats_per_parent": 3,
+          "n_requests": 24,
+          "medians": {
+            "elapsed_ms": 921.500095166266,
+            "first_token_ms": 356.7210901528597,
+            "generated_tokens": 16.0,
+            "actual_keep_tokens": 345.0,
+            "stage_ms:vision_encoder": 209.44593811035156,
+            "peak_allocated_bytes": 16751944192.0,
+            "stage_ms:pruning_total": 0.40564800798892975,
+            "outer_wall_ms": 924.9811144545674,
+            "peak_reserved_bytes": 36010196992.0,
+            "first_logits_ms": 355.6618168950081,
+            "initial_visual_tokens": 345.0
+          },
+          "ranges_over_parent_medians": {
+            "elapsed_ms": {
+              "n": 8,
+              "median": 921.500095166266,
+              "min": 823.5390204936266,
+              "max": 1008.303927257657
+            },
+            "first_token_ms": {
+              "n": 8,
+              "median": 356.7210901528597,
+              "min": 262.6290675252676,
+              "max": 441.96402840316296
+            },
+            "generated_tokens": {
+              "n": 8,
+              "median": 16.0,
+              "min": 16.0,
+              "max": 16.0
+            },
+            "actual_keep_tokens": {
+              "n": 8,
+              "median": 345.0,
+              "min": 234.0,
+              "max": 432.0
+            },
+            "stage_ms:vision_encoder": {
+              "n": 8,
+              "median": 209.44593811035156,
+              "min": 163.75296020507812,
+              "max": 270.01959228515625
+            },
+            "peak_allocated_bytes": {
+              "n": 8,
+              "median": 16751944192.0,
+              "min": 16714425344.0,
+              "max": 16788646912.0
+            },
+            "stage_ms:pruning_total": {
+              "n": 8,
+              "median": 0.40564800798892975,
+              "min": 0.3978559970855713,
+              "max": 0.44624000787734985
+            },
+            "outer_wall_ms": {
+              "n": 8,
+              "median": 924.9811144545674,
+              "min": 827.2436875849962,
+              "max": 1011.6288177669048
+            },
+            "peak_reserved_bytes": {
+              "n": 8,
+              "median": 36010196992.0,
+              "min": 36010196992.0,
+              "max": 36010196992.0
+            },
+            "first_logits_ms": {
+              "n": 8,
+              "median": 355.6618168950081,
+              "min": 261.52077317237854,
+              "max": 440.8649355173111
+            },
+            "initial_visual_tokens": {
+              "n": 8,
+              "median": 345.0,
+              "min": 234.0,
+              "max": 432.0
+            }
+          },
+          "source_report_key": "costs.fixed_length_timings.RealWorldQA.rres20.16.across_parent_medians",
+          "prefill_ms": null,
+          "prefill_status": "not separately instrumented; first logits includes additional preprocessing/vision/scorer work",
+          "resource_qualification": "Runner sampled no external compute/probe errors. NVML samples cannot exclude intervening activity or graphics contexts.",
+          "paired_full_over_arm_elapsed_ratio": {
+            "n": 8,
+            "median": 2.534868634635364,
+            "min": 2.249442898160492,
+            "max": 3.137500127025328
+          }
+        }
+      }
+    }
+  },
+  "independent_verification": {
+    "raw_real_scores_recomputed": 5355,
+    "score_and_extract_mismatches": 0,
+    "raw_timing_requests": 1008,
+    "qualified_three_repeat_item_groups": 336,
+    "cost_summary_values_recomputed_and_matched": 570,
+    "sqlite_quick_check": "ok",
+    "torch_imported": false
+  },
+  "attempts": [
+    {
+      "kind": "gate",
+      "status": "qualified",
+      "n": 47
+    },
+    {
+      "kind": "qa",
+      "status": "qualified",
+      "n": 7099
+    },
+    {
+      "kind": "timing",
+      "status": "qualified",
+      "n": 1008
+    },
+    {
+      "kind": "warmup",
+      "status": "qualified",
+      "n": 7
+    }
+  ],
+  "accepted_kind_counts": {
+    "gate": 47,
+    "warmup": 7,
+    "timing": 1008,
+    "qa": 7099
+  },
+  "interpretation": [
+    "The original report suppresses full_benchmark_score_percent for every domain while the seven-arm three-domain run remains partial. Independently, all765 RealWorldQA questions and all seven arms are complete and valid; their observed_only_score_percent is the complete native domain score.",
+    "ChartQA has only249 questions per arm, except hawk_facility20 with250; TextVQA has no natural QA. Neither task has a complete quality result here.",
+    "RealWorldQA uses pinned ms-vlmeval0.0.18 exact_matching via can_infer option/text fallback; unresolved/Z counts wrong, no external judge.",
+    "Original full/HAWK use the current released native Qwen2.5-VL-7B implementation and supplied head weights. Full-paper/head-calibration reproduction and historical author execution-tree equivalence are not established.",
+    "EADP20 calls unchanged project EADP helper functions with alpha=.5,beta=2, exact facility greedy and native smoothing on the shared Qwen2.5-VL backbone. It is a same-backbone reference, not replication of the EADP paper tables.",
+    "Fixed costs measure8 prespecified parents per domain, each with3 repeats; use within-item median then parent median. They are not full-benchmark throughput. Cap1 and forced16 differ from natural answer length.",
+    "Stage CUDA intervals can be nested, including pruning_total and its components. Stage values must not be summed into request wall. Prefill is not separately measured.",
+    "Peak allocated includes model tensors. Reserved reflects allocator history, not an independent incremental method-memory claim.",
+    "These public benchmarks have prior project exposure; this is not a new independent confirmation set. Descriptive point estimates and paired churn do not establish significance."
+  ],
+  "inputs": [
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/scripts/hawk_full/analyze_full.py",
+      "sha256": "c399a5dd31623dab26cfa721cb0f57ebd465c1d45e902b2ca170720c877f6b7f"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/analysis_20261118T123933_729771Z_3622603/report.json",
+      "sha256": "51e080e472b4525771804363ed34ee7d341436458df0ef40ed56589823fc1075"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/analysis_20261118T123933_729771Z_3622603/scores.jsonl",
+      "sha256": "8db72b967969168ac368470c57c89ae2ab9b42d59606b63818efe4e7711d8790"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/results.sqlite3",
+      "sha256": "327c635650f24b7b6ca03e65f83ff863f3654798984aa542bb157c6279435b1e"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/manifest.json",
+      "sha256": "00eb10051d3e486f94ebd1c83cdf94e83487cd876ab3d53f34c9a657a6704076"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/targets_private.json",
+      "sha256": "6ade5c74737bfbea8e330d220d61f56a13d061bc10f20fdeccc1e15f4606a858"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/data/timing_manifest.json",
+      "sha256": "3aa2016b616f590573cd28b4d10feba8a6ecb400035cf9a672d74e8b3bdebabe"
+    },
+    {
+      "path": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/status.json",
+      "sha256": "4c303f81d72c848849347429b7275fa1261d4f3b22a37da4cdaa517304ec5d78"
+    }
+  ],
+  "metrics_source": {
+    "distribution": "ms-vlmeval",
+    "version": "0.0.18",
+    "metadata_sha256": "efd282bf6ebfc49905d45798b07d453e1af0078d7d435404737d964498adb0ea",
+    "sources": {
+      "dataset/utils/vqa_eval.py": {
+        "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/utils/vqa_eval.py",
+        "sha256": "4fd073a60605403d71860f60fee72c41f447e906b16c91135db21a9db5bac465",
+        "ast_functions": [
+          {
+            "function": "_process_digit_article",
+            "start_line": 9,
+            "end_line": 157
+          },
+          {
+            "function": "hit_calculate",
+            "start_line": 160,
+            "end_line": 168
+          },
+          {
+            "function": "relaxed_correctness",
+            "start_line": 172,
+            "end_line": 211
+          },
+          {
+            "function": "levenshtein_distance",
+            "start_line": 214,
+            "end_line": 227
+          },
+          {
+            "function": "anls_compute",
+            "start_line": 230,
+            "end_line": 236
+          },
+          {
+            "function": "process_answer",
+            "start_line": 239,
+            "end_line": 245
+          },
+          {
+            "function": "process_line",
+            "start_line": 248,
+            "end_line": 285
+          }
+        ]
+      },
+      "smp/misc.py": {
+        "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/smp/misc.py",
+        "sha256": "934019395db14064a37c979e272628ed2cbfd08eac5b44ee0b77a40582763bd0",
+        "ast_functions": [
+          {
+            "function": "process_punctuation",
+            "start_line": 31,
+            "end_line": 47
+          },
+          {
+            "function": "istype",
+            "start_line": 65,
+            "end_line": 71
+          },
+          {
+            "function": "listinstr",
+            "start_line": 124,
+            "end_line": 129
+          }
+        ]
+      },
+      "utils/matching_util.py": {
+        "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/utils/matching_util.py",
+        "sha256": "16978f97ce18765dd982115253aa5c8f598ac8120b687089b267ecfbe6a7abd7",
+        "ast_functions": [
+          {
+            "function": "can_infer_option",
+            "start_line": 8,
+            "end_line": 49
+          },
+          {
+            "function": "can_infer_text",
+            "start_line": 97,
+            "end_line": 109
+          },
+          {
+            "function": "can_infer",
+            "start_line": 112,
+            "end_line": 115
+          }
+        ]
+      },
+      "dataset/utils/multiple_choice.py": {
+        "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/utils/multiple_choice.py",
+        "sha256": "8d687d8d9144b2bef99cb3794d5002ce06505171af153e272454fd9eb7a117e6"
+      },
+      "dataset/image_mcq.py": {
+        "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/image_mcq.py",
+        "sha256": "bdf951e14f87ba3aace8dc2d0074beca4a3daa000119b954c0b6ba97f7976d02"
+      },
+      "dataset/image_vqa.py": {
+        "path": "/media/disk2/YZX/research/envs/hawk_cvpr2026/lib/python3.10/site-packages/vlmeval/dataset/image_vqa.py",
+        "sha256": "a5d3ab3c9706e7db74ebedb4be6d591ffaf0a1f6c4c250e6a73be6ce16df80be"
+      }
+    },
+    "external_judge": false,
+    "matching_verbose": 0,
+    "notes": [
+      "ImageVQADataset.evaluate invokes process_line once per original TSV row and then hit_calculate; ten TextVQA votes remain inside that one question.",
+      "TextVQA uses vqa_score leave-one-annotator-out consensus over all ten original votes, including duplicate answers.",
+      "ChartQA uses unmodified process_line(relaxed_accuracy) then hit_calculate; in this fixed version relaxed_correctness receives prediction first and gold second. The original argument order is preserved.",
+      "ChartQA native reporting contains test_human, test_augmented and Overall; Overall is the ordinary mean over all2500 question rows.",
+      "RealWorldQA uses ImageMCQDataset's exact_matching policy: model=None, original can_infer option/text fallback, unresolved/Z scored incorrect, no external judge."
+    ]
+  },
+  "source_script_sha256": "bf031e578f8a9df04a5d6badde884659fef66d1588d8c7030545c664e9a9b769"
+}

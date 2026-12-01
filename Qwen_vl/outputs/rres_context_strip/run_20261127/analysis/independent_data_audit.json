@@ -1,0 +1,26 @@
+{
+  "status": "verified",
+  "manifest_sha256": "085cec97185686d733fa3cfbdf7420879f9f840269c3cbf24c8e3b8151d820e4",
+  "audit_source_sha256": "014abfc2cc8e79f1c007fd2435489d3b34bccda497c59493d85aa5cd96d1bcb8",
+  "roles": {
+    "dev": 256,
+    "test": 512
+  },
+  "exact_reused_dev": 256,
+  "distinct_fresh_source_parents": 512,
+  "zero_known_overlap": true,
+  "historical_rosters": {
+    "rres_keep_where": 1568,
+    "rres_patch_alignment": 192,
+    "rres_edit_transplant": 96
+  },
+  "preceding_parent_rosters": {
+    "rres_counterfactual_train": 950,
+    "rres_effect_distill": 950,
+    "rres_row_transport": 768
+  },
+  "gates": 4,
+  "timing_parents": 32,
+  "official_train_shards": 20,
+  "official_parquet_and_source_photo_bytes_verified": false
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "ChartQA_TEST_1674",
+    "arm": "rres20",
+    "type": "historical",
+    "checks": {
+      "text": true,
+      "output_token_ids": true,
+      "generated_tokens": true,
+      "input_ids_sha256": true,
+      "image_grid_thw": true,
+      "initial_visual_tokens": true,
+      "actual_keep_tokens": true,
+      "original_prompt_tokens": true,
+      "finite_logits": true
+    }
+  },
+  {
+    "id": "ChartQA_TEST_1674",
+    "arm": "uniform106",
+    "type": "historical",
+    "checks": {
+      "text": true,
+      "output_token_ids": true,
+      "generated_tokens": true,
+      "input_ids_sha256": true,
+      "image_grid_thw": true,
+      "initial_visual_tokens": true,
+      "actual_keep_tokens": true,
+      "original_prompt_tokens": true,
+      "finite_logits": true
+    }
+  },
+  {
+    "id": "TextVQA_VAL_36283",
+    "arm": "rres20",
+    "type": "historical",
+    "checks": {
+      "text": true,
+      "output_token_ids": true,
+      "generated_tokens": true,
+      "input_ids_sha256": true,
+      "image_grid_thw": true,
+      "initial_visual_tokens": true,
+      "actual_keep_tokens": true,
+      "original_prompt_tokens": true,
+      "finite_logits": true
+    }
+  },
+  {
+    "id": "TextVQA_VAL_36283",
+    "arm": "uniform106",
+    "type": "historical",
+    "checks": {
+      "text": true,
+      "output_token_ids": true,
+      "generated_tokens": true,
+      "input_ids_sha256": true,
+      "image_grid_thw": true,
+      "initial_visual_tokens": true,
+      "actual_keep_tokens": true,
+      "original_prompt_tokens": true,
+      "finite_logits": true
+    }
+  },
+  {
+    "id": "RealWorldQA_198",
+    "arm": "rres20",
+    "type": "historical",
+    "checks": {
+      "text": true,
+      "output_token_ids": true,
+      "generated_tokens": true,
+      "input_ids_sha256": true,
+      "image_grid_thw": true,
+      "initial_visual_tokens": true,
+      "actual_keep_tokens": true,
+      "original_prompt_tokens": true,
+      "finite_logits": true
+    }
+  },
+  {
+    "id": "RealWorldQA_198",
+    "arm": "uniform106",
+    "type": "historical",
+    "checks": {
+      "text": true,
+      "output_token_ids": true,
+      "generated_tokens": true,
+      "input_ids_sha256": true,
+      "image_grid_thw": true,
+      "initial_visual_tokens": true,
+      "actual_keep_tokens": true,
+      "original_prompt_tokens": true,
+      "finite_logits": true
+    }
+  },
+  {
+    "id": "TextVQA_VAL_36138",
+    "arm": "trim106",
+    "type": "crop_stock_keep_all",
+    "checks": {
+      "text": true,
+      "output_token_ids": true,
+      "generated_tokens": true,
+      "input_ids_sha256": true,
+      "image_grid_thw": true,
+      "initial_visual_tokens": true,
+      "actual_keep_tokens": true,
+      "original_prompt_tokens": true,
+      "raw_generated_ids": true,
+      "runtime": true,
+      "identical_finite_logits": true
+    }
+  },
+  {
+    "id": "TextVQA_VAL_35406",
+    "arm": "trim85",
+    "type": "crop_stock_keep_all",
+    "checks": {
+      "text": true,
+      "output_token_ids": true,
+      "generated_tokens": true,
+      "input_ids_sha256": true,
+      "image_grid_thw": true,
+      "initial_visual_tokens": true,
+      "actual_keep_tokens": true,
+      "original_prompt_tokens": true,
+      "raw_generated_ids": true,
+      "runtime": true,
+      "identical_finite_logits": true
+    }
+  },
+  {
+    "id": "ChartQA_TEST_15",
+    "arm": "trim106",
+    "type": "crop_stock_keep_all",
+    "checks": {
+      "text": true,
+      "output_token_ids": true,
+      "generated_tokens": true,
+      "input_ids_sha256": true,
+      "image_grid_thw": true,
+      "initial_visual_tokens": true,
+      "actual_keep_tokens": true,
+      "original_prompt_tokens": true,
+      "raw_generated_ids": true,
+      "runtime": true,
+      "identical_finite_logits": true
+    }
+  },
+  {
+    "id": "ChartQA_TEST_16",
+    "arm": "trim85",
+    "type": "crop_stock_keep_all",
+    "checks": {
+      "text": true,
+      "output_token_ids": true,
+      "generated_tokens": true,
+      "input_ids_sha256": true,
+      "image_grid_thw": true,
+      "initial_visual_tokens": true,
+      "actual_keep_tokens": true,
+      "original_prompt_tokens": true,
+      "raw_generated_ids": true,
+      "runtime": true,
+      "identical_finite_logits": true
+    }
+  }
+]

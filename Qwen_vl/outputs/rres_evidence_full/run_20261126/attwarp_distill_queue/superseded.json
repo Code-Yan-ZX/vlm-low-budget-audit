@@ -1,0 +1,9 @@
+{
+  "prior_owner_pid": 3406827,
+  "waiting_child_pid": 3406896,
+  "replacement": "/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_evidence_full/run_20261126/attwarp_distill_queue_v2",
+  "replacement_pid": 3429639,
+  "unix": 1795696778.0126114,
+  "reason": "Native raster geometry dependency missing from the original training snapshot",
+  "prior_freeze_sha256": "6b8cd83b98bf011c0382c342f2436522f153f599499ef6294428cd9e10ffcf6e"
+}

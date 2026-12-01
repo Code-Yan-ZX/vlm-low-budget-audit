@@ -1,0 +1,80 @@
+{
+  "status": "verified",
+  "selector_sha256": "46045d60b884e376f3ce3e0c1a9e9b74ccd921c5eb3f8cb0182d64a2f5b8b0ab",
+  "recomputed_fit_and_dev_models_exact": true,
+  "fit_dev_parents": 800,
+  "selector_decisions_replayed": 869,
+  "max_absolute_prediction_difference": 0,
+  "baseline_fallback_exact_image_and_output_identity_row_count": 323,
+  "when_where_diagnostic_exploratory": {
+    "all": {
+      "n": 256,
+      "any_local_gain": 30,
+      "any_local_loss": 97,
+      "one_local_gain": 12,
+      "has_gain_and_loss": 9,
+      "no_local_gain": 226,
+      "oracle_vs_question_rule": {
+        "n": 256,
+        "score_pct": 92.5,
+        "reference_pct": 84.8828125,
+        "delta_pp": 7.6171875,
+        "gain": 28,
+        "loss": 4,
+        "tie": 224,
+        "zero_to_full": 17,
+        "full_to_zero": 1,
+        "ci95_pp": [
+          4.4140625,
+          11.0546875
+        ]
+      }
+    },
+    "rres20": {
+      "n": 109,
+      "any_local_gain": 9,
+      "any_local_loss": 34,
+      "one_local_gain": 4,
+      "has_gain_and_loss": 3,
+      "no_local_gain": 100,
+      "oracle_vs_question_rule": {
+        "n": 109,
+        "score_pct": 93.21100917431193,
+        "reference_pct": 87.24770642201835,
+        "delta_pp": 5.963302752293577,
+        "gain": 9,
+        "loss": 0,
+        "tie": 100,
+        "zero_to_full": 4,
+        "full_to_zero": 0,
+        "ci95_pp": [
+          2.293577981651376,
+          10.366972477064222
+        ]
+      }
+    },
+    "uniform118": {
+      "n": 147,
+      "any_local_gain": 21,
+      "any_local_loss": 63,
+      "one_local_gain": 8,
+      "has_gain_and_loss": 6,
+      "no_local_gain": 126,
+      "oracle_vs_question_rule": {
+        "n": 147,
+        "score_pct": 91.97278911564625,
+        "reference_pct": 83.12925170068026,
+        "delta_pp": 8.843537414965986,
+        "gain": 19,
+        "loss": 4,
+        "tie": 124,
+        "zero_to_full": 13,
+        "full_to_zero": 1,
+        "ci95_pp": [
+          4.081632653061225,
+          13.945578231292515
+        ]
+      }
+    }
+  }
+}
