@@ -95,9 +95,13 @@
 
 ## 数据可用性
 
-`docs/` 中部分链接指向 `/media/disk2/...` 的完整原始运行目录（含逐请求 SQLite 账本），这些**未随仓库发布**——仓库内保留的是报告、JSON/JSONL 结构化结果与冻结清单。需要原始账本请开 issue。
+仓库发布的是**报告、状态、审计 JSON/JSONL 与冻结清单**；逐请求 SQLite 账本、运行日志、源图、权重与特征缓存按证据取舍原则未入库，链接在文档中已标注为「仅本地」。需要某份原始账本请开 issue 说明用途。
 
-归档说明见 [`Qwen_vl/outputs/research_archive/20261115/README.md`](Qwen_vl/outputs/research_archive/20261115/README.md)：权重、特征缓存、源图与原始数据集分片一律排除，`index.json` 记录每个纳入路径的大小与 SHA256。
+归档原则见 [`Qwen_vl/outputs/research_archive/20261115/README.md`](Qwen_vl/outputs/research_archive/20261115/README.md)：`index.json` 记录每个纳入路径的大小与 SHA256，以及所有被排除的路径、类型与大小。本仓库不发布任何基准图像或标注，数据集请经各官方入口获取。
+
+## 许可
+
+本仓库自研部分按 **MIT** 发布（见 [`LICENSE`](LICENSE)）。继承的第三方组件——`LLaVA/`（上游 LLaVA-VL/LLaVA，Apache-2.0）、`Qwen_vl/VLMEvalKit/`（Apache-2.0）、两个子模块，以及若干上游文档快照——各自沿用上游许可，**不受 MIT 覆盖**，逐项清单见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。
 
 ## 相关仓库
 
