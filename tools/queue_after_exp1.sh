@@ -20,8 +20,13 @@ echo "[queue] exp1 stage=$st; scoring"
   && ( cd "$REPO" && python3 tools/aggregate_qwen3_anchor.py ) \
   || echo "[queue] exp1 aggregation failed"
 
-echo "[queue] waiting for ScreenSpot-Pro download"
-while ! grep -q "^done " /tmp/screenspot_dl2.log 2>/dev/null; do sleep 60; done
+echo "[queue] waiting for ScreenSpot-Pro data (1614 files at pinned revision)"
+while true; do
+  n=$(find /media/disk2/YZX/LMUData/ScreenSpot-Pro \( -name "*.json" -o -name "*.png" -o -name "*.jpg" \) 2>/dev/null | wc -l)
+  grep -q "^done " /tmp/screenspot_dl3.log 2>/dev/null && break
+  [ "$n" -ge 940 ] && break
+  echo "[queue] data at $n files"; sleep 120
+done
 [ -f "$R2/panel.json" ] || ( cd "$REPO/Qwen_vl" && "$QPY" -m scripts.screenspot_phase.prepare )
 
 echo "[queue] running exp2 sweep"
