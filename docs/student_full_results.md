@@ -75,7 +75,7 @@
 
 ## 产物
 
-- [完整逐题计分与全部配对比较](/media/disk2/YZX/research/EADP/Qwen_vl/outputs/student_full_aux/postprocess_20261109T120758.272152Z_k4f0tlgm/analysis.json)。
-- [截断敏感性与分母](/media/disk2/YZX/research/EADP/Qwen_vl/outputs/student_full_aux/postprocess_20261109T120758.272152Z_k4f0tlgm/truncation_sensitivity.json)。
-- [自动后处理状态](/media/disk2/YZX/research/EADP/Qwen_vl/outputs/student_full_aux/postprocess_20261109T120758.272152Z_k4f0tlgm/status.json)、[全量预注册协议](/media/disk2/YZX/research/EADP/docs/student_full_prereg.md)。
-- [提示词审计](/media/disk2/YZX/research/EADP/Qwen_vl/outputs/student_full/prompt_sidecar.json)；它重建逻辑消息，并非逐题记录的 token IDs。
+- 完整逐题计分与全部配对比较（仅本地 `Qwen_vl/outputs/student_full_aux/postprocess_20261109T120758.272152Z_k4f0tlgm/analysis.json`）。
+- 截断敏感性与分母（仅本地 `Qwen_vl/outputs/student_full_aux/postprocess_20261109T120758.272152Z_k4f0tlgm/truncation_sensitivity.json`）。
+- 自动后处理状态（仅本地 `Qwen_vl/outputs/student_full_aux/postprocess_20261109T120758.272152Z_k4f0tlgm/status.json`）、[全量预注册协议](./student_full_prereg.md)。
+- 提示词审计（仅本地 `Qwen_vl/outputs/student_full/prompt_sidecar.json`）；它重建逻辑消息，并非逐题记录的 token IDs。

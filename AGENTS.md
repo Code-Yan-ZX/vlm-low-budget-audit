@@ -6,4 +6,4 @@
 - 分析或改动继承的实验前，完整阅读 [原交接记录](docs/project_handoff.md)，并用 [证据索引](docs/EVIDENCE_ARCHIVE.md) 核对原协议、完成状态和实际输出。更晚的原始证据与用户决定优先于历史建议。
 - 新工作使用本仓库与独立输出路径。旧账本、失败尝试、冻结源码、快照和哈希在证据索引所列路径供只读复核。新运行需要冻结导航时，保存运行时副本并绑定副本。
 - 研究结论区分正式比较、已接触图诊断、事后择优上限、接口失败和未执行计划。沿用历史数据时保留其曝光状态。GPU 运行与训练依据当次明确范围。
-- 另一条研究线在 [`EADP-Innovation`](../EADP-Innovation/docs/RESEARCH_CURRENT.md) 独立推进。
+- 本仓库是路线 A（反共识实证 / 审计，限定 1K 单图尺度）。路线 B（高分辨率局部补清与字段绑定的方法线）在独立仓库 [`label-connected-zoom`](https://github.com/Code-Yan-ZX/label-connected-zoom)，两篇结论不可互相外推。RTG、AnchorZip 与开放创新线在本地另一条线 EADP-Innovation 推进，未随本仓库发布。

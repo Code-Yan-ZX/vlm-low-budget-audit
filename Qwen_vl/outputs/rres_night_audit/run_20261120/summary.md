@@ -15,6 +15,6 @@
 
 固定分辨率对照用于选择比较工作点。逐域配对区间与原生网格见全量报告。
 
-[图像盲核](/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_audit/run_20261120/analysis/report.md) · [字段反事实](/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_binding/run_20261120/analysis/report.md) · [全量运行状态](/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_uniform/run_20261120/status.json)
+[图像盲核](./analysis/report.md) · [字段反事实](../../rres_night_binding/run_20261120/analysis/report.md) · [全量运行状态](../../rres_night_uniform/run_20261120/status.json)
 
-[全量报告](/media/disk2/YZX/research/EADP/Qwen_vl/outputs/rres_night_uniform/run_20261120/analysis/report.md)
+[全量报告](../../rres_night_uniform/run_20261120/analysis/report.md)
