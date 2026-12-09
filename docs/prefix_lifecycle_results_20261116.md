@@ -46,14 +46,14 @@ R-res在这3份文档的冷构建约2.29秒，mean仍需全原生视觉编码、
 
 资格面板只有134份可核PDF中不超过20000视觉token的3份短token尾部，不能代表全部长文档、高并发、带CPU offload的部署。更长文档上的问题资格仍未决定。下一项工作先做CPU/文档像素核对：检查full失败与歧义题的页面可读性、标准答案及回答粒度，明确是否存在full能答且简单参考破坏的案例。无需立刻再耗GPU；不得根据本轮失败样本替换成“独立确认集”。若以后提出更长文档或并发新场景，须另写真实压力、完整量化强参考及有界协议，不自动续本run。
 
-独立反方审查亦建议不立刻追加GPU；见[最终成本/决策审查](../Qwen_vl/outputs/prefix_lifecycle/run_20261116/audits/independent_cpu_v1/final_bounded_cost_review.md)。
+独立反方审查亦建议不立刻追加GPU；见最终成本/决策审查（本地归档,未入库:`Qwen_vl/outputs/prefix_lifecycle/run_20261116/audits/independent_cpu_v1/final_bounded_cost_review.md`）。
 
 ## 原始证据
 
-- [完整分析、逐题输出与成本](../Qwen_vl/outputs/prefix_lifecycle/run_20261116/analysis_v2/analysis_report.json)
-- [均值、范围与AI核对解盲映射](../Qwen_vl/outputs/prefix_lifecycle/run_20261116/analysis_v2/derived_summary.json)
-- [AI盲化核对原件](../Qwen_vl/outputs/prefix_lifecycle/run_20261116/analysis_v2/independent_ai_blind_review.json)
-- [执行与原始events](../Qwen_vl/outputs/prefix_lifecycle/run_20261116/execution_v2/)
-- [CPU与运行前独立审查](../Qwen_vl/outputs/prefix_lifecycle/run_20261116/audits/independent_cpu_v1/)
+- 完整分析、逐题输出与成本（本地归档,未入库:`Qwen_vl/outputs/prefix_lifecycle/run_20261116/analysis_v2/analysis_report.json`）
+- 均值、范围与AI核对解盲映射（本地归档,未入库:`Qwen_vl/outputs/prefix_lifecycle/run_20261116/analysis_v2/derived_summary.json`）
+- AI盲化核对原件（本地归档,未入库:`Qwen_vl/outputs/prefix_lifecycle/run_20261116/analysis_v2/independent_ai_blind_review.json`）
+- 执行与原始events（本地归档,未入库:`Qwen_vl/outputs/prefix_lifecycle/run_20261116/execution_v2`）
+- CPU与运行前独立审查（本地归档,未入库:`Qwen_vl/outputs/prefix_lifecycle/run_20261116/audits/independent_cpu_v1`）
 
 科学源码和输入115项live SHA均未变；127项freeze副本均匹配。Quanto显式使用隔离runtime_deps下的cuda/build，覆盖TORCH_EXTENSIONS_DIR；4项JIT生成文件变化单列，实际.so与.o SHA记录于postbuild审计，未回改v1/v2freeze。历史handoff字节和用户既有dirty保持。

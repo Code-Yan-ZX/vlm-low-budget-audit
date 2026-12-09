@@ -49,7 +49,7 @@
 
 - [预注册](local_reward_diagnostic_prereg.md)
 - [复现命令](../Qwen_vl/scripts/local_reward_diagnostic/README.md)
-- [机器可读分析](../Qwen_vl/outputs/local_reward_diagnostic/analysis.json)、[分析摘要](../Qwen_vl/outputs/local_reward_diagnostic/analysis.md)
-- [图PNG](../Qwen_vl/outputs/local_reward_diagnostic/results.png)、[图PDF](../Qwen_vl/outputs/local_reward_diagnostic/results.pdf)
-- [最终审计](../Qwen_vl/outputs/local_reward_diagnostic/audit.json)、[固定样本复核](../Qwen_vl/outputs/local_reward_diagnostic/manual_alignment_audit.json)、[反例](../Qwen_vl/outputs/local_reward_diagnostic/counterexample.json)
+- 机器可读分析（本地归档,未入库:`Qwen_vl/outputs/local_reward_diagnostic/analysis.json`）、分析摘要（本地归档,未入库:`Qwen_vl/outputs/local_reward_diagnostic/analysis.md`）
+- 图PNG（本地归档,未入库:`Qwen_vl/outputs/local_reward_diagnostic/results.png`）、图PDF（本地归档,未入库:`Qwen_vl/outputs/local_reward_diagnostic/results.pdf`）
+- 最终审计（本地归档,未入库:`Qwen_vl/outputs/local_reward_diagnostic/audit.json`）、固定样本复核（本地归档,未入库:`Qwen_vl/outputs/local_reward_diagnostic/manual_alignment_audit.json`）、反例（本地归档,未入库:`Qwen_vl/outputs/local_reward_diagnostic/counterexample.json`）
 - 数据、模型、源码和抽样哈希见同目录 `data/manifest.json`、`run_manifest.json`；原始输出为 `predictions.jsonl`。

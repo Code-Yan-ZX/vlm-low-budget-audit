@@ -1,6 +1,6 @@
 # 未编辑文字的固定位置取样对照
 
-四对实拍背景上的构造标签已在 247 个视觉 token 的整图入口发生精确碰撞。在固定位置和 64 个接收 token 下，原图取样恢复了两种标签，同强度非碰撞对照的低清输入也足以答对。下一步在未编辑自然文字上测量原图取样的增益。已知词框去除了字段搜索步骤。 [构造对及非碰撞对照](../Qwen_vl/outputs/rres_budget_boundary/collision_foil_20261202/analysis/source_vs_foil_decision.json)
+四对实拍背景上的构造标签已在 247 个视觉 token 的整图入口发生精确碰撞。在固定位置和 64 个接收 token 下，原图取样恢复了两种标签，同强度非碰撞对照的低清输入也足以答对。下一步在未编辑自然文字上测量原图取样的增益。已知词框去除了字段搜索步骤。 构造对及非碰撞对照（本地归档,未入库:`Qwen_vl/outputs/rres_budget_boundary/collision_foil_20261202/analysis/source_vs_foil_decision.json`）
 
 ## 独立样本
 

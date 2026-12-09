@@ -1,10 +1,10 @@
 # 在新照片上预测低预算小字问答的失败原因
 
-2026-12-02。固定低分网格的对齐残差在 96 张小字图上未修复原生错题，损伤两题。重配准残差也未提高同一批图的独立低清词框识别。新候选问题是，能否在看到多模态模型答复之前，依词框读字能力预测哪种干预会修复整图问答。 [四臂报告](../Qwen_vl/outputs/rres_patch_source/run_20261202/analysis/report.md) · [低清词框结果](../Qwen_vl/outputs/rres_patch_source/cpu_phase_20261202/report.json)
+2026-12-02。固定低分网格的对齐残差在 96 张小字图上未修复原生错题，损伤两题。重配准残差也未提高同一批图的独立低清词框识别。新候选问题是，能否在看到多模态模型答复之前，依词框读字能力预测哪种干预会修复整图问答。 四臂报告（本地归档,未入库:`Qwen_vl/outputs/rres_patch_source/run_20261202/analysis/report.md`） · 低清词框结果（本地归档,未入库:`Qwen_vl/outputs/rres_patch_source/cpu_phase_20261202/report.json`）
 
 ## CPU 可行性结果
 
-在已接触的真实照片上重绘单个末位数字，26 张图每种预算分别检索 3,328 个配对。原生实际 234–256 个视觉 token 下无逐位 RGB 碰撞。实际 6 或 12 个 token 时共 4 张父图命中，缩小后的字高在 0.57–1.39 像素。六个保存见证经独立重放后全部复现低清 RGB 碰撞。冻结 PP-OCRv4 从原图词框开放转写双版均正确的有五个、涉及三张父图。原图直缩到两倍原生网格后有三个、涉及两张父图。人工转写和原题有效性待核验。 [CPU 碰撞账本](../Qwen_vl/outputs/rres_patch_source/cpu_collision_20261202/report.json) · [独立转写筛查](../Qwen_vl/outputs/rres_patch_source/cpu_collision_20261202/ocr_screen.json)
+在已接触的真实照片上重绘单个末位数字，26 张图每种预算分别检索 3,328 个配对。原生实际 234–256 个视觉 token 下无逐位 RGB 碰撞。实际 6 或 12 个 token 时共 4 张父图命中，缩小后的字高在 0.57–1.39 像素。六个保存见证经独立重放后全部复现低清 RGB 碰撞。冻结 PP-OCRv4 从原图词框开放转写双版均正确的有五个、涉及三张父图。原图直缩到两倍原生网格后有三个、涉及两张父图。人工转写和原题有效性待核验。 CPU 碰撞账本（本地归档,未入库:`Qwen_vl/outputs/rres_patch_source/cpu_collision_20261202/report.json`） · 独立转写筛查（本地归档,未入库:`Qwen_vl/outputs/rres_patch_source/cpu_collision_20261202/ocr_screen.json`）
 
 ## 留出面板设计
 

@@ -1,11 +1,11 @@
 # 首个全局视觉块能否接回局部窗口切断的文本
 
-2026-12-02。Qwen2.5-VL 的局部视觉窗口为 112 像素，视觉块 7、15、23、31 使用全局注意力（从 0 数起）。305 张已接触图中，只有原生 A 的词框跨窗的 55 张图，B 同像素放大比 A 修复 8 题、损伤 2 题。只有 B 跨窗的 88 张图是 2 修复、6 损伤。两组的原生放大差异为 +15.45 pp（事后区间 +3.18 至 +28.18）。此前另 128 张的同方向差异为 +7.41 pp，区间跨零。字高、画布与语义等同时变化，因此需要直接干预注意力连接。 [离线窗口几何结果](../Qwen_vl/outputs/rres_merger_crossover/run_20261202/analysis/window_geometry_followup.json) · [完整供体交叉](../Qwen_vl/outputs/rres_merger_crossover/run_20261202/analysis/report.md)
+2026-12-02。Qwen2.5-VL 的局部视觉窗口为 112 像素，视觉块 7、15、23、31 使用全局注意力（从 0 数起）。305 张已接触图中，只有原生 A 的词框跨窗的 55 张图，B 同像素放大比 A 修复 8 题、损伤 2 题。只有 B 跨窗的 88 张图是 2 修复、6 损伤。两组的原生放大差异为 +15.45 pp（事后区间 +3.18 至 +28.18）。此前另 128 张的同方向差异为 +7.41 pp，区间跨零。字高、画布与语义等同时变化，因此需要直接干预注意力连接。 离线窗口几何结果（本地归档,未入库:`Qwen_vl/outputs/rres_merger_crossover/run_20261202/analysis/window_geometry_followup.json`） · 完整供体交叉（本地归档,未入库:`Qwen_vl/outputs/rres_merger_crossover/run_20261202/analysis/report.md`）
 
 ## 干预
 
 - 固定语言侧的完整 B 网格，只使用同一低清 RGB 生成的 A、B 供体。已有真实 `AB` 与 `BB` 提供全局注意力参考，各供体再运行一条新条件。只在第 8 个视觉块用该供体原生的局部窗口分段替代全局注意力分段，后续三个全局块保持原样。入口使用原生窗口顺序，视觉和文本 RoPE、像素及权重均保持，目标语言位点和缓存逐题匹配。不会使用词框决定遮挡哪些连接。
-- 在不同相对跨窗类别的两张固定图上重放全局参考并运行两种限制条件，共 8 个真实身份和生效门禁。门禁使用原生自然解码上限，直接比较完整历史原生生成序列。全局透传须逐位复现，局部条件的实际 `cu_seqlens` 与本供体原生窗口边界一致并改变最终视觉输出。整个 305 面板共 610 道新自然问答，保留原模型输出和全部错例，范围为已接触机制面板。加载后上限 1,800 秒，独立目录 `Qwen_vl/outputs/rres_first_global/run_20261202/`，不训练。 [CPU 注意力身份与生效检查](../Qwen_vl/outputs/rres_first_global/cpu_smoke_20261202/attention.json) · [固定跨窗分组](../Qwen_vl/outputs/rres_first_global/cpu_geometry_20261202/cohorts.json)
+- 在不同相对跨窗类别的两张固定图上重放全局参考并运行两种限制条件，共 8 个真实身份和生效门禁。门禁使用原生自然解码上限，直接比较完整历史原生生成序列。全局透传须逐位复现，局部条件的实际 `cu_seqlens` 与本供体原生窗口边界一致并改变最终视觉输出。整个 305 面板共 610 道新自然问答，保留原模型输出和全部错例，范围为已接触机制面板。加载后上限 1,800 秒，独立目录 `Qwen_vl/outputs/rres_first_global/run_20261202/`，不训练。 CPU 注意力身份与生效检查（本地归档,未入库:`Qwen_vl/outputs/rres_first_global/cpu_smoke_20261202/attention.json`） · 固定跨窗分组（本地归档,未入库:`Qwen_vl/outputs/rres_first_global/cpu_geometry_20261202/cohorts.json`）
 
 ## 预定比较
 

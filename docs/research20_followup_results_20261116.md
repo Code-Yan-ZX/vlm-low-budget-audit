@@ -33,7 +33,7 @@ v1 第一图全部 component 数值与 v2 相同，两图 shared-token trace 也
 
 同 QKV、不同 query 布局的 attention 差在 math SDPA 下消失；3813 的 MLP 形状差仍存在，3960 则局部逐字节一致。各条件 native/manual full null 均通过。单层 FP32 约降低默认 BF16 完整文本路径误差 2300–3800 倍，支持“执行形状/backend/精度是实际局部差异来源”，但没有证明所有端到端差异都由舍入造成。该 FP32 仅转换已捕获的 BF16 输入/权重，既非原始 FP32 参数，也非全模型 FP32 自然生成。需把冻结本身的质量代价与执行改形状的数值身份问题分开；本轮不投入大训练或宣称加速成功。
 
-证据：[执行协议](../Qwen_vl/outputs/research20/run_20261116/followups/e15_v2/protocol.json)、[v1 失败原始目录](../Qwen_vl/outputs/research20/run_20261116/followups/e15_v1/)、[v2 原始目录](../Qwen_vl/outputs/research20/run_20261116/followups/e15_v2/)、[修复与 CPU 独审](../Qwen_vl/outputs/research20/run_20261116/audits/e15_clone_fix_v2_cpu_review_20261116.json)、[独立数值/成本解读](../Qwen_vl/outputs/research20/run_20261116/audits/e15_diagnostic_results_20261116T0752Z/interpretation.md)。
+证据：执行协议（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/followups/e15_v2/protocol.json`）、v1 失败原始目录（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/followups/e15_v1`）、v2 原始目录（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/followups/e15_v2`）、修复与 CPU 独审（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/e15_clone_fix_v2_cpu_review_20261116.json`）、独立数值/成本解读（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/e15_diagnostic_results_20261116T0752Z/interpretation.md`）。
 
 ## E17：零命中不只是证书保守，实际精确集合也全部改变
 
@@ -43,7 +43,7 @@ TopK Jaccard 中位 .580，256 槽中位仍需替换 68 槽；全部 old-set 当
 
 仍不能推广为“所有 query 都不稳定”“部分复用没有机会”或“动态检索失败”。部分交集不代表 attention 输出误差可接受；若改变为近似/部分更新，需要新的质量—成本问题和查新，不是换个阈值即可算新方向。20448 是三父图内重复测量，不是 20448 个确认样本。
 
-证据：[预设诊断方案](../Qwen_vl/outputs/research20/run_20261116/audits/systems_audit_v1/E17_diagnostic_plan.md)、[执行/数值说明](../Qwen_vl/scripts/research20_followups/E17_README.md)、[完整汇总与 raw SHA](../Qwen_vl/outputs/research20/run_20261116/followups/e17_v1/activities/1794813985873562489/summary.json)、[逐 head 原始目录](../Qwen_vl/outputs/research20/run_20261116/followups/e17_v1/parents/)、[独立集合/界分析](../Qwen_vl/outputs/research20/run_20261116/audits/final_cpu_trigger_v1/interpretation_v1/e17_diagnostic_independent.json)。
+证据：预设诊断方案（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/systems_audit_v1/E17_diagnostic_plan.md`）、[执行/数值说明](../Qwen_vl/scripts/research20_followups/E17_README.md)、完整汇总与 raw SHA（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/followups/e17_v1/activities/1794813985873562489/summary.json`）、逐 head 原始目录（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/followups/e17_v1/parents`）、独立集合/界分析（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/final_cpu_trigger_v1/interpretation_v1/e17_diagnostic_independent.json`）。
 
 ## E20：视觉支持和来源相互作用，不能统一解释为文本污染
 
@@ -64,7 +64,7 @@ bundle三图首 token 都是编号`1`，L全为别名，未识别首logit作用�
 
 每面板20个预设contrast采用共同父图bootstrap；同时中心化带半宽main16.667pp、bundle33.333pp。样本只有6/3父图，全部为探索不确定性描述，不作显著性、独立确认或部署收益声明。停止把graft当候选高效方案；保留“同K的表征历史为何有相反影响/何时诱发闭环重复”的窄诊断问题。
 
-证据：[原计划与扩展原因](../Qwen_vl/outputs/research20/run_20261116/audits/e20_factorial_spec_v2_20261116.md)、[原始12格/参考/资源](../Qwen_vl/outputs/research20/run_20261116/followups/e20_v1/)、[全部12格及20预设对比/面板](../Qwen_vl/outputs/research20/run_20261116/audits/e20_factorial_results_20261116T0746Z/analysis.md)、[独立门禁重算](../Qwen_vl/outputs/research20/run_20261116/audits/e20_factorial_results_20261116T0746Z/independent_integrity.json)、[逐父图解释与替代解释](../Qwen_vl/outputs/research20/run_20261116/audits/e20_factorial_results_20261116T0746Z/interpretation.md)。
+证据：原计划与扩展原因（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/e20_factorial_spec_v2_20261116.md`）、原始12格/参考/资源（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/followups/e20_v1`）、全部12格及20预设对比/面板（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/e20_factorial_results_20261116T0746Z/analysis.md`）、独立门禁重算（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/e20_factorial_results_20261116T0746Z/independent_integrity.json`）、逐父图解释与替代解释（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/e20_factorial_results_20261116T0746Z/interpretation.md`）。
 
 ## R21：在输入校准的真实完整输出算子上已无净信号，停止本规格
 
@@ -80,7 +80,7 @@ R21保持各KV组的完整抽样边际、proposal、draw数、HH校正不变，�
 
 单图pilot中geometry generation-ready962.4ms、IID-fast903.6ms，selector179.1/119.7ms；含后审计等wall1065.1/992.9ms，一次投影setup118.5ms/常驻4,718,592bytes。没有重复block，首个IID有冷启动，不构成速度排行榜；但当前代理无净收益而规划有实测开销，足以停止本规格。原计划216 screen、36 bundle、252正式timing全部未执行，不计完成。后续若重开应先区分代理失真与真实机会不足；改rank/grid/配对只能是同方向鉴别，不能充新方向。
 
-证据：[v2规格/数学边界](../Qwen_vl/outputs/research20/run_20261116/audits/r21_v2_spec_20261116.md)、[独立审查](../Qwen_vl/outputs/research20/run_20261116/audits/r21_independent_review_20261116T0530Z/review.md)、[native pilot](../Qwen_vl/outputs/research20/run_20261116/followups/r21_v1/)、[dense捕获](../Qwen_vl/outputs/research20/run_20261116/followups/r21_queries_v1/)、[120个算子原始结果](../Qwen_vl/outputs/research20/run_20261116/followups/r21_fixed_queries_v2/)、[独立分层/停止报告](../Qwen_vl/outputs/research20/run_20261116/audits/r21_fixed_query_interpretation_v1/report.md)。
+证据：v2规格/数学边界（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/r21_v2_spec_20261116.md`）、独立审查（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/r21_independent_review_20261116T0530Z/review.md`）、native pilot（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/followups/r21_v1`）、dense捕获（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/followups/r21_queries_v1`）、120个算子原始结果（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/followups/r21_fixed_queries_v2`）、独立分层/停止报告（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/r21_fixed_query_interpretation_v1/report.md`）。
 
 ## E03：简单细分仍能解释收益，新臂没有精度—成本优势
 
@@ -102,7 +102,7 @@ R21保持各KV组的完整抽样边际、proposal、draw数、HH校正不变，�
 
 本轮的实际决定是不扩训练或大规模预算搜索。空间分组、幅度收缩、接收几何仍是竞争解释；若未来有新依据，应冻结一次能分辨它们的鉴别，不把新阈值/分组消融另计方向。实验完整不等于机制已独立确认。
 
-证据：[固定spec](../Qwen_vl/outputs/research20/run_20261116/audits/e03_subcluster_spec_20261116T0705Z.md)、[runner/统计协议](../Qwen_vl/outputs/research20/run_20261116/audits/e03_runner_protocol_20261116T0720Z.md)、[原始v2目录](../Qwen_vl/outputs/research20/run_20261116/followups/e03_v2/)、[完整结果表](../Qwen_vl/outputs/research20/run_20261116/followups/e03_v2/reports/final_v1/report.md)、[机器可读质量/成本/资源](../Qwen_vl/outputs/research20/run_20261116/followups/e03_v2/reports/final_v1/report.json)、[全部配对原预测](../Qwen_vl/outputs/research20/run_20261116/followups/e03_v2/reports/final_v1/paired_changes.jsonl)、[独立最终审查](../Qwen_vl/outputs/research20/run_20261116/audits/e03_independent_final_v1/interpretation.md)及[逐项验证](../Qwen_vl/outputs/research20/run_20261116/audits/e03_independent_final_v1/audit.json)。早期v1测试失败与修正留在[旧目录](../Qwen_vl/outputs/research20/run_20261116/followups/e03_v1/)，不覆盖失败。独审reader最初把warmup block假定为−1，随后按真实block0修正；这是读取假设修正，不是原生实验failure。
+证据：固定spec（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/e03_subcluster_spec_20261116T0705Z.md`）、runner/统计协议（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/e03_runner_protocol_20261116T0720Z.md`）、原始v2目录（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/followups/e03_v2`）、完整结果表（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/followups/e03_v2/reports/final_v1/report.md`）、机器可读质量/成本/资源（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/followups/e03_v2/reports/final_v1/report.json`）、全部配对原预测（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/followups/e03_v2/reports/final_v1/paired_changes.jsonl`）、独立最终审查（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/e03_independent_final_v1/interpretation.md`）及逐项验证（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/e03_independent_final_v1/audit.json`）。早期v1测试失败与修正留在旧目录（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/followups/e03_v1`），不覆盖失败。独审reader最初把warmup block假定为−1，随后按真实block0修正；这是读取假设修正，不是原生实验failure。
 
 ## 已测研究资源与账本边界
 
@@ -117,7 +117,7 @@ R21保持各KV组的完整抽样边际、proposal、draw数、HH校正不变，�
 |R21固定query评估|120/120完成|不适用|228.187 CPU runner秒|2 CPU线程；不是GPU时长或120次QA|
 |E03 v2 pilot/screen/timing|全部311新增调用完成|24.348 /25.138 /26.146|45.757 /238.752 /138.721|三进程合计423.230s；前置preflight另列，manager145.151s与timing重叠不另加|
 
-加载、父图wall、component、clone/observer都是嵌套口径，不能重复相加。E20共享两套source后复用12格，诊断wall不能当fresh请求延迟；R21临时算子评估与native推理也是不同成本。E03初始独占等待、source/reference preflight位于上述进程时钟之外；报告CPU gate测试用时.126s，不把它当全部preflight耗时。以上原型计时不证明最优实现复杂度下界。E15两次尝试合计75.933秒研究process wall，失败没有被删除；这也不增加独立样本数。原20的全局资源仍按[原资源账本](../Qwen_vl/outputs/research20/run_20261116/audits/resource_ledger/1794813845857812798/ledger.md)单独统计，不把followup重复并入原正式结果。
+加载、父图wall、component、clone/observer都是嵌套口径，不能重复相加。E20共享两套source后复用12格，诊断wall不能当fresh请求延迟；R21临时算子评估与native推理也是不同成本。E03初始独占等待、source/reference preflight位于上述进程时钟之外；报告CPU gate测试用时.126s，不把它当全部preflight耗时。以上原型计时不证明最优实现复杂度下界。E15两次尝试合计75.933秒研究process wall，失败没有被删除；这也不增加独立样本数。原20的全局资源仍按原资源账本（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/resource_ledger/1794813845857812798/ledger.md`）单独统计，不把followup重复并入原正式结果。
 
 ## 对下一轮问题的有限依据
 
@@ -132,9 +132,9 @@ R21保持各KV组的完整抽样边际、proposal、draw数、HH校正不变，�
 
 在本轮实测之后，又审查了七个具体提案：闭环稀疏轨迹蒸馏、嵌套多预算视觉表示、保全K而压缩V并在聚合后解码、生成文本KV断循环、JPEG压缩域直接输入、把视觉信息编入临时参数，以及跨相似图片的近似视觉cache复用。它们并非全是原20的配置消融；若干确实改变作用轴，但各自已有强直接先例，当前也没有额外的独立方法贡献。七项均未取得新候选资格，没有新增GPU、训练或确认集访问，不计R22，更不计已完成首轮实验。
 
-完整八字段卡片、实际原文阅读范围、未执行的最小鉴别与正常学习对照分别保存在[训练/表示两卡](../Qwen_vl/outputs/research20/run_20261116/audits/evidence_problem_cards_20261116T080811Z.md)、[算子/循环两卡](../Qwen_vl/outputs/research20/run_20261116/audits/next_round_systems_bounded_review_20261116/review.txt)、[输入域/参数域两卡](../Qwen_vl/outputs/research20/run_20261116/audits/open_space_axis_review_20261116_v1.md)和[跨图cache审查](../Qwen_vl/outputs/research20/run_20261116/audits/cross_image_cache_bounded_review_1794816279775823666.json)。例如Pass@K只可诊断固定稀疏上下文的可答性，不能把答案择中当部署分数；这些书面诊断也尚未运行。
+完整八字段卡片、实际原文阅读范围、未执行的最小鉴别与正常学习对照分别保存在训练/表示两卡（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/evidence_problem_cards_20261116T080811Z.md`）、算子/循环两卡（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/next_round_systems_bounded_review_20261116/review.txt`）、输入域/参数域两卡（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/open_space_axis_review_20261116_v1.md`）和跨图cache审查（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/cross_image_cache_bounded_review_1794816279775823666.json`）。例如Pass@K只可诊断固定稀疏上下文的可答性，不能把答案择中当部署分数；这些书面诊断也尚未运行。
 
-[最终交叉审查v2](../Qwen_vl/outputs/research20/run_20261116/audits/open_space_cross_review_20261116_v2.md)逐项核定了七卡的直接覆盖、强近邻、只读摘要和仍未识别的本地因果问题，并保存八个来源文件SHA。其结论同为合格0、额外训练/QA/GPU为0；旧v1消息范围快照保留。已有正常训练载体可作为未来对照，不因其适合复现而赋予新方法资格。
+最终交叉审查v2（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/open_space_cross_review_20261116_v2.md`）逐项核定了七卡的直接覆盖、强近邻、只读摘要和仍未识别的本地因果问题，并保存八个来源文件SHA。其结论同为合格0、额外训练/QA/GPU为0；旧v1消息范围快照保留。已有正常训练载体可作为未来对照，不因其适合复现而赋予新方法资格。
 
 合格为0只针对这七个当前构想，不表示整个方法空间穷尽。原20的全覆盖实测已经完成，但“补齐具有充分独立依据的替代方向”和“找到可投稿方法”的总目标仍未完成。下一轮应提出新的、能被实验区分的具体问题；不能因已有工作覆盖就只替换名词、监督信号或预算配置。
 

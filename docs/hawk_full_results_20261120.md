@@ -4,9 +4,9 @@
 
 ## 证据与复核
 
-- [执行协议](hawk_full_prereg_20261118.md)；[原始run](../Qwen_vl/outputs/hawk_full/run_20261118/)，原始DB为`results.sqlite3`。
+- [执行协议](hawk_full_prereg_20261118.md)；原始run（本地归档,未入库:`Qwen_vl/outputs/hawk_full/run_20261118`），原始DB为`results.sqlite3`。
 - [固定完成版主报告](../Qwen_vl/outputs/hawk_full/run_20261118/analysis_20261120T013128_539811Z_2621759/report.json)，该版源SHA为`c399a5dd31623dab26cfa721cb0f57ebd465c1d45e902b2ca170720c877f6b7f`，完整性分析0异常。
-- [独立CPU逐题重评及区间](../Qwen_vl/outputs/hawk_full/run_20261118/cpu_analysis_20261120/core_ablation/quality_audit.md)：只读SQL，57,855条输出从原生private targets重新评分，与主报告逐条及21组汇总0差异。[Chart子集复核](../Qwen_vl/outputs/hawk_full/run_20261118/cpu_analysis_20261120/core_ablation/chart_split_paired.json)。
+- [独立CPU逐题重评及区间](../Qwen_vl/outputs/hawk_full/run_20261118/cpu_analysis_20261120/core_ablation/quality_audit.md)：只读SQL，57,855条输出从原生private targets重新评分，与主报告逐条及21组汇总0差异。Chart子集复核（本地归档,未入库:`Qwen_vl/outputs/hawk_full/run_20261118/cpu_analysis_20261120/core_ablation/chart_split_paired.json`）。
 - 95%区间为10,000次父图配对percentile bootstrap，seed20261120；每次复制被抽父图的全部原题，按总分差/总题数计算，保留原question-weighted口径，未作多重比较校正。不是独立确认实验。
 - [独立计时与尾部复核](../Qwen_vl/outputs/hawk_full/run_20261118/cpu_analysis_20261120/timing_audit/timing_audit.md)。全部正式计时完整且资源采样合格；自然QA中的1条Chart facility请求标记资源竞争，保留其质量但不赋予干净成本资格。
 
@@ -65,7 +65,7 @@ HAWK相对Full仅约1.15/1.14/1.14倍加速，即请求耗时降低约12–13%�
 
 自然完整QA的父图中位耗时另列：Full1403/1430/1923ms，HAWK1219/1242/1666ms，R-res357/400/519ms；HAWK/R-res约3.41/3.11/3.21倍。平均输出token数分别为Full3.85/4.42/9.15、HAWK3.85/4.48/9.08、R-res3.78/4.44/8.67。自然回答多为短答案，缩图节省编码成本的占比更大，但生成长度不同且每题不是三重复，不能与固定16混成同一种速度统计。
 
-三种主要参考的[质量—延迟图](../Qwen_vl/outputs/hawk_full/run_20261118/cpu_analysis_20261120/presentation/quality_latency.png)及[PDF](../Qwen_vl/outputs/hawk_full/run_20261118/cpu_analysis_20261120/presentation/quality_latency.pdf)，[作图脚本](../Qwen_vl/outputs/hawk_full/run_20261118/cpu_analysis_20261120/presentation/plot_quality_latency.py)。
+三种主要参考的质量—延迟图（本地归档,未入库:`Qwen_vl/outputs/hawk_full/run_20261118/cpu_analysis_20261120/presentation/quality_latency.png`）及PDF（本地归档,未入库:`Qwen_vl/outputs/hawk_full/run_20261118/cpu_analysis_20261120/presentation/quality_latency.pdf`），作图脚本（本地归档,未入库:`Qwen_vl/outputs/hawk_full/run_20261118/cpu_analysis_20261120/presentation/plot_quality_latency.py`）。
 
 计时记录和源码一致表明HAWK保留完整高清视觉编码，再节省后续视觉token开销；R-res也减少视觉编码输入。没有独立LLM/prefill阶段事件，不能用wall减vision事件冒充纯LLM时间，嵌套阶段不可盲目相加。旧七臂计时及自然QA均按item/repeat hash轮换臂序，减少固定臂序偏差。
 

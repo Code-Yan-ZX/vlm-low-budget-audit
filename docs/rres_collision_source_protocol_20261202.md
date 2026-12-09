@@ -1,6 +1,6 @@
 # 固定字段位置下的同像素与原图取样对照
 
-四张旧 TextVQA 照片的同一位置各插入一块合成灰色标签，分别呈现数字 6 与 8。构造在低清栅格的约束下局部补偿。原照片在标签之外保持逐位相同，最佳配对缩放到实际 247 个视觉 token 后拥有逐位相同的整图 RGB 和模型四项输入。固定 PP-OCRv4 在四对原图的同一裁框上读出对应的 6 与 8。照片以前用于项目，合成标签状态此前只经过 CPU 构造与 OCR。 [构造与输入验证](../Qwen_vl/outputs/rres_patch_source/cpu_natural_collision_feasibility_20261202/verification.json)
+四张旧 TextVQA 照片的同一位置各插入一块合成灰色标签，分别呈现数字 6 与 8。构造在低清栅格的约束下局部补偿。原照片在标签之外保持逐位相同，最佳配对缩放到实际 247 个视觉 token 后拥有逐位相同的整图 RGB 和模型四项输入。固定 PP-OCRv4 在四对原图的同一裁框上读出对应的 6 与 8。照片以前用于项目，合成标签状态此前只经过 CPU 构造与 OCR。 构造与输入验证（本地归档,未入库:`Qwen_vl/outputs/rres_patch_source/cpu_natural_collision_feasibility_20261202/verification.json`）
 
 ## 运行协议
 

@@ -1,8 +1,8 @@
 # 同一收据的双商品价格竞争实验
 
-两个原题的 ST-VQA 局部恢复先导未出现对称增益。Read the Object 的 10 张实图有 2 张双字段指代通过盲审，其中 1 张在低清和原图局部均得到独立读者的双正确。优先进入双价格关系更清楚的 CORD v2。作者对收据上的 `menu.nm` 和 `menu.price` 提供同行与组别标注。根据两项商品的原始名字构造同一个问句，分别询问印在同一收据上的商品总价。问题中的商品名来自原图片，两题的正确答案格式相同。该设置用于文档字段机制诊断。 [ST-VQA 先导](../Qwen_vl/outputs/rres_roi_readout/stvqa_paired_field_source_20261202/analysis/report.md) · [实景文字首筛](../Qwen_vl/outputs/rres_roi_readout/cpu_read_the_object_field_stage_20261202_v2/adjudication/report.json) · [CORD 作者标注格式](https://github.com/clovaai/cord)
+两个原题的 ST-VQA 局部恢复先导未出现对称增益。Read the Object 的 10 张实图有 2 张双字段指代通过盲审，其中 1 张在低清和原图局部均得到独立读者的双正确。优先进入双价格关系更清楚的 CORD v2。作者对收据上的 `menu.nm` 和 `menu.price` 提供同行与组别标注。根据两项商品的原始名字构造同一个问句，分别询问印在同一收据上的商品总价。问题中的商品名来自原图片，两题的正确答案格式相同。该设置用于文档字段机制诊断。 ST-VQA 先导（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/stvqa_paired_field_source_20261202/analysis/report.md`） · 实景文字首筛（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/cpu_read_the_object_field_stage_20261202_v2/adjudication/report.json`） · [CORD 作者标注格式](https://github.com/clovaai/cord)
 
-首先用已冻结队列顺序的前 6 张训练集收据检验原图传输、真实元数据和局部 OCR。独立保存文件与作者记录 SHA、收据尺寸、原图视觉网格、实际上下文网格和裁图。队列资格需要两个不同且在同一收据内唯一的完整商品名、两处独立同行价格、价格长度和格式相同，且四个标注都在同一个 224×56 局部画布中至少高 8 像素。完整上下文加这块 16-token 局部的真实总预算逐图比原生少 0–3 token。按原图句面和版式盲核两道题的目标。验证只以作者图片与标注为输入。官方验证、测试及当前留出队列在开发期间保持封存。 [冻结宽裁框队列](../Qwen_vl/outputs/rres_roi_readout/cpu_cord_field_competition_wide16_20261202/report.json)
+首先用已冻结队列顺序的前 6 张训练集收据检验原图传输、真实元数据和局部 OCR。独立保存文件与作者记录 SHA、收据尺寸、原图视觉网格、实际上下文网格和裁图。队列资格需要两个不同且在同一收据内唯一的完整商品名、两处独立同行价格、价格长度和格式相同，且四个标注都在同一个 224×56 局部画布中至少高 8 像素。完整上下文加这块 16-token 局部的真实总预算逐图比原生少 0–3 token。按原图句面和版式盲核两道题的目标。验证只以作者图片与标注为输入。官方验证、测试及当前留出队列在开发期间保持封存。 冻结宽裁框队列（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/cpu_cord_field_competition_wide16_20261202/report.json`）
 
 模型先导的区分条件是同一张图、同一处价格槽、两道问题。在同一接收画布内先重绘旧价格，再用同一渲染方法绘新价格。两个条件的编辑范围、商品名、另一价格、局部位置及视觉 token 精确一致。另保留完整原图和未编辑局部作重绘影响检查。共享低清上下文的相应价格区域在所有四个交叉请求中同样遮盖，避免完整上下文和局部裁图提供冲突的旧值。独立冻结两个版本的双商品名和双价格转写。新价格保持位数和标点格式，按固定规则选用，须在原图其余位置和两个问题中没有可见重复。全程冻结模型。
 

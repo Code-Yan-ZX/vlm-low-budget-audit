@@ -1,6 +1,6 @@
 # 在固定语言侧网格下检验同像素放大的读出收益
 
-2026-12-02。原生低清 A 及同低清像素放大 B 在 305 张自然父图上分别答对 258 和 271 题。B 为 23 修复、10 损伤（+4.26 pp，95% 区间 +0.66 至 +7.87）。同网格下换成原图像素的 C 只多答对 2 题。B 与 A 同时改变了视觉塔采样和语言侧视觉 token 数。这里检验哪个环节足以带走 B 的收益。 [自然图终态](../Qwen_vl/outputs/rres_natural_boundary/run_20261202_policy/analysis/policy_report.md) · [同像素对照复算](../Qwen_vl/outputs/rres_natural_boundary/run_20261202_policy/analysis/same_pixel_followup.json)
+2026-12-02。原生低清 A 及同低清像素放大 B 在 305 张自然父图上分别答对 258 和 271 题。B 为 23 修复、10 损伤（+4.26 pp，95% 区间 +0.66 至 +7.87）。同网格下换成原图像素的 C 只多答对 2 题。B 与 A 同时改变了视觉塔采样和语言侧视觉 token 数。这里检验哪个环节足以带走 B 的收益。 自然图终态（本地归档,未入库:`Qwen_vl/outputs/rres_natural_boundary/run_20261202_policy/analysis/policy_report.md`） · 同像素对照复算（本地归档,未入库:`Qwen_vl/outputs/rres_natural_boundary/run_20261202_policy/analysis/same_pixel_followup.json`）
 
 ## 四个阶段交叉条件
 
@@ -12,7 +12,7 @@
 ## 结果解释与投入判据
 
 - 首轮使用当前全部 305 张已接触图作机制检查，保留原生正确与错误全分母。主指标为 TextOCR 字面精确匹配，报告原 TextVQA 十票共识和小字、邻近字高、守护组。主对比为 `BA−AA` 和 `BB−AB`，各自固定语言侧网格。报告两项对比的等权平均、各视觉编码内更换语言网格的效应及交互，用父图配对重采样给出 95% 区间。如果两项主对比区间下界均高于零、原生 `BB−AA` 正向复现、且在 A 网格保留至少一半的 `BB−AA` 净修复，支持同像素放大的收益有相当部分可经视觉投影传到原生语言预算。若 `AB−AA` 提升且其区间下界高于零，而 `BB−AB` 区间跨零，保留语言位置与重复表示的解释。`AB` 同时改变 token 数、位置和表示重复，这项比较衡量三者的共同影响。
-- 另做离线几何检查，计算 `BA` 所取 B 格与目标标注框的面积交叠。全 305 张中有 175 张完全覆盖，16 张完全不交叠。这些框只用于解释取样造成的空间覆盖差异。单个上下文化向量可以编码格外内容，交叠率只描述几何。 [CPU 空间覆盖](../Qwen_vl/outputs/rres_merger_crossover/cpu_transport_20261202/word_coverage.json)
+- 另做离线几何检查，计算 `BA` 所取 B 格与目标标注框的面积交叠。全 305 张中有 175 张完全覆盖，16 张完全不交叠。这些框只用于解释取样造成的空间覆盖差异。单个上下文化向量可以编码格外内容，交叠率只描述几何。 CPU 空间覆盖（本地归档,未入库:`Qwen_vl/outputs/rres_merger_crossover/cpu_transport_20261202/word_coverage.json`）
 - 第一次结果有方向时，独立新图与第二底座各核验同一固定交叉。若两种固定语言预算对比均无信号，停止把收益归给当前跨格视觉供体。备选的像素端因果试验是在两个固定整图网格上分别把目标词恢复到低清物理尺寸及扩大到放大物理尺寸，使用同图非答案文字匹配和局部重采样对照。该备选是否成立依赖有效对照的自然图供给。
 
 已有工作比较等网格加边与整图插值，以及在 oracle 裁图错例中分解缓存重读、同像素重编码、加入新像素。另一项工作将外部编码器特征重采样到原生 token 数，并训练适配读出，研究受损特征的恢复。本轮特定问题是同像素**整图**条件下，冻结同一个原生视觉塔和语言模型，只交叉视觉编码的网格与语言侧接收的网格。 [Can’t Find Waldo](https://arxiv.org/html/2609.31706v1#S4.SS2) · [What Does a Zoom Actually Add?](https://arxiv.org/html/2611.26904v1) · [Beyond Feature Fidelity](https://arxiv.org/html/2611.36966v1#S3.SS3)

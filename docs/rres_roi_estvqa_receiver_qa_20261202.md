@@ -1,6 +1,6 @@
 # EST-VQA 未触发组的同预算原题检验
 
-固定 PP-OCRv4 规则在新 ST-VQA 原题的 36 张小字图上标出了 12 张，标出组的原图减低清效应比未标出组高 11.97 ANLS 点。在 EST-VQA 中，请求预算 196 的实图筛查录取了 16 张高源像素余量的小字图，规则全部未触发。此面板检验这些未触发照片里仍有多少模型答题收益。16 张采用前轮物化之后固定的词框复核，6 张位于原生投影字高 `[6,9)`，10 张位于 `[9,12)`。冻结后按原表全纳入。 [ST-VQA 预测复核](../Qwen_vl/outputs/rres_roi_readout/stvqa_receiver_confirm_20261202/analysis/ocr_witness_validation.json) · [EST-VQA OCR 预检](../Qwen_vl/outputs/rres_roi_readout/cpu_estvqa_receiver_ocr_pregate_20261202/report.json)
+固定 PP-OCRv4 规则在新 ST-VQA 原题的 36 张小字图上标出了 12 张，标出组的原图减低清效应比未标出组高 11.97 ANLS 点。在 EST-VQA 中，请求预算 196 的实图筛查录取了 16 张高源像素余量的小字图，规则全部未触发。此面板检验这些未触发照片里仍有多少模型答题收益。16 张采用前轮物化之后固定的词框复核，6 张位于原生投影字高 `6,9)`，10 张位于 `[9,12)`。冻结后按原表全纳入。 [ST-VQA 预测复核（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/stvqa_receiver_confirm_20261202/analysis/ocr_witness_validation.json`） · EST-VQA OCR 预检（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/cpu_estvqa_receiver_ocr_pregate_20261202/report.json`）
 
 每张保留英文原题、官方答案、人标证据矩形。四臂为整图请求 K196、整图无条件请求面积增加 18%、相同整图上下文加实际低清同框裁图、相同上下文加原图同框裁图。两张局部图采用同一边距、填充和 112×112 画布，固定 16 个局部视觉 token。每题两臂实际接收网格一致，总预算不超过该题原生整图。整图对照也按实际接收网格记账。保存单次视觉前向、原始 JPEG、预处理 RGB、共享视觉上下文、语言序列定位和解码核验。当前只拆分已知字段条件下的源采样，坐标由标注提供。
 

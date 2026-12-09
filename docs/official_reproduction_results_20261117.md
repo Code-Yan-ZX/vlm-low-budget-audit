@@ -7,7 +7,7 @@
 按[事前协议及执行修订](official_reproduction_prereg_20261117.md)，TextVQA、DocVQA、ChartQA各96个父图／文档，每父1题，共288题、10条件、2880条自然主QA，另720次固定长度计时。每篇五条件均完整完成，不按成绩删臂或扩样。输入来自公开、此前已暴露的探索数据，不是独立确认；预留240父图未进入本轮QA或训练。不复现训练、原论文全部表格、吞吐或作者设备加速倍数。
 
 - **Q-Zoom：官方源码、公开最终checkpoint和官方任务recipe的本地行为复现。** 使用作者版本隔离环境，torch2.4／TF4.57.1／FA2.7.3、BF16、batch1；LMU TSV与作者lmms数据版本未逐行／像素确认为完全相同，因此保留小面板评估适配边界。上游commit `ff84b1188933a75b8b49b3dc4a7c8cffdf602329`，训练checkpoint revision `75ad1edb070c04d2a4e40a93235c4a1d904eec16`。原流程是prefill门控、条件ROI编码与KV复用／回放、最终decode，不是两次完整答案生成。[论文](https://arxiv.org/abs/2604.06912)、[官方代码](https://github.com/YuHengsss/Q-Zoom)。
-- **Hi-Lo：作者实现的最小因果修复与评估适配，eager、host torch2.10。** 使用作者固定TF commit和qwen-vl-utils0.0.14；独立版本解除未定义变量，并将严格未来的fusion增量置零。后一处符合声明的causal语义，但改变发布代码，不是作者确认过的等价变换。8B原生身份在keep-all／fusion-off下输入、输出、cache、首logits逐位相同；正常10%／20%分支也通过执行及重复门禁。这些不证明正常剪枝分支已精确复现论文。任务提示、greedy、图像预算与caps是登记的评估适配，FA2未资格化。见[完整保真审查](../Qwen_vl/outputs/official_reproduction/run_20261117/audits/hilo_implementation_faithfulness_20261117.md)。上游commit `29265e3b13ef89ecfd2cbd8803f1678a2ce1bdb6`。[论文](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Hi-Lo_Prune_Look_at_What_Youll_Lose_before_Pruning_with_CVPR_2026_paper.html)、[官方代码](https://github.com/sealost/Hi-Lo_Prune)。
+- **Hi-Lo：作者实现的最小因果修复与评估适配，eager、host torch2.10。** 使用作者固定TF commit和qwen-vl-utils0.0.14；独立版本解除未定义变量，并将严格未来的fusion增量置零。后一处符合声明的causal语义，但改变发布代码，不是作者确认过的等价变换。8B原生身份在keep-all／fusion-off下输入、输出、cache、首logits逐位相同；正常10%／20%分支也通过执行及重复门禁。这些不证明正常剪枝分支已精确复现论文。任务提示、greedy、图像预算与caps是登记的评估适配，FA2未资格化。见完整保真审查（本地归档,未入库:`Qwen_vl/outputs/official_reproduction/run_20261117/audits/hilo_implementation_faithfulness_20261117.md`）。上游commit `29265e3b13ef89ecfd2cbd8803f1678a2ce1bdb6`。[论文](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Hi-Lo_Prune_Look_at_What_Youll_Lose_before_Pruning_with_CVPR_2026_paper.html)、[官方代码](https://github.com/sealost/Hi-Lo_Prune)。
 
 两个方法各与自己的原始底座比较；4B／8B及FA2／eager之间不作算法归因。以下“256／576／2304”表示像素预算工作点，**不是固定视觉K**。
 
@@ -36,7 +36,7 @@ Hi-Lo本地版本的损失很大：keep20%相对同8B stock2304，三域分别�
 
 单A40桌面环境，greedy、batch1。请求计时包括图像打开／处理、完整视觉编码、原图patch构造、门控／选择／融合／ROI、prefill和decode；保存／fsync、评分、溯源SHA检查在计时外。首logits不是纯decoder prefill，固定16也不是平均自然回答时延。每域计时4父图，各3重复，先逐父取median再等权平均；质量用96父图，二者不混作同一采样量。桌面竞争和小计时面板限制外推，不是服务吞吐测试。
 
-下表为完整固定16token请求，单位ms；全部固定1、首logits、自然回答均值／中位数、实际token及峰值在[30行完整CSV](../Qwen_vl/outputs/official_reproduction/run_20261117/posthoc_summary_v2/summary_tables.csv)中。
+下表为完整固定16token请求，单位ms；全部固定1、首logits、自然回答均值／中位数、实际token及峰值在30行完整CSV（本地归档,未入库:`Qwen_vl/outputs/official_reproduction/run_20261117/posthoc_summary_v2/summary_tables.csv`）中。
 
 |条件|Text|Doc|Chart|
 |---|---:|---:|---:|
@@ -72,7 +72,7 @@ Chart的576／2304有90/96题初始视觉token相同，两个4B底座臂答案�
 
 自然输出长度可能随答案内容改变，因此自然耗时与固定长度成本同时保留。5条确认截断均保留主分母：四个Q-Zoom非ROI条件的同一Chart比值题、Hi-Lo keep10%的一条Doc长回答。它们不能解释Hi-Lo多域大降。
 
-![逐域质量与完整固定16token请求成本](../Qwen_vl/outputs/official_reproduction/run_20261117/posthoc_summary_v2/quality_vs_fixed16.png)
+!逐域质量与完整固定16token请求成本（本地归档,未入库:`Qwen_vl/outputs/official_reproduction/run_20261117/posthoc_summary_v2/quality_vs_fixed16.png`）
 
 ## 原回答与图像改变了哪些解释
 
@@ -83,13 +83,13 @@ Chart的576／2304有90/96题初始视觉token相同，两个4B底座臂答案�
 - Text34840：原图可见“007”，ROI-on答“casino royale”、off答“007”。图上没有可直接确认的具体电影名；命名粒度与无依据推断混杂，既不直接判纯视觉损伤，也不把casino royale认作已验证别名。
 - Hi-Lo Text35087：图中盒子可见PlayStation2，keep10%答Wii；Doc15233的CURRENTYEAR福利费用为50029，keep10%取了上一年的破折号，keep20%答12096。这些不是单纯标点差异。另有正确纠正及仅单位粒度改变指标的案例，全部保留，不能挑几个失败证明通用机制。
 
-原始例证及来源行见[Q-Zoom独立审计](../Qwen_vl/outputs/official_reproduction/run_20261117/audits/qzoom_trained_independent_audit_v1.json)、[Q-Zoom图像检查](../Qwen_vl/outputs/official_reproduction/run_20261117/audits/qualitative_visual_check_v2.json)、[Hi-Lo案例核对](../Qwen_vl/outputs/official_reproduction/run_20261117/audits/hilo_case_interpretation_cpu_v1.json)。
+原始例证及来源行见Q-Zoom独立审计（本地归档,未入库:`Qwen_vl/outputs/official_reproduction/run_20261117/audits/qzoom_trained_independent_audit_v1.json`）、Q-Zoom图像检查（本地归档,未入库:`Qwen_vl/outputs/official_reproduction/run_20261117/audits/qualitative_visual_check_v2.json`）、Hi-Lo案例核对（本地归档,未入库:`Qwen_vl/outputs/official_reproduction/run_20261117/audits/hilo_case_interpretation_cpu_v1.json`）。
 
 ## 可靠性、失败与总账
 
-最终[analysis_v4](../Qwen_vl/outputs/official_reproduction/run_20261117/analysis_v4/report.md)为complete，四组均有已通过门禁。另一份[独立CPU审计](../Qwen_vl/outputs/official_reproduction/run_20261117/audits/independent_final_v1/independent_final_audit.json)直接抽取官方metric函数，重算全部2880评分、720计时，核1440条Hi-Lo实际keep几何、576条Q-Zoom routing；无差异或缺失。Hi-Lo剪枝与stock2304的prompt、原图尺寸、grid、初始N、输入长度、cap及预算逐条一致，无已证实的评分或harness接线错误；但keep-all／fusion-off身份不证明正常剪枝／融合的全部语义忠实。因果修复、后端、评估适配及发布代码与论文的一致性仍是未排除的解释。
+最终analysis_v4（本地归档,未入库:`Qwen_vl/outputs/official_reproduction/run_20261117/analysis_v4/report.md`）为complete，四组均有已通过门禁。另一份独立CPU审计（本地归档,未入库:`Qwen_vl/outputs/official_reproduction/run_20261117/audits/independent_final_v1/independent_final_audit.json`）直接抽取官方metric函数，重算全部2880评分、720计时，核1440条Hi-Lo实际keep几何、576条Q-Zoom routing；无差异或缺失。Hi-Lo剪枝与stock2304的prompt、原图尺寸、grid、初始N、输入长度、cap及预算逐条一致，无已证实的评分或harness接线错误；但keep-all／fusion-off身份不证明正常剪枝／融合的全部语义忠实。因果修复、后端、评估适配及发布代码与论文的一致性仍是未排除的解释。
 
-[主面板后的有界源码审查](../Qwen_vl/outputs/official_reproduction/run_20261117/audits/hilo_postrun_discrepancy_review_v1.md)进一步发现：固定TF的FA2无padding路径可返回None mask，而官方active fusion仅在mask非None时加入causal subset mask。因而eager与作者FA2的融合可见边／归一化尚无质量等价证据，**不能把后端偏差只当速度差异**。这属于复现资格缺口，不是已定位的降分原因；本轮不据成绩继续改核心语义。
+主面板后的有界源码审查（本地归档,未入库:`Qwen_vl/outputs/official_reproduction/run_20261117/audits/hilo_postrun_discrepancy_review_v1.md`）进一步发现：固定TF的FA2无padding路径可返回None mask，而官方active fusion仅在mask非None时加入causal subset mask。因而eager与作者FA2的融合可见边／归一化尚无质量等价证据，**不能把后端偏差只当速度差异**。这属于复现资格缺口，不是已定位的降分原因；本轮不据成绩继续改核心语义。
 
 |方法|主QA|有效计时|门禁含身份|普通／恢复warmup|post-load秒／上限|模型加载秒，另列|
 |---|---:|---:|---:|---:|---:|---:|
@@ -98,7 +98,7 @@ Chart的576／2304有90/96题初始视觉token相同，两个4B底座臂答案�
 
 Q-Zoom首次执行因ASCII落盘失败停止，19条timing已保存，另1次已完成计算但原输出丢失。后版只修UTF-8并恢复未完成请求，旧源／失败保留；该失落调用计实际计算，不计有效结果。trained首次门禁未触发ROI而停止，后按事前追加的固定输入阳性控制覆盖分支，未更改主评测阈值。以上停止时间、重载、门禁和额外warmup均进总账：Q-Zoom实际1837次生成（其中1次失落），Hi-Lo1834次；共3671次计算、3670条耐久生成。下载两份4B权重另耗674.10秒，已有8B权重未重新下载；安装与CPU资格记录另存setup目录。
 
-[独立冻结与预算账本](../Qwen_vl/outputs/official_reproduction/run_20261117/audits/closeout_v1/ledger.md)核源码／导航快照、模型stat及已声明metadata SHA、288张原图、事件键集合和累计预算，0项异常。没有声称重新哈希所有模型二进制或冻结整个依赖环境。AGENTS及历史handoff字节与本轮开始时相同。全部原始源、权重、失败、输出与分析版本保留；推理结束后GPU compute查询为空。
+独立冻结与预算账本（本地归档,未入库:`Qwen_vl/outputs/official_reproduction/run_20261117/audits/closeout_v1/ledger.md`）核源码／导航快照、模型stat及已声明metadata SHA、288张原图、事件键集合和累计预算，0项异常。没有声称重新哈希所有模型二进制或冻结整个依赖环境。AGENTS及历史handoff字节与本轮开始时相同。全部原始源、权重、失败、输出与分析版本保留；推理结束后GPU compute查询为空。
 
 ## 决策：保留什么，停止什么
 

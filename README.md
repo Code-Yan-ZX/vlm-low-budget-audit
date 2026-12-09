@@ -1,109 +1,201 @@
-# R-res：低视觉预算 VLM 的端到端审计
+# R-res: An End-to-End Audit of Vision-Language Models under Low Visual Budgets
 
-研究**低视觉预算下整图到底该怎么喂**。在同一个底座上，把「原生整图降分辨率（R-res）」「按题面选择整图升清」「局部补清 / ROI」「跨问视觉缓存」四类做法放到**真实端到端壁钟**和**真实问答准确率**上对打。
+This repository asks a measurement question: **when a VLM is given a small visual
+budget, how should the whole image actually be fed?** On one fixed backbone we pit
+four practices against each other — native whole-image downscaling (*R-res*),
+question-triggered whole-image upscaling, local re-sharpening / ROI crops, and
+cross-question visual-feature caching — under **real end-to-end wall-clock** and
+**real question-answering accuracy**.
 
-底座 Qwen2.5-VL-7B（部分对照 Qwen3-VL），单张 A40。主覆盖 TextVQA VAL 5,000 题、ChartQA TEST 2,500 题、RealWorldQA 765 题的同底座全量对照，另有 TextOCR、ST-VQA、VizWiz、HierText、DocVQA 类文档与 4K GUI（ScreenSpot-Pro）的定向诊断。
+Backbone Qwen2.5-VL-7B-Instruct (partial controls on Qwen3-VL-8B), a single NVIDIA
+A40. Headline comparisons cover TextVQA VAL (5,000), ChartQA TEST (2,500) and
+RealWorldQA (765) in full, with targeted diagnostics on TextOCR, ST-VQA, VizWiz,
+HierText, DocVQA-style documents and 4K GUI (ScreenSpot-Pro).
 
-**入口**：[当前研究状态 `docs/RESEARCH_CURRENT.md`](docs/RESEARCH_CURRENT.md) · [证据索引 `docs/EVIDENCE_ARCHIVE.md`](docs/EVIDENCE_ARCHIVE.md) · [实验历史 `docs/RRES_EXPERIMENT_HISTORY.md`](docs/RRES_EXPERIMENT_HISTORY.md)
+**Entries:** [current research state `docs/RESEARCH_CURRENT.md`](docs/RESEARCH_CURRENT.md) ·
+[evidence index `docs/EVIDENCE_ARCHIVE.md`](docs/EVIDENCE_ARCHIVE.md) ·
+[full experiment history `docs/RRES_EXPERIMENT_HISTORY.md`](docs/RRES_EXPERIMENT_HISTORY.md) ·
+[canonical result tables `results/canonical_tables/`](results/canonical_tables/README.md) ·
+[中文 README](README_zh.md)
 
----
+## Three findings
 
-## 三条主结论
+### 1 · The cost blind spot: encode-high-then-prune buys neither cost nor accuracy
 
-### 1 · 成本盲区：先高清编码再剪枝，买不到成本，也买不到精度
+Render at full resolution, prune afterwards — the bookkeeping token count looks
+attractive. On identical full benchmarks, HAWK-20 beats native R-res by **5.94 pp**
+on TextVQA (R-res − HAWK: −5.94 pp, 95% paired CI [−6.95, −4.97]) but loses **6.00 pp**
+on ChartQA ([+4.53, +7.49] for R-res), and RealWorldQA differs by 3 net questions
+(−0.39 pp [−3.28, +2.48]). At fixed 16 output tokens, HAWK's end-to-end request time
+is **1.99 / 1.99 / 2.24×** R-res's (1,650 / 1,643 / 2,060 ms vs 830 / 826 / 921 ms):
+about twice as slow on the wall clock, and HAWK's speedup over full resolution is
+only ~1.14×. Token-retention ratios are not costs.
 
-社区常用「先渲染高清、再事后剪枝」的路线，账面 token 数很好看。同底座全量实测下，HAWK 的 TextVQA 比原生 R-res **高 5.94 pp**，但 ChartQA **低 6.00 pp**，RealWorldQA 净差 3 题；固定 16 token 的端到端时延约为原生 R-res 的 **1.99 / 1.99 / 2.24 倍**——在真实壁钟上就是慢约 2 倍。
+> [HAWK full results](docs/hawk_full_results_20261120.md) · [preregistration](docs/hawk_full_prereg_20261118.md) · [table](results/canonical_tables/three_domain_full_reference.csv)
 
-也就是说，只看「保留了多少 token」会得出完全相反的成本结论。
+### 2 · The perception blind spot: much low-resolution error is readout, not missing source pixels
 
-> [HAWK 全量结果](docs/hawk_full_results_20261120.md) · [预注册](docs/hawk_full_prereg_20261118.md) · [三域全量总结](Qwen_vl/outputs/rres_evidence_full/run_20261126/analysis/final_summary.md)
+The informative control is not high-vs-low resolution but **upscaling the pixels the
+model already received**. Among 210 TextVQA questions that +18% whole-image area
+strictly wins (0 → full score), **184** (166 bicubic, 144 nearest-neighbour, 126
+both) **reproduce the full score from the low-resolution RGB alone**, with no new
+source information. On 48 independent project parents with single-digit edits,
+swapping the target inside the upscaled sequence flips answers in both directions on
+**26/48** pairs (+33.33 pp [+20.83, +45.83]). The blanket reading "the information is
+simply gone from the low-resolution input" therefore does not survive: there is a
+**scale-dependent readout bottleneck**. The same experiments record their own limits:
+the misplaced-pixel control perturbs too weakly, and localisation and dose are not
+yet fully separated.
 
-### 2 · 感知盲区：低清错误里有一大块是**读出**问题，不是缺源像素
+> [same-pixel probe, 2026-11-16](docs/pixel_readout_probe_results_20261116.md) · [design](docs/rres_uniform18_same_pixel_prereg_20261124.md) · [table](results/canonical_tables/same_pixel_upscale_probe.csv)
 
-关键做法是换对照物：不用「高清 vs 低清」，而用**同一批低清像素做插值/放大**来对照。这样能把「信息不在图里」和「信息在图里但模型在小尺度上读不出来」分开。
+### 3 · The double gap in local re-sharpening: the spatial gain is real; automation does not capture it
 
-- 整图 +18% 请求面积历史严格胜出的 210 题中，**184 题至少能用一种同低清像素插值复现满分**。
-- 在 48 个独立项目父图的单数字编辑对上，放大尺度的目标替换在同一放大序列完成 **26/48** 严格双向改答（**+33.33 pp**，95% 区间 +20.83 至 +45.83）。
+With positions known, the gain is large and budget-honest. 160 **independent**
+TextVQA parents, four arms, both crop arms staying within the native per-question
+visual-token budget (ten-vote consensus):
 
-这把「低清就是没信息」的默认解释打掉了一部分：存在一个**尺度读出瓶颈**。
-（同一批实验也记录了边界：错位控制的实际扰动较弱，定位与剂量尚未完全分开。）
+| arm (same backbone, same budget rule) | consensus |
+| --- | ---: |
+| native whole image | 74.00% |
+| question-triggered +18% | 78.19% |
+| whole image + same-box **low-quality** crop | 85.19% |
+| whole image + same-box **source** crop | 92.94% |
 
-> [同像素探针](docs/pixel_readout_probe_results_20261116.md) · [+18% 同像素对照预注册](docs/rres_uniform18_same_pixel_prereg_20261124.md) · [逐请求报告](Qwen_vl/outputs/rres_uniform18_same_pixel/run_20261124/analysis/report.md)
+Source-vs-low-quality crops: **+7.75 pp** ([+3.12, +12.75]; 15 gains / 2 losses);
+versus the question-triggered control **+14.75 pp** ([+8.56, +21.06]). The
+source-pixel effect grows as native glyph height shrinks (interaction +14.65 pp
+[+0.87, +28.89]). Two walls block deployment.
 
-### 3 · 局部补清的双重断层：空间是真的，自动化拿不到
+**(a) The low-resolution localisation paradox.** Locating *what needs
+re-sharpening* requires the very details low resolution destroyed. Of 15
+historical-gain questions, the automatic candidate pool covered the target word in
+**0/15**; the detector's own score map contained **no above-threshold pixel inside
+the target box in 14/15** cases; raising the detection preview to 640 px made only
+3/15 pools usable, and the final selection stayed **0/15**. On the official full
+VAL, the automatic arm lands at 76.810% against native 77.260%
+(−0.450 pp [−0.94, +0.03]).
 
-已知位置时收益真实且不小。160 张**独立** TextVQA 原题、四臂对照、两条裁图臂逐题总 token 均不超过原生预算：
+**(b) Field crosstalk.** Even when a field is re-sharpened into readability, the
+answer can still land on a competing field — **readable ≠ bound**. Across 13
+project-unanswered InfographicVQA parents (two image orders, three target doses),
+zero-dose conditions in which both controls were correct produced exactly **1**
+strict correct-to-rival switch, with **0** double-order reproductions: a mechanism
+witness, not yet a prevalence claim.
 
-| 臂（同底座、同预算口径） | 官方共识分 |
+> [four-arm table](results/canonical_tables/roi_readout_160_and_auto_locator.csv) (raw ledger local-only: `Qwen_vl/outputs/rres_roi_readout/operational_confirm_20261202/`) · [design](docs/rres_roi_operational_confirm_design_20261202.md) · [auto-locator protocol](docs/rres_textvqa_auto_locator_diagnostic_20261203.md) · [crosstalk table](results/canonical_tables/field_confusion_infovqa.csv) · [binding decision](docs/rres_roi_native_field_binding_decision_20261203.md)
+
+## Negative results are first-class
+
+The audit's value is here. These are walls we hit ourselves:
+
+- **VizWiz transfer failed.** The same-box source-crop gain on VizWiz is
+  **−3.12 pp** (CI −7.81 to 0.00; 0 gains / 2 losses), clearly below our own +5 pp
+  gate. Source-pixel effects do not generalise across datasets.
+- **Automatic ROI on the full TextVQA VAL** trails native by 0.450 pp
+  (−0.94 to +0.03); a one-encoder learned selector keeps the full thumbnail on all
+  768 held-out images and still trails the question-triggered control by 0.79 pp
+  (−2.71 to +1.09).
+- **Cross-question caching barely pays.** Measured four-arm costs (8 pages, fixed 16
+  tokens) show a warm high-resolution cache serving an otherwise-cold low request
+  saves ~127.6 ms per substitution, but the equal-capacity replay projects a net
+  gain of only **0.26% (~2 ms/question)**, and six-question natural author EM moves
+  9.03% → 8.33% (−0.69 pp [−3.47, +2.08]). Parked as a method claim.
+- Multiple candidate lines stopped at their own preregistered gates: frontend local
+  sampling, shallow dense encoding, late re-localisation, matched-effect
+  distillation, CRAFT-for-PP-OCR replacement, chunked prompt outputs, multi-frame
+  glyph fusion, WebSRC/ExtractBench routing screens. No post-hoc rescue.
+- **No deployment method in this repository has passed both an independent quality
+  confirmation and an online end-to-end confirmation.**
+
+## Measurement conventions
+
+| item | convention |
 | --- | --- |
-| 原生整图 | 74.00% |
-| 按题面选择整图升清 | 78.19% |
-| 整图 + 同框**低清**裁图 | 85.19% |
-| 整图 + 同框**原图**裁图 | 92.94% |
+| Cost | Real end-to-end wall clock (image loading, preprocessing, visual encoding, first token, generation). Token counts are never substituted for cost. |
+| Claim tiers | Formal comparison / oracle-with-known-box upper bound / exposed-figure post-hoc selection / interface failure / unexecuted plan — labelled per record. |
+| Numbers | Every comparison carries sample size N and a 95% paired interval (parent-cluster bootstrap); post-hoc selection is quoted only as an upper bound. |
+| Budget | Crop arms must stay within the native per-question visual-token budget; actual token counts come from processor grids, never nominal resolutions. |
+| Process | Preregister first; protocol changes go into amendments, never silent edits. |
 
-原图裁框相对低清裁框 **+7.75 pp**（95% 配对区间 +3.12 至 +12.75，15 提分 / 2 损分），相对题面升清 **+14.75 pp**（+8.56 至 +21.06）；原生字高 <12 px 组相对 ≥24 px 组的源像素效应差 **+14.65 pp**（+0.87 至 +28.89）。
+[`results/canonical_tables/`](results/canonical_tables/README.md) publishes these
+records as JSON/CSV with per-record provenance and interval status (published /
+recomputed / not published). Links in `docs/` that used to point at non-published
+raw ledgers now resolve to these tables or carry the local archive path inline.
 
-但自动落地卡死在两处：
+## Repository layout
 
-1. **低清定位悖论**——要定位「哪里需要补清」，恰恰需要低清丢掉的那些细节。同样这 160 题里，15 道历史提分题的自动定位**完整候选池覆盖目标词 0/15**；对目标框内热图按原阈值检查，14/15 **没有越阈像素**；把检测预览提到 640 也只有 3/15 池内可用（排名 1、4、32，第一名因歧义拒选），最终选中仍是 **0/15**。
-2. **竞争字段串读**——即便字段被补清变得**可读**，答案仍会落到相邻竞争字段上。**可读 ≠ 绑对。**
-
-> [独立四臂确认](Qwen_vl/outputs/rres_roi_readout/operational_confirm_20261202/analysis/report.md) · [确认设计](docs/rres_roi_operational_confirm_design_20261202.md) · [自动定位诊断协议](docs/rres_textvqa_auto_locator_diagnostic_20261203.md) · [自动 ROI 预注册](docs/rres_auto_roi_prereg_20261126.md) · [字段串读](docs/rres_field_readout_prereg_20261120.md) · [绑定判定](docs/rres_roi_native_field_binding_decision_20261203.md)
-
----
-
-## 负结果同样进表
-
-审计的价值在这里。以下都是我们自己撞上的墙：
-
-- **VizWiz 迁移失败**：同框原图减低清 **−3.12 pp**（95% 区间 −7.81 至 0.00，0 提分 / 2 损分），明确未达自设的 +5 pp 门槛。**源像素效应不跨数据集普适。**
-  > [结果](Qwen_vl/outputs/rres_roi_readout/vizwiz_transfer_20261202_v2/analysis/report.md) · [迁移设计](docs/rres_roi_vizwiz_transfer_design_20261202.md)
-- **官方 TextVQA VAL 全量**上，自动定位比原生 **低 0.450 pp**（−0.94 至 +0.03）；另一个一次视觉编码选择器在 768 张留出图上全部保留完整缩略图，较题面升清低 0.79 pp（−2.71 至 +1.09）。
-- **跨问视觉缓存**收益量级太小：六问定长的真实计时显示会话总均值仅由 4,689 ms 降到 4,539 ms（比值 0.968），外推到受控顺序的净收益只有 **0.26%（约 2 ms/问）**，而六问自然问答的 EM 为 9.03% / 8.33%（**−0.69 pp**）。已暂缓作为方法主张。
-- 多条候选线在各自门槛前停下：前端局部采样、浅层密编码、后段重定位、匹配效应蒸馏、CRAFT 替换 PP-OCR、分块提示输出、多帧字形融合、WebSRC 与 ExtractBench 的路由筛查。未过预登记门槛即停，不事后找补。
-- **当前没有经过独立质量确认 + 在线端到端确认的部署方法。**
-
-## 口径约定
-
-| 项 | 约定 |
+| directory | contents |
 | --- | --- |
-| 成本 | 端到端真实壁钟（含图像处理、视觉编码、首 token、生成）。不接受用 token 数代替成本。 |
-| 结论分层 | 正式比较 / oracle 已知框上限 / 已接触图事后择优 / 接口失败 / 未执行计划，逐条标注。 |
-| 数字 | 一律带样本量与 95% 配对区间；事后择优只作为上限陈述。 |
-| 预算 | 裁图臂的逐题总视觉 token 不超过原生；实际 token 数按处理器网格记录，不按名义分辨率。 |
-| 流程 | 每个实验先预注册，协议变更写修正案，不改原文。 |
+| `docs/` | preregistrations, result reports, evidence index, research entry |
+| `results/canonical_tables/` | machine-readable canonical result tables (this README's numbers) |
+| `Qwen_vl/` | main experiment module (Qwen2.5-VL / Qwen3-VL + VLMEvalKit); `scripts/rres_*` per experiment; `baselines/question_triggered_rres.py` reference baseline |
+| `LLaVA/` | LLaVA-1.5/1.6 image VQA evaluation and efficiency analysis |
+| `LLaVA_Video/` | LLaVA-Video-7B-Qwen2 video evaluation |
+| `tools/` | canonical-table extraction (`build_canonical_tables.py`) and link hygiene |
+| `assets/` · `reports/` | figures and summary reports |
 
----
+Method controls covered inside `Qwen_vl/`: no-pruning baselines, HAWK, Foveated,
+AttWarp, Glance-ETD, Q-Zoom, SFPruner, CDPruner, DivPrune, HiPrune, plus the
+inherited EADP implementation. Usage: [`Qwen_vl/README.md`](Qwen_vl/README.md).
 
-## 仓库结构
+## Reproducing the headline comparisons
 
-| 目录 | 内容 |
-| --- | --- |
-| `docs/` | 预注册、结果、证据索引、研究入口 |
-| `Qwen_vl/` | 主实验模块（Qwen2.5-VL / Qwen3-VL + VLMEvalKit），`scripts/rres_*` 为各实验脚本，`outputs/` 为结构化结果 |
-| `LLaVA/` | LLaVA-1.5 / 1.6 图像 VQA 评测与效率分析 |
-| `LLaVA_Video/` | LLaVA-Video-7B-Qwen2 视频理解评测 |
-| `assets/` · `reports/` | 图示与汇总报告 |
+```bash
+conda env create -f Qwen_vl/environment.yml && conda activate qwen-vl
+pip install -e Qwen_vl/VLMEvalKit
+export LMUData=$HOME/LMUData GPU_IDS="0" DATASETS="TextVQA_VAL" TOKENS="256"
 
-`Qwen_vl/` 内已覆盖的方法对照：无剪枝基线、HAWK、Foveated、AttWarp、Glance-ETD、Q-Zoom、SFPruner、CDPruner、DivPrune、HiPrune，以及本仓库继承的 EADP 实现。运行方式见 [`Qwen_vl/README.md`](Qwen_vl/README.md)。
+bash Qwen_vl/scripts/run_baseline.sh        # stock low-budget baseline arms
+```
 
-## 继承的 EADP 实现
+The question-triggered control is also inspectable **without a GPU** (routing
+decision and actual processor grid only):
+
+```bash
+python Qwen_vl/baselines/question_triggered_rres.py \
+  --image poster.jpg --question "What is written on the sign?" --route-only
+```
+
+Full-suite reruns of the archived experiments additionally need the datasets and,
+for specific arms, the frozen launch scripts under `Qwen_vl/scripts/rres_*`; each
+experiment's preregistration is linked from its report in `docs/`.
+
+## The inherited EADP implementation
 
 ![](assets/pipeline.png)
 
-本仓库同时保留 **Combating Textual Noise and Redundancy: Entropy-Aware Dense Visual Token Pruning**（EADP）的官方实现：用熵感知的密集指令打分过滤噪声文本 token，再以 facility-location 型子模目标做结构化 token 选择。它是本文的**被审计对象之一**，不是本文主张的方法。详见 [`idea.detail.en.md`](idea.detail.en.md)。
+This repository also ships the official implementation of **Combating Textual Noise
+and Redundancy: Entropy-Aware Dense Visual Token Pruning** (EADP): entropy-aware
+dense instruction scoring filters noisy text tokens, and a facility-location-style
+submodular objective selects structured token subsets. It is **one of the audited
+subjects**, not the method this README argues for. Details:
+[`idea.detail.en.md`](idea.detail.en.md).
 
-## 数据可用性
+## Data availability
 
-仓库发布的是**报告、状态、审计 JSON/JSONL 与冻结清单**；逐请求 SQLite 账本、运行日志、源图、权重与特征缓存按证据取舍原则未入库，链接在文档中已标注为「仅本地」。需要某份原始账本请开 issue 说明用途。
+Published here: reports, run states, audit JSON/JSONL, and freeze manifests. Not
+included: per-request SQLite ledgers, raw logs, source images, weights, and feature
+caches, excluded under the archive policy recorded in `docs/EVIDENCE_ARCHIVE.md`;
+links to them carry the local archive path inline. The archive README
+(local-only: `Qwen_vl/outputs/research_archive/20261115/README.md`) lists sizes and
+SHA256 digests for every included and excluded path. No benchmark images or
+annotations are redistributed — obtain datasets through their official entries. If
+you need a specific raw ledger, open an issue and describe the verification purpose.
 
-归档原则见 [`Qwen_vl/outputs/research_archive/20261115/README.md`](Qwen_vl/outputs/research_archive/20261115/README.md)：`index.json` 记录每个纳入路径的大小与 SHA256，以及所有被排除的路径、类型与大小。本仓库不发布任何基准图像或标注，数据集请经各官方入口获取。
+## License
 
-## 许可
+Our code is released under the **MIT** license ([`LICENSE`](LICENSE)). Inherited
+third-party components — `LLaVA/` (upstream LLaVA-VL/LLaVA, Apache-2.0),
+`Qwen_vl/VLMEvalKit/` (Apache-2.0), two submodules, and assorted upstream document
+snapshots — keep their own licenses, **not** covered by MIT; the per-item list is in
+[`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 
-本仓库自研部分按 **MIT** 发布（见 [`LICENSE`](LICENSE)）。继承的第三方组件——`LLaVA/`（上游 LLaVA-VL/LLaVA，Apache-2.0）、`Qwen_vl/VLMEvalKit/`（Apache-2.0）、两个子模块，以及若干上游文档快照——各自沿用上游许可，**不受 MIT 覆盖**，逐项清单见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。
+## Related repository
 
-## 相关仓库
-
-本仓库是**路线 A（反共识实证 / 审计）**，主张限定在 **1K 单图**尺度。
-路线 B（方法论文，换到 4K/8K、4K GUI 与多页密集文档，并把这里的第 2、3 条发现变成方法动机）在 [`label-connected-zoom`](https://github.com/Code-Yan-ZX/label-connected-zoom)。两篇的尺度边界不同，结论不可互相外推。
+This is **Route A (anti-consensus empirical audit)**, scoped to the 1K
+single-image regime. Route B (the methods paper — high-resolution local
+re-sharpening with label-connected fields, at 4K/8K, 4K GUI and dense multi-page
+documents, turning findings 2–3 above into method motivation) lives in
+[`label-connected-zoom`](https://github.com/Code-Yan-ZX/label-connected-zoom).
+The two operate at different scales; their conclusions do not transfer between them.

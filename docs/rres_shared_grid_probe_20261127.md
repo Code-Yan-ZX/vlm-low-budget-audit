@@ -26,6 +26,6 @@
 
 原型在同一个 `Engine` 上串行执行两次 `answer`。每问仍通过原生消息模板、处理器和 `generate`，并从空语言 KV 和 `cache_position=0` 开始预填充。只在 `model.model.get_image_features` 复用原生 merger 输出。首次请求走完整视觉塔，命中请求保留真实 `pixel_values` 与 `image_grid_thw` 进入 Qwen，原生图像槽填充、mRoPE 和语言缓存继续执行。缓存键使用处理器前端实际 RGB、实际网格、packed tensor 的形状、设备和类型，作用域绑定同一个模型实例。已知不同网格的基线两问各做一次完整视觉编码，并在各次请求释放不需复用的特征。 [接口原型](../Qwen_vl/scripts/rres_budget_replay/shared_cache.py)
 
-Qwen 把 `rope_deltas` 放在模型对象上，Engine 也会为每条请求更新 HAWK 状态。CPU 原型在一个线程内独占模型，本线程正在处理双题时拒绝第二个缓存上下文，正常完成和异常退出都还原临时方法并释放缓存引用。应用需要统一串行调度同一模型的所有调用。实网验证仍需比较同档隔离调用和缓存调用的完整视觉向量、处理后 packed 像素、固定长度输出、逐步实际位置和 KV。 [CPU 身份测试](../Qwen_vl/scripts/rres_budget_replay/test_shared_cache.py) · [测试回执](../Qwen_vl/outputs/rres_budget_replay/cpu_20261127/shared_cache_preflight.log)
+Qwen 把 `rope_deltas` 放在模型对象上，Engine 也会为每条请求更新 HAWK 状态。CPU 原型在一个线程内独占模型，本线程正在处理双题时拒绝第二个缓存上下文，正常完成和异常退出都还原临时方法并释放缓存引用。应用需要统一串行调度同一模型的所有调用。实网验证仍需比较同档隔离调用和缓存调用的完整视觉向量、处理后 packed 像素、固定长度输出、逐步实际位置和 KV。 [CPU 身份测试](../Qwen_vl/scripts/rres_budget_replay/test_shared_cache.py) · 测试回执（本地归档,未入库:`Qwen_vl/outputs/rres_budget_replay/cpu_20261127/shared_cache_preflight.log`）
 
 完整两题墙钟在设备同步后、读取名册和决策前启动。普通生成保留逐问缓存命中、真实视觉塔调用次数与首答完成位置。两题结束后清空作用域、恢复方法再同步，以此收尾。缓存键、查找、构建、保留及处理器的第二次正常调用均进入实测全程。最终同时保存两条 Engine 内部计时、完整两题墙钟、显存分配峰值和缓存对象字节数。小型 CPU 模型的验证用于接口和身份检查。完整模型成本与 +24% 质量仍需真实比较。

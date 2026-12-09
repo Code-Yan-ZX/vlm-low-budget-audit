@@ -1,6 +1,6 @@
 # 同一载体上正确字段与干扰字段的固定预算干预
 
-本轮用真实人类问题检验在同一载体上选择错字段会怎样改变读出。现有同框原图／低清实验识别的是同一字段的源采样效应。本轮把字高和裁框尺寸相近的正确字段和同行干扰字段放在第二个图像槽位，固定问题、图像上下文、总视觉预算和接收范围。主证据同时记录正确答案损失与指定干扰词被读出。 [ST-VQA 源采样对照](../Qwen_vl/outputs/rres_roi_readout/stvqa_receiver_confirm_20261202/analysis/report.md) · [字段配对可行性](../Qwen_vl/outputs/rres_roi_readout/cpu_stvqa_field_pair_feasibility_20261202/report.json)
+本轮用真实人类问题检验在同一载体上选择错字段会怎样改变读出。现有同框原图／低清实验识别的是同一字段的源采样效应。本轮把字高和裁框尺寸相近的正确字段和同行干扰字段放在第二个图像槽位，固定问题、图像上下文、总视觉预算和接收范围。主证据同时记录正确答案损失与指定干扰词被读出。 ST-VQA 源采样对照（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/stvqa_receiver_confirm_20261202/analysis/report.md`） · 字段配对可行性（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/cpu_stvqa_field_pair_feasibility_20261202/report.json`）
 
 ST-VQA 原始训练问答以发布匹配的 COCO 原底图连接 COCO-Text v2 人工多边形。选同一行、地面标注置信、单字词或数字、对称高度与长宽比相近的干扰字段。干扰词须不在题面，正确答案和干扰词互不等价，两个裁框分别平移同一尺寸，并排查同词重复和跨框串入。使用固定照片顺序和历史图像排重。字段盲审只看原图、原题和各自的已标示字段，最终判断真实指代及同一承载物。盲审顺序与模型输出无关。
 

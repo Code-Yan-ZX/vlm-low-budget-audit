@@ -79,7 +79,7 @@ HAWK论文要学习的是明确且可消融的“各head作用不同，区别加
 
 ## 原始证据
 
-run：[`Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/`](../Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/)。
+run：`Qwen_vl/outputs/cvpr2026_reproduction/run_20261118/`（本地归档,未入库:`Qwen_vl/outputs/cvpr2026_reproduction/run_20261118`）。
 
 - `freeze_hawk_v1.json`（含完整权重字节SHA）、`freeze_hawk_v2.json`、`execution_hawk_v2.json`、导航/source snapshots。
 - `hawk_attempt1/{gate,gate_checks,warmup,timing,qa}.jsonl`、`GATES_PASS.json`、`environment.json`、`status.json`；`gpu_launch_v1.json`。

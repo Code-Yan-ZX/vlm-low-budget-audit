@@ -14,4 +14,4 @@
 
 过夜执行使用新输出目录、冻结源码及原始记录。共享 A40 检查实际进程和污染。更新的进度、门禁和决策链接在 [研究入口](RESEARCH_CURRENT.md)。
 
-[第一批逐题数据](../Qwen_vl/outputs/rres_field_readout/run_20261120_v3/analysis_v2/scores.jsonl) · [第二批逐题数据](../Qwen_vl/outputs/rres_resolution_routing/run_20261120/analysis/scores.jsonl)
+第一批逐题数据（本地归档,未入库:`Qwen_vl/outputs/rres_field_readout/run_20261120_v3/analysis_v2/scores.jsonl`） · 第二批逐题数据（本地归档,未入库:`Qwen_vl/outputs/rres_resolution_routing/run_20261120/analysis/scores.jsonl`）

@@ -1,6 +1,6 @@
 # 原生总视觉预算下的真实问答词框试探
 
-两代冻结模型在已知 HierText 裁框上受益于原图取样。这个结果需要用保留完整图像上下文的 TextVQA 原题验证，尤其要计入给局部裁图腾出 token 的成本。从 128 张已接触的 TextVQA TRAIN 先导父图中，按已登记字高和实际处理器几何选择 56 张，四层各 8／16／16／16 张，一图一问。最小字档的 8 张合格图全部进入，其余三档各取固定哈希排序前 16 张。入组依据为几何及原数据记录。使用原人工答案共识计分，补充字面匹配和预定字高分层。已知位置用于测局部方案在该面板的上限。本面板均由原题面规则触发 +18% 升清。 [固定词框结果](../Qwen_vl/outputs/rres_natural_roi/natural_roi_qwen3_20261202/analysis/cross_model_natural.json) · [旧双图接口](rres_crop_probe_20261120.md) · [先导名册](../Qwen_vl/outputs/rres_natural_readout/run_20261202/data/manifest.json)
+两代冻结模型在已知 HierText 裁框上受益于原图取样。这个结果需要用保留完整图像上下文的 TextVQA 原题验证，尤其要计入给局部裁图腾出 token 的成本。从 128 张已接触的 TextVQA TRAIN 先导父图中，按已登记字高和实际处理器几何选择 56 张，四层各 8／16／16／16 张，一图一问。最小字档的 8 张合格图全部进入，其余三档各取固定哈希排序前 16 张。入组依据为几何及原数据记录。使用原人工答案共识计分，补充字面匹配和预定字高分层。已知位置用于测局部方案在该面板的上限。本面板均由原题面规则触发 +18% 升清。 固定词框结果（本地归档,未入库:`Qwen_vl/outputs/rres_natural_roi/natural_roi_qwen3_20261202/analysis/cross_model_natural.json`） · [旧双图接口](rres_crop_probe_20261120.md) · 先导名册（本地归档,未入库:`Qwen_vl/outputs/rres_natural_readout/run_20261202/data/manifest.json`）
 
 | 条件 | 视觉输入与预算 |
 | --- | --- |

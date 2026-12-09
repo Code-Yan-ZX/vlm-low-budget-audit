@@ -18,9 +18,9 @@
 
 前后自然输出分别为`herdman electric co.`和`Herdman Electric Co.`，两者原评分均1。因此这是可学习载体门禁，不是QA提升或方法贡献。训练中损失曾升到4.92775；保留全部步，没有只展示首末或最佳步。独立验证父图为0。
 
-该图现在在项目级别属于**答案训练曝光**。后面S1的六图dev也包含它；S1仅训练另外八个不重合FIT父图，且不复用这个adapter/checkpoint，但不能再称该dev图在整个项目中从未被训练。增量使用记录见本轮[数据账本目录](../Qwen_vl/outputs/research20/run_20261116/audits/round3_data_usage_v1/)。
+该图现在在项目级别属于**答案训练曝光**。后面S1的六图dev也包含它；S1仅训练另外八个不重合FIT父图，且不复用这个adapter/checkpoint，但不能再称该dev图在整个项目中从未被训练。增量使用记录见本轮数据账本目录（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round3_data_usage_v1`）。
 
-[完整载体产物](../Qwen_vl/outputs/research20/run_20261116/followups/generative_carrier_v1/)、[独立审计](../Qwen_vl/outputs/research20/run_20261116/audits/round3_carrier_v1/results_independent/interpretation.md)。早期CPU容量测试用rank4拟合rank7目标的错误门槛已记录并修正为可实现教师；不是用失败门禁否决研究机制。
+完整载体产物（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/followups/generative_carrier_v1`）、独立审计（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round3_carrier_v1/results_independent/interpretation.md`）。早期CPU容量测试用rank4拟合rank7目标的错误门槛已记录并修正为可实现教师；不是用失败门禁否决研究机制。
 
 ## 独立查新与资格决定
 
@@ -30,7 +30,7 @@
 |A/S2：窄视觉残差、宽文本流|[δ-Vision](https://arxiv.org/pdf/2609.34972) §3及AppH；[SliceGPT](https://arxiv.org/html/2401.15024v2) §3.1–3.4；[MoT](https://arxiv.org/html/2411.04996v2) §2.2|δ-Vision附录已有逐层PCA投影/重建并传播；折叠GEMM和基运输亦已有。只把二者组合部署，当前不足以构成方法贡献。|已知部署参考，0实现/0GPU；两个agent同轴提案合并，只计一个问题|
 |B：聚合前有向局部关系码|[Relation Networks](https://arxiv.org/abs/1706.01427) §2 Eq1；[MetaCompress](https://arxiv.org/html/2603.21701v1) §5；[CF-VLM](https://arxiv.org/html/2506.17267v1) §2–3|pairwise、低秩双线性、反事实训练均已知。拟检验同源固定token聚合中方向交互是否有必要；本地机会尚未识别。|24-call像素门禁完成，未实现关系码、0训练，不取得替代资格|
 
-完整八字段卡片、阅读范围、反证和保留意见：[训练表示卡](../Qwen_vl/outputs/research20/run_20261116/audits/round3_training_space_v1/cards.md)、[S1卡与成本](../Qwen_vl/outputs/research20/run_20261116/audits/round3_systems_space_v1/proposal_cards.txt)、[独立资格审查](../Qwen_vl/outputs/research20/run_20261116/audits/round3_candidate_independent_v1/review.md)。没有以“未搜到完全相同标题”证明创新。
+完整八字段卡片、阅读范围、反证和保留意见：训练表示卡（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round3_training_space_v1/cards.md`）、S1卡与成本（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round3_systems_space_v1/proposal_cards.txt`）、独立资格审查（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round3_candidate_independent_v1/review.md`）。没有以“未搜到完全相同标题”证明创新。
 
 ## B像素配对机会门禁：24/24完成，停止直接训练
 
@@ -44,7 +44,7 @@
 |Chart235|4/4|0/2|0/2|直接读数也失败，感知损伤足以竞争解释关系题错误。|
 |Doc30081|4/4|2/2|2/2|当前简单mean已正确；旧nearest-anchor日期错误在这个载体上未复现，不能据旧例训练新关系码。|
 
-决定是**停止当前B局部关系码的直接训练**，不是关系问题不存在。未执行的追加legend转录诊断仍为0call，原因是当前证据和资源优先级，并非缺少用户授权。完整原图、编辑、24条预测、资源、独立决定见[门禁产物](../Qwen_vl/outputs/research20/run_20261116/followups/binding_pair_gate_v1/)、[独立逐图分析](../Qwen_vl/outputs/research20/run_20261116/audits/round3_binding_results_review_v1/review.md)。
+决定是**停止当前B局部关系码的直接训练**，不是关系问题不存在。未执行的追加legend转录诊断仍为0call，原因是当前证据和资源优先级，并非缺少用户授权。完整原图、编辑、24条预测、资源、独立决定见门禁产物（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/followups/binding_pair_gate_v1`）、独立逐图分析（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round3_binding_results_review_v1/review.md`）。
 
 ## S1采集与固定状态：全部36层完成，初始化信号为负
 
@@ -68,7 +68,7 @@ S1胜anchor-only 206/210个相关父图×层格，却输同映射常数202/210�
 
 v1两层probe完成后，全层resume因int-key/JSON-string规范化差异失败，0新增层；v2仅修恢复身份规范化。两层重复用于验证恢复软件身份，因子hash、全部六父图×九对照和校准metadata精确一致，不作为新科学样本。全部CPU worker **352.762秒**，含v1失败5.719秒和重复probe。没有覆盖旧源、失败或旧因子。
 
-[原生采集](../Qwen_vl/outputs/research20/run_20261116/followups/shared_gate_collection_v1/)、[全36层校准](../Qwen_vl/outputs/research20/run_20261116/followups/shared_gate_fixedstate_v2/)、[全控制/跨父图解释](../Qwen_vl/outputs/research20/run_20261116/audits/round3_systems_space_v1/fixedstate_interpretation_v1.txt)、[独立复算](../Qwen_vl/outputs/research20/run_20261116/audits/round3_candidate_independent_v1/shared_gate_fixedstate_results_review.json)。2.329GB因子档案包括全部九控制，不是单方法驻留内存。
+原生采集（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/followups/shared_gate_collection_v1`）、全36层校准（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/followups/shared_gate_fixedstate_v2`）、全控制/跨父图解释（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round3_systems_space_v1/fixedstate_interpretation_v1.txt`）、独立复算（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round3_candidate_independent_v1/shared_gate_fixedstate_results_review.json`）。2.329GB因子档案包括全部九控制，不是单方法驻留内存。
 
 ## S1正常任务训练与自由生成：128更新、82/82 QA完成
 
@@ -107,7 +107,7 @@ BF16与FP32的S1均分相同，但Text4417输出从`baby fiction`变成`HarperCo
 
 决定：**停止当前S1原型扩训练/样本/seed，不进入确认集或正式竞速。** 理由是固定状态的锚点优势不成立、当前任务训练无自由生成优势、阳性泛化也未建立，真实请求没有足以抵偿质量损失的信号。若未来重开，须先有新的表示/学习证据和稳定阳性，不是继续扫lr/rank/层数。CAPA/MWOP、random grouping、native postlinear-bias和安静成本仍未完成，但当前负信号不支持先支付这些竞争力实验。
 
-[全部82原始预测及训练](../Qwen_vl/outputs/research20/run_20261116/followups/shared_gate_native_v1/)、[独立源码/逐条评分/资源审计](../Qwen_vl/outputs/research20/run_20261116/audits/round3_shared_gate_training_results_v1/audit.json)、[全部逐父图差分、阶段成本及14个区间](../Qwen_vl/outputs/research20/run_20261116/audits/round3_shared_gate_summary_v1/summary.md)。
+全部82原始预测及训练（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/followups/shared_gate_native_v1`）、独立源码/逐条评分/资源审计（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round3_shared_gate_training_results_v1/audit.json`）、全部逐父图差分、阶段成本及14个区间（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round3_shared_gate_summary_v1/summary.md`）。
 
 ## 全20方向结果与当前资源决定
 
@@ -136,7 +136,7 @@ BF16与FP32的S1均分相同，但Text4417输出从`baby fiction`变成`HarperCo
 |E19 同页多问prefix缓存|85.42|0|1.425|同缓存机会full更好；工作负载参考，非原创。|
 |E20 dense视觉KV嫁接|76.65|+5.70|1.514|后续来源/容量factorial已完成，付费dense信息只作因果诊断；非高效成绩。|
 
-20候选不是20项独立创新。A已降参考，B门禁不够；R21/S1作为合理独立假设完成了各自预设的最小初筛，但当前停止扩展，尚无可晋级形成实质方法贡献的替代方案。修订问题名单为E01–E08、E10–E12、E14–E20、R21、S1；[独立角色补充](../Qwen_vl/outputs/research20/run_20261116/audits/role_qualification_overlay_v1/review.md)明确问题资格、阶段覆盖和方法贡献是三个不同判断。R21原计划的216+36 QA从未执行，其最小算子/原生pilot初筛不等于完整下游验证；不能把新编号的结果追溯填进E09/E13成绩或宣称论文目标达成。下一轮问题须来自现有证据与新的可区分机制，不再围绕gate或原模块无依据堆组件。
+20候选不是20项独立创新。A已降参考，B门禁不够；R21/S1作为合理独立假设完成了各自预设的最小初筛，但当前停止扩展，尚无可晋级形成实质方法贡献的替代方案。修订问题名单为E01–E08、E10–E12、E14–E20、R21、S1；独立角色补充（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/role_qualification_overlay_v1/review.md`）明确问题资格、阶段覆盖和方法贡献是三个不同判断。R21原计划的216+36 QA从未执行，其最小算子/原生pilot初筛不等于完整下游验证；不能把新编号的结果追溯填进E09/E13成绩或宣称论文目标达成。下一轮问题须来自现有证据与新的可区分机制，不再围绕gate或原模块无依据堆组件。
 
 ## 本轮资源、版本与复现边界
 
@@ -155,4 +155,4 @@ BF16与FP32的S1均分相同，但Text4417输出从`baby fiction`变成`HarperCo
 
 代码固定在分支`codex/research20-open-space`，主要执行commit为`e7728c82`、`3bc6e6e4`、`598153e6`和`1b50ad89`，每次另有initial/loaded freeze及源snapshot。S1训练源SHA为`1d205e67…`，最终CPU门禁6项及独审后启动；核心算子15项、native scope5项、采集4项、固定状态math9项/v2 runner7项、binding13项、载体5项最终门禁各自记录，不将重复测试算新实验。旧失败/源码未覆盖；用户原有handoff及未提交目录保持原状。
 
-原始运行、硬件采样、命令、外层资源：[协调目录](../Qwen_vl/outputs/research20/run_20261116/coordination/)。本轮的审查、数据账本和分析都只解释已完成计算，未把排队、计划或CPU身份通过当方法成功。
+原始运行、硬件采样、命令、外层资源：协调目录（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/coordination`）。本轮的审查、数据账本和分析都只解释已完成计算，未把排队、计划或CPU身份通过当方法成功。

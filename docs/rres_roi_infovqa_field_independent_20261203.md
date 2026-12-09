@@ -1,6 +1,6 @@
 # 自然图上复验双向字段改答
 
-研究问题是固定低视觉预算时，两个已经清楚保留的数字能否因标签身份改变而被重新分配给对应问题。早期同图干预在 2 张已作答图中得到 1 次双向改答。已展示图例互换、图表近邻错误与预算内图像补采的研究为对照。这里检验保留数字输入和接收位置时，原标签和同页供体标签在两道原问题上的方向是否一致。 [此前双向结果](../Qwen_vl/outputs/rres_roi_readout/cpu_infovqa_field_two_roi_label_swap_score_20261203/report.json) · [图例互换](https://arxiv.org/html/2609.13745v2#S6) · [近邻字段对照](https://arxiv.org/html/2611.38849v1#S4)
+研究问题是固定低视觉预算时，两个已经清楚保留的数字能否因标签身份改变而被重新分配给对应问题。早期同图干预在 2 张已作答图中得到 1 次双向改答。已展示图例互换、图表近邻错误与预算内图像补采的研究为对照。这里检验保留数字输入和接收位置时，原标签和同页供体标签在两道原问题上的方向是否一致。 此前双向结果（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/cpu_infovqa_field_two_roi_label_swap_score_20261203/report.json`） · [图例互换](https://arxiv.org/html/2609.13745v2#S6) · [近邻字段对照](https://arxiv.org/html/2611.38849v1#S4)
 
 ## 入组与冻结
 

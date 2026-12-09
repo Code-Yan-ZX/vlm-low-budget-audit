@@ -6,7 +6,7 @@
 
 同一份真正进入原生R-res的512 RGB，固定BICUBIC放大1024，没有新增原图信息。固定32个已暴露TextVQA父图，按旧full/R-res的四种极端指标组合各取8题；不是总体准确率样本或独立确认集。三新臂96条自然回答全部完成、无截断；另有120次固定16token计时及8次身份生成。四个身份事件全部通过，32个真实像素复入和86项源码／输入冻结通过。
 
-运行北京时间21:54:57启动、21:57:46完成，监控21:57:51确认exit0。模型载入9.27秒，post-load155.41秒，未训练。GPU进程已退出。原始事件及来源见[execution_v1](../Qwen_vl/outputs/decision_closeout/run_20261116/pixel_readout_probe/execution_v1/)，[CPU完整分析](../Qwen_vl/outputs/decision_closeout/run_20261116/pixel_readout_probe/analysis_v1/analysis_report.json)，[冻结协议](pixel_readout_probe_prereg.md)。旧64条full/R-res自然回答复用，不登记为新QA。
+运行北京时间21:54:57启动、21:57:46完成，监控21:57:51确认exit0。模型载入9.27秒，post-load155.41秒，未训练。GPU进程已退出。原始事件及来源见execution_v1（本地归档,未入库:`Qwen_vl/outputs/decision_closeout/run_20261116/pixel_readout_probe/execution_v1`），CPU完整分析（本地归档,未入库:`Qwen_vl/outputs/decision_closeout/run_20261116/pixel_readout_probe/analysis_v1/analysis_report.json`），[冻结协议](pixel_readout_probe_prereg.md)。旧64条full/R-res自然回答复用，不登记为新QA。
 
 |条件|full1/R-res0层恢复到指标满分|两者原本满分层保全|反向R-res1/full0层仍满分|
 |---|---:|---:|---:|
@@ -16,7 +16,7 @@
 
 放大达到事先登记的探索门槛；但这个门槛不是总体非劣或方法成立。尤其不能省略反向损伤。放大后32题中27条原文与旧full相同、12条与R-res相同，最简单的竞争解释是整体转向高token尺度的模型行为，不能直接说恢复了真实细节。
 
-这些是原生TextVQA十票指标。电影别名、品牌／型号及缺字等可能产生指标零分；独立AI参考核对也单独保存，不能称人工、官方judge或已验证图像读取。[96条新回答盲核](../Qwen_vl/outputs/decision_closeout/run_20261116/pixel_readout_probe/analysis_v1/independent_ai_blind_review.json)、[64条旧参照盲核](../Qwen_vl/outputs/decision_closeout/run_20261116/pixel_readout_probe/analysis_v1/independent_ai_old64_blind_review.json)及[160条解盲成对结果](../Qwen_vl/outputs/decision_closeout/run_20261116/pixel_readout_probe/analysis_v1/ai_semantic_combined_unblinded.json)显示：放大在损失层为7条参考语义错误→正确、1条歧义→正确；反向层为4条正确→错误、1条正确→歧义、3条仍正确。通用定位提示在损失层唯一的指标恢复是歧义→正确，另有反向层2条AI正确→错误；没有明确语义修复的稳定证据。两份盲核中相同题／相同原回答未发现判定冲突。不能把指标的7条反向损伤冒称7条真实视觉错误。参考核对没有独立图像金标准，也不能排除先验猜测。
+这些是原生TextVQA十票指标。电影别名、品牌／型号及缺字等可能产生指标零分；独立AI参考核对也单独保存，不能称人工、官方judge或已验证图像读取。96条新回答盲核（本地归档,未入库:`Qwen_vl/outputs/decision_closeout/run_20261116/pixel_readout_probe/analysis_v1/independent_ai_blind_review.json`）、64条旧参照盲核（本地归档,未入库:`Qwen_vl/outputs/decision_closeout/run_20261116/pixel_readout_probe/analysis_v1/independent_ai_old64_blind_review.json`）及160条解盲成对结果（本地归档,未入库:`Qwen_vl/outputs/decision_closeout/run_20261116/pixel_readout_probe/analysis_v1/ai_semantic_combined_unblinded.json`）显示：放大在损失层为7条参考语义错误→正确、1条歧义→正确；反向层为4条正确→错误、1条正确→歧义、3条仍正确。通用定位提示在损失层唯一的指标恢复是歧义→正确，另有反向层2条AI正确→错误；没有明确语义修复的稳定证据。两份盲核中相同题／相同原回答未发现判定冲突。不能把指标的7条反向损伤冒称7条真实视觉错误。参考核对没有独立图像金标准，也不能排除先验猜测。
 
 ## 成本没有优势
 
@@ -38,7 +38,7 @@
 2. 不做全局放大、不调一批提示、不恢复学生训练。通用定位缺乏稳定特异修复，放大则同时带来反向损伤和接近full的成本。
 3. 唯一保留的主问题是：**同一低清信号，能否在不扩大encoder和LLM计算的情况下改善尺度相关读取，同时保住低清原本正确的题？** 新证据削弱了“所有损失都来自不可逆像素丢失”的单一解释；尚未区分encoder尺度、LLM token数量／位置及先验。问题资格不等于文献创新缺口成立。
 
-独立反方同意上述限界，见[研究取舍审查](../Qwen_vl/outputs/decision_closeout/run_20261116/pixel_readout_probe/analysis_v1/independent_decision_audit.json)。本次不自动启动下一GPU。
+独立反方同意上述限界，见研究取舍审查（本地归档,未入库:`Qwen_vl/outputs/decision_closeout/run_20261116/pixel_readout_probe/analysis_v1/independent_decision_audit.json`）。本次不自动启动下一GPU。
 
 ## 下一笔计算应该买到什么信息
 

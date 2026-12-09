@@ -1,6 +1,6 @@
 # ST-VQA 的词框边缘与远处像素来源复核
 
-在 43 张此前本项目未作答的 ST-VQA 图上，只有 3 道原题因低清裁框换成同框原图而提分。逐题查看，保留词框原图或保留框外原图都能达到整块原图的得分。本轮只使用按这一结果事后选出的这三个父图，回答框外像素在距离上来自哪里。外部八臂实验的正向预定门槛未通过，三个例子的结果不用于估计总体比例。 [原八臂报告](../Qwen_vl/outputs/rres_roi_readout/stroke_actual_transfer_final_replay_20261202/analysis/report.md) · [三个例子的固定名单](../Qwen_vl/outputs/rres_roi_readout/cpu_stroke_actual_transfer_followup_20261202/report.json)
+在 43 张此前本项目未作答的 ST-VQA 图上，只有 3 道原题因低清裁框换成同框原图而提分。逐题查看，保留词框原图或保留框外原图都能达到整块原图的得分。本轮只使用按这一结果事后选出的这三个父图，回答框外像素在距离上来自哪里。外部八臂实验的正向预定门槛未通过，三个例子的结果不用于估计总体比例。 原八臂报告（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/stroke_actual_transfer_final_replay_20261202/analysis/report.md`） · 三个例子的固定名单（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/cpu_stroke_actual_transfer_followup_20261202/report.json`）
 
 ## 十二种输入
 

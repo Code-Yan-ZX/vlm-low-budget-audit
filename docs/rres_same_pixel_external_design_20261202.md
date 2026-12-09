@@ -1,10 +1,10 @@
 # 独立复验同像素放大改变了什么
 
-2026-12-02。已接触的 305 张 TextVQA 图上，同像素放大提高 4.26 pp。交叉后，在相同 B 语言布局下，B 视觉供体相对 A 供体提高 4.59 pp（95% 配对区间 +0.66 至 +8.52）。把 A 向量铺到更大的 B 语言布局净减 1 题。最近邻与面积加权的原生网格搬运、首个全局块的特定跨窗定位均未通过各自门槛。下一项鉴别先检验原生放大和固定 B 布局的供体差能否在独立数据上复现。 [交叉报告](../Qwen_vl/outputs/rres_merger_crossover/run_20261202/analysis/report.md) · [面积聚合报告](../Qwen_vl/outputs/rres_merger_coverage/run_20261202/analysis/report.md) · [首个全局块结果](../Qwen_vl/outputs/rres_first_global/run_20261202/analysis/report.md)
+2026-12-02。已接触的 305 张 TextVQA 图上，同像素放大提高 4.26 pp。交叉后，在相同 B 语言布局下，B 视觉供体相对 A 供体提高 4.59 pp（95% 配对区间 +0.66 至 +8.52）。把 A 向量铺到更大的 B 语言布局净减 1 题。最近邻与面积加权的原生网格搬运、首个全局块的特定跨窗定位均未通过各自门槛。下一项鉴别先检验原生放大和固定 B 布局的供体差能否在独立数据上复现。 交叉报告（本地归档,未入库:`Qwen_vl/outputs/rres_merger_crossover/run_20261202/analysis/report.md`） · 面积聚合报告（本地归档,未入库:`Qwen_vl/outputs/rres_merger_coverage/run_20261202/analysis/report.md`） · 首个全局块结果（本地归档,未入库:`Qwen_vl/outputs/rres_first_global/run_20261202/analysis/report.md`）
 
 ## 独立数据来源
 
-候选为固定版本 ZoomGainBench 的英语题面开放 OCR 原图。已核对 1,000 条官方标注、941 张图像路径和 434 条开放 OCR，图像路径全部在固定发布的 ZIP 索引上。图片档案支持区间读取，已核验 64,934 字节中心目录，尚未物化图像。题面由数据作者的模型生成并经人工筛选，证据框通常是上下文区域。用英语原题和官方答案评测，检测到重复图时按父图排重。与本仓库已接触图片及同来源各发布的图像重叠仍须用图片字节、RGB 和适用的近重复索引核对。 [作者基准与构建协议](https://arxiv.org/html/2611.14076v1) · [固定版本数据](https://huggingface.co/datasets/inclusionAI/ZoomGainBench/tree/cf77d2f028920a3cac51a7931e88688b1df52bf6) · [已校验的 CPU 档案索引](../Qwen_vl/outputs/rres_same_pixel_external/cpu_inventory_20261202/zip_index.json)
+候选为固定版本 ZoomGainBench 的英语题面开放 OCR 原图。已核对 1,000 条官方标注、941 张图像路径和 434 条开放 OCR，图像路径全部在固定发布的 ZIP 索引上。图片档案支持区间读取，已核验 64,934 字节中心目录，尚未物化图像。题面由数据作者的模型生成并经人工筛选，证据框通常是上下文区域。用英语原题和官方答案评测，检测到重复图时按父图排重。与本仓库已接触图片及同来源各发布的图像重叠仍须用图片字节、RGB 和适用的近重复索引核对。 [作者基准与构建协议](https://arxiv.org/html/2611.14076v1) · [固定版本数据](https://huggingface.co/datasets/inclusionAI/ZoomGainBench/tree/cf77d2f028920a3cac51a7931e88688b1df52bf6) · 已校验的 CPU 档案索引（本地归档,未入库:`Qwen_vl/outputs/rres_same_pixel_external/cpu_inventory_20261202/zip_index.json`）
 
 ## 复验条件
 

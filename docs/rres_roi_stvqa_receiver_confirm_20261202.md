@@ -1,6 +1,6 @@
 # 同预算下的源采样与接收尺寸干预
 
-固定词框的原图裁图在 160 张独立 TextVQA 中比同框低清高 7.75 共识分点，在 64 张 ST-VQA 中高 2.47 ANLS 点，后者区间跨零。两套小字面板的公共上下文词框高度中位数分别为 8.45 与 7.33 像素，原图中位数为 19.00 与 9.45 像素。本轮用相同照片的源采样干预检验信息量，用固定接收网格内的内容尺寸干预检验尺度。此前的 10 张 ST-VQA 照片仅用来核验输入布局。 [前轮 ST-VQA](../Qwen_vl/outputs/rres_roi_readout/stvqa_transfer_20261202/analysis/report.md) · [取样几何](../Qwen_vl/outputs/rres_roi_readout/cpu_source_sampling_support_20261202.json) · [四臂 CPU 核验](../Qwen_vl/outputs/rres_roi_readout/cpu_stvqa_receiver_size_2x2_20261202/report.json)
+固定词框的原图裁图在 160 张独立 TextVQA 中比同框低清高 7.75 共识分点，在 64 张 ST-VQA 中高 2.47 ANLS 点，后者区间跨零。两套小字面板的公共上下文词框高度中位数分别为 8.45 与 7.33 像素，原图中位数为 19.00 与 9.45 像素。本轮用相同照片的源采样干预检验信息量，用固定接收网格内的内容尺寸干预检验尺度。此前的 10 张 ST-VQA 照片仅用来核验输入布局。 前轮 ST-VQA（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/stvqa_transfer_20261202/analysis/report.md`） · 取样几何（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/cpu_source_sampling_support_20261202.json`） · 四臂 CPU 核验（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/cpu_stvqa_receiver_size_2x2_20261202/report.json`）
 
 从同一固定 ST-VQA Task 1 原始训练问答版本、COCO-Text v2 人工逐词标注与 COCO 原始 JPEG 组成独立面板。先排除旧轮物化或盲核的全部 186 张父图，再按冻结次序检查文件、解码图、感知近重复、原题和词框指代。原生 K 在 220–300，每张照片只保留一个问题。字高 `[0,6)`、`[6,9)`、`[9,12)`、`[12,24)`、`[24,64)` 分别纳入 12／12／12／12／16 张。盲核只看原题、原图和标框，候选次序、名册和比较方案在新模型输出前固定。 [ST-VQA 任务](http://rrc.cvc.uab.es/?ch=11&com=tasks) · [COCO-Text v2](https://bgshih.github.io/cocotext/)
 

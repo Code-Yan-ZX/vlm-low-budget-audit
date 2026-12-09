@@ -1,6 +1,6 @@
 # 用开放转写的一致性预测同预算下的干预选择
 
-2026-12-02。独立读者的严格两组在 305 张自然图上重叠不足。原网格 +18% 请求面积给出 87 张低清可辨、0 张原图细节组，两倍请求面积给出 91 张低清可辨、2 张原图细节组。两套面板分别有 0 对和 2 对，低于 16 对。严格分组比较按协议停在 CPU 阶段。这里启动另一项可证伪的选择试验，复用原 +18% 候选集完整分母，签署时这些图还未运行任何本轮 Qwen 问答。 [严格分组协议](rres_natural_evidence_boundary_prereg_20261202.md) · [原档匹配结果](../Qwen_vl/outputs/rres_natural_boundary/run_20261202/panel.json) · [扩大网格匹配结果](../Qwen_vl/outputs/rres_natural_boundary/run_20261202_2x_area/panel.json)
+2026-12-02。独立读者的严格两组在 305 张自然图上重叠不足。原网格 +18% 请求面积给出 87 张低清可辨、0 张原图细节组，两倍请求面积给出 91 张低清可辨、2 张原图细节组。两套面板分别有 0 对和 2 对，低于 16 对。严格分组比较按协议停在 CPU 阶段。这里启动另一项可证伪的选择试验，复用原 +18% 候选集完整分母，签署时这些图还未运行任何本轮 Qwen 问答。 [严格分组协议](rres_natural_evidence_boundary_prereg_20261202.md) · 原档匹配结果（本地归档,未入库:`Qwen_vl/outputs/rres_natural_boundary/run_20261202/panel.json`） · 扩大网格匹配结果（本地归档,未入库:`Qwen_vl/outputs/rres_natural_boundary/run_20261202_2x_area/panel.json`）
 
 ## 事前选择与配额
 

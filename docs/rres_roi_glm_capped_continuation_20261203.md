@@ -1,6 +1,6 @@
 # GLM 截断账本的续答敏感性
 
-GLM-4.1V-9B-Thinking 的原生低预算问答，未编辑位置的首批 132 条有 123 条在 256 token 处截断且没有最终答案。技术审计只读取长度、终止标记和答案缺失标志。原结果按截断保留，完整路径不变。GLM 作者的示例允许长思考，本试验以更短的预算保留已有思考并显式要求结束。实际三图为 80／86 个视觉 token。 [原生记录](../Qwen_vl/outputs/rres_roi_readout/tatdqa_selective_digit_single_slot_glm_20261203/unedited/status.json) · [作者模型卡](https://huggingface.co/zai-org/GLM-4.1V-9B-Thinking)
+GLM-4.1V-9B-Thinking 的原生低预算问答，未编辑位置的首批 132 条有 123 条在 256 token 处截断且没有最终答案。技术审计只读取长度、终止标记和答案缺失标志。原结果按截断保留，完整路径不变。GLM 作者的示例允许长思考，本试验以更短的预算保留已有思考并显式要求结束。实际三图为 80／86 个视觉 token。 原生记录（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/tatdqa_selective_digit_single_slot_glm_20261203/unedited/status.json`） · [作者模型卡](https://huggingface.co/zai-org/GLM-4.1V-9B-Thinking)
 
 仅从两个角色均终态的固定原生账本取用 264 条主要请求。保留模型已生成的 256 枚 token，不抽取、编辑或增加任何数字证据。原提示、图序、三张视觉输入及其绝对位置不变。仍只有开启的思考段时，追加词表中的思考关闭与答案开启两个 token。原输出已开启答案但还未闭合时，直接续写其现有答案。原先完整答案沿用，其他无法明确恢复的截断原样保留。固定采样设置，续答种子由注册父键确定，每条最多新增 24 枚生成 token。原始模型和样本光学不改。只监测最终答案，不以截断推理中提到的数字作为正式答复。
 

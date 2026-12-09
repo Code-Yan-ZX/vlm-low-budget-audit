@@ -1,6 +1,6 @@
 # 固定视觉输入下的字符输出顺序鉴别
 
-同一个低清词框里，先输出最后两个字符能否改善它们的识别，并提高完整词的精确率？在已作答的 16-token 低清 HierText 自然裁框上，按首尾字符统计纯字母数字输出，首字正确尾字错误与尾字正确首字错误在 Qwen2.5 为 10 对 4，在 Qwen3 为 5 对 2。限定目标至少 5 字符且生成长度相等后，分别只有 1 对 1 和 1 对 0。较长词的探索信号很弱，字形清晰度与模型生成历史仍需独立鉴别。新实验在同一像素和视觉位置上改变输出顺序。 [Qwen2.5 账本](../Qwen_vl/outputs/rres_natural_roi/natural_roi_20261202/analysis/report.json) · [Qwen3 账本](../Qwen_vl/outputs/rres_natural_roi/natural_roi_qwen3_20261202/analysis/report.json)
+同一个低清词框里，先输出最后两个字符能否改善它们的识别，并提高完整词的精确率？在已作答的 16-token 低清 HierText 自然裁框上，按首尾字符统计纯字母数字输出，首字正确尾字错误与尾字正确首字错误在 Qwen2.5 为 10 对 4，在 Qwen3 为 5 对 2。限定目标至少 5 字符且生成长度相等后，分别只有 1 对 1 和 1 对 0。较长词的探索信号很弱，字形清晰度与模型生成历史仍需独立鉴别。新实验在同一像素和视觉位置上改变输出顺序。 Qwen2.5 账本（本地归档,未入库:`Qwen_vl/outputs/rres_natural_roi/natural_roi_20261202/analysis/report.json`） · Qwen3 账本（本地归档,未入库:`Qwen_vl/outputs/rres_natural_roi/natural_roi_qwen3_20261202/analysis/report.json`）
 
 PARSeq 和 NDOrder 用专用训练使文字识别器学习多种输出顺序，FaithC4 测量视觉模型把看到的变形文本改写为更常见的形式。近期的长图表提取研究已在同图反转输出顺序，并发现错误位置随顺序改变。这一轮把相同的干预思路落到固定低视觉预算、单词内的短输出，同时要求完整转写有净收益。 [PARSeq](https://arxiv.org/abs/2207.06966) · [NDOrder](https://www.sciencedirect.com/science/article/pii/S0957417424006377) · [FaithC4](https://arxiv.org/abs/2607.21617) · [长图表提取](https://arxiv.org/abs/2611.35166)
 

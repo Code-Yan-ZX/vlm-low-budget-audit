@@ -339,16 +339,16 @@ Q-Zoom 在 DocVQA 小面板上保留为强参考：97.94 ANLS、固定16-token�
 
 |证据编号|结果与原始产物入口|
 |---|---|
-|S1 学生旧3集迁移|[原始质量、各seed、配对统计与计时](../Qwen_vl/outputs/student_transfer/run_20261112_v2/evaluation/report.json)|
-|S2 学生后10集|[原始质量与计时](../Qwen_vl/outputs/student_broad/run_20261113_v2/evaluation/report.json)|
-|S3 paired-pruning|[训练目标、各seed与机制诊断报告](../Qwen_vl/outputs/paired_pruning/run_20261111/evaluation/report.json)|
-|S4 区域及早期诊断|[单／双区域原始报告](../Qwen_vl/outputs/detail_allocation/run_20261114/evaluation/report.json)；[绑定](binding_oracle_results.md)；[局部奖励](local_reward_diagnostic_results.md)；[CatchUp](catchup_rerank_results.md)；[注意力](attention_calibration_results.md)；[多流](multistream_oracle_results.md)；[挖掘](cf_mining_pilot_results.md)；[早期学生全量](student_full_results.md)|
-|S5 30方向|[完整30行、全部对照和逐域结果](../Qwen_vl/outputs/idea_sweep/run_20261115/report.json)；[确认独立复算目录](../Qwen_vl/outputs/idea_sweep/run_20261115/analysis/)|
-|S6 上下文替代|[原始报告、配对区间与成本](../Qwen_vl/outputs/context_substitution/run_20261116/report.json)|
+|S1 学生旧3集迁移|原始质量、各seed、配对统计与计时（本地归档,未入库:`Qwen_vl/outputs/student_transfer/run_20261112_v2/evaluation/report.json`）|
+|S2 学生后10集|原始质量与计时（本地归档,未入库:`Qwen_vl/outputs/student_broad/run_20261113_v2/evaluation/report.json`）|
+|S3 paired-pruning|训练目标、各seed与机制诊断报告（本地归档,未入库:`Qwen_vl/outputs/paired_pruning/run_20261111/evaluation/report.json`）|
+|S4 区域及早期诊断|单／双区域原始报告（本地归档,未入库:`Qwen_vl/outputs/detail_allocation/run_20261114/evaluation/report.json`）；[绑定](binding_oracle_results.md)；[局部奖励](local_reward_diagnostic_results.md)；[CatchUp](catchup_rerank_results.md)；[注意力](attention_calibration_results.md)；[多流](multistream_oracle_results.md)；[挖掘](cf_mining_pilot_results.md)；[早期学生全量](student_full_results.md)|
+|S5 30方向|完整30行、全部对照和逐域结果（本地归档,未入库:`Qwen_vl/outputs/idea_sweep/run_20261115/report.json`）；确认独立复算目录（本地归档,未入库:`Qwen_vl/outputs/idea_sweep/run_20261115/analysis`）|
+|S6 上下文替代|原始报告、配对区间与成本（本地归档,未入库:`Qwen_vl/outputs/context_substitution/run_20261116/report.json`）|
 |S7 Research20|[首轮20项完整结果](research20_round1_results_20261116.md)；[后续](research20_followup_results_20261116.md)；[第二轮](research20_round2_diagnostics_20261116.md)；[第三轮](research20_round3_results_20261116.md)；[题序](research20_bundle_order_diagnostic_20261116.md)|
-|S8 多页缓存|[首轮原始分析](../Qwen_vl/outputs/prefix_lifecycle/run_20261116/analysis_v2/analysis_report.json)；[23题质量合并](../Qwen_vl/outputs/prefix_lifecycle/run_20261116/supplement_v1/analysis_v3/merged_quality_23.json)；[追加AI盲核解盲](../Qwen_vl/outputs/prefix_lifecycle/run_20261116/supplement_v1/analysis_v3/ai_semantic_unblinded.json)|
-|S9 像素／尺度|[结果及边界](pixel_readout_probe_results_20261116.md)；[逐条原始分析](../Qwen_vl/outputs/decision_closeout/run_20261116/pixel_readout_probe/analysis_v1/analysis_report.json)|
-|S10 官方小面板复现|[Q-Zoom／Hi-Lo结果](official_reproduction_results_20261117.md)；[最终analysis_v4](../Qwen_vl/outputs/official_reproduction/run_20261117/analysis_v4/report.md)；[11月18日HAWK结果](cvpr2026_reproduction_results_20261118.md)|
+|S8 多页缓存|首轮原始分析（本地归档,未入库:`Qwen_vl/outputs/prefix_lifecycle/run_20261116/analysis_v2/analysis_report.json`）；23题质量合并（本地归档,未入库:`Qwen_vl/outputs/prefix_lifecycle/run_20261116/supplement_v1/analysis_v3/merged_quality_23.json`）；追加AI盲核解盲（本地归档,未入库:`Qwen_vl/outputs/prefix_lifecycle/run_20261116/supplement_v1/analysis_v3/ai_semantic_unblinded.json`）|
+|S9 像素／尺度|[结果及边界](pixel_readout_probe_results_20261116.md)；逐条原始分析（本地归档,未入库:`Qwen_vl/outputs/decision_closeout/run_20261116/pixel_readout_probe/analysis_v1/analysis_report.json`）|
+|S10 官方小面板复现|[Q-Zoom／Hi-Lo结果](official_reproduction_results_20261117.md)；最终analysis_v4（本地归档,未入库:`Qwen_vl/outputs/official_reproduction/run_20261117/analysis_v4/report.md`）；[11月18日HAWK结果](cvpr2026_reproduction_results_20261118.md)|
 |S11 HAWK完整评测|[11月20日最终分析](../Qwen_vl/outputs/hawk_full/run_20261118/analysis_20261120T013128_539811Z_2621759/report.md)；[完整JSON、逐题与资源统计](../Qwen_vl/outputs/hawk_full/run_20261118/analysis_20261120T013128_539811Z_2621759/report.json)|
 |S12 R-res修复|[预注册](rres_repair_prereg_20261119.md)；[实时状态（会继续变化）](../Qwen_vl/outputs/rres_repair/run_20261119/status.json)；[目标QK训练摘要](../Qwen_vl/outputs/rres_repair/run_20261119/training/qk_targeted/summary.json)；[随机QK训练摘要](../Qwen_vl/outputs/rres_repair/run_20261119/training/qk_random/summary.json)|
 |本文整理范围|只读汇总已存在证据，新增本Markdown；未新增或恢复实验，未改冻结源码／推理输出／历史handoff；11月7日未发现独立新增结果，不虚构日进度|

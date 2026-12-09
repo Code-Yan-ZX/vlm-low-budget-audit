@@ -1,6 +1,6 @@
 # 自然图小字转写分组与位置干预
 
-2026-12-02。冻结 PP-OCRv4 已在 28 张低清问答错图中的 13 张独立读出标注词。已测的低分网格残差投影没有修复错题。新试验检验能否从独立词框转写预先确定两类样本，在整图上预测补充源像素与给定目标位置的相对效果。研究使用未经编辑的照片和原题。 [先导报告](../Qwen_vl/outputs/rres_natural_readout/run_20261202/analysis/report.md) · [残差四臂](../Qwen_vl/outputs/rres_patch_source/run_20261202/analysis/report.md)
+2026-12-02。冻结 PP-OCRv4 已在 28 张低清问答错图中的 13 张独立读出标注词。已测的低分网格残差投影没有修复错题。新试验检验能否从独立词框转写预先确定两类样本，在整图上预测补充源像素与给定目标位置的相对效果。研究使用未经编辑的照片和原题。 先导报告（本地归档,未入库:`Qwen_vl/outputs/rres_natural_readout/run_20261202/analysis/report.md`） · 残差四臂（本地归档,未入库:`Qwen_vl/outputs/rres_patch_source/run_20261202/analysis/report.md`）
 
 已有研究在事后挑选的放大修复错例上，分解新像素、重编码和缓存 token 的作用。文档问答研究另有相同像素扩大后的识别与使用差距。本轮的独立验证点是整图原题的先验分组，以及在逐题相同视觉网格上比较像素来源和位置提示。 [What Does a Zoom Actually Add?](https://arxiv.org/html/2611.26904v1) · [VLMs Read Aloud](https://arxiv.org/html/2611.01517v2)
 

@@ -1,6 +1,6 @@
 # 独立材料上的目标清晰度与竞争数字
 
-低清目标原本答不出的条件能检验模型是否从别处取值。要检查清晰度不对称是否会损伤已经能读对的目标，需要在同一场景主动恢复被问位置，并保持其他因素固定。本轮在尚未取得模型答复的三张 TextOCR 图和一张 DUDE 非财务页前瞻登记。两张自然标牌、书页和 DUDE 的 79-token 原页分开报告。四个父图为外部小样本复验，TextOCR 用显式位置提示，DUDE 在本次只用同一位置提示。 [TextOCR 输入](../Qwen_vl/outputs/rres_roi_readout/textocr_numeric_slots_qwen3_20261203/freeze.json) · [DUDE 输入](../Qwen_vl/outputs/rres_roi_readout/dude_cardinals79_sensitivity_qwen3_20261203/freeze.json)
+低清目标原本答不出的条件能检验模型是否从别处取值。要检查清晰度不对称是否会损伤已经能读对的目标，需要在同一场景主动恢复被问位置，并保持其他因素固定。本轮在尚未取得模型答复的三张 TextOCR 图和一张 DUDE 非财务页前瞻登记。两张自然标牌、书页和 DUDE 的 79-token 原页分开报告。四个父图为外部小样本复验，TextOCR 用显式位置提示，DUDE 在本次只用同一位置提示。 TextOCR 输入（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/textocr_numeric_slots_qwen3_20261203/freeze.json`） · DUDE 输入（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/dude_cardinals79_sensitivity_qwen3_20261203/freeze.json`）
 
 在每个冻结视觉组保持实际低清整页、问题、两裁图顺序和原生网格。对被问裁图将其真实恢复相对低清的原像素差分按 25% 或 100% 注入。该目标裁图在同剂量竞争三臂逐位不变。另一个位置沿用低清、真实补清、逐 patch 等剂量打乱三个既存裁图。全部两被问位置分别在两种图序执行。四个父图、两位置、两图序、两剂量和三臂共 96 条，另四条重放。对 0% 参考条件使用已有独立位置模型请求，在原结果完成后按同一物理输入和提示比对。
 

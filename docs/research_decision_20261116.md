@@ -21,7 +21,7 @@
 |三页题序27QA存在选择与读取交互，probe全为模板尾8token|简单观测配置、题序和读出仍有竞争解释|已经发现普遍多问机制或新方法|
 |S1阳性对照退化；E03不胜简单空间细分|当前实现和对照不足以继续投入|所有gate、训练式压缩或多代表方法无效|
 
-原始证据：[13集报告](../Qwen_vl/outputs/student_broad/run_20261113_v2/evaluation/report.json)、[上下文替代](../Qwen_vl/outputs/context_substitution/run_20261116/report.json)、[题序诊断](research20_bundle_order_diagnostic_20261116.md)、[第三轮](research20_round3_results_20261116.md)。样本、指标和确认身份不得跨run混用。
+原始证据：13集报告（本地归档,未入库:`Qwen_vl/outputs/student_broad/run_20261113_v2/evaluation/report.json`）、上下文替代（本地归档,未入库:`Qwen_vl/outputs/context_substitution/run_20261116/report.json`）、[题序诊断](research20_bundle_order_diagnostic_20261116.md)、[第三轮](research20_round3_results_20261116.md)。样本、指标和确认身份不得跨run混用。
 
 本地CDPruner在纯LLM空间仍使用负余弦；[作者issue 9](https://github.com/Theia-4869/CDPruner/issues/9)说明反号是CLIP/LLaVA特定处理。旧本地结果不能当Qwen官方recipe复现。今后修复另建版本，不能改冻结旧源或将修复包装为创新。
 
@@ -80,7 +80,7 @@ GPU总post-load预算3600秒，包含门禁、构建、问答与有界计时；�
 
 CPU数据核验、独立审查及11项原生接口与8项分析测试通过。execution_v1于北京时间20:36启动，20:36:51在CUDA量化tensor门禁处停止：默认nvcc10.1不支持依赖生成参数。模型载入后约34秒，未做任何QA；完整失败、源码与协议snapshot保留，不能解释为量化或研究假设负结果。
 
-本机已有CUDA12.6完整工具链，CPU编译资格通过，无下载及全局环境变更。execution_v2只修复独立运行环境，run.py/core.py及科学协议不变，仍须通过真实CUDA和8B原生身份门禁。为v1预留40秒，v2 post-load上限3560秒，总上限3600秒。启动与实际完成状态以[run](../Qwen_vl/outputs/prefix_lifecycle/run_20261116/)中各attempt的status、events和coordination记录为准。
+本机已有CUDA12.6完整工具链，CPU编译资格通过，无下载及全局环境变更。execution_v2只修复独立运行环境，run.py/core.py及科学协议不变，仍须通过真实CUDA和8B原生身份门禁。为v1预留40秒，v2 post-load上限3560秒，总上限3600秒。启动与实际完成状态以run（本地归档,未入库:`Qwen_vl/outputs/prefix_lifecycle/run_20261116`）中各attempt的status、events和coordination记录为准。
 
 2026年11月16日20:41:25（北京时间），execution_v2已实际启动，runner PID3648174、monitor PID3648164，3560秒post-load上限；启动时源码与协议使用该attempt内不可变snapshot。实时状态见`execution_v2/status.json`与`execution_v2/coordination/monitor_status.json`，尚不能从启动推断门禁或24主QA完成。CUDA实际packed量化门禁及两题原生stock身份门禁已通过（最大logit差0.28125/0.3486328125，预定阈值0.5，greedy序列一致）；主QA已开始。JIT205.56秒计入预算，不能解释为质量或方法优势。
 
@@ -92,7 +92,7 @@ CPU数据核验、独立审查及11项原生接口与8项分析测试通过。ex
 
 新增17题独立AI盲化参考核对完成：full5正确、q44、R-res6、mean6；full正确题全部被R-res保住。结合旧6题，当前3文档面板没有支持P1立项的两文档压缩专属损失，停止扩跑此面板；不能据此否定所有长文档机会。AI核对不是人工或官方judge。
 
-转向单图问题资格：只读既有TextVQA/InfoVQA预测，严格full原生指标满分/Rres零分分别435/505题，三seed学生一致恢复325/140题。它说明有可恢复的高分辨率信息，不能证明encoder省算；16固定家族AI像素审还发现别名假损失、相邻字段绑定及低清仍可见的文字，不能统一归因像素消失。见[只读审计](../Qwen_vl/outputs/decision_closeout/run_20261116/encoder_cpu_qualification/decision.md)。
+转向单图问题资格：只读既有TextVQA/InfoVQA预测，严格full原生指标满分/Rres零分分别435/505题，三seed学生一致恢复325/140题。它说明有可恢复的高分辨率信息，不能证明encoder省算；16固定家族AI像素审还发现别名假损失、相邻字段绑定及低清仍可见的文字，不能统一归因像素消失。见只读审计（本地归档,未入库:`Qwen_vl/outputs/decision_closeout/run_20261116/encoder_cpu_qualification/decision.md`）。
 
 下一笔计算只做[低清像素／表征尺度与读取鉴别](pixel_readout_probe_prereg.md)：32Text家族、3新臂96QA、5臂120计时，post-load900秒；同一真实512RGB放大1024，与512通用定位和等长中性引导对照。先判错误机制，不提出或训练新压缩模块。简单引导若已解释收益则归为强参考；只有昂贵网格恢复且普通读取不能解释时才值得进一步寻找低成本对齐机制。无清楚模式就停止这次机制诊断，不自动开下一批。
 

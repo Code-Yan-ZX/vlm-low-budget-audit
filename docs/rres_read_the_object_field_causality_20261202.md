@@ -1,6 +1,6 @@
 # 同载体可读字段的竞争实验
 
-ST-VQA 的逐字段源像素恢复没有出现正向的双题交叉。两个降分例中，一个答成同载体的另一字段，另一个将两个字段并入答案。转向检验输出是否主动跟随错误字段的字面内容。局部画布内两个候选必须来自同一实体，使用相近字号和同一字串类型。该实验单独使用 Read the Object 的 nuScenes 原图、文本和物体框。根据两个独立指代位置构造只交换目标位置的问句，作为新诊断。 [ST-VQA 正式结果](../Qwen_vl/outputs/rres_roi_readout/stvqa_paired_field_source_20261202/analysis/report.md) · [Read the Object 发布](https://huggingface.co/datasets/act13/read_the_object)
+ST-VQA 的逐字段源像素恢复没有出现正向的双题交叉。两个降分例中，一个答成同载体的另一字段，另一个将两个字段并入答案。转向检验输出是否主动跟随错误字段的字面内容。局部画布内两个候选必须来自同一实体，使用相近字号和同一字串类型。该实验单独使用 Read the Object 的 nuScenes 原图、文本和物体框。根据两个独立指代位置构造只交换目标位置的问句，作为新诊断。 ST-VQA 正式结果（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/stvqa_paired_field_source_20261202/analysis/report.md`） · [Read the Object 发布](https://huggingface.co/datasets/act13/read_the_object)
 
 第一阶段只打开预先排序的候选图以核对可行性。用真实 JPEG 重算原生和整图 +18% 的实际网格。对固定 1600×900 原图，原生为 25×14，即 350 个视觉 token。共享上下文取 25×13，局部 140×140 取 25 token，合计恰好 350。用固定哈希和尺寸比排除历史实图及同一行驶段的近重复，按行驶记录前缀平衡。按未知模型结果的固定顺序核验原图的同载体、两个词框各自的指代、词面不重复与可见紧邻文本。先取至多 24 张做实图阶段。未完成问答前冻结原图文件、词框、视觉预算、证据位置、独立 OCR 与每项淘汰原因。源图原词必须能在匹配局部画布上的准确位置读出。资格判断不读取项目历史模型答案。
 

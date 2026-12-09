@@ -12,7 +12,7 @@ dense896相对完整模型在主三域48图为+6.019pp，域内配对父图boots
 
 这个结果支持保留dense896强参考；不支持其普遍优于full、下采样具有去噪机制，或训练一个针对这几图的路由器。原官方分数、歧义、所有变化样本均保留，不重新标金标。图中可见内容也不是模型在各重采样输入中已经读懂的证据。
 
-证据：[独立解释与完整分层](../Qwen_vl/outputs/research20/run_20261116/audits/round2_evidence_20261116_v1/interpretation.md)、[全部父图CSV](../Qwen_vl/outputs/research20/run_20261116/audits/round2_evidence_20261116_v1/all_parents.csv)、[全部变化例](../Qwen_vl/outputs/research20/run_20261116/audits/round2_evidence_20261116_v1/all_changed_cases.md)。
+证据：独立解释与完整分层（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round2_evidence_20261116_v1/interpretation.md`）、全部父图CSV（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round2_evidence_20261116_v1/all_parents.csv`）、全部变化例（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round2_evidence_20261116_v1/all_changed_cases.md`）。
 
 ## 已完成：因果可见支持的几何与合成门禁
 
@@ -22,7 +22,7 @@ QK=0、V随源位置变化的合成例中，unit/whole-count/prefix-count-whole�
 
 问题是LLM源序列行的可见性，不是输入图像或答案泄漏：完整图像已知，ViT本身双向。可见数量与聚合内容需要分开测试；query可见prefix均值仍是均值key softmax近似，可能更差，不能称误差上界。
 
-证据：[几何/合成结果](../Qwen_vl/outputs/research20/run_20261116/followups/causal_support_v1/result.json)、[原生固定QKV鉴别规格](../Qwen_vl/outputs/research20/run_20261116/audits/round2_causal_support_v1/spec.md)。
+证据：几何/合成结果（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/followups/causal_support_v1/result.json`）、原生固定QKV鉴别规格（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round2_causal_support_v1/spec.md`）。
 
 ## 投影次序诊断：36/36完成，新次序无修复
 
@@ -47,9 +47,9 @@ v2 process143.213秒，其中load23.599秒、post-load119.613秒。每操作时�
 
 计算核算中，四merger由1024行减到256行最多省246.424GFLOP，只占建模高清视觉矩阵计算4.2502%；剩余视觉计算仍约为R-res的5.25倍。当前实现还执行完整视觉和辅助重建，因此既不是上述理想执行，也没有新的端到端延迟测量。DeCo等已有前投影聚合先例，本轮不因次序消融宣称新方法。
 
-协议与CPU门禁：[审计目录](../Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/)。失败成本：[merger_v1资源](../Qwen_vl/outputs/research20/run_20261116/followups/merger_v1/resource_summary.json)。
+协议与CPU门禁：审计目录（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1`）。失败成本：merger_v1资源（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/followups/merger_v1/resource_summary.json`）。
 
-完整36条预测及评分复算：[逐父图报告](../Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/merger_v2_analysis_v1/report.txt)、[独立解释和停止决定](../Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/merger_v2_interpretation_v1/interpretation.txt)。主流pre-LN/post-MLP范数比.269–.377，post-LN为.928–.953；DS范数接近不排除方向改变或注入失配。范数相关尚不能证明缩放可救QA，若以后测也只属病理鉴别而非新方向。
+完整36条预测及评分复算：逐父图报告（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/merger_v2_analysis_v1/report.txt`）、独立解释和停止决定（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round2_systems_20261116_v1/merger_v2_interpretation_v1/interpretation.txt`）。主流pre-LN/post-MLP范数比.269–.377，post-LN为.928–.953；DS范数接近不排除方向改变或注入失配。范数相关尚不能证明缩放可救QA，若以后测也只属病理鉴别而非新方向。
 
 ## 原生固定QKV分解：6/6完成，支持内容效应而非count修补
 
@@ -67,11 +67,11 @@ joint空间视觉的归一化平方误差仍约.0148–.0170（层0）/.281–.3
 
 在看见主结果后补做的raw-only敏感性中，删掉最早1、4、16个视觉query后，joint六面板仍全改善；删16后层0降74.8%–81.4%，层7降24.3%–39.1%，count-only仍全变差。Text层7前4/16个query分别贡献37.7%/52.3%的净改善，需保留这种集中性。事后分析不替代原64-query主结果，不是新增独立确认，也不挑这些query训练。独立复算864行、24面板耗时约.198秒。
 
-证据：[原生捕获目录](../Qwen_vl/outputs/research20/run_20261116/followups/causal_native_v1/)、[独立产物/资源审计](../Qwen_vl/outputs/research20/run_20261116/audits/causal_native_independent_20261116T085303Z/interpretation.md)、[全部固定QKV结果](../Qwen_vl/outputs/research20/run_20261116/followups/causal_operator_v1/)、[独立逐面板复算与完整表](../Qwen_vl/outputs/research20/run_20261116/audits/causal_operator_independent_v1/results_v1/interpretation.md)。
+证据：原生捕获目录（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/followups/causal_native_v1`）、独立产物/资源审计（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/causal_native_independent_20261116T085303Z/interpretation.md`）、全部固定QKV结果（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/followups/causal_operator_v1`）、独立逐面板复算与完整表（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/causal_operator_independent_v1/results_v1/interpretation.md`）。
 
-![三个曝光父图的固定状态误差变化，并非QA分数](../Qwen_vl/outputs/research20/run_20261116/audits/round2_figures_v1/causal_payload.png)
+!三个曝光父图的固定状态误差变化，并非QA分数（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round2_figures_v1/causal_payload.png`）
 
-[PDF与生成脚本](../Qwen_vl/outputs/research20/run_20261116/audits/round2_figures_v1/)同时保留源汇总与脚本SHA；只用已完成结果生成，0新模型调用。
+PDF与生成脚本（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round2_figures_v1`）同时保留源汇总与脚本SHA；只用已完成结果生成，0新模型调用。
 
 ## 本轮实际资源及下一步边界
 
@@ -89,7 +89,7 @@ joint空间视觉的归一化平方误差仍约.0148–.0170（层0）/.281–.3
 
 本轮信号导出了一个具体实现问题：首层使用完整原输入K/V和压缩query来完成可见内容聚合，之后切到普通压缩流，是否可避免为获得深层dense中间态而支付完整prefill？自然生成carrier仍没有实现或GPU排队，也没有候选资格或成功声明。必要对照必须包括稀疏query读取完整K/V、whole-mean/count、普通硬选择以及R-res/dense768等强参考；不能只证明胜一个不相容的whole-payload。
 
-独立查新已找到Funnel的pool-query-only/full-KV短流及ABC的按前缀累积KV框架，所以这两个泛构造本身不能作为本轮贡献。首层数据流在本地接口上原则可行；T64示例中额外full-source K/V与exact sparse-Q attention约增加16.911GFLOP，仅是K256文本prefill矩阵计算的.375%，不是完整请求成本或严格时间下界。八字段批评与原文阅读范围见[载体审查](../Qwen_vl/outputs/research20/run_20261116/audits/round2_literature_20261116_v1/sparse_l0_prefix_proposal_review_v1.md)和[保真与QA边界](../Qwen_vl/outputs/research20/run_20261116/audits/round2_literature_20261116_v1/sparse_l0_prefix_review_addendum_v2.md)。
+独立查新已找到Funnel的pool-query-only/full-KV短流及ABC的按前缀累积KV框架，所以这两个泛构造本身不能作为本轮贡献。首层数据流在本地接口上原则可行；T64示例中额外full-source K/V与exact sparse-Q attention约增加16.911GFLOP，仅是K256文本prefill矩阵计算的.375%，不是完整请求成本或严格时间下界。八字段批评与原文阅读范围见载体审查（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round2_literature_20261116_v1/sparse_l0_prefix_proposal_review_v1.md`）和保真与QA边界（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round2_literature_20261116_v1/sparse_l0_prefix_review_addendum_v2.md`）。
 
 ## 已完成：首层attention成本探针与停止决定
 
@@ -111,16 +111,16 @@ GPU前12次只读采样显示29%–41%图形活动，CUDA compute app列表为�
 
 决定：**停止当前chunked-prefix原型的24-call闭环QA投入。** 它相对更精确的直接full-KV读取出现数量级成本劣势，又缺独立新颖性；当前没有依据为其构建复杂载体或投入训练。该停止只针对当前实现，不证明所有融合/边界专用kernel都无机会；若以后有廉价的新数据流，需重新立规格及查新。固定attention保真也不保证QA，exact-dense本身并非答案oracle。
 
-原始27行、9backend及资源：[成本探针目录](../Qwen_vl/outputs/research20/run_20261116/followups/sparse_l0_cost_v1/)。图形竞争与只读采样：[外部启动账本](../Qwen_vl/outputs/research20/run_20261116/coordination/sparse_l0_monitored_launch_1794821261297189749/)。[最终静态审查](../Qwen_vl/outputs/research20/run_20261116/audits/round2_literature_20261116_v1/sparse_l0_cost_static_review_v1.md)绑定源码与门禁。原24-call方案始终未执行，不计完成候选。
+原始27行、9backend及资源：成本探针目录（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/followups/sparse_l0_cost_v1`）。图形竞争与只读采样：外部启动账本（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/coordination/sparse_l0_monitored_launch_1794821261297189749`）。最终静态审查（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round2_literature_20261116_v1/sparse_l0_cost_static_review_v1.md`）绑定源码与门禁。原24-call方案始终未执行，不计完成候选。
 
-两份独立结果复核均同意上述边界和停止决定：[逐行系统审计与原型资源](../Qwen_vl/outputs/research20/run_20261116/audits/round2_sparse_l0_feasibility_20261116_v1/cost_analysis_v1/report.txt)、[独立结果阅读](../Qwen_vl/outputs/research20/run_20261116/audits/round2_literature_20261116_v1/sparse_l0_cost_observed_review_v1.md)、[图形活动的时间证据边界](../Qwen_vl/outputs/research20/run_20261116/audits/round2_literature_20261116_v1/sparse_l0_graphics_evidence_boundary_v1.md)。系统审计核对665个当前依赖及snapshot、27条完整结果、57事件；外部25轮双SMI采样与launcher重叠，没有单独测其耗时，不从计时中估扣。
+两份独立结果复核均同意上述边界和停止决定：逐行系统审计与原型资源（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round2_sparse_l0_feasibility_20261116_v1/cost_analysis_v1/report.txt`）、独立结果阅读（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round2_literature_20261116_v1/sparse_l0_cost_observed_review_v1.md`）、图形活动的时间证据边界（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round2_literature_20261116_v1/sparse_l0_graphics_evidence_boundary_v1.md`）。系统审计核对665个当前依赖及snapshot、27条完整结果、57事件；外部25轮双SMI采样与launcher重叠，没有单独测其耗时，不从计时中估扣。
 
 ## 查新与资源决定
 
 新增检查了argmax决策身份的末层证书：全图单层视觉KV为4MiB、QK/AV约16.78MFLOP，而末层FFN约302MFLOP、词表head约1.245GFLOP，且仍需处理非线性界。没有验证紧界或足够可省成本，未取得新方向资格，GPU/QA为0。可见prefix与投影次序都只是有依据的机制诊断，尚未确认原创边界。
 
-查新原文范围、独立批评和成本卡：[本轮查新目录](../Qwen_vl/outputs/research20/run_20261116/audits/round2_literature_20261116_v1/)。即使随后诊断出现低误差，也不能替代压缩闭环生成、简单强对照、真实成本或独立确认。是否继续取决于所有父图/层/任务的结果和实现机会，不只挑最好的一格。
+查新原文范围、独立批评和成本卡：本轮查新目录（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round2_literature_20261116_v1`）。即使随后诊断出现低误差，也不能替代压缩闭环生成、简单强对照、真实成本或独立确认。是否继续取决于所有父图/层/任务的结果和实现机会，不只挑最好的一格。
 
 根节点又直接查阅了两篇重要近邻的原文方法段：[RESTORE §3.2](https://arxiv.org/html/2606.01711v1#S3.SS2)已有token size与RoPE相对距离联合校准，并讨论M-RoPE；[Rethinking Causal Mask §3–4](https://arxiv.org/html/2505.18605v1#S4)已有视觉future mask及把未来attention分数池化进过去sink。不能泛称“首次恢复视觉注意力”或“首次研究视觉因果mask”。本轮固定原QKV、源索引prefix-count与prefix-payload分解在这些已读段落中未直接出现，但没有因此确认独立方法新颖性，也未复现这两篇工作。
 
-RESTORE官方代码随后已做有界独审，固定commit38b9525。它在prefill做`log(size)+log(2−D)`校正，含text列的距离项；E12在dense prefill后decode-only施加视觉count/variance，并不等价。Qwen3的交错mRoPE及三路DS须单独核对，不能简单改Qwen2.5频段数字即称复现。目前未实现或运行RESTORE，这是后续竞争力比较的已知缺口，不用现有count对照冒充该基线。完整原文/源码SHA、官方README差异及最小匹配内核对照见[公开参考审查](../Qwen_vl/outputs/research20/run_20261116/audits/round2_literature_20261116_v1/restore_reference_review_v1.md)。
+RESTORE官方代码随后已做有界独审，固定commit38b9525。它在prefill做`log(size)+log(2−D)`校正，含text列的距离项；E12在dense prefill后decode-only施加视觉count/variance，并不等价。Qwen3的交错mRoPE及三路DS须单独核对，不能简单改Qwen2.5频段数字即称复现。目前未实现或运行RESTORE，这是后续竞争力比较的已知缺口，不用现有count对照冒充该基线。完整原文/源码SHA、官方README差异及最小匹配内核对照见公开参考审查（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round2_literature_20261116_v1/restore_reference_review_v1.md`）。

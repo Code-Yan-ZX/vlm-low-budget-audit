@@ -1,6 +1,6 @@
 # 同视觉网格的多帧小字读出鉴别
 
-研究问题是连续相机帧里，同一个印刷词是否带来单一低清帧遗漏的字形采样，并能在保持视觉 token 时用于真实识别。DSText V2 有逐帧词框、轨迹和标注字面。已核验的五段视频中，70 条轨迹达到基础字高和可见时长限制。有适中运动的轨迹以游戏为主，正式光学筛查优先用真实相机片段。同一视频的轨迹按父视频聚合。 [DSText V2](https://arxiv.org/abs/2312.01938) · [已有几何普查](../Qwen_vl/outputs/rres_glyph_order/cpu_dstext_v2_track_inventory_motion_20261203/inventory.json)
+研究问题是连续相机帧里，同一个印刷词是否带来单一低清帧遗漏的字形采样，并能在保持视觉 token 时用于真实识别。DSText V2 有逐帧词框、轨迹和标注字面。已核验的五段视频中，70 条轨迹达到基础字高和可见时长限制。有适中运动的轨迹以游戏为主，正式光学筛查优先用真实相机片段。同一视频的轨迹按父视频聚合。 [DSText V2](https://arxiv.org/abs/2312.01938) · 已有几何普查（本地归档,未入库:`Qwen_vl/outputs/rres_glyph_order/cpu_dstext_v2_track_inventory_motion_20261203/inventory.json`）
 
 多帧亚像素补偿、视频文字轨迹聚合和低分辨率字符恢复已有直接先例。早期工作已将连续帧配准后取平均再做一次 OCR，也已对真实道路标志在线融合。第一视角视频问答已比较局部升清。先导只判定固定低清网格下的真实字形增量。此后还需要排除已有融合解释，并在原生 R-res、按题升清和真实请求成本下建立方法增量。 [连续帧 OCR](https://doi.org/10.1145/319463.319466) · [道路标志在线融合](https://people.csail.mit.edu/lukesf/publications/fletcherRAS05.pdf#page=9) · [亚像素运动补偿](https://openaccess.thecvf.com/content_ICCV_2017/papers/Tao_Detail-Revealing_Deep_Video_ICCV_2017_paper.pdf) · [第一视角文字问答](https://arxiv.org/abs/2502.07411)
 

@@ -2,7 +2,7 @@
 
 已完成27/27条新自然生成，0导入、0失败、0截断；三个原序native null全部通过。结论是**当前错误由题目身份、视觉选集和读取状态共同影响，不能只解释为中间题更难、越晚越遗忘或最后一道题选择偏置**。本实验没有提出新压缩方法，也没有取得效率或独立泛化证据。
 
-这是[第三轮](research20_round3_results_20261116.md)之后的一项小鉴别，不改变原20结果、评分和角色；[完整20项表与资源](research20_round1_results_20261116.md)、[修订20问题与阶段覆盖](../Qwen_vl/outputs/research20/run_20261116/audits/role_qualification_overlay_v1/review.md)仍保留。原20冻结队列完整；R21在机制门禁停止、没有运行预定216+36 QA；S1有限训练和真实QA初筛完成，当前没有可晋级的方法贡献。不能把诊断调用数补成原创方法数。
+这是[第三轮](research20_round3_results_20261116.md)之后的一项小鉴别，不改变原20结果、评分和角色；[完整20项表与资源](research20_round1_results_20261116.md)、修订20问题与阶段覆盖（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/role_qualification_overlay_v1/review.md`）仍保留。原20冻结队列完整；R21在机制门禁停止、没有运行预定216+36 QA；S1有限训练和真实QA初筛完成，当前没有可晋级的方法贡献。不能把诊断调用数补成原创方法数。
 
 ## 为什么需要这个新实验
 
@@ -27,7 +27,7 @@
 |zhhd0227|100.000|100.000|100.000|0.000|
 |三父图等权|100.000|90.109|92.877|−2.768|
 
-下面按原问题身份对齐槽位，不将不同题目的slot均值当因果证据。全部原始字符串、81个官方分数和完整九问题轨迹见[全量报告](../Qwen_vl/outputs/research20/run_20261116/audits/bundle_order_results_v1/final/report.md)。
+下面按原问题身份对齐槽位，不将不同题目的slot均值当因果证据。全部原始字符串、81个官方分数和完整九问题轨迹见全量报告（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/bundle_order_results_v1/final/report.md`）。
 
 |原问题/父图|Z在slot1/2/3|R在slot1/2/3|范围内判断|
 |---|---|---|---|
@@ -79,6 +79,6 @@ R−Z在全部27个相关事实格是2提升/3退化、−2.768pp；只看两个
 
 所有父图都已曝光，原240保留身份与本次parent/byte/pixel身份无交集。仅核metadata和已登记记录，不以此声称全系统OS层绝无内容访问。原始输入、配置、27raw+committed预测、失败目录、683初始及1068 loaded源快照、硬件采样均保留；用户原有未提交工作未改。
 
-[原生产物](../Qwen_vl/outputs/research20/run_20261116/followups/bundle_order_v1/)、[完整系统分析](../Qwen_vl/outputs/research20/run_20261116/audits/bundle_order_results_v1/)、[独立原始结果审计](../Qwen_vl/outputs/research20/run_20261116/audits/round3_bundle_order_results_independent_v1/interpretation.md)、[另一份独立解释](../Qwen_vl/outputs/research20/run_20261116/audits/bundle_order_interpretation_independent_v1/review.md)、[外层硬件及资源](../Qwen_vl/outputs/research20/run_20261116/coordination/bundle_order_monitored_20261116T111224Z/)。
+原生产物（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/followups/bundle_order_v1`）、完整系统分析（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/bundle_order_results_v1`）、独立原始结果审计（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/round3_bundle_order_results_independent_v1/interpretation.md`）、另一份独立解释（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/bundle_order_interpretation_independent_v1/review.md`）、外层硬件及资源（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/coordination/bundle_order_monitored_20261116T111224Z`）。
 
 截至本诊断，第三轮及后继合计141次新自然生成（114+27），136次优化更新不变。该计数不包括原20和更早后续，不能冒充独立图片数。当前没有候选被锁定为最终方法，确认集继续保留。

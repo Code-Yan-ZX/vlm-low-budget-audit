@@ -18,13 +18,13 @@
 
 96图全部是已曝光探索数据；bundle/MQ也属探索。240父图保留确认集预测为0，最终报告的保留数据边界违规为空。当前不得称独立确认。训练FIT/VAL按父图管理，E08真实拟合为FIT144/VAL36父图、3seed，360次teacher prefill，视觉特征复用历史cache；合成可学习阳性通过，但真实VAL泛化不足，不能把该载体的失败推广为全部训练机制不成立。
 
-原始预测、配置、失败日志与逐条计时位于[run目录](../Qwen_vl/outputs/research20/run_20261116/)；固定代码commit为`ce5f8c736c84f7460dd2694a7e22156140fd9af9`，freeze SHA256为`c40604a317cc397377e0823a046474dea731dcc608df3caebd432708a8327d3b`。后续诊断代码与结果不覆盖这些记录。
+原始预测、配置、失败日志与逐条计时位于run目录（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116`）；固定代码commit为`ce5f8c736c84f7460dd2694a7e22156140fd9af9`，freeze SHA256为`c40604a317cc397377e0823a046474dea731dcc608df3caebd432708a8327d3b`。后续诊断代码与结果不覆盖这些记录。
 
 ## 全20质量与成本结果
 
-主域分数为Doc/Text/Info三域等权百分数；Δ为百分点。机制对照沿用冻结预设，具体arm名称与机器可读数据见[正式表JSON](../Qwen_vl/outputs/research20/run_20261116/audits/research20_round1_formal_table_20261116.json)。先在每父图内平均全部预设seed，再按域分层配对父图bootstrap（2000次）；CI未作批量比较校正，属于探索区间，不作确认性显著声明。E08/E13质量是全部3seed平均，正式成本仅预设seed11部署代表。增分/降分统计96图的评分变化，含部分分，不自动等同事实正确/错误。
+主域分数为Doc/Text/Info三域等权百分数；Δ为百分点。机制对照沿用冻结预设，具体arm名称与机器可读数据见正式表JSON（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/research20_round1_formal_table_20261116.json`）。先在每父图内平均全部预设seed，再按域分层配对父图bootstrap（2000次）；CI未作批量比较校正，属于探索区间，不作确认性显著声明。E08/E13质量是全部3seed平均，正式成本仅预设seed11部署代表。增分/降分统计96图的评分变化，含部分分，不自动等同事实正确/错误。
 
-另做了20项预设主要比较的联合20,000次父图bootstrap，使用最大中心偏差给出同时误差带；[完整表与方法](../Qwen_vl/outputs/research20/run_20261116/audits/postqueue_analysis/1794813845833321049/analysis.md)全部保留。E03相对重复mean为+17.60pp、同时带[+1.61,+33.59]，E12相对count为−19.81pp、[−35.80,−3.82]；其余18项同时带均含0。这个分析仍使用反复曝光探索数据，不能修复对照过弱或事后方法选择，也不构成独立确认。E03仍输给更简单的细空间均值，不能由这条正带确立矩机制。
+另做了20项预设主要比较的联合20,000次父图bootstrap，使用最大中心偏差给出同时误差带；完整表与方法（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/postqueue_analysis/1794813845833321049/analysis.md`）全部保留。E03相对重复mean为+17.60pp、同时带[+1.61,+33.59]，E12相对count为−19.81pp、[−35.80,−3.82]；其余18项同时带均含0。这个分析仍使用反复曝光探索数据，不能修复对照过弱或事后方法选择，也不构成独立确认。E03仍输给更简单的细空间均值，不能由这条正带确立矩机制。
 
 固定16成本比使用主域3个预设dev父图×3blocks：每域取block中位数，再三域等权。大于1表示比参考更慢。成本面板与48图质量面板不同，不能将下表当已确认Pareto前沿。短screen、长bundle及多问成本分别分析，不因样本长度/质量变化推断同工作量加速。
 
@@ -63,7 +63,7 @@
 |VisionZip|78.44|791.5 /1417.6 /973.4|
 |既有学生seed11|73.74|345.6 /976.2 /529.5|
 
-既有学生seed23/37质量70.94/71.88；不挑最好seed。完整94臂逐域质量、所有控制与全部修复/破坏见[最终完整报告](../Qwen_vl/outputs/research20/run_20261116/reports/1794813844743707912/report.md)、[全部JSON](../Qwen_vl/outputs/research20/run_20261116/reports/1794813844743707912/report.json)及[逐样本配对](../Qwen_vl/outputs/research20/run_20261116/reports/1794813844743707912/sample_pairs.jsonl)。侧域不混入primary；各方向侧域分数、自然成本及已归属资源还集中于[综合v3](../Qwen_vl/outputs/research20/run_20261116/audits/research_synthesis_draft_v3.md)。
+既有学生seed23/37质量70.94/71.88；不挑最好seed。完整94臂逐域质量、所有控制与全部修复/破坏见最终完整报告（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/reports/1794813844743707912/report.md`）、全部JSON（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/reports/1794813844743707912/report.json`）及逐样本配对（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/reports/1794813844743707912/sample_pairs.jsonl`）。侧域不混入primary；各方向侧域分数、自然成本及已归属资源还集中于综合v3（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/research_synthesis_draft_v3.md`）。
 
 DivPrune、CDPruner、VisionZip等参考为本机Qwen3原生接口的机制适配，不是官方权重和训练recipe的完整复现；原论文分数没有并入本机公平比较。E05保全1024视觉token，比较的是量化字节与失真，不能由其分数推断token压缩加速。E17/E18的主要鉴别还依赖12页长QA，E19依赖同页三问；下表统一screen工作点之外的这些面板在完整报告中单列，不混合任务分数。
 
@@ -97,13 +97,13 @@ DivPrune、CDPruner、VisionZip等参考为本机Qwen3原生接口的机制适�
 
 E03胜重复mean的+17.60pp不能单独支持rank-one贡献，因为普通细空间均值更强；本轮真正暴露的是弱对照不足。Text样本4709的字符串`677319mg`保留是具体信号；Doc30081从`4/18/73`变成`April 18, 1973`虽改变ANLS，真值却是`April 27, 1973`，不能称事实日期被修复。E11少数Chart变化也包含评分容差和截断：`207.3→206.4`相对真值`197.3`的变化不足以证明集合误差目标正确。E20修复Doc/Text多于Info，Info中`1%→17%`反而变坏，不能以平均提升掩盖任务差异。逐样本记录是定位线索，尚不是因果标签。
 
-E09直接先例为[SpecFlow](https://proceedings.mlr.press/v306/li26ce.html)§4.2/Fig3的VLM adaptive/uniform比较；E13最直接先例为[A Probabilistic Interpretation of KV Cache Eviction](https://arxiv.org/html/2608.28293v1)§4–5及D.1的全支持概率、固定draw/multiplicity/GQA框架。E04插值、E10保Q压KV本来是已知算子，冻结native路径只剩窄病理可检验。E12拟补V-K交叉矩被[MomentKV](https://arxiv.org/html/2606.01563v1)§4.1–4.2 Eq9/16直接覆盖，原keyvariance-only不与其完全等价，但同方向修订不能充R22。视觉3DS→layer-KV预测与[KV Prediction](https://arxiv.org/html/2410.08391v1)及[Doc-to-LoRA附录D的HyperKV变体](https://arxiv.org/html/2602.15902v1)框架接近，换输入/载体尚无独立资格。逐项范围与未决边界见[新颖性矩阵](../Qwen_vl/outputs/research20/run_20261116/audits/scientific_scope_matrix_20261116T064500Z.md)及其中原文审查链接。
+E09直接先例为[SpecFlow](https://proceedings.mlr.press/v306/li26ce.html)§4.2/Fig3的VLM adaptive/uniform比较；E13最直接先例为[A Probabilistic Interpretation of KV Cache Eviction](https://arxiv.org/html/2608.28293v1)§4–5及D.1的全支持概率、固定draw/multiplicity/GQA框架。E04插值、E10保Q压KV本来是已知算子，冻结native路径只剩窄病理可检验。E12拟补V-K交叉矩被[MomentKV](https://arxiv.org/html/2606.01563v1)§4.1–4.2 Eq9/16直接覆盖，原keyvariance-only不与其完全等价，但同方向修订不能充R22。视觉3DS→layer-KV预测与[KV Prediction](https://arxiv.org/html/2410.08391v1)及[Doc-to-LoRA附录D的HyperKV变体](https://arxiv.org/html/2602.15902v1)框架接近，换输入/载体尚无独立资格。逐项范围与未决边界见新颖性矩阵（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/scientific_scope_matrix_20261116T064500Z.md`）及其中原文审查链接。
 
 ## 端到端成本与长任务解释
 
 E03将prefill约246ms降至92ms，却增加约185ms selector，超过约154ms节省；视觉编码仍约126ms。E04 vision约142ms高于full约127ms，保全输出也没有实际降该阶段时间。E11/E14 selector约2724/816ms，其固定16总时间为full的3.42/1.72倍。E12校正后的decode约871ms高于full约632ms。上述是原型实测，不证明最优实现的复杂度下界；各阶段中位数之和也不必严格等于总时长中位数。
 
-总时钟含预处理、query embedding、视觉编码、selector/额外编码或cache构造、prefill和decode。冻结版本逐层索引审计GPU→CPU复制与同步计入selector；E18生成中复制计入decode，不事后扣除。R21的审计复制边界有变化，若比较延迟必须重做同边界baseline。正式计时遵守其他GPU任务互斥，污染尝试保留并排除；高显存占用不当效率。内存部分数字是逻辑驻留下界，不能代替峰值实测。[完整系统成本与边界](../Qwen_vl/outputs/research20/run_20261116/audits/final_cpu_trigger_v1/interpretation_v1/compact.json)、[边界补充v2](../Qwen_vl/outputs/research20/run_20261116/audits/final_cpu_trigger_v1/prototype_cost_boundary_supplement_v2.json)。
+总时钟含预处理、query embedding、视觉编码、selector/额外编码或cache构造、prefill和decode。冻结版本逐层索引审计GPU→CPU复制与同步计入selector；E18生成中复制计入decode，不事后扣除。R21的审计复制边界有变化，若比较延迟必须重做同边界baseline。正式计时遵守其他GPU任务互斥，污染尝试保留并排除；高显存占用不当效率。内存部分数字是逻辑驻留下界，不能代替峰值实测。完整系统成本与边界（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/final_cpu_trigger_v1/interpretation_v1/compact.json`）、边界补充v2（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/final_cpu_trigger_v1/prototype_cost_boundary_supplement_v2.json`）。
 
 在12页×3问、含首问的MQ工作负载上，full平均798.0ms/问；视觉cache为694.9，full-prefix为655.1，两者兼用576.7。E19选择+prefix为681.4，两者兼用598.4，均慢于相同缓存机会的full-prefix；质量98.349 vs98.324仅差0.025pp。三组prefix路径共108对token/score匹配，属于样本内经验身份。这里每路径一次workload执行，不是3block正式计时，不外推4/8问。改善主要由已有通用缓存解释，E19只能作为工作负载参考。
 
@@ -113,7 +113,7 @@ E03将prefill约246ms降至92ms，却增加约185ms selector，超过约154ms节
 
 全部12614计划记录中12134新增调用、384历史导入、96alias；1104双路组按唯一group计508.53秒，不能按两臂重复加。已识别请求wall7351.88秒，含归属训练7514.34秒；共享prepare28.93秒、测得model load196.87秒、等待sleep下界480秒分别列账。可测model-process allocation9417.11秒（约2.62小时），与请求/加载/加载后等待/序列化等分项重叠，不能再次相加；少量旧训练/pilot allocation记录缺失，因此不是穷尽总耗时，更不是GPU核小时。没有kernel秒数据。
 
-E08归属训练162.46秒包含teacher抽取/加载等，而不只报约0.096秒ridge求解；没有新训练视觉编码。每方向scheduled/new calls/identified investment、失败与回放、shared reference独立归属见[完整资源账本](../Qwen_vl/outputs/research20/run_20261116/audits/resource_ledger/1794813845857812798/ledger.md)及[机器可读账本](../Qwen_vl/outputs/research20/run_20261116/audits/resource_ledger/1794813845857812798/ledger.json)。并发group的各半分摊仅是归属记账，不是边际GPU时间；初始化/等待不任意摊给赢家。所有可核对reconciliation通过，原始失败信息保留。
+E08归属训练162.46秒包含teacher抽取/加载等，而不只报约0.096秒ridge求解；没有新训练视觉编码。每方向scheduled/new calls/identified investment、失败与回放、shared reference独立归属见完整资源账本（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/resource_ledger/1794813845857812798/ledger.md`）及机器可读账本（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/resource_ledger/1794813845857812798/ledger.json`）。并发group的各半分摊仅是归属记账，不是边际GPU时间；初始化/等待不任意摊给赢家。所有可核对reconciliation通过，原始失败信息保留。
 
 ## 后续鉴别与独立新方向
 
@@ -121,10 +121,10 @@ E08归属训练162.46秒包含teacher抽取/加载等，而不只报约0.096秒r
 
 E15修复单层克隆后两图连续完成，保留原OOM失败；单层FP32显著减小局部数值差异，不代表全模型修复。compute_control也是冻结视觉干预，不能拿其低质量当正常full基线。E20的首logit×textKV×visualKV来源/容量12cell诊断已完成108格、36个fresh角点及12个历史角点核验；三页bundle恢复完整视觉支持有效，文本来源效应并不一致，不能概括为统一文本污染。所有诊断、原始预测、失败、资源与解释边界集中于[后续鉴别报告](research20_followup_results_20261116.md)。付费dense信息仍不计可部署优势。
 
-E17后续3父图诊断已完成：20448 eligible head-step实际TopK集合相同为0，Jaccard中位0.580、256槽中位替换68槽；所有old-set margin负，bound虽松但roundoff仅占中位0.0056%。这是停止当前精确整集reuse原型的依据，不能推广为全部动态KV失败；20448不是独立样本量。[独立诊断](../Qwen_vl/outputs/research20/run_20261116/audits/final_cpu_trigger_v1/interpretation_v1/e17_diagnostic_independent.json)。
+E17后续3父图诊断已完成：20448 eligible head-step实际TopK集合相同为0，Jaccard中位0.580、256槽中位替换68槽；所有old-set margin负，bound虽松但roundoff仅占中位0.0056%。这是停止当前精确整集reuse原型的依据，不能推广为全部动态KV失败；20448不是独立样本量。独立诊断（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/final_cpu_trigger_v1/interpretation_v1/e17_diagnostic_independent.json`）。
 
-R21只改变固定边际下跨KV组联合采样、针对post-Wo cross covariance，属于独立初筛而非原13改名。已完成7个原生pilot和3父图、2层、60个固定query的两算子诊断：规划器近似目标改善没有转化为输入query的稳定完整输出收益，未来query也无稳定净收益。按预设停止规则，不扩216+36自然QA和252 timing；未执行的扩队列不算完成或验证。独立[分析与停止决定](../Qwen_vl/outputs/research20/run_20261116/audits/r21_fixed_query_interpretation_v1/report.md)保留全部条件MC区间、偏差与协方差分解。没有通过方法锁定、确认集或顶会级创新证据。
+R21只改变固定边际下跨KV组联合采样、针对post-Wo cross covariance，属于独立初筛而非原13改名。已完成7个原生pilot和3父图、2层、60个固定query的两算子诊断：规划器近似目标改善没有转化为输入query的稳定完整输出收益，未来query也无稳定净收益。按预设停止规则，不扩216+36自然QA和252 timing；未执行的扩队列不算完成或验证。独立分析与停止决定（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/r21_fixed_query_interpretation_v1/report.md`）保留全部条件MC区间、偏差与协方差分解。没有通过方法锁定、确认集或顶会级创新证据。
 
 后续只有必要简单对照、原生生成、同实际成本与新颖性边界同时改善，才扩大训练、多预算、多底座投入。当前最有价值的是把竞争解释排除清楚，而非继续给旧模块堆组件。
 
-第一批补位查新还否决了普通任务/风险路由、跨阶段流水线，以及尚未排除padding/分桶解释的批内联合预算。三项完整八字段卡片、原文范围与不计R22的理由见[有界替代审查](../Qwen_vl/outputs/research20/run_20261116/audits/independent_replacement_bounded_20261116T0756Z.md)。这些卡片没有新增GPU实验，不计完成的候选数；其中书面48调用机会门禁也未执行。找到有实质方法贡献和可靠精度—成本优势的总目标仍未达成。
+第一批补位查新还否决了普通任务/风险路由、跨阶段流水线，以及尚未排除padding/分桶解释的批内联合预算。三项完整八字段卡片、原文范围与不计R22的理由见有界替代审查（本地归档,未入库:`Qwen_vl/outputs/research20/run_20261116/audits/independent_replacement_bounded_20261116T0756Z.md`）。这些卡片没有新增GPU实验，不计完成的候选数；其中书面48调用机会门禁也未执行。找到有实质方法贡献和可靠精度—成本优势的总目标仍未达成。

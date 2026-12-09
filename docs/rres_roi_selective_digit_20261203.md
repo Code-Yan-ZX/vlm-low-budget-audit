@@ -1,6 +1,6 @@
 # 同一数字补采对两道原问题的影响
 
-在同一页上，保留整图和两个局部框。两道原题各指向一个直接印刷的数值。补清一个数值时，同一份视觉输入在其中一道题提供目标值，在另一道题提供竞争值。主问题是数值来源何时使答案跟随该数值，以及这种变化对目标题和竞争题的正确性有何影响。上一轮的 `1923` 个案在两种裁框顺序复现，但此前的对照缺少未编辑低清数值臂。 [前一轮逐数字实验](../Qwen_vl/outputs/rres_roi_readout/infovqa_field_natural_holdout_reserve_digit_sham_qwen3_20261203/analysis/report.json)
+在同一页上，保留整图和两个局部框。两道原题各指向一个直接印刷的数值。补清一个数值时，同一份视觉输入在其中一道题提供目标值，在另一道题提供竞争值。主问题是数值来源何时使答案跟随该数值，以及这种变化对目标题和竞争题的正确性有何影响。上一轮的 `1923` 个案在两种裁框顺序复现，但此前的对照缺少未编辑低清数值臂。 前一轮逐数字实验（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/infovqa_field_natural_holdout_reserve_digit_sham_qwen3_20261203/analysis/report.json`）
 
 ## 同图锚点与跨模型复验
 
@@ -22,9 +22,9 @@ GLM-4.1V 按 CPU 冻结名册复验原两图、四个选中数值及两道原题
 
 ## 独立运行后的决策
 
-TAT-DQA 六个父页中，四页至少各有一处数字在两种图序同时满足自身目标题修复及竞争题转向该数字，两种控制都未产生该组合。全部竞争题原先已错。SlideVQA 两页的未编辑和真实补清均答对，竞争数字未吸引答案，打乱则损害了目标题。TAT-DQA 与 SlideVQA 的对比还混有版式、数字大小和题型，下一项在同一来源内主动改变整页中能够连接题面和数值的上下文，保持两个局部数字张量、位置、整页网格和总 token 不变。用位置受控的转写验证被改的字段信息，比较相同剂量施于无关内容的对照，并保留未改页。先用已作答图核验能否在同一父页改变竞争字段选择，证据足够后到留出图确认，不把跨域差异当作上下文因果效应。 [财务页的配对结果](../Qwen_vl/outputs/rres_roi_readout/tatdqa_selective_digit_context_qwen3_20261203_v2/analysis/report.json) · [幻灯片的配对结果](../Qwen_vl/outputs/rres_roi_readout/slidevqa_selective_digit_context_qwen3_20261203_v2/analysis/report.json)
+TAT-DQA 六个父页中，四页至少各有一处数字在两种图序同时满足自身目标题修复及竞争题转向该数字，两种控制都未产生该组合。全部竞争题原先已错。SlideVQA 两页的未编辑和真实补清均答对，竞争数字未吸引答案，打乱则损害了目标题。TAT-DQA 与 SlideVQA 的对比还混有版式、数字大小和题型，下一项在同一来源内主动改变整页中能够连接题面和数值的上下文，保持两个局部数字张量、位置、整页网格和总 token 不变。用位置受控的转写验证被改的字段信息，比较相同剂量施于无关内容的对照，并保留未改页。先用已作答图核验能否在同一父页改变竞争字段选择，证据足够后到留出图确认，不把跨域差异当作上下文因果效应。 财务页的配对结果（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/tatdqa_selective_digit_context_qwen3_20261203_v2/analysis/report.json`） · 幻灯片的配对结果（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/slidevqa_selective_digit_context_qwen3_20261203_v2/analysis/report.json`）
 
-GLM 的 25 条问答和 4 条门禁在宿主中止前完成并审计。用同一注册种子、输入和解码参数补齐 39 条，分四段运行，各段先做新的重放。按尝试保留来源，全部完成且再次核对门禁后才汇总跨架构结果。 [恢复名册及原账本绑定](../Qwen_vl/outputs/rres_roi_readout/infovqa_field_natural_holdout_reserve_digit_sham_glm_20261203_recovery/plan.json)
+GLM 的 25 条问答和 4 条门禁在宿主中止前完成并审计。用同一注册种子、输入和解码参数补齐 39 条，分四段运行，各段先做新的重放。按尝试保留来源，全部完成且再次核对门禁后才汇总跨架构结果。 恢复名册及原账本绑定（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/infovqa_field_natural_holdout_reserve_digit_sham_glm_20261203_recovery/plan.json`）
 
 ## 整页清晰度与原本答对转错
 

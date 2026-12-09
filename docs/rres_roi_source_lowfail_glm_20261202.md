@@ -1,6 +1,6 @@
 # GLM‑4.1V 的同图补采位置复验
 
-Qwen2.5 的两个外围补采救回例证明这类现象能出现在自然原题，并提供冻结模型的目标表示移植路径。GLM‑4.1V 已用 CPU 核对同一批 28 像素合并单元的真实 BF16 入口，可直接使用原光栅。跨架构第一轮使用已见 Qwen 结果的相同父图。 [Qwen2.5 位置对照](../Qwen_vl/outputs/rres_roi_readout/source_lowfail_positions_20261202/analysis/report.md) · [GLM 原生布局审计](../Qwen_vl/outputs/rres_roi_readout/cpu_source_lowfail_positions_glm_preflight_20261202/report.json)
+Qwen2.5 的两个外围补采救回例证明这类现象能出现在自然原题，并提供冻结模型的目标表示移植路径。GLM‑4.1V 已用 CPU 核对同一批 28 像素合并单元的真实 BF16 入口，可直接使用原光栅。跨架构第一轮使用已见 Qwen 结果的相同父图。 Qwen2.5 位置对照（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/source_lowfail_positions_20261202/analysis/report.md`） · GLM 原生布局审计（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/cpu_source_lowfail_positions_glm_preflight_20261202/report.json`）
 
 名册锁定全部五个满足干净闭包的 Qwen 完整原图救回案例。各字高档从 Qwen 实际低清与原图都精确错的图按固定哈希取一图，另从 Qwen 四臂都精确正确的父图按哈希取 6–9 像素档两图及 9–12 像素档一图。十图都使用原问题和同一组四个光栅，每图同样的 GLM 原生视觉预算。各父图的随机种子跨臂固定，运行前锁定解码和生成上限。全部答案、空答与达到生成上限的请求逐条入账。
 

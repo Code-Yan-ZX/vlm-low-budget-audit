@@ -17,4 +17,4 @@ ROI 固定在[名册](../Qwen_vl/scripts/rres_crop_probe/panel_annotations.json)
 
 主比较原图裁剪减低清裁剪，按原生指标及登记得失层报告逐题得失。原图独有修复支持新增源细节的作用。两种裁剪共同修复说明放大重读或双图输入本身也可能有用。均匀升清只在实测固定16中位时延相差不超过10%时称近似同耗时，同时报告首token、各父图差异和实际K。小面板不估计总体收益、实际自动定位成本或方法创新。
 
-运行目录 [rres_crop_probe/run_20261120](../Qwen_vl/outputs/rres_crop_probe/run_20261120/)，[status.json](../Qwen_vl/outputs/rres_crop_probe/run_20261120/status.json) 和 [launch.json](../Qwen_vl/outputs/rres_crop_probe/run_20261120/launch.json) 是实际状态。正常结束时 CPU 分析输出在该目录 `analysis/report.md` 与 `analysis/report.json`。接手先核状态和SQLite计数。失败保留原记录，由新执行版本修复。
+运行目录 rres_crop_probe/run_20261120（本地归档,未入库:`Qwen_vl/outputs/rres_crop_probe/run_20261120`），[status.json](../Qwen_vl/outputs/rres_crop_probe/run_20261120/status.json) 和 launch.json（本地归档,未入库:`Qwen_vl/outputs/rres_crop_probe/run_20261120/launch.json`） 是实际状态。正常结束时 CPU 分析输出在该目录 `analysis/report.md` 与 `analysis/report.json`。接手先核状态和SQLite计数。失败保留原记录，由新执行版本修复。

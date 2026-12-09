@@ -175,6 +175,47 @@ bash scripts/run_hiprune.sh
 
 Each script uses the shared variables from `scripts/env.sh`, including `MODEL_FAMILY`, `GPU_IDS`, `DATASETS`, and `TOKENS`.
 
+## Question-Triggered R-res Baseline (reference)
+
+`baselines/question_triggered_rres.py` is the standalone reference
+implementation of the audit's strongest whole-image control: starting from the
+native R-res grid (~20% of native visual tokens), the **question text alone**
+decides whether the whole image is requested at +18% area
+(`+18%` → `ceil(1.18 × k_rres)` tokens, then processor quantisation). It
+mirrors the frozen `scripts/rres_evidence_full` pipeline
+(`panel.py`/`worker.py` plus the trigger regexes of `scripts/rres_auto_roi`).
+
+Inspect the routing decision without any GPU (CPU-only, no model load):
+
+```bash
+cd Qwen_vl
+python baselines/question_triggered_rres.py \
+  --image /path/to/poster.jpg \
+  --question "What is written on the red sign?" \
+  --route-only
+```
+
+Prints one JSON line per request, e.g.
+
+```json
+{"triggered_by_question_text": true, "action": "uniform118",
+ "plan": {"rres20": {"requested_k": 792, "actual_visual_tokens": 760},
+          "uniform118": {"requested_k": 935, "actual_visual_tokens": 902}}}
+```
+
+Answer with the model (CUDA, BF16; set `QWEN2_5_VL_7B_MODEL_PATH` to a local
+checkpoint or fall back to the hub id):
+
+```bash
+python baselines/question_triggered_rres.py \
+  --image /path/to/poster.jpg \
+  --questions-file my_qa.tsv    # columns: image_path<TAB>question
+```
+
+Batch input is a TSV with one `image<TAB>question` row per line. The measured
+three-domain outcome of this baseline is in
+[`../results/canonical_tables/three_domain_full_reference.csv`](../results/canonical_tables/three_domain_full_reference.csv).
+
 ## Efficiency Evaluation
 
 Efficiency scripts are kept as Python entry points rather than shell wrappers.

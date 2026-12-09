@@ -1,6 +1,6 @@
 # 原图细节能否通过原生低分网格传给模型
 
-2026-12-02。上一轮 96 张小字照片中，原生 R-res、同像素放大、原图直升分别答对 68、66、70 题。已知词框的独立 CPU 转写在两个同网格放大臂上分别答对 63、74 题。原图减同像素放大的残差在自然幅度下主要由高频分量复现转写收益，频段等 RMS 后两者得分相同。当前假设是原图细节的位置和自然强度可以在视觉主干前补充原生低分整图。 [自然照片先导](../Qwen_vl/outputs/rres_natural_readout/run_20261202/analysis/report.md) · [残差分解](../Qwen_vl/outputs/rres_natural_readout/run_20261202/analysis/source_residual_probe.json)
+2026-12-02。上一轮 96 张小字照片中，原生 R-res、同像素放大、原图直升分别答对 68、66、70 题。已知词框的独立 CPU 转写在两个同网格放大臂上分别答对 63、74 题。原图减同像素放大的残差在自然幅度下主要由高频分量复现转写收益，频段等 RMS 后两者得分相同。当前假设是原图细节的位置和自然强度可以在视觉主干前补充原生低分整图。 自然照片先导（本地归档,未入库:`Qwen_vl/outputs/rres_natural_readout/run_20261202/analysis/report.md`） · 残差分解（本地归档,未入库:`Qwen_vl/outputs/rres_natural_readout/run_20261202/analysis/source_residual_probe.json`）
 
 ## 不训练的四臂试验
 

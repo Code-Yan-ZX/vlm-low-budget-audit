@@ -6,7 +6,7 @@
 
 分支为 `codex/research20-open-space`，HEAD `68e46b68`。AGENTS、现行入口和389行历史 handoff 已完整阅读；既有未提交改动保留。接手盘点时，outputs 中最新研究结果仍为11月16日晚的 pixel/readout probe；只读进程和 GPU 快照没有项目训练或推理进程。A40 46068MiB 的容量不等于当前已具备各论文的兼容环境。
 
-独立 CPU 核验直接读取旧事件、冻结和预测，未运行原分析器的写入流程：96条新自然 QA、120条固定16 token计时、4个身份事件对应8次生成齐全；旧64加新96共160条回答的原生评分重新计算全部一致；86项源／快照 SHA、4份权重 stat、32张真实低清图及192条非full请求输入审计通过。[机器可读复核](../Qwen_vl/outputs/research_reassessment/run_20261117/pixel_existing_results_independent_audit.json)保存核验范围和限制。
+独立 CPU 核验直接读取旧事件、冻结和预测，未运行原分析器的写入流程：96条新自然 QA、120条固定16 token计时、4个身份事件对应8次生成齐全；旧64加新96共160条回答的原生评分重新计算全部一致；86项源／快照 SHA、4份权重 stat、32张真实低清图及192条非full请求输入审计通过。机器可读复核（本地归档,未入库:`Qwen_vl/outputs/research_reassessment/run_20261117/pixel_existing_results_independent_audit.json`）保存核验范围和限制。
 
 | 已有观察 | 支持的判断 | 限制 |
 | --- | --- | --- |
@@ -43,7 +43,7 @@
 | **Q-Zoom Qwen3-VL-4B，首选eval-only**。代码 `ff84b1188933a75b8b49b3dc4a7c8cffdf602329`；官方checkpoint `YuhengSSS/Q-Zoom-Qwen3VL-4B` revision `75ad1edb070c04d2a4e40a93235c4a1d904eec16` | 核对公开HF元数据及固定revision的config，检查8份关键源码／recipe SHA，相关Python AST语法通过。原recipe要求TF4.57.1、torch2.4及FA2.7.3；当前环境不匹配。 | 隔离原环境、完整权重和原生输入／生成集成；单A40容量可行只是预估，尚未验证峰值。不得直接运行默认多GPU全套脚本。 |
 | **Hi-Lo Prune Qwen3-VL-8B，有条件保留**。代码 `29265e3b13ef89ecfd2cbd8803f1678a2ce1bdb6` | 官方5项轻量CPU测试通过。但未修改的text forward在剪枝处使用未定义 `top_index_1`，CPU抽取原函数体、用decoder／mask桩件执行到该分支，确认NameError。 | 先用单独版本解决明确实现问题，再核官方固定TF commit、FA2、四流／位置／cache及原生生成。若需要重写核心decoder才能运行，停止本次忠实复现资格，不演变为新候选开发。 |
 
-本地Qwen3-8B完整权重在HF cache中；仓库内旧模型软链接有断链，不能直接沿用。Q-Zoom的AST和元数据检查不等于导入、数值、质量或速度验证。Hi-Lo桩件执行只验证Python分支可达与变量解析，没有验证attention、DeepStack或KV。证据分别为[Q-Zoom CPU资格](../Qwen_vl/outputs/research_reassessment/run_20261117/qzoom_cpu_qualification.json)、[Hi-Lo官方测试](../Qwen_vl/outputs/research_reassessment/run_20261117/hilo_official_cpu_tests.json)与[剪枝分支失败](../Qwen_vl/outputs/research_reassessment/run_20261117/hilo_pruning_branch_check.json)。
+本地Qwen3-8B完整权重在HF cache中；仓库内旧模型软链接有断链，不能直接沿用。Q-Zoom的AST和元数据检查不等于导入、数值、质量或速度验证。Hi-Lo桩件执行只验证Python分支可达与变量解析，没有验证attention、DeepStack或KV。证据分别为Q-Zoom CPU资格（本地归档,未入库:`Qwen_vl/outputs/research_reassessment/run_20261117/qzoom_cpu_qualification.json`）、Hi-Lo官方测试（本地归档,未入库:`Qwen_vl/outputs/research_reassessment/run_20261117/hilo_official_cpu_tests.json`）与剪枝分支失败（本地归档,未入库:`Qwen_vl/outputs/research_reassessment/run_20261117/hilo_pruning_branch_check.json`）。
 
 暂不增加第三篇。SVD-Prune作者仓库当前只有“Code coming soon”；ST-Pruner有LLaVA实代码，但未发布论文中的Qwen路径，增加新底座后才能忠实复现，当前优先级低于上述两篇。MetaCompress仍只有README，LookZoom未核得官方代码，不能自行小适配后称忠实复现。
 
@@ -69,4 +69,4 @@ PACE不登记为新实验：`/tmp/pace_repro4.log`记录过4765/4765生成，随
 
 ## 本次留存与保护
 
-本次只新增CPU审计、两份固定源码快照和研究判断，更新可变入口。[范围账本](../Qwen_vl/outputs/research_reassessment/run_20261117/session_scope.json)保存接手Git状态、导航修改前副本SHA及零GPU范围。历史handoff SHA仍应为 `9ff41b5320b30355101cebc7ba05a53d04206f29d73b47fb360c20082295942e`；旧源码、预测、SQLite、冻结与用户既有改动均不改写。未创建新训练或GPU队列，也未把源码资格、机制线索记成方法贡献。
+本次只新增CPU审计、两份固定源码快照和研究判断，更新可变入口。范围账本（本地归档,未入库:`Qwen_vl/outputs/research_reassessment/run_20261117/session_scope.json`）保存接手Git状态、导航修改前副本SHA及零GPU范围。历史handoff SHA仍应为 `9ff41b5320b30355101cebc7ba05a53d04206f29d73b47fb360c20082295942e`；旧源码、预测、SQLite、冻结与用户既有改动均不改写。未创建新训练或GPU队列，也未把源码资格、机制线索记成方法贡献。
