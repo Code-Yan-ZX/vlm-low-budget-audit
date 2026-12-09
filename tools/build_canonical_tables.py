@@ -67,6 +67,32 @@ def load(rel):
         return json.load(handle)
 
 
+def hawk_mean_visual_k():
+    """Mean actual visual tokens per (dataset, arm) from the frozen QA ledger.
+
+    Read-only over the legacy local SQLite. Returns {} when the ledger is absent.
+    """
+    legacy = Path("/media/disk2/YZX/research/EADP/Qwen_vl/outputs/hawk_full/run_20261118/results.sqlite3")
+    if not legacy.exists():
+        return {}
+    try:
+        import sqlite3
+        db = sqlite3.connect(f"file:{legacy}?mode=ro", uri=True)
+        acc = {}
+        for dataset, arm, payload in db.execute(
+                "SELECT dataset, arm, payload_json FROM records WHERE kind='qa'"):
+            row = json.loads(payload)
+            keep = row.get("actual_keep_tokens")
+            if keep:
+                acc.setdefault((dataset, arm), [0.0, 0])
+                acc[(dataset, arm)][0] += float(keep)
+                acc[(dataset, arm)][1] += 1
+        db.close()
+        return {key: total / count for key, (total, count) in acc.items()}
+    except Exception:
+        return {}
+
+
 def num(value, digits=4):
     if value is None:
         return None
@@ -134,17 +160,21 @@ def table_three_domain():
     # Absolute-arm intervals are intentionally not recomputed here: the QA ledger stores
     # answer text only, and the native metrics need the private target files, so the
     # frozen report's paired contrasts are the published statistical record.
+    mean_k = hawk_mean_visual_k()
     arms = ["full", "hawk20", "hawk_entropy20", "hawk_facility20", "hawk_entropy_facility20", "eadp20", "rres20"]
     for dataset, nq in domains.items():
         for arm in arms:
             q = audit["quality"][dataset][arm]
+            extra = {"truncated": q["truncated"], "empty": q["empty"]}
+            if (dataset, arm) in mean_k:
+                extra["mean_visual_k"] = round(mean_k[(dataset, arm)], 2)
             rows.append(record(
                 table, f"hawk.{arm}.{dataset}", "hawk_full", audit_path, dataset, "arm_quality",
                 "score_percent", "percent", arm, q["n"], "questions", q["score_percent"],
                 ci_status="not_published",
                 ci_method="frozen report publishes 95% intervals for paired parent-cluster "
                           "contrasts only (see hawk.*_minus_* records)",
-                extra={"truncated": q["truncated"], "empty": q["empty"]},
+                extra=extra,
                 notes=("2 EADP requests truncated at 2048 tokens, kept in the denominator"
                        if q["truncated"] else ""),
             ))
@@ -206,10 +236,14 @@ def table_three_domain():
         q = ef["quality"][dataset]
         for arm in anchor_arms:
             a = q["arms"][arm]
+            extra = {}
+            if (dataset, arm) in mean_k:
+                extra["mean_visual_k"] = round(mean_k[(dataset, arm)], 2)
             rows.append(record(
                 table, f"anchors.{arm}.{dataset}", "rres_evidence_full", ef_path, dataset, "arm_quality",
                 "score_percent", "percent", arm, q["n"], "questions", a["percent"],
                 ci_method="same ledger; paired intervals live in contrast rows",
+                extra=extra or None,
                 notes=f"{q['parents']} parents",
             ))
         for arm in ("question_uniform118", "uniform118"):
