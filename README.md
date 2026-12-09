@@ -1,183 +1,105 @@
-# EADP-Rres · R-res 研究
+# R-res：低视觉预算 VLM 的端到端审计
 
-以原生整图降分辨率 R-res 和按题面选择整图升清为强对照，研究低视觉预算下的细节保全、读出与实际端到端成本。
+研究**低视觉预算下整图到底该怎么喂**。在同一个底座上，把「原生整图降分辨率（R-res）」「按题面选择整图升清」「局部补清 / ROI」「跨问视觉缓存」四类做法放到**真实端到端壁钟**和**真实问答准确率**上对打。
 
-从 [当前研究入口](docs/RESEARCH_CURRENT.md) 开始，按 [证据索引](docs/EVIDENCE_ARCHIVE.md) 查阅已验证的结论、实验报告和原始账本。同级 [`EADP-Innovation`](../EADP-Innovation/docs/RESEARCH_CURRENT.md) 有它自己的研究入口。
+底座 Qwen2.5-VL-7B（部分对照 Qwen3-VL），单张 A40。主覆盖 TextVQA VAL 5,000 题、ChartQA TEST 2,500 题、RealWorldQA 765 题的同底座全量对照，另有 TextOCR、ST-VQA、VizWiz、HierText、DocVQA 类文档与 4K GUI（ScreenSpot-Pro）的定向诊断。
+
+**入口**：[当前研究状态 `docs/RESEARCH_CURRENT.md`](docs/RESEARCH_CURRENT.md) · [证据索引 `docs/EVIDENCE_ARCHIVE.md`](docs/EVIDENCE_ARCHIVE.md) · [实验历史 `docs/RRES_EXPERIMENT_HISTORY.md`](docs/RRES_EXPERIMENT_HISTORY.md)
+
+---
+
+## 三条主结论
+
+### 1 · 成本盲区：先高清编码再剪枝，买不到成本，也买不到精度
+
+社区常用「先渲染高清、再事后剪枝」的路线，账面 token 数很好看。同底座全量实测下，HAWK 的 TextVQA 比原生 R-res **高 5.94 pp**，但 ChartQA **低 6.00 pp**，RealWorldQA 净差 3 题；固定 16 token 的端到端时延约为原生 R-res 的 **1.99 / 1.99 / 2.24 倍**——在真实壁钟上就是慢约 2 倍。
+
+也就是说，只看「保留了多少 token」会得出完全相反的成本结论。
+
+> [HAWK 全量结果](docs/hawk_full_results_20261120.md) · [预注册](docs/hawk_full_prereg_20261118.md) · [三域全量总结](Qwen_vl/outputs/rres_evidence_full/run_20261126/analysis/final_summary.md)
+
+### 2 · 感知盲区：低清错误里有一大块是**读出**问题，不是缺源像素
+
+关键做法是换对照物：不用「高清 vs 低清」，而用**同一批低清像素做插值/放大**来对照。这样能把「信息不在图里」和「信息在图里但模型在小尺度上读不出来」分开。
+
+- 整图 +18% 请求面积历史严格胜出的 210 题中，**184 题至少能用一种同低清像素插值复现满分**。
+- 在 48 个独立项目父图的单数字编辑对上，放大尺度的目标替换在同一放大序列完成 **26/48** 严格双向改答（**+33.33 pp**，95% 区间 +20.83 至 +45.83）。
+
+这把「低清就是没信息」的默认解释打掉了一部分：存在一个**尺度读出瓶颈**。
+（同一批实验也记录了边界：错位控制的实际扰动较弱，定位与剂量尚未完全分开。）
+
+> [同像素探针](docs/pixel_readout_probe_results_20261116.md) · [+18% 同像素对照预注册](docs/rres_uniform18_same_pixel_prereg_20261124.md) · [逐请求报告](Qwen_vl/outputs/rres_uniform18_same_pixel/run_20261124/analysis/report.md)
+
+### 3 · 局部补清的双重断层：空间是真的，自动化拿不到
+
+已知位置时收益真实且不小。160 张**独立** TextVQA 原题、四臂对照、两条裁图臂逐题总 token 均不超过原生预算：
+
+| 臂（同底座、同预算口径） | 官方共识分 |
+| --- | --- |
+| 原生整图 | 74.00% |
+| 按题面选择整图升清 | 78.19% |
+| 整图 + 同框**低清**裁图 | 85.19% |
+| 整图 + 同框**原图**裁图 | 92.94% |
+
+原图裁框相对低清裁框 **+7.75 pp**（95% 配对区间 +3.12 至 +12.75，15 提分 / 2 损分），相对题面升清 **+14.75 pp**（+8.56 至 +21.06）；原生字高 <12 px 组相对 ≥24 px 组的源像素效应差 **+14.65 pp**（+0.87 至 +28.89）。
+
+但自动落地卡死在两处：
+
+1. **低清定位悖论**——要定位「哪里需要补清」，恰恰需要低清丢掉的那些细节。同样这 160 题里，15 道历史提分题的自动定位**完整候选池覆盖目标词 0/15**；对目标框内热图按原阈值检查，14/15 **没有越阈像素**；把检测预览提到 640 也只有 3/15 池内可用（排名 1、4、32，第一名因歧义拒选），最终选中仍是 **0/15**。
+2. **竞争字段串读**——即便字段被补清变得**可读**，答案仍会落到相邻竞争字段上。**可读 ≠ 绑对。**
+
+> [独立四臂确认](Qwen_vl/outputs/rres_roi_readout/operational_confirm_20261202/analysis/report.md) · [确认设计](docs/rres_roi_operational_confirm_design_20261202.md) · [自动定位诊断协议](docs/rres_textvqa_auto_locator_diagnostic_20261203.md) · [自动 ROI 预注册](docs/rres_auto_roi_prereg_20261126.md) · [字段串读](docs/rres_field_readout_prereg_20261120.md) · [绑定判定](docs/rres_roi_native_field_binding_decision_20261203.md)
+
+---
+
+## 负结果同样进表
+
+审计的价值在这里。以下都是我们自己撞上的墙：
+
+- **VizWiz 迁移失败**：同框原图减低清 **−3.12 pp**（95% 区间 −7.81 至 0.00，0 提分 / 2 损分），明确未达自设的 +5 pp 门槛。**源像素效应不跨数据集普适。**
+  > [结果](Qwen_vl/outputs/rres_roi_readout/vizwiz_transfer_20261202_v2/analysis/report.md) · [迁移设计](docs/rres_roi_vizwiz_transfer_design_20261202.md)
+- **官方 TextVQA VAL 全量**上，自动定位比原生 **低 0.450 pp**（−0.94 至 +0.03）；另一个一次视觉编码选择器在 768 张留出图上全部保留完整缩略图，较题面升清低 0.79 pp（−2.71 至 +1.09）。
+- **跨问视觉缓存**收益量级太小：六问定长的真实计时显示会话总均值仅由 4,689 ms 降到 4,539 ms（比值 0.968），外推到受控顺序的净收益只有 **0.26%（约 2 ms/问）**，而六问自然问答的 EM 为 9.03% / 8.33%（**−0.69 pp**）。已暂缓作为方法主张。
+- 多条候选线在各自门槛前停下：前端局部采样、浅层密编码、后段重定位、匹配效应蒸馏、CRAFT 替换 PP-OCR、分块提示输出、多帧字形融合、WebSRC 与 ExtractBench 的路由筛查。未过预登记门槛即停，不事后找补。
+- **当前没有经过独立质量确认 + 在线端到端确认的部署方法。**
+
+## 口径约定
+
+| 项 | 约定 |
+| --- | --- |
+| 成本 | 端到端真实壁钟（含图像处理、视觉编码、首 token、生成）。不接受用 token 数代替成本。 |
+| 结论分层 | 正式比较 / oracle 已知框上限 / 已接触图事后择优 / 接口失败 / 未执行计划，逐条标注。 |
+| 数字 | 一律带样本量与 95% 配对区间；事后择优只作为上限陈述。 |
+| 预算 | 裁图臂的逐题总视觉 token 不超过原生；实际 token 数按处理器网格记录，不按名义分辨率。 |
+| 流程 | 每个实验先预注册，协议变更写修正案，不改原文。 |
+
+---
+
+## 仓库结构
+
+| 目录 | 内容 |
+| --- | --- |
+| `docs/` | 预注册、结果、证据索引、研究入口 |
+| `Qwen_vl/` | 主实验模块（Qwen2.5-VL / Qwen3-VL + VLMEvalKit），`scripts/rres_*` 为各实验脚本，`outputs/` 为结构化结果 |
+| `LLaVA/` | LLaVA-1.5 / 1.6 图像 VQA 评测与效率分析 |
+| `LLaVA_Video/` | LLaVA-Video-7B-Qwen2 视频理解评测 |
+| `assets/` · `reports/` | 图示与汇总报告 |
+
+`Qwen_vl/` 内已覆盖的方法对照：无剪枝基线、HAWK、Foveated、AttWarp、Glance-ETD、Q-Zoom、SFPruner、CDPruner、DivPrune、HiPrune，以及本仓库继承的 EADP 实现。运行方式见 [`Qwen_vl/README.md`](Qwen_vl/README.md)。
 
 ## 继承的 EADP 实现
 
 ![](assets/pipeline.png)
 
-Official implementation for **Combating Textual Noise and Redundancy: Entropy-Aware Dense Visual Token Pruning**.
+本仓库同时保留 **Combating Textual Noise and Redundancy: Entropy-Aware Dense Visual Token Pruning**（EADP）的官方实现：用熵感知的密集指令打分过滤噪声文本 token，再以 facility-location 型子模目标做结构化 token 选择。它是本文的**被审计对象之一**，不是本文主张的方法。详见 [`idea.detail.en.md`](idea.detail.en.md)。
 
-EADP is a training-free visual token pruning method for efficient Vision-Language Models (VLMs). It targets two common failure modes in aggressive visual token pruning:
+## 数据可用性
 
-- **Textual noise in dense cross-modal scoring**: dense token-level instruction guidance can preserve fine-grained details, but noisy or weakly grounded text tokens may corrupt the importance map.
-- **Redundant and fragmented token selection**: top-k selection tends to chase local peaks, often keeping redundant patches while dropping visually or semantically complementary regions.
+`docs/` 中部分链接指向 `/media/disk2/...` 的完整原始运行目录（含逐请求 SQLite 账本），这些**未随仓库发布**——仓库内保留的是报告、JSON/JSONL 结构化结果与冻结清单。需要原始账本请开 issue。
 
-EADP addresses these issues by combining entropy-aware dense instruction scoring with structured token selection. It first filters noisy text tokens using the entropy of their spatial similarity distributions, fuses the denoised dense signal with global semantic guidance, and then selects tokens through a facility-location style submodular objective with spatial priors. This produces compact visual representations that preserve fine-grained cues under strict token budgets.
+归档说明见 [`Qwen_vl/outputs/research_archive/20261115/README.md`](Qwen_vl/outputs/research_archive/20261115/README.md)：权重、特征缓存、源图与原始数据集分片一律排除，`index.json` 记录每个纳入路径的大小与 SHA256。
 
-## Repository Overview
+## 相关仓库
 
-This repository contains three experimental tracks:
-
-| Module | Backbone | Scope | Entry README |
-| --- | --- | --- | --- |
-| `LLaVA/` | LLaVA-1.5 / LLaVA-1.6 | image VQA evaluation and efficiency analysis | [LLaVA/README.md](LLaVA/README.md) |
-| `LLaVA_Video/` | LLaVA-Video-7B-Qwen2 | video understanding evaluation | [LLaVA_Video/README.md](LLaVA_Video/README.md) |
-| `Qwen_vl/` | Qwen2.5-VL / Qwen3-VL | image VQA evaluation with VLMEvalKit | [Qwen_vl/README.md](Qwen_vl/README.md) |
-
-Each module has its own environment file, model setup, dataset instructions, and run scripts.
-
-## Supported Methods
-
-The public scripts cover:
-
-- Baseline: no visual token pruning
-- [CDPruner](https://arxiv.org/abs/2506.10967)
-- [DivPrune](https://arxiv.org/abs/2503.02175)
-- [HiPrune](https://arxiv.org/abs/2508.00553)
-- EADP
-
-## Method Highlights
-
-EADP follows a two-stage pruning pipeline.
-
-**1. Entropy-aware dense instruction scoring**
-
-EADP computes dense text-visual relevance instead of relying only on a single global text embedding. To suppress dispersed textual noise, it measures the entropy of each text token's spatial similarity distribution and filters high-entropy tokens. The retained dense guidance is aggregated and fused with global semantic context to obtain a robust instruction relevance map.
-
-**2. Redundancy-aware structured selection**
-
-Instead of selecting the top-scoring visual tokens independently, EADP formulates token selection as a facility-location style submodular maximization problem. The objective encourages the selected tokens to cover the original visual content holistically, reducing redundancy and preserving fine-grained evidence. Spatial smoothing and score polarization are used to stabilize the relevance map before selection.
-
-For high-resolution or multi-patch settings such as LLaVA-NeXT, EADP also supports dynamic token allocation across image patches.
-
-## Installation
-
-Install the environment for the module you want to run.
-
-LLaVA:
-
-```bash
-cd LLaVA
-conda env create -f environment.yml
-conda activate pruner
-```
-
-LLaVA-Video:
-
-```bash
-cd LLaVA_Video
-conda env create -f environment.yml
-conda activate llava-video
-```
-
-Qwen-VL:
-
-```bash
-cd Qwen_vl
-conda env create -f environment.yml
-conda activate qwen-vl
-```
-
-Alternatively, each module also provides a `requirements.txt` for installation in an existing Python environment.
-
-## Quick Start
-
-### LLaVA
-
-Run EADP efficiency evaluation on LLaVA-1.5:
-
-```bash
-cd LLaVA
-
-python scripts/run_efficiency_eval.py \
-  --model-version v1.5 \
-  --methods eadp \
-  --tokens 32 64 128 \
-  --datasets vizwiz_val textvqa \
-  --max-samples 200 \
-  --alpha 0.5 \
-  --beta 1.0 \
-  --output-dir efficiency
-```
-
-For standard LLaVA benchmark evaluation, see [LLaVA/EVAL.md](LLaVA/EVAL.md). For efficiency metrics and arguments, see [LLaVA/efficiency/README.md](LLaVA/efficiency/README.md).
-
-### LLaVA-Video
-
-Run EADP on LLaVA-Video:
-
-```bash
-cd LLaVA_Video
-
-export MODEL_PATH=/path/to/LLaVA-Video-7B-Qwen2
-export HF_HOME=$HOME/.cache/huggingface
-export GPU_IDS="0"
-export DATASETS="mvbench"
-export TOKENS="32"
-export EADP_ALPHA=0.5
-export EADP_BETA=2.0
-
-bash scripts/run_eadp.sh
-```
-
-See [LLaVA_Video/README.md](LLaVA_Video/README.md) for model and dataset preparation.
-
-### Qwen-VL
-
-Run EADP on Qwen2.5-VL-7B:
-
-```bash
-cd Qwen_vl
-
-export MODEL_FAMILY=qwen2.5-7b
-export LMUData=$HOME/LMUData
-export GPU_IDS="0"
-export DATASETS="MMBench_DEV_EN_V11"
-export TOKENS="256"
-export EADP_ALPHA=0.5
-export EADP_BETA=2.0
-
-bash scripts/run_eadp.sh
-```
-
-See [Qwen_vl/README.md](Qwen_vl/README.md) for Qwen2.5-VL, Qwen3-VL, and efficiency evaluation instructions.
-
-## Models and Datasets
-
-Please refer to the module-level READMEs:
-
-- [LLaVA/README.md](LLaVA/README.md)
-- [LLaVA_Video/README.md](LLaVA_Video/README.md)
-- [Qwen_vl/README.md](Qwen_vl/README.md)
-
-The image experiments cover common VLM benchmarks such as VQAv2, GQA, VizWiz, ScienceQA, TextVQA, POPE, MME, MMBench, MMVet, ChartQA, OCRBench, and AI2D depending on the module. The video experiments cover MVBench, LongVideoBench, and Video-MME.
-
-## Repository Structure
-
-```text
-.
-├── LLaVA/          # LLaVA-1.5 / LLaVA-1.6 image experiments
-├── LLaVA_Video/    # LLaVA-Video experiments
-├── Qwen_vl/        # Qwen2.5-VL / Qwen3-VL experiments with VLMEvalKit
-└── assets/         # visualization assets and examples
-```
-
-## Citation
-
-If you find our work useful, please consider citing:
-```bibtex
-@inproceedings{wang2026eadp,
-  title     = {Combating Textual Noise and Redundancy: Entropy-Aware Dense Visual Token Pruning},
-  author    = {Wang, Xuehui and Yang, Xuankun and Shen, Wei},
-  booktitle = {Proceedings of the European Conference on Computer Vision (ECCV)},
-  year      = {2026},
-  url       = {https://github.com/SJTU-DeepVisionLab/EADP}
-}
-```
-
-## Acknowledgements
-
-This project builds on the open-source ecosystems of [LLaVA](https://github.com/haotian-liu/LLaVA), [LLaVA-Video](https://github.com/LLaVA-VL/LLaVA-NeXT), [Qwen-VL](https://github.com/QwenLM/Qwen-VL)/[Qwen3-VL](https://github.com/QwenLM/Qwen3-VL), [VLMEvalKit](https://github.com/open-compass/VLMEvalKit), [CDPruner](https://github.com/Theia-4869/CDPruner), [DivPrune](https://github.com/vbdi/divprune), and [HiPrune](https://github.com/Danielement321/HiPrune). We thank the authors and contributors of these projects.
+本仓库是**路线 A（反共识实证 / 审计）**，主张限定在 **1K 单图**尺度。
+路线 B（方法论文，换到 4K/8K、4K GUI 与多页密集文档，并把这里的第 2、3 条发现变成方法动机）在 [`label-connected-zoom`](https://github.com/Code-Yan-ZX/label-connected-zoom)。两篇的尺度边界不同，结论不可互相外推。
