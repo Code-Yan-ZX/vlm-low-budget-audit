@@ -33,6 +33,29 @@ only ~1.14×. Token-retention ratios are not costs.
 
 > [HAWK full results](docs/hawk_full_results_20261120.md) · [preregistration](docs/hawk_full_prereg_20261118.md) · [table](results/canonical_tables/three_domain_full_reference.csv)
 
+**Cross-backbone check (Qwen3-VL-8B, 2026-12-10).** The same frozen manifest
+(8,265 questions), trigger regex, official metrics and timing protocol were rerun
+on a second backbone ([preregistration](docs/qwen3_three_domain_anchor_prereg_20261209.md),
+[amendment](docs/qwen3_three_domain_anchor_amendment_20261209.md),
+[table](results/canonical_tables/qwen3_three_domain_anchor.csv)). The
+question-triggered control again beats its native R-res baseline: TextVQA **71.648%
+vs 70.570** (+1.08 pp [+0.35, +1.80], n=5,000) and ChartQA **62.480% vs 61.160**
+(+1.32 pp [+0.71, +1.97], n=2,500); RealWorldQA stays effectively flat (+0.26 pp
+[0.00, +0.65]; two net gains, n=765). Two caveats temper the generalisation.
+First, this backbone reacts far more strongly to whole-image area: the uniform
++18% arm reaches **70.360% on ChartQA** (+9.20 pp [+7.46, +10.96]) while the
+question trigger captures only 62.480%, so *trigger only what is asked* does not
+dominate *upscale everything* here (TextVQA −0.63 pp [−1.20, −0.05], ChartQA
+−7.88 pp [−9.50, −6.27]). Second, the pruning arm — EADP-facility, encode at
+native resolution and keep ⌈0.2N⌉; HAWK has no validated Qwen3 port, so the
+registered substitute stands in — reproduces the encode-then-prune signature:
++1.74 pp [+0.45, +3.01] on TextVQA but −5.80 pp [−8.01, −3.55] on ChartQA and
+−1.83 pp [−4.70, +1.18] on RealWorldQA, at a **+13.5% fixed-16 wall-clock cost**
+(861.6 vs 759.3 ms, TextVQA timing panel) and a **1.9× first-token latency**
+(227.6 vs 122.4 ms). Absolute scores are much lower than Qwen2.5-VL's (70.57 vs
+77.26 on TextVQA; 61.16 vs 83.16 on ChartQA), so the two tables are compared
+only through their internal contrasts.
+
 ### 2 · The perception blind spot: much low-resolution error is readout, not missing source pixels
 
 The informative control is not high-vs-low resolution but **upscaling the pixels the

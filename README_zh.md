@@ -20,6 +20,8 @@
 
 > [HAWK 全量结果](docs/hawk_full_results_20261120.md) · [预注册](docs/hawk_full_prereg_20261118.md) · [三域全量总结](Qwen_vl/outputs/rres_evidence_full/run_20261126/analysis/final_summary.md)
 
+**跨底座锚点补测(Qwen3-VL-8B,2026-12-10)。** 同一冻结清单(8,265 题)、同一触发正则、同一官方计分与计时协议在第二底座上补跑([预注册](docs/qwen3_three_domain_anchor_prereg_20261209.md) · [修正案](docs/qwen3_three_domain_anchor_amendment_20261209.md) · [结果表](results/canonical_tables/qwen3_three_domain_anchor.csv))。题面触发再次胜过原生 R-res:TextVQA **71.648% 对 70.570**(+1.08 pp [+0.35, +1.80],n=5,000),ChartQA **62.480% 对 61.160**(+1.32 pp [+0.71, +1.97],n=2,500);RealWorldQA 基本持平(+0.26 pp [0.00, +0.65],净 2 得,n=765)。两点限定:(1) 该底座对整图面积更敏感——ChartQA 上统一 +18% 达 **70.360%**(+9.20 pp [+7.46, +10.96]),题面触发只拿到 62.480%,故本底座上"按需升清"并不压倒"全量升清"(TextVQA −0.63 pp [−1.20, −0.05],ChartQA −7.88 pp [−9.50, −6.27]);(2) 剪枝臂(EADP-facility,原生分辨率编码后保留 ⌈0.2N⌉;HAWK 无已验证 Qwen3 移植,按预注册以该臂替代)复现了 encode-then-prune 的特征:TextVQA +1.74 pp [+0.45, +3.01]、ChartQA −5.80 pp [−8.01, −3.55]、RealWorldQA −1.83 pp [−4.70, +1.18],固定 16 壁钟 **+13.5%**(861.6 对 759.3 ms),首 token **1.9 倍**(227.6 对 122.4 ms)。两底座绝对分不可直接比较(70.57 vs 77.26 等),只比较各自内部对照。
+
 ### 2 · 感知盲区：低清错误里有一大块是**读出**问题，不是缺源像素
 
 关键做法是换对照物：不用「高清 vs 低清」，而用**同一批低清像素做插值/放大**来对照。这样能把「信息不在图里」和「信息在图里但模型在小尺度上读不出来」分开。
