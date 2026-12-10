@@ -1,6 +1,6 @@
 # 同一道题的裁框采样量实验
 
-160 张 TextVQA 原题的字高分组观察到不同的源像素收益。按原答案票数做事后复算时，两个字高组只有 39 张落在共同票数档，其中字高至少 24 像素的只有 3 张。字高观察可以含有票数与画面属性的影响。本诊断在同一张照片内改变原图词框实际被采样的像素数，直接检验答案是否对这些样本敏感。 [独立问答结果](../results/canonical_tables/roi_readout_160_and_auto_locator.csv)（原始账本仅本地:`Qwen_vl/outputs/rres_roi_readout/operational_confirm_20261202/analysis/report.md`） · 票数重合诊断（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/operational_confirm_20261202/analysis/height_vote_standardization.json`）
+160 张 TextVQA 原题的字高分组观察到不同的源像素收益。按原答案票数做事后复算时，两个字高组只有 39 张落在共同票数档，其中字高至少 24 像素的只有 3 张。字高观察可以含有票数与画面属性的影响。本诊断在同一张照片内改变原图词框实际被采样的像素数，直接检验答案是否对这些样本敏感。 [独立问答结果](https://github.com/Code-Yan-ZX/label-connected-zoom/blob/main/results/canonical_tables/roi_readout_160_and_auto_locator.csv)（原始账本仅本地:`Qwen_vl/outputs/rres_roi_readout/operational_confirm_20261202/analysis/report.md`） · 票数重合诊断（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/operational_confirm_20261202/analysis/height_vote_standardization.json`）
 
 从前述已接触的 160 张父图中，依据人标词框在原照片上的垂直高度至少 16 像素，以固定哈希取 24 图。选取及顺序只使用原输入、词框和几何字段，不读取答复和得分。本轮属于同图的机制诊断。沿用原始问题、同一完整上下文、同一裁框位置、同一 112×112 RGB 输出布局和 16 个局部视觉 token。对照都从同一原图裁框生成并采用相同的边距。三条裁图臂先做带抗混叠的局部重采样，令目标词框垂直约有 4、8、16 个源样本，再渲染到同一接收布局。第四条保持原图裁框已有像素处理。逐图记录实际采样量、图像文件及期望处理器张量身份。所有臂通过同一冻结模型且只调用一次视觉编码，总 token 不超过各自原生整图。
 

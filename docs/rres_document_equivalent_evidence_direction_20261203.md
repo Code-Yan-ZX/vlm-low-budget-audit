@@ -14,6 +14,6 @@
 
 ## 同图逐题到达的实测条件
 
-上一组同时双题的实际高档共享把两答总墙钟从 1,667 ms 降到 1,556 ms。混合网格 12 图首答平均却由 851 到 872 ms。新实验要验证在第一问按原规则先完成后，可不可以只对后来的题改变决策，避免这笔首答代价。旧计时看过结果后的图序分层用于估计机会，不作确认。 [同时双题终态](../results/canonical_tables/cross_question_cache_calibration.csv)（原始账本仅本地:`Qwen_vl/outputs/rres_budget_replay/shared_pair_real_20261203/independent_analysis/report.md`） · 图序分层（本地归档,未入库:`Qwen_vl/outputs/rres_budget_replay/shared_pair_real_20261203/order_diagnostic/report.json`）
+上一组同时双题的实际高档共享把两答总墙钟从 1,667 ms 降到 1,556 ms。混合网格 12 图首答平均却由 851 到 872 ms。新实验要验证在第一问按原规则先完成后，可不可以只对后来的题改变决策，避免这笔首答代价。旧计时看过结果后的图序分层用于估计机会，不作确认。 [同时双题终态](https://github.com/Code-Yan-ZX/label-connected-zoom/blob/main/results/canonical_tables/cross_question_cache_calibration.csv)（原始账本仅本地:`Qwen_vl/outputs/rres_budget_replay/shared_pair_real_20261203/independent_analysis/report.md`） · 图序分层（本地归档,未入库:`Qwen_vl/outputs/rres_budget_replay/shared_pair_real_20261203/order_diagnostic/report.json`）
 
 当前已接触的 TextVQA 先导冻结 12 个混合父图和 2 个同档父图，均配平到达顺序。两臂都保留首题选到的同一档视觉表示，第二题文本在第一条回答返回后才读取。基线严格按题面选档，在命中相同网格时合法复用。候选仅在高档已缓存且下一问原本选低档时改用旧高档，其他次序严格原路线。两题语言生成仍相互独立，受控到达间隔接近零。主比较为高档后低档的第二题到达至答复时延。同步核对首答输出、计时、缓存驻留、实际编码次数和十票共识分。扩大前还需要官方原题的新父图和允许两臂使用同等前缀缓存的控制。 逐题到达冻结（本地归档,未入库:`Qwen_vl/outputs/rres_budget_replay/sequential_arrival_20261203/freeze.json`）

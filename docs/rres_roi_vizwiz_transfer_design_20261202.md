@@ -1,6 +1,6 @@
 # VizWiz 原题的固定总预算源像素复验
 
-在 160 张独立 TextVQA 原题上，保持同一裁框、语言接收格及原生总视觉预算，原图来源比低清来源提高 7.75 pp。VizWiz 测试相同干预能否迁移到另一种真实拍摄问答。该数据集的证据多边形覆盖人标答案区域，可能包含一组词或周边语义线索。单独报告多边形覆盖尺度及实际整图预算。 [TextVQA 确认](../results/canonical_tables/roi_readout_160_and_auto_locator.csv)（原始账本仅本地:`Qwen_vl/outputs/rres_roi_readout/operational_confirm_20261202/analysis/report.md`） · [VizWiz 答案定位](https://vizwiz.org/tasks-and-datasets/answer-grounding-for-vqa/) · [人标视觉技能](https://vizwiz.org/tasks-and-datasets/vision-skills/)
+在 160 张独立 TextVQA 原题上，保持同一裁框、语言接收格及原生总视觉预算，原图来源比低清来源提高 7.75 pp。VizWiz 测试相同干预能否迁移到另一种真实拍摄问答。该数据集的证据多边形覆盖人标答案区域，可能包含一组词或周边语义线索。单独报告多边形覆盖尺度及实际整图预算。 [TextVQA 确认](https://github.com/Code-Yan-ZX/label-connected-zoom/blob/main/results/canonical_tables/roi_readout_160_and_auto_locator.csv)（原始账本仅本地:`Qwen_vl/outputs/rres_roi_readout/operational_confirm_20261202/analysis/report.md`） · [VizWiz 答案定位](https://vizwiz.org/tasks-and-datasets/answer-grounding-for-vqa/) · [人标视觉技能](https://vizwiz.org/tasks-and-datasets/vision-skills/)
 
 候选以 VizWiz TRAIN 原图、原题、十票答案、至少 4/5 人标文本技能票和至少 6/10 单字段答案一致性筛选。标注多边形有效，带固定边距的支持框面积小于原图 6%，长宽比不超过 8。已冻结 89 个候选的排序和每张图在公开 ZIP 中的条目，目标是按固定顺序取首 64 张通过图像复核、历史排重和结果盲核的候选。早期表格上的原生视觉 token 分别为 234、266、494，各有 14、10、65 张。高低预算分别报告。单个父图只参加一次。若不足 64，先记录真实排除原因后在正式问答前决定是否另取范围。不能根据模型答复替换候选。 候选清单（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/cpu_vizwiz_transfer_candidates_20261202/candidates.json`） · 准备审计（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/cpu_vizwiz_transfer_candidates_20261202/preparation_audit.json`）
 

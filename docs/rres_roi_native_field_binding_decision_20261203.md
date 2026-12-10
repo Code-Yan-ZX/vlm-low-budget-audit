@@ -2,7 +2,7 @@
 
 ## 下一轮论文取舍
 
-13 张独立图终态没有达到扩样条件。0% 的 16 个双对照正确图序有 1 次精确转错，25% 和 100% 各有 2 次，没有双图序复现。0% 唯一转错在未改低清两个局部的独立 OCR 均未读对的一张图，给模型相同的实际真实补清视觉输入并要求联合转写，它把两个数按序读对。四路视觉流逐请求一致，两个问法不同。该页未通过 GLM 光学，故不花 GPU 跑排除该页的 GLM 独立套件来追同一案例。降级为可读数值的字段选择见证。已冻结的独立计分和预算对照保留。 [独立原题计分](../results/canonical_tables/field_confusion_infovqa.csv)（原始账本仅本地:`Qwen_vl/outputs/rres_roi_readout/cpu_infovqa_author_percentage_joint_score_20261203/scoring/report.json`） · 同输入联合转写（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/infovqa_author_percentage_joint_transcribe_qwen3_20261203/analysis/matched_author_qa.json`）
+13 张独立图终态没有达到扩样条件。0% 的 16 个双对照正确图序有 1 次精确转错，25% 和 100% 各有 2 次，没有双图序复现。0% 唯一转错在未改低清两个局部的独立 OCR 均未读对的一张图，给模型相同的实际真实补清视觉输入并要求联合转写，它把两个数按序读对。四路视觉流逐请求一致，两个问法不同。该页未通过 GLM 光学，故不花 GPU 跑排除该页的 GLM 独立套件来追同一案例。降级为可读数值的字段选择见证。已冻结的独立计分和预算对照保留。 [独立原题计分](https://github.com/Code-Yan-ZX/label-connected-zoom/blob/main/results/canonical_tables/field_confusion_infovqa.csv)（原始账本仅本地:`Qwen_vl/outputs/rres_roi_readout/cpu_infovqa_author_percentage_joint_score_20261203/scoring/report.json`） · 同输入联合转写（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/infovqa_author_percentage_joint_transcribe_qwen3_20261203/analysis/matched_author_qa.json`）
 
 **先用新原题决定是否保留字段归因主线。** 以两批共 13 张未经项目模型问答的 InfographicVQA 原图为第一道检查。保持原题、整图、目标窗和实际 86 个视觉 token 不动，比较另一字段低清、真实补清、等剂量打乱。在两个对照均答对的图序中，统计真实臂是否精确答成预先登记的竞争百分比，同时报告全部父图的净准确率。两种图序属于同一父图。至少需要多个独立父图出现效应，并有同一题在双图序复现，才值得进入扩样。若正确对照机会不足，先按盲审规则检查新增材料供给。若机会充足，仍看不到可重复的转错，或净影响只依赖某个图序，停止把通用字段归因风险作为论文主张。 两批联合计分（本地归档,未入库:`Qwen_vl/outputs/rres_roi_readout/cpu_infovqa_author_percentage_joint_score_20261203/protocol.json`）
 

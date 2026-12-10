@@ -1,6 +1,6 @@
 # 同一接收网格上的目标词局部滤波先导
 
-先前 TextVQA、ST-VQA 和 VizWiz 的同框来源效应不同。TextVQA 的原图裁框相对实际低清同框多 7.75 个共识分点，已接触的源采样剂量试验也能改变部分原题的模型答案。本轮检验在固定接收网格上，原图目标词区域内的高频像素是否比同剂量的邻域高频像素更影响答案。滤波干预固定标注词框，作用范围包括字与字框内背景。 [TextVQA 来源对照](../results/canonical_tables/roi_readout_160_and_auto_locator.csv)（原始账本仅本地:`Qwen_vl/outputs/rres_roi_readout/operational_confirm_20261202/analysis/report.md`） · [先前源采样量干预](rres_roi_glyph_dose_prereg_20261202.md) · [当前选题和证据](rres_budget_boundary_direction_20261202.md)
+先前 TextVQA、ST-VQA 和 VizWiz 的同框来源效应不同。TextVQA 的原图裁框相对实际低清同框多 7.75 个共识分点，已接触的源采样剂量试验也能改变部分原题的模型答案。本轮检验在固定接收网格上，原图目标词区域内的高频像素是否比同剂量的邻域高频像素更影响答案。滤波干预固定标注词框，作用范围包括字与字框内背景。 [TextVQA 来源对照](https://github.com/Code-Yan-ZX/label-connected-zoom/blob/main/results/canonical_tables/roi_readout_160_and_auto_locator.csv)（原始账本仅本地:`Qwen_vl/outputs/rres_roi_readout/operational_confirm_20261202/analysis/report.md`） · [先前源采样量干预](rres_roi_glyph_dose_prereg_20261202.md) · [当前选题和证据](rres_budget_boundary_direction_20261202.md)
 
 ## 样本和比较
 
