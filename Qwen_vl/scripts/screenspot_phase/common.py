@@ -43,3 +43,17 @@ ROI_PROMPT = ("Image 1 is the whole screen. Image 2 is a zoomed crop of a region
               "Instruction: {instruction}\n"
               "Answer with the pixel coordinates of the center of the target element "
               "measured inside Image 2, as two integers: x y")
+# Amendment 2 (docs/screenspot_resolution_phase_amendment_20261210.md): explicit
+# normalized convention, identical across arms, single frozen mapping.
+WHOLE_PROMPT_NORM = ("Locate the UI element matching the instruction on this screen.\n"
+                     "Instruction: {instruction}\n"
+                     "Answer with the center coordinates of the element in normalized "
+                     "image coordinates, as two integers between 0 and 1000: x y")
+ROI_PROMPT_NORM = ("Image 1 is the whole screen. Image 2 is a zoomed crop of a region of Image 1.\n"
+                   "Instruction: {instruction}\n"
+                   "Answer with the center coordinates of the target element inside "
+                   "Image 2, in normalized coordinates of Image 2, as two integers "
+                   "between 0 and 1000: x y")
+CONVENTIONS = ("processed_dual", "normalized1000")
+PROMPTS = {"processed_dual": (WHOLE_PROMPT, ROI_PROMPT),
+           "normalized1000": (WHOLE_PROMPT_NORM, ROI_PROMPT_NORM)}

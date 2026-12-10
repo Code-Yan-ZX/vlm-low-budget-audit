@@ -106,6 +106,23 @@ zero-dose conditions in which both controls were correct produced exactly **1**
 strict correct-to-rival switch, with **0** double-order reproductions: a mechanism
 witness, not yet a prevalence claim.
 
+**(c) 4K resolution phase transition (ScreenSpot-Pro, 2026-12-10).** A 600-task
+frozen roster (357 Windows / 231 macOS / 12 Linux apps) was scanned from 256 to
+4,096 requested visual tokens ([preregistration](docs/screenspot_resolution_phase_prereg_20261209.md),
+[amendments](docs/screenspot_resolution_phase_amendment_20261210.md),
+[table](results/canonical_tables/screenspot_resolution_phase.csv)). Whole-image
+grounding is a slow phase transition: **9.0%** at 256 tokens, 19.7% at 512,
+34.8% at 1024, 47.5% at 2048 and 50.3% at 4096 — the last doubling buys +2.8 pp
+for +1,104 ms. A 256-token global view plus the known box's source crop reaches
+**95.2% already at 512 requested tokens** (748 ms), 75.5 pp above the whole-image
+arm at the same budget and 6 ms cheaper; the accuracy advantage (+60.8 / +47.7 /
++45.3 pp at 1024 / 2048 / 4096) never reverses inside the scanned range, so there
+is no accuracy crossing — the only crossing is on cost (latency parity near
+K≈1024). The ROI arm is an **oracle-localized ceiling**: the crop is the gold box
+expanded 15% symmetrically, so a constant crop-centre point scores 100% by
+construction; the metric quantifies re-pointing inside an already localized
+region, not unbiased localization.
+
 > [four-arm table](results/canonical_tables/roi_readout_160_and_auto_locator.csv) (raw ledger local-only: `Qwen_vl/outputs/rres_roi_readout/operational_confirm_20261202/`) · [design](docs/rres_roi_operational_confirm_design_20261202.md) · [auto-locator protocol](docs/rres_textvqa_auto_locator_diagnostic_20261203.md) · [crosstalk table](results/canonical_tables/field_confusion_infovqa.csv) · [binding decision](docs/rres_roi_native_field_binding_decision_20261203.md)
 
 ## Negative results are first-class
@@ -145,6 +162,19 @@ The audit's value is here. These are walls we hit ourselves:
 records as JSON/CSV with per-record provenance and interval status (published /
 recomputed / not published). Links in `docs/` that used to point at non-published
 raw ledgers now resolve to these tables or carry the local archive path inline.
+
+## Figures
+
+Publication PDFs live in [`assets/figures/`](assets/figures/README.md), rendered
+by [`scripts/plot_paper_figures.py`](scripts/plot_paper_figures.py) directly from
+the canonical tables (every plotted number resolves from a record id):
+
+1. `fig1_tokens_vs_wallclock.pdf` — measured K vs real wall clock, the seven
+   pruning/whole-image arms;
+2. `fig2_same_pixel_readout.pdf` — the same-pixel upscaling decomposition;
+3. `fig3_roi_to_auto_funnel.pdf` — known-ROI gain vs the automatic-localization
+   funnel;
+4. `fig4_resolution_phase.pdf` — the ScreenSpot-Pro 1K→4K phase transition.
 
 ## Repository layout
 

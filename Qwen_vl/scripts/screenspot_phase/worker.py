@@ -96,6 +96,8 @@ def main(argv=None):
     def message(images, text):
         return [{"role": "user", "content": images + [{"type": "text", "text": text}]}]
 
+    prompts = C.PROMPTS[panel.get("convention", "processed_dual")]
+
     def request(tid, arm, kind, repeat=-1):
         task = tasks[tid]
         images, grid_tokens, total_k = [], [], 0
@@ -103,7 +105,7 @@ def main(argv=None):
             k = int(arm[5:])
             images = [{"type": "image", "image": "file://" + task["image_path"],
                        "min_pixels": k * C.TOKEN_PIXELS, "max_pixels": k * C.TOKEN_PIXELS}]
-            text = C.WHOLE_PROMPT.format(instruction=task["instruction"])
+            text = prompts[0].format(instruction=task["instruction"])
             orig_wh = task["original_wh"]
             offset = (0, 0)
         else:
@@ -115,7 +117,7 @@ def main(argv=None):
                       {"type": "image", "image": "file://" + crop_path,
                        "min_pixels": (k - C.ROI_GLOBAL) * C.TOKEN_PIXELS,
                        "max_pixels": (k - C.ROI_GLOBAL) * C.TOKEN_PIXELS}]
-            text = C.ROI_PROMPT.format(instruction=task["instruction"])
+            text = prompts[1].format(instruction=task["instruction"])
             orig_wh = [crop_box[2] - crop_box[0], crop_box[3] - crop_box[1]]
             offset = (crop_box[0], crop_box[1])
         started = time.perf_counter()
@@ -136,8 +138,15 @@ def main(argv=None):
         processed_sizes = [(g[2] * 16, g[1] * 16) for g in grids]  # (w, h) pixels
         point = parse_point(text_out)
         hit = None
+        out_of_range = False
         if point is not None:
-            if arm.startswith("whole"):
+            if panel.get("convention") == "normalized1000":
+                # Amendment 2: one frozen mapping, identical across arms.
+                out_of_range = not (0 <= point[0] <= 1000 and 0 <= point[1] <= 1000)
+                mapped = (offset[0] + point[0] / 1000.0 * orig_wh[0],
+                          offset[1] + point[1] / 1000.0 * orig_wh[1])
+                hit = hits(task["bbox"], *mapped)
+            elif arm.startswith("whole"):
                 hit = hits(task["bbox"], *project(point, processed_sizes[0], orig_wh))
             else:
                 crop_hit = hits(task["bbox"], *project(point, processed_sizes[1], orig_wh, offset))
@@ -150,6 +159,7 @@ def main(argv=None):
             "grids": grids, "actual_tokens": per_image_tokens,
             "total_actual_tokens": sum(per_image_tokens),
             "text": text_out, "point": point, "hit": hit,
+            "out_of_range": out_of_range,
             "parse_failed": point is None, "truncated": gen.shape[0] >= C.MAX_NEW_TOKENS,
             "preprocess_ms": round(prep_ms, 2), "total_wall_ms": round(total_ms, 2),
             "ids_sha": hashlib.sha256(gen.tolist().__str__().encode()).hexdigest(),

@@ -12,7 +12,9 @@ from scripts.screenspot_phase import common as C  # noqa: E402
 from PIL import Image  # noqa: E402
 
 
-def build(run: Path):
+def build(run: Path, convention: str = "processed_dual"):
+    if convention not in C.CONVENTIONS:
+        raise SystemExit(f"unknown convention {convention!r}; have {C.CONVENTIONS}")
     panel_path = run / "panel.json"
     if panel_path.exists():
         raise FileExistsError(panel_path)
@@ -49,7 +51,8 @@ def build(run: Path):
         "revision": C.REVISION, "tasks_all": len(tasks), "roster": roster,
         "roster_n": len(roster), "budgets_whole": list(C.BUDGETS),
         "budgets_roi": list(C.ROI_BUDGETS), "roi_global": C.ROI_GLOBAL, "margin": C.MARGIN,
-        "max_new_tokens": C.MAX_NEW_TOKENS,
+        "max_new_tokens": C.MAX_NEW_TOKENS, "convention": convention,
+        "prompts": {k: v for k, v in zip(("whole", "roi"), C.PROMPTS[convention])},
         "gates": roster[:C.GATE_N], "deadline_seconds": C.DEADLINE_SECONDS,
         "bootstrap": {"seed": C.BOOT_SEED, "draws": C.BOOT_DRAWS},
         "composition": {"platform": dict(by_platform), "applications": len(by_app),
@@ -64,6 +67,9 @@ def build(run: Path):
     snapshot = run / "snapshot"
     snapshot.mkdir(exist_ok=True)
     shutil.copy2(C.PREREG, snapshot / C.PREREG.name)
+    amendment = C.REPO / "docs/screenspot_resolution_phase_amendment_20261210.md"
+    if amendment.exists():
+        shutil.copy2(amendment, snapshot / amendment.name)
     C.save_json(run / "status.json", {"stage": "prepared", "roster": len(roster)})
     print(f"prepared {len(roster)}/{len(tasks)} tasks; platforms={dict(by_platform)}")
 
@@ -71,4 +77,6 @@ def build(run: Path):
 if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--run", default=str(C.RUN))
-    build(Path(parser.parse_args().run))
+    parser.add_argument("--convention", default="processed_dual", choices=C.CONVENTIONS)
+    args = parser.parse_args()
+    build(Path(args.run), args.convention)

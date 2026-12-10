@@ -595,18 +595,37 @@ def fig4():
         t = load_table(FIG4_STEM)
         rows = [r for r in t.values() if isinstance(r, dict)]
 
+        import re as _re
+        _budget = _re.compile(r"(whole|roi)(\d{3,4})")
+
+        def budget_of(r):
+            m = _budget.search(str(r.get("record_id", "")))
+            return int(m.group(2)) if m else None
+
+        # x = realized tokens of the paired latency row (accuracy rows carry no K)
+        tokens = {}
+        for r in rows:
+            if r.get("record_type") == "latency_arm":
+                e = r.get("extra") or {}
+                b = budget_of(r)
+                if b is not None and e.get("mean_actual_tokens"):
+                    kind = "whole" if str(r.get("record_id", "")).startswith("whole") else "roi"
+                    tokens[(kind, b)] = float(e["mean_actual_tokens"])
+
         def k_of(r):
+            kind = "whole" if str(r.get("record_id", "")).startswith("whole") else "roi"
+            b = budget_of(r)
+            if b is not None and (kind, b) in tokens:
+                return tokens[(kind, b)]
             e = r.get("extra") or {}
-            for key in ("mean_visual_k", "mean_visual_tokens", "K", "budget"):
+            for key in ("mean_actual_tokens", "mean_visual_k", "K"):
                 if e.get(key) is not None:
                     return float(e[key])
-            return float(r.get("K", float("nan")))
+            return float(b) if b is not None else float("nan")
 
         def series(name_part):
             out = [r for r in rows
-                   if name_part in (str(r.get("record_id", "")) + " " +
-                                    str(r.get("subject", "")) + " " +
-                                    str(r.get("quantity", ""))).lower()
+                   if _re.fullmatch(name_part + r"\d{3,4}\.accuracy", str(r.get("record_id", "")))
                    and r.get("record_type") in ("arm_quality", "accuracy_arm")
                    and r.get("estimate") is not None]
             return sorted(out, key=k_of)
@@ -631,23 +650,23 @@ def fig4():
                               [hi - y for y, hi in zip(ys, his)]],
                         fmt="-o", ms=4.2, color=col, ecolor=col, elinewidth=0.9,
                         capsize=ECAP, capthick=0.9, mfc="white", mec=col, label=lab)
-        cross = None
-        for rw in whole:
-            rr = min(roi, key=lambda r: abs(k_of(r) - k_of(rw)))
-            if abs(k_of(rr) - k_of(rw)) / max(k_of(rw), 1.0) < 0.08:
-                gap = float(rr["estimate"]) - float(rw["estimate"])
-                if cross is None or abs(gap) < abs(cross[1]):
-                    cross = (k_of(rw), gap)
+        cross = next((r for r in rows if r.get("record_id") == "crossover"), None)
+        cross_k = None
         if cross:
-            ax.axvline(cross[0], color=INK, lw=0.9, ls=(0, (4, 2)))
-            ax.text(cross[0], ax.get_ylim()[1], " phase transition", rotation=90,
-                    ha="right", va="top", fontsize=6.8, color=INK)
+            extra = cross.get("extra") or {}
+            if extra.get("accuracy_crossing") is not None:
+                cross_k = float(extra["accuracy_crossing"])
+        if cross_k is not None:
+            ax.axvline(cross_k, color=INK, lw=0.9, ls=(0, (4, 2)))
+            ax.text(cross_k + 4, ax.get_ylim()[1] * 0.99,
+                    " ROI >= whole\n (first scanned K)", rotation=90,
+                    ha="left", va="top", fontsize=6.4, color=INK)
         ax.set_xlabel("mean visual tokens delivered K per request")
         ax.set_ylabel("accuracy (%)")
         ax.legend(loc="lower right", frameon=False, fontsize=6.8)
         ax.set_title("(a) accuracy vs realized token budget", loc="left")
-        fig.suptitle("1K→4K resolution phase transition: budget where local ROI "
-                     "overtakes whole-image", fontsize=9, y=0.98)
+        fig.suptitle("1K→4K resolution phase transition (ScreenSpot-Pro, known-ROI oracle): "
+                     "whole-image budget vs low-res + local re-sharpening", fontsize=9, y=0.98)
 
         ax2 = fig.add_axes((0.672, 0.33, 0.308, 0.49))
         grid_value_axis(ax2)
@@ -682,8 +701,9 @@ def fig4():
         save_fig(fig, "fig4_resolution_phase.pdf",
                  f"source: results/canonical_tables/{FIG4_STEM}.json  |  "
                  "rendered by scripts/plot_paper_figures.py from the canonical table; "
-                 "95% intervals as recorded per row; phase-transition marker at the budget "
-                 "where the two frontiers cross.")
+                 "95% intervals as recorded per row; ROI arm is an oracle-localized ceiling "
+                 "(gold box +15% margin, centered); marker at the first scanned budget "
+                 "where the paired ROI advantage is significant (crossover record).")
         return path
     except Exception as exc:  # never break the other figures
         print(f"  [skip] fig4: {path.name} exists but could not be plotted ({exc}); "

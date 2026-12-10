@@ -15,7 +15,7 @@ python3 scripts/plot_paper_figures.py
 | [`fig1_tokens_vs_wallclock.pdf`](fig1_tokens_vs_wallclock.pdf) | Measured visual-token budget vs fixed-16-token wall clock: HAWK/EADP pruning keeps ~20% of K but buys only ≈1.15× over Full and runs ≈2× slower than native R-res | `three_domain_full_reference` |
 | [`fig2_same_pixel_readout.pdf`](fig2_same_pixel_readout.pdf) | Upscaling already-delivered low-quality pixels: average +1.83 pp [0.98, 2.67]; the 210-question strict-gain stratum is a historical-selection ceiling, not an unbiased gain | `same_pixel_upscale_probe` |
 | [`fig3_roi_to_auto_funnel.pdf`](fig3_roi_to_auto_funnel.pdf) | Known-ROI crop gains (+7.75 pp over low-res pixels, +14.75 pp over Q-triggered +18%) do not survive automatic localization: 0/15 historical-gain questions reach a usable selection at 384 px, and the official full-VAL automatic arm is −0.45 pp [−0.94, +0.03] | `roi_readout_160_and_auto_locator` |
-| [`fig4_resolution_phase.pdf`](fig4_resolution_phase.pdf) | 1K→4K resolution phase transition: whole-image@K vs low-res-global + known-ROI frontier | `screenspot_resolution_phase` (**pending** — produced by a later GPU run; the script prints a skip notice and re-renders once the table exists) |
+| [`fig4_resolution_phase.pdf`](fig4_resolution_phase.pdf) | 1K→4K resolution phase transition: whole-image@K vs low-res-global + known-ROI frontier | `screenspot_resolution_phase` (32 records; run_20261210, amendment-2 normalized-coordinate convention; ROI is an oracle-localized ceiling — see the table's `geometry_note`) |
 
 ## Record provenance
 
@@ -46,11 +46,14 @@ python3 scripts/plot_paper_figures.py
   census), `locator.pos15.384` (n=15; every stage 0 → highlighted `× 0/15`) and
   `locator.pos15.640`; note box from `locator.pos15.heatmap.384` (14/15) and
   `autroi.val.auto-native` (−0.45 pp [−0.94, 0.03]).
-- **fig4** — schema-defensive loader over `screenspot_resolution_phase.json`:
-  accuracy vs `extra.mean_visual_k` for rows whose ids/subjects contain
-  `whole` vs `roi`, error bars from recorded CIs, phase-transition marker at the
-  crossing budget; latency sub-panel if `latency_arm` rows exist, otherwise an
-  accuracy-gap panel. Adjust if the final schema differs.
+- **fig4** — over `screenspot_resolution_phase.json`: accuracy rows
+  `whole{K}.accuracy` / `roi{K}.accuracy` (x = realized tokens of the paired
+  `*.latency` row's `extra.mean_actual_tokens`, CI whiskers from recorded
+  intervals), latency sub-panel from the `*.latency` rows, and a dashed marker
+  at the `crossover` record's `accuracy_crossing` (first scanned budget whose
+  paired ROI advantage is significant). The footer states the oracle geometry:
+  the ROI crop is the gold box +15% margin, so a constant centre click scores
+  100% by construction.
 
 ## Measurement-basis caveats baked into the figures
 

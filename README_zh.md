@@ -54,6 +54,8 @@
 
 > [独立四臂确认](results/canonical_tables/roi_readout_160_and_auto_locator.csv)（原始账本仅本地:`Qwen_vl/outputs/rres_roi_readout/operational_confirm_20261202/analysis/report.md`） · [确认设计](docs/rres_roi_operational_confirm_design_20261202.md) · [自动定位诊断协议](docs/rres_textvqa_auto_locator_diagnostic_20261203.md) · [自动 ROI 预注册](docs/rres_auto_roi_prereg_20261126.md) · [字段串读](docs/rres_field_readout_prereg_20261120.md) · [绑定判定](docs/rres_roi_native_field_binding_decision_20261203.md)
 
+**3b · 4K 分辨率相变(ScreenSpot-Pro,2026-12-10)。** 600 题冻结名册(Windows 357 / macOS 231 / Linux 12),预算 256→4,096 视觉 token([预注册](docs/screenspot_resolution_phase_prereg_20261209.md) · [修正案 2/3](docs/screenspot_resolution_phase_amendment_20261210.md) · [结果表](results/canonical_tables/screenspot_resolution_phase.csv))。整图定位是慢相变:**9.0%**(256)→ 19.7%(512)→ 34.8%(1024)→ **47.5%**(2048)→ 50.3%(4096),最后一次翻倍只买到 +2.8 pp、多花 1,104 ms。而 256 token 全局 + 已知框源图裁块在**请求 512 token 时已达 95.2%**(748 ms),同预算下比整图臂高 **75.5 pp** 且快 6 ms;其精度优势(+60.8 / +47.7 / +45.3 pp @1024/2048/4096)在扫描范围内从未反转——**不存在精度交叉**,交叉只发生在成本侧(K≈1024 附近时延持平)。注意 roi 臂是**已知位置 oracle 上限**:裁块=金标框对称扩边 15%,恒点裁块中心按构造即 100% 命中,该指标衡量"已定位区域内的重新瞄准",不是无偏定位准确率。
+
 ---
 
 ## 负结果同样进表
