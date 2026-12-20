@@ -1,0 +1,83 @@
+{
+  "arms": {
+    "gate": {
+      "n": 355328,
+      "hits": 325239,
+      "truncated": 15
+    },
+    "floor": {
+      "n": 355328,
+      "hits": 291282,
+      "truncated": 151
+    },
+    "allrisk": {
+      "n": 355328,
+      "hits": 187910,
+      "truncated": 26760
+    },
+    "fixed": {
+      "n": 355328,
+      "hits": 324437,
+      "truncated": 246
+    },
+    "own": {
+      "n": 355328,
+      "hits": 316177,
+      "truncated": 0
+    },
+    "other": {
+      "n": 355328,
+      "hits": 267224,
+      "truncated": 8670
+    },
+    "native64": {
+      "n": 355328,
+      "hits": 114646,
+      "truncated": 0
+    },
+    "native81": {
+      "n": 355328,
+      "hits": 188748,
+      "truncated": 3
+    }
+  },
+  "contrasts": {
+    "pairs_gate_minus_floor": [
+      0.1897514409221902,
+      0.162159750990634,
+      0.21681376080691642
+    ],
+    "pairs_gate_minus_allrisk": [
+      0.5148595100864554,
+      0.5055607776476945,
+      0.5244061824567723
+    ],
+    "pairs_gate_minus_fixed": [
+      0.011673721181556195,
+      -0.00297218344740634,
+      0.026736705241354457
+    ],
+    "cross_gate_minus_floor": [
+      -0.05611120528903204,
+      -0.07003305645024581,
+      -0.04209399898287845
+    ],
+    "cross_gate_minus_other": [
+      0.3243876080691643,
+      0.3132837663163248,
+      0.33580903542973384
+    ],
+    "phase_interaction": [
+      0.0921646324235746,
+      0.07771152949652484,
+      0.1067428801491778
+    ]
+  },
+  "sha256": {
+    "freeze.json": "2b03c00ef6635ea0efccf81570a2bdfdb144434fb327c56c64ebce2bf114c78f",
+    "predictions.jsonl": "461a160997f3f7475ff0010f21f9c015903d20370dbd133d2221b55a626649a3",
+    "answers.csv": "601605d3fa280d06690ff6b314bd0f5b3de547d96eb77f3b582d2487af5d09f5",
+    "runtime.json": "5bf6e1708d6f84a8e14c2f1e81de61693ecc91f9a52ea131e291f0aa54cf749e",
+    "effects.json": "11e86e985d9c570ae099c2f47d13b8f236b51dc6819203d1023c8a99784e9107"
+  }
+}

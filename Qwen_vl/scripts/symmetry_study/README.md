@@ -334,3 +334,15 @@ six_v1 在加载时因脚本重名失败，无预测。six_v2 保留相同面板
 ```
 
 从零复现需要第 20 组 receiptpair_v1 和第 21 组 pressure_order_v1 上游文件。在独立副本中先给 riskphase_pages.py 传入 riskphase_source_v1 路径，随后给 riskphase.py 依次传入 freeze、infer 和对应的 riskphase_v1 目录，最后将该目录传给 score_riskphase.py。只有 infer 使用 GPU。interim_riskphase.py 仅用于读取已完成的前若干页，结果与正式评分分开存放。
+
+[第二十二组结果](../../../docs/symmetry_riskphase_results_20261220.md)及[可移植聚合材料](../../../docs/symmetry_riskphase_20261220/)已归档。独立复算、覆盖检查和交互图可在以上临时目录评分成功后接着运行。以下命令放在同一子 shell 内，位于最后的右括号之前。
+
+```bash
+ln -s "$PWD/$RUN/images" "$TMP/images"
+"$PY" "$SRC/audit_riskphase.py" "$TMP"
+"$PY" "$SRC/riskphase_coverage.py" "$TMP"
+"$PY" "$SRC/view_riskphase.py" "$TMP"
+for f in audit.json coverage.json phase.svg review.html; do
+  cmp "$TMP/$f" "$RUN/$f"
+done
+```
